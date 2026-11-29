@@ -115,6 +115,11 @@
 - **原因や状況を報告に書く前に、結果ファイル・ログ・Slack の実物を確かめる。** 推測で「〇〇できなかった」と書かない（kl059 で「監視が拾えず」と誤って書いて訂正した）
 - Stop フック（`kl_stop_check.py`、`.claude/settings.json`）が、未読の承認の結果ファイル・監視が動いていない承認待ち・「次は〇〇」だけで終える応答を、応答の終了時に自動で止める。状態は `kl_report.py` が `team/session_state.json` に書く（制作の開始で `start`、ステップごとに `step`、判断待ちで `decision`、完成で `done`）
 
+## QAの合否と停止（2026-11-29〜、`kl_qa_gate.py`）
+- 台本チェック（`kl_dialogue.py check`）・ファクトチェック・TTS・画像生成は、終了コードで合否を返す。**0＝合格、10＝不合格（直して同じコマンドを再実行）、11＝同じ工程の不合格が上限回（台本10・ファクト3・TTS3・画像3）続いて停止**（上限に達した回に #cc-reports へ step_failed を投稿）。
+- **11 が出たら自分で直しを続けず、編集長（`kl-manager`）を呼ぶ。** 編集長が原因を見て、続けるなら `python3 kl_qa_gate.py reset --case kl{NNN} --stage <工程> --reason "…"`、誤検知は項目ごとに `accept` を進行担当に指示する（`reset`・`accept`・上限の環境変数 `KL_QA_LIMIT_<STAGE>` は、編集長かなるさんの判断のときだけ使う）。
+- 10・11 を無視して次の工程へ進まない。状態は `python3 kl_qa_gate.py show` で見る。
+
 ## STEP 0 — 最新の状態にする（2026-10-16〜、毎回最初に実行）
 
 週次のニュース採点（GitHub Actions、毎週月曜 02:17 JST 起動。2026-11-15〜。手動実行でも走る）が `news_candidates.json` を main に push しているので、作業の前に必ず取り込む。
@@ -1072,6 +1077,8 @@ python3 kl_fact_check.py --episode kl{NNN}
 
 `ok` 以外が出たら、論文本文（WebFetch）で確認して台詞を直し、`kl_dialogue.py check` → 再チェック。
 
+**終了コード（「QAの合否と停止」）:** high_risk の資料・健康の語り方 high_risk・判定できなかった資料があると10。判定できなかった資料は下の `--ref N --timeout-sec 300` で照合し直す。誤検知は、目で照合した結果を添えて編集長に免除を依頼する。
+
 **Gemini が 504 などで時間切れになった資料は、その資料だけ照合し直す。** `python3 kl_fact_check.py --episode kl{NNN} --ref N --timeout-sec 300`（N は資料の番号。複数は `--ref` を繰り返す。前回の結果ファイルの該当分だけを置き換える）。
 **中身が画像の資料（PR TIMES の画像など）は、原文の引用を画像と目で照合する。** 文字として取れない資料は Gemini の照合が当てにならないので、`quote_type: "原文"` の引用と数字を、画像を開いて1つずつ確かめ、確かめたことを作業記録の --note に書く。
 
@@ -1251,6 +1258,8 @@ python3 kl_image_gen.py --episode kl{NNN}
 
 自動画像QA込みで全シーン+サムネイル+Shortsを生成する。QAで解決しなかった
 シーンや、目視で気になる点があれば個別に `--scenes` で再生成する。
+
+**終了コード（「QAの合否と停止」）:** QAがNGのまま残った画像・生成できなかった画像があると10。作り直していない画像のNGは次の実行に引き継がれる。誤検知は、映像担当レオ（`kl-art-director`）の目視判定を添えて編集長に免除を依頼する。3回続けて不合格で停止する（回数は画像ごとではなく、回の画像工程全体で数える）。
 
 **v2（`structure: rounds_v2`）は、先に資料カードを描く:** `python3 kl_dialogue.py cards --episode kl{NNN}`。
 `kl_image_gen.py` は資料カードと固定背景を `image_asset` としてコピーするだけで、生成もQAもしない。Desktop に同じ番号の
@@ -1535,6 +1544,8 @@ python3 kl_zoom_anchor.py --episode kl{NNN}
 ```bash
 python3 kl_tts_gen.py --episode kl{NNN}
 ```
+
+**終了コード（「QAの合否と停止」）:** 音声を作れなかった行があると10（再実行すると失敗した行だけ作り直す）。読みの不一致は不合格にせず注意として記録し、下のとおり STEP 11 で編集長が判定する。
 
 **掛け合い形式:** 台詞を1行ずつ、話者の声（`cast.json`）で生成し（`narration/S{NN}_L{KK}.wav`）、話者交代の間を入れて
 音量をそろえ、シーン音声 `S{NN}.wav` に連結する。各行の位置（`lines[].t0`/`dur`）とシーンの `lines_hash` を
