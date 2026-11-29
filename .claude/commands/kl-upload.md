@@ -37,6 +37,14 @@ lamp-whisper / samurai-chronicles と同じ認証アプリを使用:
 Desktop の `~/Desktop/kagaku-life/output/` と同じファイルサイズであることを確かめる（`ls -l` で比べる）。無い・サイズが違うときは、先に `python3 kl_finalize.py --episode kl{NNN}` を実行する
 （`/kl-new` STEP 12 の手順 5 の抜け）。確かめてからアップロードを実行する。
 
+**【承認トークンの発行（必須。2026-11-29、案件Aで追加）】** `kl_sns_up.py` の実行前に、承認を取り込んだ後でトークンを発行する:
+
+```bash
+python3 $HOME/kagaku-life/kl_upload_guard.py issue --episode kl{NNN} --case kl{NNN} --re <承認ポストの ts> --publish-mode <auto|now|"日時">
+```
+
+`--publish-mode` は実行時の指定と一致させる（通常は `auto`、即時公開は `now`、日時指定はその日時）。トークンがない・有効期限（24時間）切れ・指紋が合わない場合は `kl_sns_up.py` が止まるので、そのときはアップロードを進めず、承認の取り込みからやり直す。実行前に `--dry-run` で経路を確認する（初回は必須）。
+
 **通常（火・木・土の19:00 JST・1日1本の最短空きスロットに自動予約）:**
 ```bash
 python3 $HOME/kagaku-life/kl_sns_up.py --episode kl{NNN}
@@ -71,6 +79,13 @@ python3 $HOME/kagaku-life/kl_sns_up.py --episode kl{NNN} --publish-at "2026-08-2
 
 
 **【締め（必須。2026-11-19、kl059 の作業漏れの再発防止）】** この STEP が終わったら、同じ応答の中で続けて行う: (1) `python3 kl_report.py step --case kl{NNN} --step "upload 2 アップロード実行" --by <担当者名> --next "STEP 3 完了報告"` で報告文を作り、#cc-reports の案件スレッドに投稿して #cc-inbox を読む。(2) 次の工程（STEP 3 完了報告）をその場で実行する。「次は〇〇」と書いて応答を終えない（待ってよいのは、完了通知が来る作業か呼び出し中の担当者があるときだけ。`--waiting bg|agent`）。(3) 待機から戻ったら、最初に #cc-inbox と結果ファイルを確かめる。
+
+## STEP 2.5 — 異常時の手順（アップロードガード。2026-11-29、案件Aで追加）
+
+- **ロックが残っているとき**: 実行中でないことを確認して、`.upload_approvals/{ep}.lock` を人が削除する（実行中かもしれないときは消さない）
+- **「送信開始の記録あり・動画IDなし」のとき**: YouTube Studio で実際に上がっているか確認し、上がっていれば `upload_state.main_id`／`shorts_id` を `episodes/{ep}.json` に記入する。上がっていなければ `*_started_at` の記録を削除する。トークン側の `progress` も同じ状態にそろえる
+- **両方の動画IDが記録された後**: 通常の完了手順（STEP 3 以降）に戻る
+- **正当な再アップロード（差し替え）**: 自動では行わない。人が `episodes/{ep}.json` を直し、新しい承認を取り込んでから行う
 
 ## STEP 3 — 完了報告
 
@@ -169,9 +184,7 @@ Shortsの「関連動画」（本編への誘導）は、**公開後に Muse（�
 
 ## STEP 4 — コミット・プッシュ確認
 
-`kl_sns_up.py` は `run()` の末尾で `commit_remaining_changes()` を実行し、
-`git status --porcelain` に差分があれば（`episodes/kl{NNN}.json` への
-`youtube_url`/`shorts_url`/`scheduled_at`書き戻し分など）自動でまとめてコミット・pushする。
+`kl_sns_up.py` は `run()` の末尾で `commit_remaining_changes()` を実行し、差分があれば `episodes/kl{NNN}.json`（`youtube_url`/`shorts_url`/`scheduled_at` の書き戻し分）と `topics_queue.json` を個別パスで add して自動でコミット・pushする（`git add -A` は使わない。2026-11-29、案件Aで更新）。
 そのため STEP 2 のアップロード実行が成功していれば、このステップで手動コミットする必要は
 通常ない。
 
