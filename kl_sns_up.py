@@ -6,6 +6,12 @@ kl_sns_up.py — くらしを変える科学 YouTubeアップロード
   python3 kl_sns_up.py --episode kl001 --now        # 即時公開
   python3 kl_sns_up.py --episode kl001 --publish-at "2026-06-06 19:00"  # 日時指定
 
+【2026-11-29 案件A】実行前に承認トークン（.upload_approvals/{episode}.json）が必須。なるさんの承認
+（Muse の user_approval, upload=yes）を取り込んだ後に、セッションで
+  python3 kl_upload_guard.py issue --episode kl{NNN} --case kl{NNN} --re <ts> [--publish-mode now|auto|"YYYY-MM-DD HH:MM"]
+を実行する。--publish-mode は本スクリプトの指定（--now / --publish-at / 省略=auto）と一致が必要。
+先に `--dry-run` で検証だけ通せる。検証内容は kl_upload_guard.py の docstring を参照。
+
 デフォルト動作（2026-08-27改訂、週1回→週3回に変更）:
   火・木・土 19:00 JST の3枠から、他エピソードの episodes/kl*.json の scheduled_at と
   重複しない最短の未来スロットを自動割り当てる（LWの水・金・日17:00と同じ「最短空きスロット」
@@ -261,50 +267,151 @@ def update_topics_queue_status(episode_id: str):
     print(f"  ⚠️  topics_queue.json に {episode_id} のエントリが見つかりません（手動確認してください）")
 
 
-def run(episode_id: str, publish_at: Optional[str] = None, publish_now: bool = False):
+def load_targets(episode_id: str) -> dict:
+    """対象エピソードの動画・サムネイル・メタデータを返す（承認トークンの指紋計算にも使う）。"""
     ep_json = BASE_DIR / "episodes" / f"{episode_id}.json"
     if not ep_json.exists():
         print(f"❌ エピソードJSONが見つかりません: {ep_json}")
         sys.exit(1)
-
     with open(ep_json, encoding="utf-8") as f:
         ep = json.load(f)
-
     drive_ep_dir = GDRIVE_ROOT / episode_id.upper()
-    main_video = drive_ep_dir / "output" / f"{episode_id}.mp4"
-    shorts_video = drive_ep_dir / "output" / f"{episode_id}_shorts.mp4"
-    thumbnail_file = drive_ep_dir / "images" / "thumbnail.png"
+    return {
+        "ep_json": ep_json, "ep": ep,
+        "main_video": drive_ep_dir / "output" / f"{episode_id}.mp4",
+        "shorts_video": drive_ep_dir / "output" / f"{episode_id}_shorts.mp4",
+        "thumbnail_file": drive_ep_dir / "images" / "thumbnail.png",
+        "title": ep["youtube_title"],
+        "description": ep["youtube_description"],
+        "tags": ep.get("youtube_tags", []),
+        # Shorts の概要欄の元になる値も指紋に含める（承認後に変えられない）
+        "shorts_meta": json.dumps(
+            [((ep.get("shorts") or [{}])[0] or {}).get("hook_lines", []), ep.get("episode_title", "")],
+            ensure_ascii=False),
+    }
 
-    title = ep["youtube_title"]
-    description = ep["youtube_description"]
-    tags = ep.get("youtube_tags", [])
 
-    if publish_now:
-        publish_at = None
-        publish_label = "即時公開"
-    elif publish_at:
-        publish_label = f"予約公開: {publish_at} JST"
-    else:
-        publish_at = find_next_publish_slot()
-        publish_label = f"予約公開: {publish_at} JST（自動）"
+def _save_ep(ep_json: Path, ep: dict):
+    import os
+    import tempfile
+    fd, tmp = tempfile.mkstemp(dir=str(ep_json.parent), suffix=".tmp")
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        json.dump(ep, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, ep_json)  # アトミックに置換（重複防止の正本なので）
 
+
+def run(episode_id: str, publish_at: Optional[str] = None, publish_now: bool = False,
+        dry_run: bool = False):
+    """2026-11-29（案件A）: 承認の再検証（kl_upload_guard.verify）と二重アップロード防止を追加。
+    - 承認トークン（対象回・動画の指紋・有効期限・1回限り）を検証してからでないと、YouTube に触れない
+    - 同じ回の同時実行は排他ロックで拒否
+    - 本編の動画ID・サムネイル完了・Shorts の動画IDは、上がった直後に episodes/*.json の upload_state へ先書きし、
+      再実行では上がった分を飛ばす（Shorts 失敗後の再実行で本編が重複しない）
+    """
+    import kl_upload_guard as guard
+
+    # 公開方法（承認トークンの publish_mode と一致が必要）
+    mode = "now" if publish_now else (publish_at or "auto")
+
+    def check():
+        """読み直して検証する。ロック内でも再実行する（A-4）。"""
+        t = load_targets(episode_id)
+        ep = t["ep"]
+        for path, label in [(t["main_video"], "本編"), (t["shorts_video"], "Shorts")]:
+            if not path.exists():
+                print(f"❌ {label}動画が見つかりません: {path}")
+                sys.exit(1)
+        guard.check_not_already_done(ep)
+        fp = guard.compute_fingerprint(t["main_video"], t["shorts_video"], t["thumbnail_file"],
+                                       t["title"], t["description"], t["tags"], t["shorts_meta"])
+        # 書式の誤りは何も送る前に弾く
+        if publish_at and not publish_now:
+            try:
+                parse_publish_at(publish_at)
+            except ValueError as e:
+                raise guard.GuardError(str(e))
+        tok = guard.verify(episode_id, fp, publish_mode=mode)
+        guard.compare_progress(ep, tok)
+        state = ep.get("upload_state") or {}
+        if state.get("main_id") and state.get("publish_mode") not in (None, mode):
+            raise guard.GuardError(f"再開時の公開方法が最初と違います（最初: {state.get('publish_mode')}, 今回: {mode}）")
+        # 公開日時: 再開時は最初に決めた枠を使う
+        if publish_now:
+            at, label = None, "即時公開"
+        elif publish_at:
+            at, label = publish_at, f"予約公開: {publish_at} JST"
+        else:
+            at = state.get("publish_at") or find_next_publish_slot()
+            label = f"予約公開: {at} JST（自動）"
+        if at:  # 過去の公開日時は即時公開になりうるため拒否（A-7）
+            at_dt = datetime.strptime(parse_publish_at(at), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            if at_dt < datetime.now(timezone.utc) + timedelta(minutes=5):
+                raise guard.GuardError(f"公開日時 {at} JST が過去、または5分以内です。承認し直して新しい枠で実行してください"
+                                       "（auto の再開は upload_state.publish_at を人が消す）")
+        return t, at, label
+
+    try:
+        t, at, label = check()
+    except guard.GuardError as e:
+        print(f"❌ アップロードを中止します: {e}")
+        sys.exit(2)
     print(f"\n{'━'*60}")
-    print(f"  {episode_id} — YouTube アップロード（{publish_label}）")
+    print(f"  {episode_id} — YouTube アップロード（{label}）")
     print(f"{'━'*60}\n")
+    print("  ✓ 承認の再検証OK（対象回・動画の指紋・公開方法・有効期限・未使用）")
+    if dry_run:
+        print("  （--dry-run: ここで終了。YouTube には接続していません）")
+        return
 
-    for path, label in [(main_video, "本編"), (shorts_video, "Shorts")]:
-        if not path.exists():
-            print(f"❌ {label}動画が見つかりません: {path}")
-            sys.exit(1)
+    lock = guard.RunLock(episode_id)
+    try:
+        lock.__enter__()
+    except guard.GuardError as e:
+        print(f"❌ アップロードを中止します: {e}")
+        sys.exit(2)
+    try:
+        try:
+            t, at, label = check()  # ロック内で読み直して再検証
+        except guard.GuardError as e:
+            print(f"❌ アップロードを中止します: {e}")
+            sys.exit(2)
+        _run_locked(guard, episode_id, t["ep_json"], t["ep"], t["main_video"], t["shorts_video"],
+                    t["thumbnail_file"], t["title"], t["description"], t["tags"], at, label, mode)
+    finally:
+        lock.__exit__()
+
+
+def _run_locked(guard, episode_id, ep_json, ep, main_video, shorts_video, thumbnail_file,
+                title, description, tags, publish_at, publish_label, mode):
+    # 承認を「使用中」にする（以後は再開以外では使えない。完了で consumed）
+    guard.mark(episode_id, "in_progress")
+    state = ep.setdefault("upload_state", {})
+    state["publish_at"] = publish_at
+    state["publish_mode"] = mode
+    _save_ep(ep_json, ep)
 
     youtube = get_youtube_client()
 
     # 本編
     print("【本編】")
-    main_id = upload_video(youtube, main_video, title, description, tags, publish_at)
-    if thumbnail_file.exists():
+    if state.get("main_id"):
+        main_id = state["main_id"]
+        print(f"  ↷ 本編は上がっています（再開）: https://youtu.be/{main_id}")
+    else:
+        state["main_started_at"] = datetime.now(JST).isoformat()  # 送信開始を先に記録（A-1）
+        _save_ep(ep_json, ep)
+        guard.record(episode_id, "main_started_at", state["main_started_at"])  # トークン側にも（A-8）
+        main_id = upload_video(youtube, main_video, title, description, tags, publish_at)
+        state["main_id"] = main_id  # 先書き（直後に失敗しても本編は重複しない）
+        _save_ep(ep_json, ep)
+        guard.record(episode_id, "main_id", main_id)
+    if state.get("thumbnail_done"):
+        print("  ↷ サムネイルは設定済み（スキップ）")
+    elif thumbnail_file.exists():
         try:
             upload_thumbnail(youtube, main_id, thumbnail_file)
+            state["thumbnail_done"] = True
+            _save_ep(ep_json, ep)
         except Exception as e:
             print(f"  ⚠️  サムネイルスキップ（YouTube Studioで手動設定してください）: {e}")
     else:
@@ -314,17 +421,27 @@ def run(episode_id: str, publish_at: Optional[str] = None, publish_now: bool = F
 
     # Shorts
     print("\n【Shorts】")
-    shorts_list = ep.get("shorts") or []
-    hook_lines = shorts_list[0].get("hook_lines", []) if shorts_list else []
-    hook_text = "\n".join(hook_lines) if hook_lines else ep.get("episode_title", "")
-    shorts_description = (
-        f"{hook_text}\n\n"
-        f"▶ 本編はこちら: https://youtu.be/{main_id}\n\n"
-        f"毎週更新中！チャンネル登録はこちら:\n{CHANNEL_HANDLE_URL}"
-    )
-    shorts_id = upload_video(youtube, shorts_video,
-                             f"{title} #Shorts", shorts_description, tags + ["shorts"],
-                             publish_at)
+    if state.get("shorts_id"):
+        shorts_id = state["shorts_id"]
+        print(f"  ↷ Shortsは上がっています（再開）: https://youtu.be/{shorts_id}")
+    else:
+        shorts_list = ep.get("shorts") or []
+        hook_lines = shorts_list[0].get("hook_lines", []) if shorts_list else []
+        hook_text = "\n".join(hook_lines) if hook_lines else ep.get("episode_title", "")
+        shorts_description = (
+            f"{hook_text}\n\n"
+            f"▶ 本編はこちら: https://youtu.be/{main_id}\n\n"
+            f"毎週更新中！チャンネル登録はこちら:\n{CHANNEL_HANDLE_URL}"
+        )
+        state["shorts_started_at"] = datetime.now(JST).isoformat()
+        _save_ep(ep_json, ep)
+        guard.record(episode_id, "shorts_started_at", state["shorts_started_at"])
+        shorts_id = upload_video(youtube, shorts_video,
+                                 f"{title} #Shorts", shorts_description, tags + ["shorts"],
+                                 publish_at)
+        state["shorts_id"] = shorts_id
+        _save_ep(ep_json, ep)
+        guard.record(episode_id, "shorts_id", shorts_id)
 
     ep["youtube_url"] = f"https://youtu.be/{main_id}"
     ep["shorts_url"] = f"https://youtu.be/{shorts_id}"
@@ -338,8 +455,8 @@ def run(episode_id: str, publish_at: Optional[str] = None, publish_now: bool = F
         "shorts": [{"video_id": shorts_id, "related_main_video_id": main_id}],
         "publish_at": ep["scheduled_at"],  # JST "YYYY-MM-DD HH:MM"（即時公開はアップロード完了時刻）
     }
-    with open(ep_json, "w", encoding="utf-8") as f:
-        json.dump(ep, f, ensure_ascii=False, indent=2)
+    _save_ep(ep_json, ep)
+    guard.mark(episode_id, "consumed")  # 1回限り: ここで承認を使い切る
     print(f"  ✓ {episode_id}.json に youtube_url / shorts_url / scheduled_at / related_plan を保存しました")
 
     update_topics_queue_status(episode_id)
@@ -375,7 +492,10 @@ def commit_remaining_changes(episode_id: str):
     if not status.stdout.strip():
         return
 
-    subprocess.run(["git", "-C", str(BASE_DIR), "add", "-A"], capture_output=True, text=True)
+    # 個別パスで add（承認トークン .upload_approvals/ は含めない）
+    subprocess.run(["git", "-C", str(BASE_DIR), "add", "--",
+                    f"episodes/{episode_id}.json", "topics_queue.json"],
+                   capture_output=True, text=True)
     result = subprocess.run(
         ["git", "-C", str(BASE_DIR), "commit", "-m",
          f"data: {episode_id} YouTubeアップロード完了 → youtube_url/shorts_url/scheduled_at更新"],
@@ -402,9 +522,11 @@ def cli():
                         help="予約公開日時（JST）例: '2026-06-06 19:00' / 省略時は毎日19:00 JST（1日1本）の最短空きスロットに自動予約")
     parser.add_argument("--now", action="store_true",
                         help="即時公開（19:00 JST自動予約をスキップ）")
+    parser.add_argument("--dry-run", action="store_true",
+                        help="承認の再検証までで終了（YouTube には接続しない）。試験用")
     args = parser.parse_args()
 
-    run(args.episode, publish_at=args.publish_at, publish_now=args.now)
+    run(args.episode, publish_at=args.publish_at, publish_now=args.now, dry_run=args.dry_run)
 
 
 if __name__ == "__main__":
