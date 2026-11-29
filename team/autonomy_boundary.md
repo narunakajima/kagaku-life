@@ -3,7 +3,7 @@
 作成: 2026-11-29（案件B、ユーザー承認済み。指示 2026-11-29-004）
 `2026-11-29-001_items5-8.md` の項目5・8の表を元に作成した。LW の `team/autonomy_boundary.md` の構成との対応は、今回の無人実行では読んでおらず未確認（要確認4）。
 根拠: 棚卸し（`handoff/results/2026-11-29-001.md`）、項目5・8の確認（`2026-11-29-001_items5-8.md`）、案件Aの実装（`2026-11-29-002.md`）、repos.json の変更（`2026-11-29-003.md` の「反映」節）、CLAUDE.md・`kl-new.md`・`kl-upload.md` の現行ルール。
-**事実が結果ファイルから確認できない点は「要確認」と書く。** repos.json の現物は無人実行から読めないため、下の「無人実行」の表は 2026-11-29-003 の記録（セッション実施分）の転記で、現物との照合はしていない。
+**事実が結果ファイルから確認できない点は「要確認」と書く。** repos.json の現物は無人実行から読めないため、下の「無人実行」の表は 2026-11-29-003 の記録（セッション実施分）の転記で、現物との照合はしていない。（`kl_qa_gate.py` の行だけは、2026-11-29-006 で現物の差分を確認した。）
 この表に反映すべき変更（repos.json・手順書・スクリプトの許可）があるときは、この表も同時に更新する。
 
 ## 1. 無人実行（ポーラー）の可否
@@ -13,6 +13,7 @@
 | 区分 | 内容 | 根拠 |
 |---|---|---|
 | 実行を許可する python | 36本（`kl_*` 34本＋`team_log.py`・`team_stats.py`）。`kl_*` の内訳は個別17本: `kl_news_scan.py`、`kl_slate.py`、`kl_dialogue.py`、`kl_motion.py`、`kl_build_site.py`、`kl_analytics_report.py`、`kl_yt_download_reports.py`、`kl_search_stats.py`、`kl_search_stats_selftest.py`、`kl_gemini_model_selftest.py`、`kl_list_models.py`、`kl_prior_art_scope_selftest.py`、`kl_light_compare.py`、`kl_noise_compare.py`、`kl_thinking_compare.py`、`kl_prelim_measure.py`、`kl_series_hits.py`／診断7本: `kl_diag_buzz_foreign.py`、`kl_diag_nhk_feeds.py`、`kl_diag_nhk_politics.py`、`kl_diag_repeat.py`、`kl_diag_series.py`、`kl_diag_series_queries.py`、`kl_diag_youtube_api.py`／試験10本: `kl_test_buzz_foreign.py`、`kl_test_news_repeat.py`、`kl_test_news_repeat_replay.py`、`kl_test_nhk_politics.py`、`kl_test_primary_recheck.py`、`kl_test_prior_art.py`、`kl_test_series_funnel.py`、`kl_test_series_priority.py`、`kl_test_wildcard.py`、`kl_test_yt_gap.py` | 2026-11-29-003。`kl_*` の一括指定をやめて列挙へ変更。新しい `kl_diag_*`・`kl_test_*` を含め、列挙に足すまで無人では実行できない |
+| QA ゲート（`kl_qa_gate.py`）の参照系 | 許可は `python3 kl_qa_gate.py selftest` と `python3 kl_qa_gate.py show` の2つの形だけ（allow_bash。引数を足した形は不可）。停止の解除（`reset`）と免除（`accept`）は許可していない（編集長かなるさんの判断で、対話セッションで実行） | 2026-11-29-006（ユーザー承認。repos.json は同日なるさんが端末で反映し、セッションで差分を確認）。無人での実効は未確認 |
 | 実行を拒否する python（10本） | 拒否は計10本: `kl_sns_up.py`、`kl_playlists.py`、`kl_comment_reply.py`、`kl_reschedule.py`、`kl_yt_reporting_auth.py`、`kl_yt_reporting_job.py`、`kl_bgm_credit_audit.py`（公開済み概要欄の更新）、`kl_cast_video.py`（Veo 課金）、`kl_related_auto.py`（Chrome 操作）、`kl_upload_guard.py`（承認トークンの発行） | 2026-11-29-003（旧6本＋追加4本） |
 | 列挙に入っていない（＝無人では実行不可）の主なもの | 制作系（画像・音声・動画・テロップ・BGM・立ち絵・格納）、公開・承認・Chrome 系、外部へ送るもの（`kl_title_check.py` は #cc-reports へ投稿）、`kl_report.py`・`kl_stop_check.py`（対話セッション用）、論文起点の選定（`kl_paper_*`・`kl_concern_select.py` など） | 2026-11-29-003。必要になれば1行で足せる |
 | 編集を禁止する範囲（deny_edit） | `CLAUDE.md`、`.claude/**`、`.claude/settings*.json`、`kl_sns_up.py`、`kl_upload_guard.py`、`.upload_approvals/**` | 2026-11-29-003 |
