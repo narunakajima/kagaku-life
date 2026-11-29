@@ -663,3 +663,10 @@
 {"ts": "2026-11-29T16:21:10+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl062", "step": "1.5", "result": "ok", "retries": 0, "note": "3案とも見たい。順位は問いC＞B＞A（エマ番号1＞3＞2）"}
 {"ts": "2026-11-29T16:22:39+09:00", "kind": "call", "agent": "kl-manager", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
 {"ts": "2026-11-29T16:22:42+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl062", "step": "1.5", "result": "ok", "retries": 0, "note": "推奨=修正版C（エマ1位の問いC、冒頭に仮想・数字整理）、次点A。タイトルは仮想の手がかりと歩くのは満点に直す"}
+{"ts": "2026-11-29T16:41:09+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl062", "step": "1.5", "result": "ok", "retries": 0, "note": "選ばれたのは案A（家庭・暮らし、ミア推奨）"}
+{"ts": "2026-11-29T16:53:36+09:00", "kind": "applied", "agent": "kl-writer", "episode": "kl062", "ids": ["KL2611-02", "KL2611-07"], "skipped": [], "reason": ""}
+{"ts": "2026-11-29T16:54:11+09:00", "kind": "call", "agent": "kl-writer", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T16:54:19+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl062", "step": "2", "result": "ok", "retries": 0, "note": "約12〜14分、check ❌0"}
+{"ts": "2026-11-29T16:59:36+09:00", "kind": "call", "agent": "kl-manager", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T17:00:34+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl062", "step": "4", "result": "ok", "retries": 0, "note": "資料[0] high_risk は古い版との照合による誤検知。免除を記録"}
+{"ts": "2026-11-29T17:00:34+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "4", "result": "ok", "retries": 0, "note": "資料[0]は誤検知（編集長が免除）。資料1以降 ok"}

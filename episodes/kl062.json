@@ -1,0 +1,1168 @@
+{
+  "episode_id": "kl062",
+  "format": "dialogue",
+  "structure": "rounds_v4",
+  "template": "myth_buster",
+  "source_type": "news",
+  "news_date": "2026-11-25",
+  "verdict_as_of": "2026-11-29",
+  "genre": "humanoid",
+  "health": false,
+  "topic_pattern": "reversal",
+  "episode_title": "ChatGPTのような文章のAIが人型ロボの「頭」になったら、皿洗いや洗濯を任せられる日はいつ来る？ 残りの壁はどこ？",
+  "youtube_title": "ChatGPT級のAIで人型ロボ、歩くのは満点・洗濯物0枚。家事はいつ？（11月時点）",
+  "entry_question": "ChatGPTのような文章のAIが人型ロボの「頭」になったら、皿洗いや洗濯を任せられる日はいつ来る？ 残りの壁はどこ？",
+  "claim_verdict": {
+    "dreamer": "soon",
+    "skeptic": "pending"
+  },
+  "verdict": {
+    "dreamer": "decade",
+    "skeptic": "pending"
+  },
+  "hook_lines": [
+    "最新AIが人型ロボを操作",
+    "洗濯物は100回で0枚"
+  ],
+  "thumbnail_prompt": "A bright, simple virtual laundry room that clearly looks like a computer simulation (clean synthetic 3D-rendered surfaces, perfectly even lighting, a faint thin grid pattern on the floor), continuous across the whole frame with no panels, boxes or borders. The top 38% of the frame is only a plain softly lit wall — nothing important there. The bottom 30% is ONLY the empty plain floor with the faint grid. Keep the left 25% and the right 25% quiet and uncluttered. Main subject, LARGE and clearly visible, centered, in the middle band between 40% and 68% of the frame height: a slim child-height humanoid robot with silver-gray shell panels, dark mechanical joints, a dark gray rounded helmet-like head with a single glowing light-blue horizontal light band and no face, and black three-fingered hands, standing beside a white front-loading washing machine with its round door wide open, holding a single colorful towel awkwardly pinched between its two flat palms, the towel slipping. A wooden chair with a small pile of clothes right next to it. Hopeful and slightly comic. No people, no text, no logos.",
+  "thumbnail_headline": "歩くのは満点\n洗濯物は0枚",
+  "thumbnail_exprs": {
+    "dreamer": "surprised",
+    "skeptic": "doubt"
+  },
+  "depicts_real_product": true,
+  "youtube_tags": [
+    "人型ロボット",
+    "ヒューマノイド",
+    "家事ロボット",
+    "AI",
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Unitree G1",
+    "シミュレーション",
+    "洗濯",
+    "食洗機",
+    "Artificial Analysis",
+    "Figure",
+    "科学ニュース"
+  ],
+  "references": [
+    {
+      "title": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
+      "authors": [],
+      "year": 2026,
+      "venue": "Artificial Analysis（2026年11月25日）",
+      "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+      "is_preprint": false,
+      "institution": "Artificial Analysis",
+      "source_kind": "official_blog"
+    },
+    {
+      "title": "AA-Robotics v0.1（実物のロボットアームでの評価）",
+      "authors": [],
+      "year": 2026,
+      "venue": "Artificial Analysis（2026年10月14日）",
+      "url": "https://artificialanalysis.ai/articles/aa-robotics",
+      "is_preprint": false,
+      "institution": "Artificial Analysis",
+      "source_kind": "official_blog"
+    },
+    {
+      "title": "Helix Loads the Dishwasher",
+      "authors": [],
+      "year": 2025,
+      "venue": "Figure（2025年9月3日）",
+      "url": "https://figure.ai/news/helix-loads-the-dishwasher",
+      "is_preprint": false,
+      "institution": "Figure AI",
+      "source_kind": "official_blog"
+    },
+    {
+      "title": "Helix 2.5: Zero-Shot 30-Home Generalization",
+      "authors": [],
+      "year": 2026,
+      "venue": "Figure（2026年9月17日）",
+      "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
+      "is_preprint": false,
+      "institution": "Figure AI",
+      "source_kind": "official_blog"
+    }
+  ],
+  "youtube_description": "2026年11月25日の Artificial Analysis（アメリカのAI評価会社）の発表を、11月29日時点で確認した二人の見立てです。評価の名前は「AA-Robotics-Sim v0.1」（研究プレビュー）です。\n\nChatGPT・Claude・Gemini を作っている3社（OpenAI・Anthropic・Google）の最新のAI（言語モデル）10種類に、コンピューターの中の仮想の部屋で、仮想の人型ロボット（Unitree G1 の仮想モデル）を動かさせ、家事と軽い作業の10の課題で採点した評価です。実物のロボットではなく、すべてシミュレーションの結果です。AIは課題ごとに練習を5回行い、自分で書いたメモとプログラムだけを持って、部屋・照明・配置・課題の中身を変えた新しい場面で本番を10回行いました。\n\nChatGPTのような文章のAIが人型ロボの「頭」になったら、皿洗いや洗濯を任せられる日はいつ来るのか。残りの壁はどこか。期待担当の大輔と、確かめ担当の沙織が、(1) 洗濯物とお皿、どうだった？ (2) 練習すれば、うまくなる？ (3) つかむ壁、どう越える？ の3つで確かめます。\n\n■ この回の判定（2026年11月29日時点の、二人の見立て）\n札を付けた問い: 家で、お皿を食洗機に入れる・洗濯物を洗濯機に入れる。これを人型ロボに任せられる日は、いつ来るか。\n・大輔「3年はかかる」: 予想（体を渡せば家事くらいこなす、3年のうちに来る）のうち「家事くらいこなす」は外れました。文章のAIだけでなく、手を動かすために鍛えた専用の頭と組んだ形なら3年のうちに来る、という見立てです。手を動かすための頭のロボが値段と発売時期を発表したら「もうすぐ来る」に、評価会社の次の版でも洗濯物が1枚も入らないままなら「根拠待ち」に変えます。\n・沙織「根拠待ち」: 本物の家で本物のロボが何回中何回できたかを第三者が数えた資料が、まだありません。それが出るか、評価会社の次の版で仮想の部屋でも洗濯とお皿の課題が半分を超えたら、「3年はかかる」に変えます。\n評価会社は「歩くことや、考えてから正確に動くことはもう身についたが、しっかりつかむことはどのAIにもまだ無い」とまとめています。\n\n■ 補足\n・洗濯物を洗濯機に入れる課題は、本番100回（10種類×10回）のどの回も、終わった時点で洗濯機の中に洗濯物が1枚も入っていませんでした。お皿を食洗機のかごに入れる課題は、100回でかごに入ったお皿が6枚でした。\n・倉庫の課題は「荷物に触らずに目印まで歩く」もので、倉庫の仕事（荷物を運ぶ）の評価ではありません。全員が全回成功しました。ピアノ・そろばん・部品をはめる課題を10回とも成功したのは、一番点の高いAIです。\n・箱を棚に運ぶ課題の成功は全体で29回。動きの記録がある9種類の成功27回は、どれも手を握らずに両手のひらで挟んで運んでいました。\n・練習の記録がある9種類は、どれも本番の平均点が練習より高くなりました。同じ会社の新しい版と前の版を比べた3組では、新しい版が21〜28点高くなりました。\n・本番1回は17〜39分で、そのうちロボットの体が動いていたのは1分足らず（1〜4%）でした。\n・「段取りは文章のAI、手は専用の頭」と役割を分ける形は大輔の見立てで、資料にはありません。\n・フィギュア社の2つの発表は、会社自身の発表です（第三者の評価ではありません）。2026年9月の発表の56%は、片付け・タオルたたみ・ベッドメイクの3つを合わせた成功の割合で、試した回数は書かれていません。販売・価格の記載はありません。\n・同じ評価会社の前回の評価（2026年10月、実物のロボットアーム）の数字は、この回では使っていません。\n・ロボットの場面の絵はイメージ図で、実物と異なる場合があります。\n・これは研究の紹介で、特定の商品・サービスのおすすめではありません。\n\n■ 参考にした資料\n・Artificial Analysis「Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1」（2026年11月25日） https://artificialanalysis.ai/articles/aa-robotics-sim\n・Artificial Analysis「AA-Robotics v0.1」（2026年10月14日） https://artificialanalysis.ai/articles/aa-robotics\n・Figure「Helix Loads the Dishwasher」（2025年9月3日） https://figure.ai/news/helix-loads-the-dishwasher\n・Figure「Helix 2.5: Zero-Shot 30-Home Generalization」（2026年9月17日） https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization\n\n#人型ロボット #AI #幸せな未来のサイエンス\n\n【写真クレジット】\nS05-b: 「Japan-Mobility-Show-2025-RuinDig 0542.jpg」 / RuinDig/Yuki Uchida / CC BY 4.0 / https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2025-RuinDig_0542.jpg\nS07-b: 「Drum of a washing machine (Bosch Maxx WFO 2440).jpg」 / Petar Milošević / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Drum_of_a_washing_machine_(Bosch_Maxx_WFO_2440).jpg\n",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 6,
+      "ken_burns": "zoom_in",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "仮想の部屋で、チャットGPTみたいな最新AIに、",
+          "expression": "excited",
+          "display": "仮想の部屋で、ChatGPTみたいな最新AIに、"
+        }
+      ],
+      "narration": "大輔「仮想の部屋で、チャットGPTみたいな最新AIに、」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 2,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 8,
+      "ken_burns": "zoom_in",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "人型ロボの体を動かさせた。歩くのは、10種類とも満点。",
+          "expression": "excited"
+        }
+      ],
+      "narration": "大輔「人型ロボの体を動かさせた。歩くのは、10種類とも満点。」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 3,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 6,
+      "ken_burns": "pan_zoom_out",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "でも洗濯物は0枚。お皿も、100回で6枚だけ。",
+          "expression": "doubt"
+        }
+      ],
+      "narration": "沙織「でも洗濯物は0枚。お皿も、100回で6枚だけ。」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 4,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 10,
+      "ken_burns": "zoom_in",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "家事を任せられる日はいつ？ 残りの壁はどこ？",
+          "expression": "thinking",
+          "tag": "question"
+        }
+      ],
+      "narration": "沙織「家事を任せられる日はいつ？ 残りの壁はどこ？」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 5,
+      "type": "setup",
+      "bgm_role": "intro",
+      "image_asset": "base_cafe_b",
+      "ken_burns": "zoom_out",
+      "reference_index": 0,
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 2,
+          "source_card": {
+            "kind": "blog",
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "quote": "Can language models drive a humanoid robot?",
+            "quote_type": "原文",
+            "highlight": "drive a humanoid robot",
+            "items": [
+              "最新のAI 10種類に、仮想の人型ロボを操作させた",
+              "家事と軽い作業の10の課題",
+              "練習5回のあと、新しい場面で本番10回"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 7,
+          "image_asset": "photos/kl062_S05_b",
+          "real_photo": true
+        },
+        {
+          "from_line": 11,
+          "source_card": {
+            "kind": "blog",
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "quote": "ten tasks modeled on household and light industrial work",
+            "quote_type": "原文",
+            "highlight": "household",
+            "items": [
+              "洗濯物を洗濯機へ／お皿を食洗機へ／箱を棚へ",
+              "ピアノ／チェス／そろばん",
+              "部品をはめる／お湯を注ぐ／植木の水やり",
+              "倉庫の中を、荷物に触らずに歩く"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 15,
+          "recap_card": {
+            "title": "今日の問い",
+            "items": [
+              "ChatGPTのような文章のAIが",
+              "人型ロボの「頭」になったら",
+              "皿洗いや洗濯を任せられる日はいつ？",
+              "残りの壁はどこ？"
+            ]
+          }
+        },
+        {
+          "from_line": 16,
+          "recap_card": {
+            "title": "二人の予想",
+            "badge": "予想",
+            "items": [
+              "大輔: 家事くらいこなす。3年のうちに来る",
+              "沙織: 3年では来ない。壁は手"
+            ]
+          }
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "今日は、アメリカの、AIの性能を比べて公表している会社が、11月25日に出した評価。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "AIの性能を比べる、評価会社ね。何を比べたの？",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "チャットGPT、クロード、ジェミニを作っている3つの会社の最新AI、10種類。そのAIに、人型ロボットの体を動かさせた。",
+          "expression": "excited",
+          "display": "ChatGPT、Claude、Geminiを作っている3つの会社の最新AI、10種類。そのAIに、人型ロボットの体を動かさせた。"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ロボットを、本当に用意したの？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "そこが大事。ロボットは本物じゃない。コンピューターの中に作った部屋に、仮想のロボットを置いた。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "シミュレーション、ってことね。ゲームの中みたいなもの？",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "近い。物の位置や、手が何に触れたかまで、物理の計算で記録して採点する。モデルにしたのは、ユニツリーという会社の、実在する人型ロボ。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "AIは、どうやってロボを動かすの？",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "頭のカメラの映像を見て、体を動かすためのプログラムを、自分で書く。倒れないようにバランスを取るのは、別の専用の仕組みが受け持つ。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "で、何をやらせたの？",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "家事と軽い作業の、10の課題。洗濯物を洗濯機に入れる、お皿を食洗機に入れる、ピアノを弾く、倉庫の中を歩く、などなど。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "洗濯と食洗機が入ってるのね。で、それ何回試したの？",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "課題ごとに、まず練習を5回。そのあと、新しい場面で本番を10回。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "AIが10種類だから、本番は、課題ごとに100回ね。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "今日の問い。チャットGPTみたいな文章のAIが人型ロボの頭になったら、皿洗いや洗濯を任せられる日はいつ来る？ 残りの壁はどこ？",
+          "expression": "thinking",
+          "display": "今日の問い。ChatGPTみたいな文章のAIが人型ロボの頭になったら、皿洗いや洗濯を任せられる日はいつ来る？ 残りの壁はどこ？"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕の予想。文章もプログラムも書ける最新AIなら、体を渡せば、皿洗いや洗濯くらいはこなす。家で任せられる日は、3年のうちに来る。",
+          "expression": "excited",
+          "tag": "prediction"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私は、3年では来ないと見てる。理由は手。物をつかむのは、文章を書くのとは別の力だから。本物なら、私も使いたいけどね。",
+          "expression": "doubt",
+          "tag": "prediction"
+        }
+      ],
+      "narration": "大輔「今日は、アメリカの、AIの性能を比べて公表している会社が、11月25日に出した評価。」\n沙織「AIの性能を比べる、評価会社ね。何を比べたの？」\n大輔「チャットGPT、クロード、ジェミニを作っている3つの会社の最新AI、10種類。そのAIに、人型ロボットの体を動かさせた。」\n沙織「ロボットを、本当に用意したの？」\n大輔「そこが大事。ロボットは本物じゃない。コンピューターの中に作った部屋に、仮想のロボットを置いた。」\n沙織「シミュレーション、ってことね。ゲームの中みたいなもの？」\n大輔「近い。物の位置や、手が何に触れたかまで、物理の計算で記録して採点する。モデルにしたのは、ユニツリーという会社の、実在する人型ロボ。」\n沙織「AIは、どうやってロボを動かすの？」\n大輔「頭のカメラの映像を見て、体を動かすためのプログラムを、自分で書く。倒れないようにバランスを取るのは、別の専用の仕組みが受け持つ。」\n沙織「で、何をやらせたの？」\n大輔「家事と軽い作業の、10の課題。洗濯物を洗濯機に入れる、お皿を食洗機に入れる、ピアノを弾く、倉庫の中を歩く、などなど。」\n沙織「洗濯と食洗機が入ってるのね。で、それ何回試したの？」\n大輔「課題ごとに、まず練習を5回。そのあと、新しい場面で本番を10回。」\n沙織「AIが10種類だから、本番は、課題ごとに100回ね。」\n沙織「今日の問い。チャットGPTみたいな文章のAIが人型ロボの頭になったら、皿洗いや洗濯を任せられる日はいつ来る？ 残りの壁はどこ？」\n大輔「僕の予想。文章もプログラムも書ける最新AIなら、体を渡せば、皿洗いや洗濯くらいはこなす。家で任せられる日は、3年のうちに来る。」\n沙織「私は、3年では来ないと見てる。理由は手。物をつかむのは、文章を書くのとは別の力だから。本物なら、私も使いたいけどね。」\n［画面の資料カード］評価会社 Artificial Analysis の発表（2026年11月25日） 「Can language models drive a humanoid robot?」（原文） ・最新のAI 10種類に、仮想の人型ロボを操作させた ・家事と軽い作業の10の課題 ・練習5回のあと、新しい場面で本番10回\n［画面の資料カード］評価会社 Artificial Analysis の発表（2026年11月25日） 「ten tasks modeled on household and light industrial work」（原文） ・洗濯物を洗濯機へ／お皿を食洗機へ／箱を棚へ ・ピアノ／チェス／そろばん ・部品をはめる／お湯を注ぐ／植木の水やり ・倉庫の中を、荷物に触らずに歩く\n［画面のまとめカード（ふりかえり）］今日の問い ・ChatGPTのような文章のAIが ・人型ロボの「頭」になったら ・皿洗いや洗濯を任せられる日はいつ？ ・残りの壁はどこ？\n［画面のまとめカード（予想）］二人の予想 ・大輔: 家事くらいこなす。3年のうちに来る ・沙織: 3年では来ない。壁は手",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 6,
+      "type": "paper",
+      "round": 1,
+      "round_title": "洗濯物とお皿、どうだった？",
+      "bgm_role": "main",
+      "ken_burns": "zoom_in",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "reference_index": 0,
+      "image_prompt": "Inside a bright, simple virtual laundry room: a white front-loading washing machine with its round door wide open on the right side, and a wooden chair on the left with a small pile of colorful clothes and towels on its seat. A humanoid robot stands between them, bending slightly toward the chair and reaching out with one hand toward the clothes. The robot (use this exact description every time): a slim, child-height humanoid robot with silver-gray rigid shell panels on its torso, upper arms and thighs, visible dark mechanical joints at the shoulders, elbows, hips and knees, a dark gray rounded helmet-like head with a single glowing light-blue horizontal light band across the front and no face, no eyes, no mouth, and black hands that each have only three thick fingers. No logos, no text on the robot. The whole room clearly looks like a computer simulation: clean, slightly synthetic 3D-rendered surfaces, perfectly even lighting, a faint thin grid pattern on the floor, no dust, no clutter. Main subject in the upper-middle of the frame. No people, no text.",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "まず、結果から。何ができたの？",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "倉庫の中を、荷物に触らずに目印まで歩く課題。10種類のAIが、本番を全部成功させた。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "全部？ 1回も失敗なし？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "なし。それと、一番点の高いAIは、ピアノで決まった曲を弾くのと、そろばんの足し算を、10回とも成功。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "歩く。考えてから、正確に押す。そこまでは、できたのね。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、次は家の中だ。夜のうちに、洗濯物を洗濯機へ、お皿を食洗機へ入れておいてくれる。共働きの家にも、店の厨房にも来てほしい。",
+          "expression": "excited",
+          "tag": "use_case"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "その2つが、まさに課題にあった。結果を見よう。",
+          "expression": "thinking"
+        }
+      ],
+      "narration": "沙織「まず、結果から。何ができたの？」\n大輔「倉庫の中を、荷物に触らずに目印まで歩く課題。10種類のAIが、本番を全部成功させた。」\n沙織「全部？ 1回も失敗なし？」\n大輔「なし。それと、一番点の高いAIは、ピアノで決まった曲を弾くのと、そろばんの足し算を、10回とも成功。」\n沙織「歩く。考えてから、正確に押す。そこまでは、できたのね。」\n大輔「だったら、次は家の中だ。夜のうちに、洗濯物を洗濯機へ、お皿を食洗機へ入れておいてくれる。共働きの家にも、店の厨房にも来てほしい。」\n沙織「その2つが、まさに課題にあった。結果を見よう。」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 7,
+      "type": "check",
+      "round": 1,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "reference_index": 0,
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "blog",
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "quote": "only six dishes ending in the rack in 100 episodes",
+            "quote_type": "原文",
+            "highlight": "only six dishes",
+            "items": [
+              "お皿を食洗機のかごへ: 本番100回で6枚",
+              "洗濯物を洗濯機へ: 1枚でも入った回は無し",
+              "10種類のAI × 本番10回"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 3,
+          "image_asset": "photos/kl062_S07_b",
+          "real_photo": true
+        },
+        {
+          "from_line": 5,
+          "source_card": {
+            "kind": "blog",
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "quote": "it needs a secure grasp, which models rarely achieve with the G1's three-fingered hands",
+            "quote_type": "原文",
+            "highlight": "rarely achieve",
+            "items": [
+              "つかんで運んで置く課題が、どのAIでも一番弱い",
+              "ロボの手は指が3本"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 7,
+          "chart": {
+            "kind": "bar",
+            "title": "一番点の高いAIの、課題の種類ごとの点（100点満点）",
+            "unit": "点",
+            "highlight": 3,
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "items": [
+              {
+                "label": "歩く",
+                "value": 100
+              },
+              {
+                "label": "考えてから動く",
+                "value": 86.0
+              },
+              {
+                "label": "組み立て・道具",
+                "value": 77.3
+              },
+              {
+                "label": "つかんで運ぶ",
+                "value": 40.0
+              }
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 10,
+          "source_card": {
+            "kind": "blog",
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "quote": "all 27 of their box-to-shelf successes carried it pressed between the palms",
+            "quote_type": "原文",
+            "highlight": "pressed between the palms",
+            "items": [
+              "箱を棚へ: 10種類合わせて29回成功",
+              "動きの記録がある27回は、どれも",
+              "手を握らず、両手のひらで挟んで運んだ"
+            ]
+          },
+          "reference_index": 0
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "お皿は、100回やって、食洗機のかごに入ったのが6枚。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "洗濯物は？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "洗濯物は、同じ100回で、洗濯機に入ったのが0枚。ただの一枚もよ。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "0枚か。",
+          "expression": "deflated"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "理由も書いてある。このロボの手は、指が3本。その手で物を握って、落とさずに持つ。これを、しっかりつかむ、と呼ぶけど、それがどのAIもほとんどできなかった。",
+          "expression": "thinking",
+          "tag": "barrier"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕の予想、ここは外れた。体を渡せば家事くらいこなす、は甘かった。",
+          "expression": "deflated",
+          "tag": "turn"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "グラフにすると、はっきりする。一番点の高いAIでも、歩くのは100点、考えてから動くのは86点。つかんで運ぶのは40点。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "本物なら、私は、毎晩の食器を食洗機に入れるのを任せたい。だから、つかむ力が上がるかを見たい。",
+          "expression": "thinking",
+          "tag": "skeptic_wish"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "つかむ以外の運び方は無いのかな。箱を棚に運ぶ課題は、どうだった？",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "100回のうち、29回成功してる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "しかも、動きの記録が残っている27回は、どれも手を握らずに、両手のひらで挟んで運んでた。AIのほうが、つかまない運び方を見つけてたんだ。",
+          "expression": "excited",
+          "tag": "workaround"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "指でつまめないなら、両手で挟む。大きい箱なら、人もそうするわね。",
+          "expression": "amused"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "手を握れなくても、両手で挟めば、箱は棚まで運べた。つかむ以外の道を、AIが自分で見つけてる。",
+          "expression": "convinced",
+          "tag": "hope"
+        }
+      ],
+      "narration": "沙織「お皿は、100回やって、食洗機のかごに入ったのが6枚。」\n大輔「洗濯物は？」\n沙織「洗濯物は、同じ100回で、洗濯機に入ったのが0枚。ただの一枚もよ。」\n大輔「0枚か。」\n沙織「理由も書いてある。このロボの手は、指が3本。その手で物を握って、落とさずに持つ。これを、しっかりつかむ、と呼ぶけど、それがどのAIもほとんどできなかった。」\n大輔「僕の予想、ここは外れた。体を渡せば家事くらいこなす、は甘かった。」\n沙織「グラフにすると、はっきりする。一番点の高いAIでも、歩くのは100点、考えてから動くのは86点。つかんで運ぶのは40点。」\n沙織「本物なら、私は、毎晩の食器を食洗機に入れるのを任せたい。だから、つかむ力が上がるかを見たい。」\n大輔「つかむ以外の運び方は無いのかな。箱を棚に運ぶ課題は、どうだった？」\n沙織「100回のうち、29回成功してる。」\n大輔「しかも、動きの記録が残っている27回は、どれも手を握らずに、両手のひらで挟んで運んでた。AIのほうが、つかまない運び方を見つけてたんだ。」\n沙織「指でつまめないなら、両手で挟む。大きい箱なら、人もそうするわね。」\n大輔「手を握れなくても、両手で挟めば、箱は棚まで運べた。つかむ以外の道を、AIが自分で見つけてる。」\n［画面の資料カード］評価会社 Artificial Analysis の発表（2026年11月25日） 「only six dishes ending in the rack in 100 episodes」（原文） ・お皿を食洗機のかごへ: 本番100回で6枚 ・洗濯物を洗濯機へ: 1枚でも入った回は無し ・10種類のAI × 本番10回\n［画面の資料カード］評価会社 Artificial Analysis の発表（2026年11月25日） 「it needs a secure grasp, which models rarely achieve with the G1's three-fingered hands」（原文） ・つかんで運んで置く課題が、どのAIでも一番弱い ・ロボの手は指が3本\n［画面のグラフ］評価会社 Artificial Analysis の発表（2026年11月25日） 一番点の高いAIの、課題の種類ごとの点（100点満点） ・歩く 100点 ・考えてから動く 86.0点 ・組み立て・道具 77.3点 ・つかんで運ぶ 40.0点\n［画面の資料カード］評価会社 Artificial Analysis の発表（2026年11月25日） 「all 27 of their box-to-shelf successes carried it pressed between the palms」（原文） ・箱を棚へ: 10種類合わせて29回成功 ・動きの記録がある27回は、どれも ・手を握らず、両手のひらで挟んで運んだ",
+      "narrator": "dialogue",
+      "image_asset": "cards/kl062_S07_v1"
+    },
+    {
+      "scene_id": 8,
+      "type": "paper",
+      "round": 2,
+      "round_title": "練習すれば、うまくなる？",
+      "bgm_role": "main",
+      "ken_burns": "zoom_in",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "reference_index": 0,
+      "image_prompt": "Inside a bright, simple virtual living room: a small toy piano with colorful keys sits on a low wooden table, and a large wooden abacus stands next to it. A humanoid robot stands at the table, pressing one piano key carefully with a closed fist. The robot (use this exact description every time): a slim, child-height humanoid robot with silver-gray rigid shell panels on its torso, upper arms and thighs, visible dark mechanical joints at the shoulders, elbows, hips and knees, a dark gray rounded helmet-like head with a single glowing light-blue horizontal light band across the front and no face, no eyes, no mouth, and black hands that each have only three thick fingers. No logos, no text on the robot. The whole room clearly looks like a computer simulation: clean, slightly synthetic 3D-rendered surfaces, perfectly even lighting, a faint thin grid pattern on the floor, no dust, no clutter. Main subject in the upper-middle of the frame. No people, no text, no numbers.",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "次は、練習の話。このテストは、本番の前に練習が5回あったよね。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "練習の間に、AIは自分用のメモとプログラムを書き残す。本番に持ち込めるのは、そのメモとプログラムだけ。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "新人の引き継ぎノートみたいなものね。",
+          "expression": "amused"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "そう。だったら、家に来たロボが、最初の何回かでその家のくせをメモして、次からは手早くなる。旅館の客室ごとにも、引っ越し先でも使える。",
+          "expression": "excited",
+          "tag": "use_case"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ちょっと待って。練習した部屋を覚えて、繰り返しただけじゃないの？ 仮想の部屋なら、同じ場面を何度でも出せるし。",
+          "expression": "doubt"
+        }
+      ],
+      "narration": "沙織「次は、練習の話。このテストは、本番の前に練習が5回あったよね。」\n大輔「練習の間に、AIは自分用のメモとプログラムを書き残す。本番に持ち込めるのは、そのメモとプログラムだけ。」\n沙織「新人の引き継ぎノートみたいなものね。」\n大輔「そう。だったら、家に来たロボが、最初の何回かでその家のくせをメモして、次からは手早くなる。旅館の客室ごとにも、引っ越し先でも使える。」\n沙織「ちょっと待って。練習した部屋を覚えて、繰り返しただけじゃないの？ 仮想の部屋なら、同じ場面を何度でも出せるし。」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 9,
+      "type": "check",
+      "round": 2,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "reference_index": 0,
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "blog",
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "quote": "each with a different room, lighting, layout and task details",
+            "quote_type": "原文",
+            "highlight": "different room",
+            "items": [
+              "本番は、練習とは別の新しい10の場面",
+              "曲・チェスの問題・棚の段も変える",
+              "持ち込めるのは、AIが書いたメモとプログラムだけ"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 5,
+          "chart": {
+            "kind": "bar",
+            "title": "練習から本番で、点が伸びた課題（上位3つ）",
+            "unit": "点",
+            "highlight": 0,
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "items": [
+              {
+                "label": "そろばん",
+                "value": 26.0
+              },
+              {
+                "label": "部品をはめる",
+                "value": 22.8
+              },
+              {
+                "label": "箱を棚へ",
+                "value": 18.3
+              }
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 6,
+          "source_card": {
+            "kind": "blog",
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "quote": "practice did not give any model the secure grasp laundry needs",
+            "quote_type": "原文",
+            "highlight": "secure grasp",
+            "items": [
+              "洗濯は、練習しても伸びがほぼゼロ"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 7,
+          "source_card": {
+            "kind": "blog",
+            "source": "評価会社 Artificial Analysis の発表（2026年11月25日）",
+            "quote": "Each newer model beats its predecessor by 21 to 28 points",
+            "quote_type": "原文",
+            "highlight": "21 to 28 points",
+            "items": [
+              "同じ会社の、新しい版と前の版を比べた3組",
+              "3組とも、新しい版が21〜28点高い"
+            ]
+          },
+          "reference_index": 0
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "本番は、練習とは別の、新しい10の場面。部屋も、照明も、物の置き方も、課題の中身も変えてある。弾く曲や、そろばんの数もね。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それで、点は？",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "練習の記録がある9種類のAIは、どれも、本番の平均点のほうが、練習より高かった。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "初めての部屋でも、練習で学んだことを持ち込めた、ってことね。覚えて繰り返しただけ、というのは、私の読み違いだった。",
+          "expression": "convinced",
+          "tag": "turn"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "伸びが大きかったのは、そろばんで26点、部品をはめる作業で23点、箱を棚に運ぶので18点。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "でも、洗濯は、練習してもほとんど伸びなかった。練習でも、しっかりつかむ方法は、どのAIも身につかなかった、と書いてある。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、AIが新しくなるのを待つ手もある。同じ会社の新しい版と前の版を比べた3組で、新しい版は、どれも21点から28点高い。",
+          "expression": "excited",
+          "tag": "workaround"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "3組とも、か。AIそのものの伸び方は、確かに速い。",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "練習のメモで、初めての部屋でも点が上がった。新しい版のAIは、前の版より20点以上高い。",
+          "expression": "convinced",
+          "tag": "hope"
+        }
+      ],
+      "narration": "大輔「本番は、練習とは別の、新しい10の場面。部屋も、照明も、物の置き方も、課題の中身も変えてある。弾く曲や、そろばんの数もね。」\n沙織「それで、点は？」\n大輔「練習の記録がある9種類のAIは、どれも、本番の平均点のほうが、練習より高かった。」\n沙織「初めての部屋でも、練習で学んだことを持ち込めた、ってことね。覚えて繰り返しただけ、というのは、私の読み違いだった。」\n大輔「伸びが大きかったのは、そろばんで26点、部品をはめる作業で23点、箱を棚に運ぶので18点。」\n沙織「でも、洗濯は、練習してもほとんど伸びなかった。練習でも、しっかりつかむ方法は、どのAIも身につかなかった、と書いてある。」\n大輔「だったら、AIが新しくなるのを待つ手もある。同じ会社の新しい版と前の版を比べた3組で、新しい版は、どれも21点から28点高い。」\n沙織「3組とも、か。AIそのものの伸び方は、確かに速い。」\n大輔「練習のメモで、初めての部屋でも点が上がった。新しい版のAIは、前の版より20点以上高い。」\n［画面の資料カード］評価会社 Artificial Analysis の発表（2026年11月25日） 「each with a different room, lighting, layout and task details」（原文） ・本番は、練習とは別の新しい10の場面 ・曲・チェスの問題・棚の段も変える ・持ち込めるのは、AIが書いたメモとプログラムだけ\n［画面のグラフ］評価会社 Artificial Analysis の発表（2026年11月25日） 練習から本番で、点が伸びた課題（上位3つ） ・そろばん 26.0点 ・部品をはめる 22.8点 ・箱を棚へ 18.3点\n［画面の資料カード］評価会社 Artificial Analysis の発表（2026年11月25日） 「practice did not give any model the secure grasp laundry needs」（原文） ・洗濯は、練習しても伸びがほぼゼロ\n［画面の資料カード］評価会社 Artificial Analysis の発表（2026年11月25日） 「Each newer model beats its predecessor by 21 to 28 points」（原文） ・同じ会社の、新しい版と前の版を比べた3組 ・3組とも、新しい版が21〜28点高い",
+      "narrator": "dialogue",
+      "image_asset": "cards/kl062_S09_v1"
+    },
+    {
+      "scene_id": 10,
+      "type": "paper",
+      "round": 3,
+      "round_title": "つかむ壁、どう越える？",
+      "bgm_role": "main",
+      "ken_burns": "zoom_in",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "reference_index": 0,
+      "image_prompt": "Inside a bright, simple virtual kitchen: an open dishwasher with its lower rack pulled out, and a white plate lying on the counter next to it. A humanoid robot stands at the counter, its three-fingered hand hovering just above the plate, about to try to pick it up. The robot (use this exact description every time): a slim, child-height humanoid robot with silver-gray rigid shell panels on its torso, upper arms and thighs, visible dark mechanical joints at the shoulders, elbows, hips and knees, a dark gray rounded helmet-like head with a single glowing light-blue horizontal light band across the front and no face, no eyes, no mouth, and black hands that each have only three thick fingers. No logos, no text on the robot. The whole room clearly looks like a computer simulation: clean, slightly synthetic 3D-rendered surfaces, perfectly even lighting, a faint thin grid pattern on the floor, no dust, no clutter. Main subject in the upper-middle of the frame. No people, no text.",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "最後は、手の壁。その前に、もう一つ気になることがある。遅いの。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "本番1回に、17分から39分かかってる。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そのうち、ロボの体が動いていたのは、1分足らず。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "残りの時間は、何をしてたの？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "カメラの映像を見て、考えて、プログラムを書いてた。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、役割を分ければいい。文章のAIには、どの順で片付けるか、段取りを考えさせる。",
+          "expression": "thinking",
+          "tag": "use_case"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "お皿をつまむ手の動きは？",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "手を動かすために鍛えた、専用の頭に任せる。歩くとき、バランスを専用の仕組みに任せたのと同じ形。ここは、資料には無い、僕の見立て。",
+          "expression": "excited",
+          "tag": "workaround"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "手のための専用の頭なんて、もうあるの？",
+          "expression": "doubt"
+        }
+      ],
+      "narration": "沙織「最後は、手の壁。その前に、もう一つ気になることがある。遅いの。」\n沙織「本番1回に、17分から39分かかってる。」\n沙織「そのうち、ロボの体が動いていたのは、1分足らず。」\n大輔「残りの時間は、何をしてたの？」\n沙織「カメラの映像を見て、考えて、プログラムを書いてた。」\n大輔「だったら、役割を分ければいい。文章のAIには、どの順で片付けるか、段取りを考えさせる。」\n沙織「お皿をつまむ手の動きは？」\n大輔「手を動かすために鍛えた、専用の頭に任せる。歩くとき、バランスを専用の仕組みに任せたのと同じ形。ここは、資料には無い、僕の見立て。」\n沙織「手のための専用の頭なんて、もうあるの？」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 11,
+      "type": "check",
+      "round": 3,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "reference_index": 2,
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "blog",
+            "source": "フィギュア社の発表（2025年9月3日）",
+            "quote": "Helix is now taking on another everyday task: loading a dishwasher.",
+            "quote_type": "原文",
+            "highlight": "loading a dishwasher",
+            "items": [
+              "本物のロボで、重ねたお皿を1枚ずつ分けて入れる",
+              "グラスを持ち替えて置く",
+              "成功の割合・回数は書かれていない"
+            ]
+          },
+          "reference_index": 2
+        },
+        {
+          "from_line": 6,
+          "source_card": {
+            "kind": "blog",
+            "source": "フィギュア社の発表（2026年9月17日）",
+            "quote": "The Index-pretrained policy succeeded on 56%",
+            "quote_type": "原文",
+            "highlight": "56%",
+            "items": [
+              "初めて入る家30軒で、本物のロボが",
+              "片付け・タオルたたみ・ベッドメイク",
+              "3つ合わせて、最後までやり切れたのが56%",
+              "試した回数・値段・発売は書かれていない"
+            ]
+          },
+          "reference_index": 3
+        },
+        {
+          "from_line": 11,
+          "source_card": {
+            "kind": "blog",
+            "source": "同じ評価会社の前回の発表（2026年10月14日）",
+            "quote": "even if frontier language models are unsuitable for production robotics use on their own",
+            "quote_type": "原文",
+            "highlight": "unsuitable",
+            "items": [
+              "文章のAIだけでは、本番のロボットには向かない"
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 12,
+          "source_card": {
+            "kind": "blog",
+            "source": "同じ評価会社の前回の発表（2026年10月14日）",
+            "quote": "We expect this to change quickly.",
+            "quote_type": "原文",
+            "highlight": "change quickly",
+            "items": [
+              "評価会社自身の見立て"
+            ]
+          },
+          "reference_index": 1
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "ある。アメリカの人型ロボの会社、フィギュア社が、ロボットの動きのデータで鍛えた、手を動かすための頭を作ってる。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それで、何ができるの？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "去年9月には、本物のロボで、重ねたお皿を1枚ずつ分けて、食洗機に入れる映像を出した。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それは、会社自身の発表よね。何回やって、何回うまくいったの？",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "その発表には、成功の割合は書いてない。",
+          "expression": "deflated"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "でも、今年9月のフィギュア社の発表では、初めて入る家30軒で試してる。片付け、タオルたたみ、ベッドメイク。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "結果は？",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "3つ合わせて、最後までやり切れたのが56%。半分を少し超えた。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それも会社自身の数字で、何回試したかは書いてない。第三者の評価とまでは言えない。それに今日の評価は、全部、仮想の部屋の結果。本物の家で、本物のロボで試したわけじゃない。",
+          "expression": "doubt",
+          "tag": "weakness"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "そこは、その通り。値段も、いつ売るかも、書いてない。",
+          "expression": "deflated"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "評価会社自身も、先月の別の評価で、文章のAIだけでは本番のロボットには向かない、と書いてる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そのうえで、速く変わると見てる、とも書いてる。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "手を動かすために鍛えた頭は、会社の発表で、初めての家でタオルをたたむところまで来てる。段取りを考える文章のAIと組む相手は、もういる。",
+          "expression": "convinced",
+          "tag": "hope"
+        }
+      ],
+      "narration": "大輔「ある。アメリカの人型ロボの会社、フィギュア社が、ロボットの動きのデータで鍛えた、手を動かすための頭を作ってる。」\n沙織「それで、何ができるの？」\n大輔「去年9月には、本物のロボで、重ねたお皿を1枚ずつ分けて、食洗機に入れる映像を出した。」\n沙織「それは、会社自身の発表よね。何回やって、何回うまくいったの？」\n大輔「その発表には、成功の割合は書いてない。」\n大輔「でも、今年9月のフィギュア社の発表では、初めて入る家30軒で試してる。片付け、タオルたたみ、ベッドメイク。」\n沙織「結果は？」\n大輔「3つ合わせて、最後までやり切れたのが56%。半分を少し超えた。」\n沙織「それも会社自身の数字で、何回試したかは書いてない。第三者の評価とまでは言えない。それに今日の評価は、全部、仮想の部屋の結果。本物の家で、本物のロボで試したわけじゃない。」\n大輔「そこは、その通り。値段も、いつ売るかも、書いてない。」\n沙織「評価会社自身も、先月の別の評価で、文章のAIだけでは本番のロボットには向かない、と書いてる。」\n沙織「そのうえで、速く変わると見てる、とも書いてる。」\n大輔「手を動かすために鍛えた頭は、会社の発表で、初めての家でタオルをたたむところまで来てる。段取りを考える文章のAIと組む相手は、もういる。」\n［画面の資料カード］フィギュア社の発表（2025年9月3日） 「Helix is now taking on another everyday task: loading a dishwasher.」（原文） ・本物のロボで、重ねたお皿を1枚ずつ分けて入れる ・グラスを持ち替えて置く ・成功の割合・回数は書かれていない\n［画面の資料カード］フィギュア社の発表（2026年9月17日） 「The Index-pretrained policy succeeded on 56%」（原文） ・初めて入る家30軒で、本物のロボが ・片付け・タオルたたみ・ベッドメイク ・3つ合わせて、最後までやり切れたのが56% ・試した回数・値段・発売は書かれていない\n［画面の資料カード］同じ評価会社の前回の発表（2026年10月14日） 「even if frontier language models are unsuitable for production robotics use on their own」（原文） ・文章のAIだけでは、本番のロボットには向かない\n［画面の資料カード］同じ評価会社の前回の発表（2026年10月14日） 「We expect this to change quickly.」（原文） ・評価会社自身の見立て",
+      "narrator": "dialogue",
+      "image_asset": "cards/kl062_S11_v1"
+    },
+    {
+      "scene_id": 12,
+      "type": "verdict",
+      "bgm_role": "outro",
+      "image_asset": "base_cafe",
+      "ken_burns": "zoom_out",
+      "verdict_from_line": 11,
+      "visuals": [
+        {
+          "from_line": 1,
+          "recap_card": {
+            "title": "二人の答え合わせ",
+            "items": [
+              "論点1 洗濯物0枚・お皿6枚。挟めば箱は運べた",
+              "論点2 練習のメモで、初めての部屋でも伸びた",
+              "論点3 手のための専用の頭は、実物で家事へ"
+            ]
+          }
+        },
+        {
+          "from_line": 4,
+          "recap_card": {
+            "title": "札を付ける問い",
+            "badge": "札の対象",
+            "items": [
+              "どこで: 家で",
+              "何を: お皿を食洗機へ、洗濯物を洗濯機へ",
+              "誰に: 人型ロボに任せられる日は、いつ？",
+              "札: もうすぐ来る／3年はかかる／根拠待ち／まだ眉唾"
+            ]
+          }
+        },
+        {
+          "from_line": 7,
+          "scene_image": true
+        },
+        {
+          "from_line": 14,
+          "image_asset": "photos/kl062_S05_b",
+          "real_photo": true
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "僕の予想は、体を渡せば家事くらいこなす、3年のうちに家に来る、だった。家事くらいこなす、は外れた。洗濯物は0枚だったから。",
+          "expression": "deflated",
+          "tag": "vs_prediction"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私の予想は、3年では来ない、壁は手、だった。手が壁なのは当たった。でも、練習で初めての部屋でも伸びるし、新しい版ほど点が上がる。来ない、とまでは言えなくなった。",
+          "expression": "convinced",
+          "tag": "vs_prediction"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "判定の前に、一つ。評価会社の言い方は、歩くことと、考えてから動くことは、もう身についた。しっかりつかむのは、どのAIにもまだ無い。数字どおりの、控えめな言い方ね。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "判定するのは、その先。家で、お皿を食洗機に入れる、洗濯物を洗濯機に入れる。これを人型ロボに任せられる日は、いつ来るか。札は4つある。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "もうすぐ来る、は、1年ほどで来そう。3年はかかる、は、すぐではないけど、3年のうちには来そう、という札。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "あとは、根拠待ちと、まだ眉唾。まだ眉唾は、資料が逆を向いているときの札。根拠待ちは、来ない、じゃなくて、時期を言える材料がまだ無い、という札。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕は、3年はかかる。予想と同じ年数だけど、中身が変わった。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "中身って？",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "文章のAIだけじゃなく、手を動かすために鍛えた頭と組んだ形なら、3年のうちに来る。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "この3年は、家でお皿や洗濯物を任せられるようになるまでの話。すぐじゃないのは、手でつかむという、体の壁があるから。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私は、根拠待ち。本物の家で、本物のロボが、何回中何回できたかを、第三者が数えた資料が、まだ無いから。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕の札が変わる条件。手を動かすために鍛えた頭のロボが、値段と、いつ売るかを発表したら、もうすぐ来る、に上げる。評価会社の次の版でも、洗濯物が1枚も入らないままなら、根拠待ちに下げる。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私の条件は、本物の家で何回中何回できたかが、第三者の評価で出ること。それか、評価会社の次の版で、仮想の部屋でも、洗濯とお皿が半分を超えること。どちらかが出たら、3年はかかる、に変える。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "今日の持ち帰り。最新のAIは、仮想の部屋で、歩くことと、考えてから正確に押すことは、もうできる。家事に残る壁は、手でつかむこと。そこは、手を動かすために鍛えた頭と組む道が見えている。",
+          "expression": "convinced",
+          "tag": "takeaway"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "これは、11月29日時点の、二人の見立て。",
+          "expression": "neutral"
+        }
+      ],
+      "narration": "大輔「僕の予想は、体を渡せば家事くらいこなす、3年のうちに家に来る、だった。家事くらいこなす、は外れた。洗濯物は0枚だったから。」\n沙織「私の予想は、3年では来ない、壁は手、だった。手が壁なのは当たった。でも、練習で初めての部屋でも伸びるし、新しい版ほど点が上がる。来ない、とまでは言えなくなった。」\n沙織「判定の前に、一つ。評価会社の言い方は、歩くことと、考えてから動くことは、もう身についた。しっかりつかむのは、どのAIにもまだ無い。数字どおりの、控えめな言い方ね。」\n大輔「判定するのは、その先。家で、お皿を食洗機に入れる、洗濯物を洗濯機に入れる。これを人型ロボに任せられる日は、いつ来るか。札は4つある。」\n大輔「もうすぐ来る、は、1年ほどで来そう。3年はかかる、は、すぐではないけど、3年のうちには来そう、という札。」\n沙織「あとは、根拠待ちと、まだ眉唾。まだ眉唾は、資料が逆を向いているときの札。根拠待ちは、来ない、じゃなくて、時期を言える材料がまだ無い、という札。」\n大輔「僕は、3年はかかる。予想と同じ年数だけど、中身が変わった。」\n沙織「中身って？」\n大輔「文章のAIだけじゃなく、手を動かすために鍛えた頭と組んだ形なら、3年のうちに来る。」\n大輔「この3年は、家でお皿や洗濯物を任せられるようになるまでの話。すぐじゃないのは、手でつかむという、体の壁があるから。」\n沙織「私は、根拠待ち。本物の家で、本物のロボが、何回中何回できたかを、第三者が数えた資料が、まだ無いから。」\n大輔「僕の札が変わる条件。手を動かすために鍛えた頭のロボが、値段と、いつ売るかを発表したら、もうすぐ来る、に上げる。評価会社の次の版でも、洗濯物が1枚も入らないままなら、根拠待ちに下げる。」\n沙織「私の条件は、本物の家で何回中何回できたかが、第三者の評価で出ること。それか、評価会社の次の版で、仮想の部屋でも、洗濯とお皿が半分を超えること。どちらかが出たら、3年はかかる、に変える。」\n大輔「今日の持ち帰り。最新のAIは、仮想の部屋で、歩くことと、考えてから正確に押すことは、もうできる。家事に残る壁は、手でつかむこと。そこは、手を動かすために鍛えた頭と組む道が見えている。」\n沙織「これは、11月29日時点の、二人の見立て。」\n［画面のまとめカード（ふりかえり）］二人の答え合わせ ・論点1 洗濯物0枚・お皿6枚。挟めば箱は運べた ・論点2 練習のメモで、初めての部屋でも伸びた ・論点3 手のための専用の頭は、実物で家事へ\n［画面のまとめカード（札の対象）］札を付ける問い ・どこで: 家で ・何を: お皿を食洗機へ、洗濯物を洗濯機へ ・誰に: 人型ロボに任せられる日は、いつ？ ・札: もうすぐ来る／3年はかかる／根拠待ち／まだ眉唾",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 13,
+      "type": "closing",
+      "bgm_role": "outro",
+      "image_asset": "base_cafe_b",
+      "ken_burns": "zoom_out",
+      "visuals": [
+        {
+          "from_line": 1,
+          "step_card": {
+            "title": "今月できる一歩",
+            "badge": "次の一歩",
+            "items": [
+              "家や店の毎日の手作業を一つ選ぶ",
+              "「つかむ・持ち替える」所と",
+              "「押す・運ぶ・待つ」所に分けて書き出す"
+            ]
+          }
+        },
+        {
+          "from_line": 3,
+          "image_asset": "photos/kl062_S05_b",
+          "real_photo": true
+        },
+        {
+          "from_line": 5,
+          "image_asset": "base_cafe_b"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "今月できるのは、家や店の毎日の手作業を一つ選んで、つかむ、持ち替える、という所と、押す、運ぶ、待つ、という所に分けて書き出すこと。",
+          "expression": "neutral",
+          "tag": "next_step"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "今回のAIが得意だったのは、歩く、押す、のほう。ロボが先に手伝えるのも、そちら側からだと、僕は見てる。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "もう一つ、私が気に入ったのが、AIの練習メモ。あるAIは、時間を勘違いして早く終えた失敗のあと、時間は推測せずに、必ず時計を確かめること、と自分に書いてた。",
+          "expression": "amused"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "失敗から、自分で決まりを作ってる。あとは、手が追いつく日を待とう。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "次はどんな研究が、誰かの幸せな未来を運んでくるのか。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それが本物かどうか、また一緒に確かめましょう。元の発表は概要欄に載せています。チャンネル登録して、待っていてください。",
+          "expression": "neutral"
+        }
+      ],
+      "narration": "沙織「今月できるのは、家や店の毎日の手作業を一つ選んで、つかむ、持ち替える、という所と、押す、運ぶ、待つ、という所に分けて書き出すこと。」\n大輔「今回のAIが得意だったのは、歩く、押す、のほう。ロボが先に手伝えるのも、そちら側からだと、僕は見てる。」\n沙織「もう一つ、私が気に入ったのが、AIの練習メモ。あるAIは、時間を勘違いして早く終えた失敗のあと、時間は推測せずに、必ず時計を確かめること、と自分に書いてた。」\n大輔「失敗から、自分で決まりを作ってる。あとは、手が追いつく日を待とう。」\n大輔「次はどんな研究が、誰かの幸せな未来を運んでくるのか。」\n沙織「それが本物かどうか、また一緒に確かめましょう。元の発表は概要欄に載せています。チャンネル登録して、待っていてください。」\n［画面のまとめカード（次の一歩）］今月できる一歩 ・家や店の毎日の手作業を一つ選ぶ ・「つかむ・持ち替える」所と ・「押す・運ぶ・待つ」所に分けて書き出す",
+      "narrator": "dialogue"
+    }
+  ],
+  "shorts": [
+    {
+      "shorts_id": 1,
+      "scenes": [
+        {
+          "narrator": "skeptic",
+          "narration": "洗濯物、100回で0枚。",
+          "expression": "doubt",
+          "scene_id": 6,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        },
+        {
+          "narrator": "dreamer",
+          "narration": "仮想の部屋で、チャットGPTみたいな最新AIに、人型ロボの体を動かさせた。歩くのは、全部満点。",
+          "expression": "excited",
+          "scene_id": 8,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        },
+        {
+          "narrator": "skeptic",
+          "narration": "でも、お皿も100回で6枚だけ。指3本の手で、しっかりつかめない。",
+          "expression": "doubt",
+          "scene_id": 10,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        },
+        {
+          "narrator": "dreamer",
+          "narration": "練習のメモで、初めての部屋でも点が上がった。新しい版のAIは、前の版より20点以上高い。",
+          "expression": "excited",
+          "scene_id": 8,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        },
+        {
+          "narrator": "skeptic",
+          "narration": "家事を任せられる日はいつ？ 判定は本編で。",
+          "expression": "thinking",
+          "scene_id": 10,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        }
+      ]
+    }
+  ]
+}
