@@ -652,3 +652,7 @@
 {"ts": "2026-11-24T16:45:04+09:00", "kind": "call", "agent": "kl-planner", "session": "1b69e916-177f-48ba-ada9-2590bfb10fab"}
 {"ts": "2026-11-25T09:28:33+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "進行", "result": "ok", "retries": 0, "note": "弱い週のためネタ選びで判断待ち→なるさんの判断で今回は制作しない（E）。報告漏れ 0／停止 0／承認の取り込みまで 約1分"}
 {"ts": "2026-11-29T11:49:28+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "2026-11-29-006", "step": "承認の取り込み（許可リスト追加）", "result": "escalated", "retries": 0, "note": "承認 ts 1795920482.981559。無人実行の権限を広げる変更はセッションでは行わず、なるさんの実行に切り替え"}
+{"ts": "2026-11-29T15:56:10+09:00", "kind": "applied", "agent": "kl-planner", "episode": "kl062", "ids": ["KL2611-01"], "skipped": [], "reason": ""}
+{"ts": "2026-11-29T15:57:04+09:00", "kind": "call", "agent": "kl-planner", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T15:57:58+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T15:58:05+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl062", "step": "1", "result": "ok", "retries": 0, "note": "見たい2／見たくない1（無人タクシー）。差し替えなし"}

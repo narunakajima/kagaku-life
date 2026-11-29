@@ -46856,7 +46856,7 @@
       "scored_at": "2026-10-30",
       "topic_first_date": "2026-10-21",
       "topic_first_source": "候補 e61b1b9be2 のannounced_on（テスラの人型ロボ「Optimus」、生産開始 週2万台には「）",
-      "topic_series": "f13864480b",
+      "topic_series": "8af3c6ddc1",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-10-21",
@@ -59872,9 +59872,31 @@
           "trend": 1.0,
           "articles_14d": 2,
           "raw_items": 5
+        },
+        {
+          "at": "2026-11-29T15:40:43",
+          "query": "国立がん研究センター レゴラフェニブ",
+          "measured": 2,
+          "outlets": 2,
+          "yahoo": false,
+          "evidence": [
+            {
+              "title": "胃・食道接合部・食道腺がんに対し、「レゴラフェニブ＋ニボルマブ＋化学療法」併用で優れた効果を得られる可能性—国がん",
+              "outlet": "GemMed",
+              "date": "2026-11-19"
+            },
+            {
+              "title": "進行胃がん等の一次併用療法で奏効割合73％、国立がん研究センターが発表",
+              "outlet": "Dellows News",
+              "date": "2026-11-18"
+            }
+          ],
+          "trend": 0.0,
+          "articles_14d": 2,
+          "raw_items": 2
         }
       ],
-      "buzz_measured_at": "2026-11-24T08:43:34",
+      "buzz_measured_at": "2026-11-29T15:40:43",
       "buzz_measured": 2,
       "buzz_outlets": 2,
       "yahoo": false,
@@ -59890,12 +59912,12 @@
           "date": "2026-11-18"
         }
       ],
-      "buzz_trend": 1.0,
+      "buzz_trend": 0.0,
       "buzz_articles_14d": 2,
-      "buzz_raw_items": 5,
+      "buzz_raw_items": 2,
       "buzz_query": "国立がん研究センター レゴラフェニブ",
-      "buzz_adopted_at": "2026-11-24T08:43:34",
-      "buzz_adopted_n": 2,
+      "buzz_adopted_at": "2026-11-29T15:40:43",
+      "buzz_adopted_n": 3,
       "prior_art": {
         "version": "2026-11-11",
         "checked_at": "2026-11-11T08:45:50",
@@ -64779,44 +64801,8 @@
           "kind": "tech_report"
         }
       ],
-      "primary_verified_at": "2026-11-23T04:56:53",
+      "primary_verified_at": "2026-11-29T15:51:32",
       "primary_history": [
-        {
-          "at": "2026-11-13T08:01:58",
-          "verdict": true,
-          "urls": [
-            {
-              "url": "https://www.zoho.com/privacy-commitment.html",
-              "status": "HTTP 200「Zoho | Our Privacy Commitment」",
-              "final_url": "",
-              "ok": true
-            },
-            {
-              "url": "https://help.zoho.com/portal/en/kb/crm/data-security-privacy/articles/data-privacy-and-security",
-              "status": "HTTP 200",
-              "final_url": "https://help.zoho.com/portal/en/kb/pagesense/frequently-asked-questions/articles/data-privacy-and-security-system",
-              "ok": true
-            }
-          ]
-        },
-        {
-          "at": "2026-11-13T09:42:14",
-          "verdict": true,
-          "urls": [
-            {
-              "url": "https://www.zoho.com/privacy-commitment.html",
-              "status": "HTTP 200「Zoho | Our Privacy Commitment」",
-              "final_url": "",
-              "ok": true
-            },
-            {
-              "url": "https://help.zoho.com/portal/en/kb/crm/data-security-privacy/articles/data-privacy-and-security",
-              "status": "HTTP 200",
-              "final_url": "https://help.zoho.com/portal/en/kb/pagesense/frequently-asked-questions/articles/data-privacy-and-security-system",
-              "ok": true
-            }
-          ]
-        },
         {
           "at": "2026-11-14T07:54:34",
           "verdict": true,
@@ -64888,6 +64874,42 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-11-29T15:41:52",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://www.zoho.com/privacy-commitment.html",
+              "status": "HTTP 200「Zoho | Our Privacy Commitment」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://help.zoho.com/portal/en/kb/crm/data-security-privacy/articles/data-privacy-and-security",
+              "status": "HTTP 200",
+              "final_url": "https://help.zoho.com/portal/en/kb/pagesense/frequently-asked-questions/articles/data-privacy-and-security-system",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:51:32",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://www.zoho.com/privacy-commitment.html",
+              "status": "HTTP 200「Zoho | Our Privacy Commitment」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://help.zoho.com/portal/en/kb/crm/data-security-privacy/articles/data-privacy-and-security",
+              "status": "HTTP 200",
+              "final_url": "https://help.zoho.com/portal/en/kb/pagesense/frequently-asked-questions/articles/data-privacy-and-security-system",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -64904,7 +64926,7 @@
       ],
       "url_ok": true,
       "url_status": "zoho.com: HTTP 200「Zoho | Our Privacy Commitment」 ／ help.zoho.com: HTTP 200",
-      "url_checked_at": "2026-11-23T04:56:53",
+      "url_checked_at": "2026-11-29T15:51:32",
       "prior_art": {
         "version": "2026-11-11",
         "checked_at": "2026-11-13T08:01:34",
@@ -65047,9 +65069,26 @@
           "trend": 0.0,
           "articles_14d": 2,
           "raw_items": 5
+        },
+        {
+          "at": "2026-11-29T15:40:36",
+          "query": "ゾーホー AI",
+          "measured": 2,
+          "outlets": 1,
+          "yahoo": false,
+          "evidence": [
+            {
+              "title": "AI人材「85％不足」の時代 ゾーホーが「自前の学校」で技術者を育てる理由（1/2 ページ）",
+              "outlet": "ITmedia",
+              "date": "2026-11-16"
+            }
+          ],
+          "trend": 0.0,
+          "articles_14d": 1,
+          "raw_items": 5
         }
       ],
-      "buzz_measured_at": "2026-11-24T08:43:22",
+      "buzz_measured_at": "2026-11-29T15:40:36",
       "buzz_measured": 3,
       "buzz_outlets": 2,
       "yahoo": true,
@@ -65070,7 +65109,7 @@
       "buzz_raw_items": 6,
       "buzz_query": "ゾーホー AI",
       "buzz_adopted_at": "2026-11-23T04:54:15",
-      "buzz_adopted_n": 2
+      "buzz_adopted_n": 3
     },
     {
       "title": "倉庫での試験が成功すれば、GXOはApollo人型ロボットを最大1,000台導入へ",
@@ -66205,7 +66244,7 @@
       "presented_on": [],
       "topic_first_date": "2026-10-21",
       "topic_first_source": "候補 e61b1b9be2 のannounced_on（テスラの人型ロボ「Optimus」、生産開始 週2万台には「）",
-      "topic_series": "f13864480b",
+      "topic_series": "8af3c6ddc1",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-11-09",
@@ -68188,7 +68227,7 @@
       "presented_on": [],
       "topic_first_date": "2026-10-21",
       "topic_first_source": "候補 e61b1b9be2 のannounced_on（テスラの人型ロボ「Optimus」、生産開始 週2万台には「）",
-      "topic_series": "f13864480b",
+      "topic_series": "8af3c6ddc1",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-11-09",
@@ -69416,7 +69455,7 @@
           "kind": "official_page"
         }
       ],
-      "primary_verified_at": "2026-11-23T04:56:47",
+      "primary_verified_at": "2026-11-29T15:51:33",
       "primary_history": [
         {
           "at": "2026-11-15T06:38:54",
@@ -69465,6 +69504,30 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-11-29T15:41:52",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://x.com/robotaxi/status/2121384435241402737",
+              "status": "HTTP 200「XユーザーのRobotaxiさん: 「Select cust」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:51:33",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://x.com/robotaxi/status/2121384435241402737",
+              "status": "HTTP 200「XユーザーのRobotaxiさん: 「Select cust」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -69476,7 +69539,7 @@
       ],
       "url_ok": true,
       "url_status": "x.com: HTTP 200「XユーザーのRobotaxiさん: 「Select cust」",
-      "url_checked_at": "2026-11-23T04:56:47",
+      "url_checked_at": "2026-11-29T15:51:33",
       "buzz_history": [
         {
           "at": "2026-11-15T06:41:36",
@@ -69585,9 +69648,36 @@
           "trend": 0.63,
           "articles_14d": 27,
           "raw_items": 52
+        },
+        {
+          "at": "2026-11-29T15:40:27",
+          "query": "サイバーキャブ 個人販売",
+          "measured": 5,
+          "outlets": 10,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "日本の特許庁、テスラの「サイバーキャブ」の商標認可",
+              "outlet": "自動運転ラボ",
+              "date": "2026-11-28"
+            },
+            {
+              "title": "テスラがサイバーキャブを個人へ販売。買うのは、免許証のない人かもしれない（byがす）",
+              "outlet": "EVcafe",
+              "date": "2026-11-26"
+            },
+            {
+              "title": "編集者の視点 ｢テスラのサイバーキャブ購入者は所有者なのか｣ - 日経モビリティ",
+              "outlet": "日本経済新聞",
+              "date": "2026-11-23"
+            }
+          ],
+          "trend": 0.24,
+          "articles_14d": 17,
+          "raw_items": 34
         }
       ],
-      "buzz_measured_at": "2026-11-24T08:43:13",
+      "buzz_measured_at": "2026-11-29T15:40:27",
       "buzz_measured": 5,
       "buzz_outlets": 16,
       "yahoo": true,
@@ -69613,7 +69703,7 @@
       "buzz_raw_items": 52,
       "buzz_query": "サイバーキャブ 個人販売",
       "buzz_adopted_at": "2026-11-24T08:43:13",
-      "buzz_adopted_n": 2,
+      "buzz_adopted_n": 3,
       "prior_art": {
         "version": "2026-11-11",
         "checked_at": "2026-11-15T06:42:12",
@@ -70235,7 +70325,7 @@
           "repair_from": "https://plaid.com/blog/"
         }
       ],
-      "primary_verified_at": "2026-11-23T04:56:56",
+      "primary_verified_at": "2026-11-29T15:51:37",
       "primary_history": [
         {
           "at": "2026-11-16T06:59:40",
@@ -70272,6 +70362,42 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-11-29T15:41:57",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+              "status": "HTTP 200「Gemini Models」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://plaid.com/blog/google-wallet-gemini-plaid/",
+              "status": "HTTP 200「Plaid is powering personalized」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:51:37",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+              "status": "HTTP 200「Gemini Models」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://plaid.com/blog/google-wallet-gemini-plaid/",
+              "status": "HTTP 200「Plaid is powering personalized」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -70288,7 +70414,7 @@
       ],
       "url_ok": true,
       "url_status": "blog.google: HTTP 200「Gemini Models」 ／ plaid.com: HTTP 200「Plaid is powering personalized」",
-      "url_checked_at": "2026-11-23T04:56:56",
+      "url_checked_at": "2026-11-29T15:51:37",
       "repair_tried": true,
       "repair_tried_at": "2026-11-16T06:59:50",
       "repair_log": [
@@ -70389,35 +70515,66 @@
           "outlets_foreign": 4,
           "foreign_boost": false,
           "query_en": "Gemini Plaid"
+        },
+        {
+          "at": "2026-11-29T15:40:33",
+          "query": "Gemini Googleウォレット",
+          "measured": 5,
+          "outlets": 16,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "サブスクの解約忘れ、Geminiが見つけてくれますよ",
+              "outlet": "ライフハッカー",
+              "date": "2026-11-27"
+            },
+            {
+              "title": "GoogleのAIモード、Personal IntelligenceにWalletを追加 DriveやGeminiアプリも順次対応",
+              "outlet": "AntenneFrance",
+              "date": "2026-11-27"
+            },
+            {
+              "title": "Google AI Mode、Wallet・Drive・Geminiと連携開始",
+              "outlet": "Meteora Web",
+              "date": "2026-11-24"
+            }
+          ],
+          "trend": 0.4,
+          "articles_14d": 20,
+          "raw_items": 47,
+          "jp_measured": 5,
+          "outlets_foreign": 2,
+          "foreign_boost": false,
+          "query_en": "Gemini Plaid"
         }
       ],
-      "buzz_measured_at": "2026-11-24T08:43:19",
+      "buzz_measured_at": "2026-11-29T15:40:33",
       "buzz_measured": 5,
-      "buzz_outlets": 14,
+      "buzz_outlets": 16,
       "yahoo": true,
       "buzz_evidence": [
         {
-          "title": "Google HomeのGemini Liveが高速化 会話中に家電操作も｜Home Premium限定 日本は月1,000円から【海外ニュース】",
-          "outlet": "スマートウォッチライフ",
-          "date": "2026-11-19"
+          "title": "サブスクの解約忘れ、Geminiが見つけてくれますよ",
+          "outlet": "ライフハッカー",
+          "date": "2026-11-27"
         },
         {
-          "title": "【Google】Geminiが通話・支払い・予約まで代行！新モデル「Gemini 4 Hydrogen」搭載の無料アップデートまとめ",
-          "outlet": "DXマガジン",
-          "date": "2026-11-18"
+          "title": "GoogleのAIモード、Personal IntelligenceにWalletを追加 DriveやGeminiアプリも順次対応",
+          "outlet": "AntenneFrance",
+          "date": "2026-11-27"
         },
         {
-          "title": "Geminiのタスク - 日本で無料の対象・任せられること・制限と注意点を整理",
-          "outlet": "TECH NOISY",
-          "date": "2026-11-18"
+          "title": "Google AI Mode、Wallet・Drive・Geminiと連携開始",
+          "outlet": "Meteora Web",
+          "date": "2026-11-24"
         }
       ],
-      "buzz_trend": 0.53,
-      "buzz_articles_14d": 17,
-      "buzz_raw_items": 25,
+      "buzz_trend": 0.4,
+      "buzz_articles_14d": 20,
+      "buzz_raw_items": 47,
       "buzz_query": "Gemini Googleウォレット",
-      "buzz_adopted_at": "2026-11-23T04:54:12",
-      "buzz_adopted_n": 2,
+      "buzz_adopted_at": "2026-11-29T15:40:33",
+      "buzz_adopted_n": 3,
       "prior_art": {
         "version": "2026-11-11",
         "checked_at": "2026-11-16T07:02:42",
@@ -70441,7 +70598,7 @@
         "novelty_line_primary": false
       },
       "buzz_jp_measured": 5,
-      "buzz_outlets_foreign": 4,
+      "buzz_outlets_foreign": 2,
       "buzz_foreign_boost": false,
       "buzz_query_en": "Gemini Plaid"
     },
@@ -72593,7 +72750,7 @@
           "kind": "press_release"
         }
       ],
-      "primary_verified_at": "2026-11-24T07:47:55",
+      "primary_verified_at": "2026-11-29T15:51:26",
       "primary_history": [
         {
           "at": "2026-11-16T14:22:24",
@@ -72630,6 +72787,30 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-11-29T15:41:44",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.murakamifarm.com/company/release/368afb4d37bce94aea7bd1ceb6785af08fa1ee86.jpg",
+              "status": "HTTP 200",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:51:26",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.murakamifarm.com/company/release/368afb4d37bce94aea7bd1ceb6785af08fa1ee86.jpg",
+              "status": "HTTP 200",
+              "final_url": "",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -72641,7 +72822,7 @@
       ],
       "url_ok": true,
       "url_status": "murakamifarm.com: HTTP 200",
-      "url_checked_at": "2026-11-24T07:47:55",
+      "url_checked_at": "2026-11-29T15:51:26",
       "buzz_history": [
         {
           "at": "2026-11-16T14:23:40",
@@ -72708,30 +72889,62 @@
           "trend": 1.0,
           "articles_14d": 2,
           "raw_items": 6
+        },
+        {
+          "at": "2026-11-29T15:40:40",
+          "query": "村上農園 ブロッコリースプラウト",
+          "measured": 4,
+          "outlets": 4,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "ブロッコリースプラウトと腸内細菌の最新研究を発表。継続摂取で「酪酸産生菌」と「酪酸」が増加",
+              "outlet": "山陽新聞",
+              "date": "2026-11-28"
+            },
+            {
+              "title": "村上農園、ブロッコリースプラウト継続摂取で腸活体験",
+              "outlet": "日本食糧新聞・電子版",
+              "date": "2026-11-26"
+            },
+            {
+              "title": "腸活は「菌を摂る」から「菌を育てる」へ 最新研究で見えてきたブロッコリースプラウトの可能性",
+              "outlet": "RanRun",
+              "date": "2026-11-26"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 4,
+          "raw_items": 10
         }
       ],
-      "buzz_measured_at": "2026-11-24T08:43:25",
-      "buzz_measured": 3,
-      "buzz_outlets": 2,
+      "buzz_measured_at": "2026-11-29T15:40:40",
+      "buzz_measured": 4,
+      "buzz_outlets": 4,
       "yahoo": true,
       "buzz_evidence": [
         {
-          "title": "腸活は「菌を摂る」から「菌を育てる」へ 最新研究で見えてきたブロッコリースプラウトの可能性",
-          "outlet": "RanRun",
-          "date": "2026-11-23"
+          "title": "ブロッコリースプラウトと腸内細菌の最新研究を発表。継続摂取で「酪酸産生菌」と「酪酸」が増加",
+          "outlet": "山陽新聞",
+          "date": "2026-11-28"
         },
         {
-          "title": "村上農園は、世界小児がん啓発キャンペーンに協賛します",
-          "outlet": "山陽新聞",
-          "date": "2026-11-20"
+          "title": "村上農園、ブロッコリースプラウト継続摂取で腸活体験",
+          "outlet": "日本食糧新聞・電子版",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "腸活は「菌を摂る」から「菌を育てる」へ 最新研究で見えてきたブロッコリースプラウトの可能性",
+          "outlet": "RanRun",
+          "date": "2026-11-26"
         }
       ],
       "buzz_trend": 1.0,
-      "buzz_articles_14d": 2,
-      "buzz_raw_items": 6,
+      "buzz_articles_14d": 4,
+      "buzz_raw_items": 10,
       "buzz_query": "村上農園 ブロッコリースプラウト",
-      "buzz_adopted_at": "2026-11-24T08:43:25",
-      "buzz_adopted_n": 2,
+      "buzz_adopted_at": "2026-11-29T15:40:40",
+      "buzz_adopted_n": 3,
       "prior_art": {
         "version": "2026-11-11",
         "checked_at": "2026-11-16T14:23:58",
@@ -73120,7 +73333,7 @@
       "presented_on": [],
       "topic_first_date": "2026-10-21",
       "topic_first_source": "候補 e61b1b9be2 のannounced_on（テスラの人型ロボ「Optimus」、生産開始 週2万台には「）",
-      "topic_series": "f13864480b",
+      "topic_series": "8af3c6ddc1",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-11-20",
@@ -73196,7 +73409,7 @@
       "presented_on": [],
       "topic_first_date": "2026-11-17",
       "topic_first_source": "候補 26f34c3e63 のannounced_on（ソフト更新でも問題再発、Waymoが全米で高速道路の無人運行）",
-      "topic_series": "26f34c3e63",
+      "topic_series": "017b7ab619",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-11-17",
@@ -73393,7 +73606,7 @@
               "status": "HTTP 404",
               "final_url": "",
               "redirects": [],
-              "at": "2026-11-24T07:48:03"
+              "at": "2026-11-29T15:50:38"
             },
             {
               "url": "https://openai.com/index/gpt-6-2-system-card/",
@@ -73401,7 +73614,7 @@
               "status": "HTTP 404",
               "final_url": "",
               "redirects": [],
-              "at": "2026-11-24T07:48:08"
+              "at": "2026-11-29T15:50:42"
             },
             {
               "url": "https://openai.com/index/gpt-6-2-system-card/",
@@ -73409,7 +73622,7 @@
               "status": "HTTP 404",
               "final_url": "",
               "redirects": [],
-              "at": "2026-11-24T07:48:28"
+              "at": "2026-11-29T15:51:03"
             },
             {
               "url": "https://openai.com/us/en/index/gpt-6-2-system-card/",
@@ -73422,7 +73635,7 @@
                 "302 https://openai.com/en-US/index/gpt-6-2-system-card/",
                 "302 https://openai.com/index/gpt-6-2-system-card/"
               ],
-              "at": "2026-11-24T07:48:36"
+              "at": "2026-11-29T15:51:09"
             },
             {
               "url": "https://openai.com/en-us/index/gpt-6-2-system-card/",
@@ -73430,7 +73643,7 @@
               "status": "HTTP 404",
               "final_url": "",
               "redirects": [],
-              "at": "2026-11-24T07:48:41"
+              "at": "2026-11-29T15:51:13"
             },
             {
               "url": "https://openai.com/en/index/gpt-6-2-system-card/",
@@ -73441,13 +73654,13 @@
                 "302 https://openai.com/en-US/index/gpt-6-2-system-card/",
                 "302 https://openai.com/index/gpt-6-2-system-card/"
               ],
-              "at": "2026-11-24T07:48:45"
+              "at": "2026-11-29T15:51:18"
             }
           ],
           "kind": "tech_report"
         }
       ],
-      "primary_verified_at": "2026-11-24T07:48:45",
+      "primary_verified_at": "2026-11-29T15:51:18",
       "primary_history": [
         {
           "at": "2026-11-23T04:50:58",
@@ -73502,6 +73715,42 @@
               "ok": false
             }
           ]
+        },
+        {
+          "at": "2026-11-29T15:41:42",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://openai.com/ja-JP/index/introducing-gpt-6-2-astra-sol/",
+              "status": "HTTP 200「GPT-6.2 Astra と Sol のご紹介 | Ope」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-2-system-card/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:51:18",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://openai.com/ja-JP/index/introducing-gpt-6-2-astra-sol/",
+              "status": "HTTP 200「GPT-6.2 Astra と Sol のご紹介 | Ope」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-2-system-card/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
         }
       ],
       "url_check": [
@@ -73518,7 +73767,7 @@
       ],
       "url_ok": false,
       "url_status": "openai.com: HTTP 200「GPT-6.2 Astra と Sol のご紹介 | Ope」 ／ openai.com: HTTP 404（再確認5回とも404・開けず）",
-      "url_checked_at": "2026-11-24T07:48:45",
+      "url_checked_at": "2026-11-29T15:51:18",
       "buzz_history": [
         {
           "at": "2026-11-23T04:54:03",
@@ -73581,9 +73830,40 @@
           "outlets_foreign": 48,
           "foreign_boost": false,
           "query_en": "GPT-6.2 Astra"
+        },
+        {
+          "at": "2026-11-29T15:40:12",
+          "query": "GPT-6.2 Astra",
+          "measured": 5,
+          "outlets": 38,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "GPT-6.2 Astraとは？料金・使い方・Solとの違いを法人向けに徹底解説",
+              "outlet": "AIsmiley",
+              "date": "2026-11-27"
+            },
+            {
+              "title": "【過去最高スコア更新＆コストは3分の1未満！】OpenAIが最新AI「GPT-6.2 Astra」と日常業務向け「GPT-6.2 Sol」を公開",
+              "outlet": "DXマガジン",
+              "date": "2026-11-27"
+            },
+            {
+              "title": "GPT-6.2 Astra 利用上限40%到達、修正前後と無料リセット",
+              "outlet": "Meteora Web",
+              "date": "2026-11-27"
+            }
+          ],
+          "trend": 0.22,
+          "articles_14d": 72,
+          "raw_items": 100,
+          "jp_measured": 5,
+          "outlets_foreign": 43,
+          "foreign_boost": false,
+          "query_en": "GPT-6.2 Astra"
         }
       ],
-      "buzz_measured_at": "2026-11-24T08:43:10",
+      "buzz_measured_at": "2026-11-29T15:40:12",
       "buzz_measured": 5,
       "buzz_outlets": 40,
       "yahoo": true,
@@ -73609,7 +73889,7 @@
       "buzz_raw_items": 99,
       "buzz_query": "GPT-6.2 Astra",
       "buzz_adopted_at": "2026-11-24T08:43:10",
-      "buzz_adopted_n": 2,
+      "buzz_adopted_n": 3,
       "prior_art": {
         "version": "2026-11-11",
         "checked_at": "2026-11-23T04:55:36",
@@ -73964,7 +74244,7 @@
       "presented_on": [],
       "topic_first_date": "2026-10-21",
       "topic_first_source": "候補 e61b1b9be2 のannounced_on（テスラの人型ロボ「Optimus」、生産開始 週2万台には「）",
-      "topic_series": "f13864480b",
+      "topic_series": "8af3c6ddc1",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-11-20",
@@ -74731,7 +75011,7 @@
       "presented_on": [],
       "topic_first_date": "2026-10-21",
       "topic_first_source": "候補 e61b1b9be2 のannounced_on（テスラの人型ロボ「Optimus」、生産開始 週2万台には「）",
-      "topic_series": "f13864480b",
+      "topic_series": "8af3c6ddc1",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-11-20",
@@ -74807,7 +75087,7 @@
       "presented_on": [],
       "topic_first_date": "2026-10-21",
       "topic_first_source": "候補 e61b1b9be2 のannounced_on（テスラの人型ロボ「Optimus」、生産開始 週2万台には「）",
-      "topic_series": "f13864480b",
+      "topic_series": "8af3c6ddc1",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-11-20",
@@ -75889,6 +76169,2547 @@
         "title": "現代自動車グループのヒューマノイド「アトラス」、来年から半導体工場に初投入（中央日報日本語版）",
         "id": "f144a0d451",
         "source": "Googleニュース（ヒューマノイド）／Yahoo!ニュース"
+      }
+    },
+    {
+      "title": "Osaka Metro×NTTドコモビジネス、レベル4実現に向けた自動運転バス実証実験を開始",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Gc2Q1MWUtOHluVWl6NGJUY2ZXbW40Q29WNVBkUFA5VUI3SEZSU214cTVJMlpOQTNfbk9tQlRFSks1Wkt6aTlvS0lFSFpSdG91T05QQWhBSVhOS0ZVWG1FVVBDQU43Tllz?oc=5",
+      "published": "2026-11-27",
+      "source": "Googleニュース（自動運転 レベル4 開始）／マイナビニュース",
+      "source_kind": "media",
+      "outlet": "マイナビニュース",
+      "outlet_host": "news.mynavi.jp",
+      "genre_hint": "life_tech",
+      "summary": "Osaka Metro×NTTドコモビジネス、レベル4実現に向けた自動運転バス実証実験を開始（マイナビニュース）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "064ae2a22a",
+      "sources": [
+        "マイナビニュース"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.osakametro.co.jp/news/news/press/20261127_jidouunten_jikken.page",
+          "what_it_states": "大阪シティバス25号系統（地下鉄住之江公園〜住吉車庫前）で、乗客を乗せず運転士が乗務する自動運転レベル2の実証実験を2026年12月7日から開始。車両はいすゞ自動車製ディーゼルバス『エルガ』を使用し、目標軌跡追従や信号協調設備を検証する。"
+        },
+        {
+          "kind": "press_release",
+          "url": "https://www.ntt.com/about-us/press-releases/news/article/2026/1127.html",
+          "what_it_states": "Osaka Metro代表のコンソーシアムとして、住之江公園前交差点付近の高架下で2026年12月17日〜2027年1月18日に自動運転バス通信実証を実施。電力不要のメタサーフェス反射板とWiGig（60GHz帯無線LAN、基地局3カ所）による高架下弱電界対策と、路側カメラ・MEC映像AI解析による右折時の駐停車車両検知・車線制御支援をレベル2運行下で検証する。"
+        }
+      ],
+      "announced_on": "2026-11-27",
+      "headline_claim": "Osaka MetroとNTTドコモビジネスが、レベル4実現に向けた自動運転バス実証実験を大阪市内で開始する。",
+      "actual_content": "発表された実証実験は、将来のレベル4認可申請に必要な要素技術を検証するためのものであり、実験自体は運転士が乗務し乗客を乗せない「自動運転レベル2」で行われます。検証内容は、高架下で電波が遮られる弱電界エリアに無給電のメタサーフェス反射板と60GHz帯WiGig基地局を設置して通信を補うことと、路側カメラの映像AI解析による死角の駐停車車両検知です。対象路線は大阪シティバス25号系統のいすゞ「エルガ」1台で、通信実証期間は2026年12月17日から2027年1月18日までとなっています。",
+      "verifiability": 5,
+      "hype_gap": 4,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 3,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 3,
+      "decision_number": 2,
+      "series_fit": 1,
+      "concern_id": "mobility",
+      "entry_question": "大阪の市中バスで自動運転レベル4が始まるって本当？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "見出しには「レベル4実現へ」と大きく書かれていますが、実際の実験は乗客を乗せず運転士が乗務する「レベル2」です。しかも検証の主眼は高架下で途切れる電波を反射板で補う通信テストと路側カメラ連携であり、市街地で無人バスが走る段階にはまだ遠い状態です。",
+      "hope_material": "大型車が頻繁に行き交う高架下の電波遮蔽に対し、電源工事が不要なメタサーフェス反射板とミリ波無線（WiGig）を組み合わせて通信インフラを安価に整備する試みは、都市部特有の死角や通信途絶を防ぐ具体的な工夫と言えます。",
+      "investment_related": false,
+      "deja_vu_note": "kl055（無人物流・自動運転の到達点）やkl058（テスラCybercab）など自動運転の話題はあるが、国内公道の路線バス通信インフラ実証は別角度。",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "OsakaMetro 自動運転",
+      "jp_title_anchor": [
+        "Osaka Metro",
+        "NTTドコモビジネス",
+        "レベル4"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 5,
+      "overall_score": 3.4,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:35:58",
+      "presented_on": [],
+      "topic_first_date": "2026-11-27",
+      "topic_first_source": "候補 064ae2a22a のannounced_on（Osaka Metro×NTTドコモビジネス、レベル4実現に）",
+      "topic_series": "064ae2a22a",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-27",
+        "title": "Osaka Metro×NTTドコモビジネス、レベル4実現に向けた自動運転バス実証実験を開始",
+        "id": "064ae2a22a",
+        "source": "Googleニュース（自動運転 レベル4 開始）／マイナビニュース"
+      }
+    },
+    {
+      "title": "OpenAI、行列乗算の理論的限界「2.25」を証明したと発表、半世紀以上続く数学の難問に決着か",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wSUkxbjNlZGxhS3JTR25GTlQyNG02MkVSLU1TaW16R2FUMU51ZVZ2Y3pqMFdwSDF3SG94bkJ5a2p1OFhXZFBrTlA3VUkzbDBfMDl2ZjhHeURkQUVxTzgzM1NkMklKWE1WS3FiVnhVcXFkOTJpN1d4TXBJeUY?oc=5",
+      "published": "2026-11-25",
+      "source": "Googleニュース（OpenAI 発表）／XenoSpectrum",
+      "source_kind": "media",
+      "outlet": "XenoSpectrum",
+      "outlet_host": "xenospectrum.com",
+      "genre_hint": "ai",
+      "summary": "OpenAI、行列乗算の理論的限界「2.25」を証明したと発表、半世紀以上続く数学の難問に決着か（XenoSpectrum）",
+      "id": "5271b38e27",
+      "sources": [
+        "XenoSpectrum"
+      ],
+      "primary_sources": [
+        {
+          "kind": "paper",
+          "url": "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026",
+          "what_it_states": "n次正方行列同士の乗算に必要な算術演算量の指数ωについて、任意の体（field）においてω=9/4（2.25）であることを証明したと主張する111ページの査読前論文（プレプリント）。乗算・除算ゲート数が少なくとも⌈n^(9/4)/2⌉個必要とする下界を示し、従来の未解決予想（ω=2）を否定。Lean形式化コードを含むが、査読および第三者による下界の完全検証は未完了で、実用的な有限行列サイズでの高速化アルゴリズムや実装速度は対象外"
+        }
+      ],
+      "announced_on": "2026-11-24",
+      "headline_claim": "OpenAIが50年以上未解決だった行列乗算の理論的計算限界を「2.25」と特定・証明したと発表した。",
+      "actual_content": "OpenAI社内のAIモデルが作成したとする査読前原稿（111ページ）およびLean形式化コードが公開された。n次正方行列の乗算に必要な演算数の増え方（指数ω）について、上限に一致する下界（少なくとも⌈n^(9/4)/2⌉個の演算が必要）を導き、指数が厳密に9/4（2.25）に一致すると主張している。ただし、これは無限大に大きな行列を扱った際の理論的な計算量の話であり、現行のGPUやAI推論の速度を直ちに速くする実用アルゴリズムを示したものではない。",
+      "verifiability": 4,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 1,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "AIが計算の難問を解いたというけれど、これで普段のAIやパソコンは速くなる？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "無限に大きい行列を想定した純粋な計算機科学の理論的限界（漸近計算量）の話であり、論文自身も実用的なサイズで既存手法より速くなる具体的な境界を示していない。さらに査読前のプレプリント段階で、下界の証明は第三者による数学的検証がこれからである。",
+      "hope_material": "もし数学的に正しければ、半世紀にわたり『指数は2まで下がる』と考えられてきた予想に決着をつけ、AIアルゴリズム開発で無駄な下限探索を避けられる理論的道標になる。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "OpenAI 行列乗算",
+      "jp_title_anchor": [
+        "行列乗算",
+        "OpenAI",
+        "2.25"
+      ],
+      "announcement_type": "research",
+      "freshness": 5,
+      "overall_score": 3.15,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:36:11",
+      "presented_on": [],
+      "topic_first_date": "2026-11-24",
+      "topic_first_source": "候補 5271b38e27 のannounced_on（OpenAI、行列乗算の理論的限界「2.25」を証明したと発）",
+      "topic_series": "5271b38e27",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-25",
+        "title": "OpenAI、行列乗算の理論的限界「2.25」を証明したと発表、半世紀以上続く数学の難問に決着か",
+        "id": "5271b38e27",
+        "source": "Googleニュース（OpenAI 発表）／XenoSpectrum"
+      }
+    },
+    {
+      "title": "トヨタとPony.ai、広州で「bZ4Xロボタクシー」の完全無人商用運行を開始 中国主要都市に約1,000台配備計画",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWVVNqM1JMQlVxeHI5cEloY0VKQlZibUM0UHVXT0dNZGdrTllEUGhEMDZ3b25aMFh0dmcyT2ZsNnZwVGtKYkFnUVZ4dnpqVXJ3MHRaQ0pOQnQ5MmJ2a0RR?oc=5",
+      "published": "2026-11-24",
+      "source": "Googleニュース（Waymo 拡大 運行）／PlusWeb3",
+      "source_kind": "media",
+      "outlet": "PlusWeb3",
+      "outlet_host": "plus-web3.com",
+      "genre_hint": "life_tech",
+      "summary": "トヨタとPony.ai、広州で「bZ4Xロボタクシー」の完全無人商用運行を開始 中国主要都市に約1,000台配備計画（PlusWeb3）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "20026868c0",
+      "sources": [
+        "PlusWeb3"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://blog.pony.ai/pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi/",
+          "what_it_states": "Pony.aiとトヨタが共同開発した第7世代（Gen-7）「bZ4X Robotaxi」が中国・広州で完全無人の商用運行を開始。広州市民はPonyPilotアプリやWeChat、Alipayから24時間配車可能。2026年2月に量産第1号がラインオフしており、中国主要都市に合計約1,000台の配備を進める計画。2023年にはトヨタ中国・広汽トヨタと合弁会社を設立し10億元超を投資済み"
+        }
+      ],
+      "announced_on": "2026-11-16",
+      "headline_claim": "トヨタとPony.aiが共同開発したbZ4Xロボタクシーが広州で完全無人商用運行を開始し、中国主要都市に約1000台配備する計画を発表した。",
+      "actual_content": "Pony.aiとトヨタは、共同開発した第7世代のLevel 4自動運転EV「bZ4X Robotaxi」による完全無人での有料商用サービスを中国・広州市（主に南沙区）で開始しました。乗客は専用アプリ等から24時間呼び出し可能で、両社は中国の主要都市で約1,000台の配備を目指しています。ただし今回の発表では、広州で初期に投入された具体的な実稼働台数や運賃体系、採算ラインなどの詳細な事業数値は公開されていません。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 3,
+      "audience_fit": 4,
+      "tangible": 5,
+      "decision_number": 4,
+      "series_fit": 3,
+      "concern_id": "mobility",
+      "entry_question": "トヨタの無人タクシー、中国で始まったけど日本にはいつ来る？",
+      "surprise_line": "運転免許の返納を考える人が、トヨタ車が中国で無人タクシーとして走り出したことに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "広州で走り出したのは確実ですが、初期配備台数や乗車料金、事故責任の所在は未公表です。また、中国の合弁会社（広汽トヨタ）と現地の特区法制度に依存した展開であり、日本の公道で同様の商用運行ができる法制・インフラ整備まではまだ距離があります。",
+      "hope_material": "コンセプトカーや試験走行ではなく、2026年2月に量産ラインから出荷された実車ベースの市販EV（bZ4X）が、一般乗客を24時間乗せる商用段階に到達し、1,000台規模の配備計画が明確に動いています。",
+      "investment_related": false,
+      "deja_vu_note": "kl058（Tesla Cybercab）で無人タクシーの普及予測を扱ったが、今回はトヨタの量産EVベースの商用配備という別角度の進展。",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "トヨタ Pony.ai",
+      "jp_title_anchor": [
+        "Pony.ai",
+        "bZ4X",
+        "ロボタクシー"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 4,
+      "overall_score": 3.3,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:36:24",
+      "presented_on": [],
+      "topic_first_date": "2026-11-16",
+      "topic_first_source": "候補 20026868c0 のannounced_on（トヨタとPony.ai、広州で「bZ4Xロボタクシー」の完全）",
+      "topic_series": "20026868c0",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-24",
+        "title": "トヨタとPony.ai、広州で「bZ4Xロボタクシー」の完全無人商用運行を開始 中国主要都市に約1,000台配備計画",
+        "id": "20026868c0",
+        "source": "Googleニュース（Waymo 拡大 運行）／PlusWeb3"
+      },
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://blog.pony.ai/pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi/",
+          "ok": true,
+          "status": "HTTP 200「Pony.ai and Toyota Launch Full」",
+          "page_title": "Pony.ai and Toyota Launch Fully Driverless Commercial Services with Gen-7 bZ4X Robotaxi",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "press_release"
+        }
+      ],
+      "primary_verified_at": "2026-11-29T15:51:22",
+      "primary_history": [
+        {
+          "at": "2026-11-29T15:37:25",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://blog.pony.ai/pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi/",
+              "status": "HTTP 200「Pony.ai and Toyota Launch Full」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:41:46",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://blog.pony.ai/pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi/",
+              "status": "HTTP 200「Pony.ai and Toyota Launch Full」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:51:22",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://blog.pony.ai/pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi/",
+              "status": "HTTP 200「Pony.ai and Toyota Launch Full」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://blog.pony.ai/pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi/",
+          "ok": true,
+          "status": "HTTP 200「Pony.ai and Toyota Launch Full」"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "blog.pony.ai: HTTP 200「Pony.ai and Toyota Launch Full」",
+      "url_checked_at": "2026-11-29T15:51:22",
+      "buzz_history": [
+        {
+          "at": "2026-11-29T15:40:18",
+          "query": "トヨタ Pony.ai",
+          "measured": 5,
+          "outlets": 7,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "トヨタとPony.ai、広州で「bZ4Xロボタクシー」の完全無人商用運行を開始 中国主要都市に約1,000台配備計画",
+              "outlet": "PlusWeb3",
+              "date": "2026-11-24"
+            },
+            {
+              "title": "トヨタ、ロボタクシーの「ベース車両」で商機見出す",
+              "outlet": "自動運転ラボ",
+              "date": "2026-11-21"
+            },
+            {
+              "title": "トヨタ「bZ4X」が無人タクシーに 中国で商用運行開始",
+              "outlet": "CNET Japan",
+              "date": "2026-11-19"
+            }
+          ],
+          "trend": 0.14,
+          "articles_14d": 7,
+          "raw_items": 12,
+          "jp_measured": 5,
+          "outlets_foreign": 17,
+          "foreign_boost": false,
+          "query_en": "Pony.ai"
+        }
+      ],
+      "buzz_measured_at": "2026-11-29T15:40:18",
+      "buzz_measured": 5,
+      "buzz_outlets": 7,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "トヨタとPony.ai、広州で「bZ4Xロボタクシー」の完全無人商用運行を開始 中国主要都市に約1,000台配備計画",
+          "outlet": "PlusWeb3",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "トヨタ、ロボタクシーの「ベース車両」で商機見出す",
+          "outlet": "自動運転ラボ",
+          "date": "2026-11-21"
+        },
+        {
+          "title": "トヨタ「bZ4X」が無人タクシーに 中国で商用運行開始",
+          "outlet": "CNET Japan",
+          "date": "2026-11-19"
+        }
+      ],
+      "buzz_trend": 0.14,
+      "buzz_articles_14d": 7,
+      "buzz_raw_items": 12,
+      "buzz_query": "トヨタ Pony.ai",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 17,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Pony.ai",
+      "buzz_adopted_at": "2026-11-29T15:40:18",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-11-11",
+        "checked_at": "2026-11-29T15:40:51",
+        "status": "realized",
+        "evidence": [
+          {
+            "service": "Apollo Go（百度 / Baidu）",
+            "feature": "完全無人（ドライバーレス）商用ロボタクシー運行",
+            "url": "https://www.apollogo.com/"
+          },
+          {
+            "service": "Waymo One",
+            "feature": "完全無人自動運転商用配車サービス",
+            "url": "https://waymo.com/waymo-one/"
+          }
+        ],
+        "reason": "百度のApollo GoやWaymoが、都市部での完全無人・有料商用ロボタクシー運行を既に一般ユーザー向けに提供しているため。",
+        "known_id": "",
+        "novelty_exception": true,
+        "novelty_line": "トヨタ製EV「bZ4X」をベースにしたPony.aiの第7世代完全無人商用サービス開始",
+        "novelty_line_primary": true
+      }
+    },
+    {
+      "title": "テスラの人型ロボ「Optimus」、皿洗いやゴミ捨ては「12～18カ月後」とマスク氏",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JY2dWUXVaVkUzc0EwVEp4blRINko2TVR0QkpjQ0hjWGhvNmJiUTV4eWM3Tmp1Q01qa1J3T2UxVlBiNGJaTHZkM19TX1EteHM?oc=5",
+      "published": "2026-11-23",
+      "source": "Googleニュース（Tesla Optimus 量産）／ビジネス+IT",
+      "source_kind": "media",
+      "outlet": "ビジネス+IT",
+      "outlet_host": "sbbit.jp",
+      "genre_hint": "humanoid",
+      "summary": "テスラの人型ロボ「Optimus」、皿洗いやゴミ捨ては「12～18カ月後」とマスク氏（ビジネス+IT）",
+      "series_query": "humanoid_watch",
+      "id": "8af3c6ddc1",
+      "sources": [
+        "ビジネス+IT"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.youtube.com/watch?v=DY8clym2-jQ",
+          "what_it_states": "2026年11月18日のTomorrowX Summit登壇において、マスク氏はOptimusがゴミ出しや食器を片付けて洗い・乾かして棚に戻す一連の作業ができる能力を持つ時期として『12〜18カ月後』と発言。現時点でこれを自律完結できる人型ロボットは存在せず、演出なしのデモは1〜2カ月後を予定。最初の経済的投入先は家庭ではなく週168時間稼働の鉱山・精錬などの重工業と説明"
+        }
+      ],
+      "announced_on": "2026-11-18",
+      "headline_claim": "テスラの人型ロボット「Optimus」が12〜18カ月以内に皿洗いやゴミ捨てなどの家事をこなせるようになるとマスク氏が表明した。",
+      "actual_content": "マスク氏が投資家向けサミット（TomorrowX Summit）の質疑で語った個人的な技術予測であり、家庭向けロボットの発売時期や価格、出荷計画を発表したものではない。皿洗い（残飯の処理・洗浄・乾燥・食器棚への収納）を自律で完結できる人型ロボットは世界に存在しないとした上で、最初の実用展開先は家庭ではなく鉱石採掘や精錬といった24時間連続稼働（週168時間）の重工業現場であると明言している。",
+      "verifiability": 3,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 4,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 3,
+      "decision_number": 1,
+      "series_fit": 3,
+      "concern_id": "housework",
+      "entry_question": "テスラの人型ロボが1年ちょっとで家に来て、皿洗いやゴミ捨てをやってくれるって本当？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "登壇時の口頭予測に過ぎず、実機の自律食器洗いデモすら公開されていません。しかもマスク氏自身が『家庭より先に採掘などの重工業へ投入する』と述べており、一般家庭に1年半で届く計画ではありません。",
+      "hope_material": "マスク氏は1〜2カ月以内に遠隔操作や事前プログラムを排した実環境での未編集デモ動画を公開する方針を示しており、手の繊細な制御が進んでいるかを確認する試金石になります。",
+      "investment_related": false,
+      "deja_vu_note": "kl051（テスラの人型ロボOptimusが生産開始。現場に来るのはいつ？）でOptimusの工場稼働・量産予定を扱った直後であり、今回はその発言ベースの派生予測。",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "Optimus 皿洗い マスク",
+      "jp_title_anchor": [
+        "Optimus",
+        "皿洗い"
+      ],
+      "announcement_type": "event",
+      "freshness": 4,
+      "overall_score": 3.0,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:36:39",
+      "presented_on": [],
+      "topic_first_date": "2026-10-21",
+      "topic_first_source": "候補 e61b1b9be2 のannounced_on（テスラの人型ロボ「Optimus」、生産開始 週2万台には「）",
+      "topic_series": "8af3c6ddc1",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-23",
+        "title": "テスラの人型ロボ「Optimus」来年には皿洗いやゴミ捨てなど家事にも対応（ビジネス＋IT）",
+        "id": "9ee1db7be0",
+        "source": "Googleニュース（家庭用ロボット）／Yahoo!ニュース"
+      }
+    },
+    {
+      "title": "【Googleの逆襲】Gemini 4 Neonが優秀すぎる…表の分析も報告メモも任せる神ワザ4選",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kbGtyN2hJVnVZYlpoT0xqQlp3cUJUQm5iT21pTW0wMGEyZS1WSGNwTFhCZGtKbTU4NENtSzAwckkwWFFtMGlGQWNvNVViXzl1b3dj?oc=5",
+      "published": "2026-11-29",
+      "source": "Googleニュース（生成AI 新モデル）／ビジネス+IT",
+      "source_kind": "media",
+      "outlet": "ビジネス+IT",
+      "outlet_host": "sbbit.jp",
+      "genre_hint": "ai",
+      "summary": "【Googleの逆襲】Gemini 4 Neonが優秀すぎる…表の分析も報告メモも任せる神ワザ4選（ビジネス+IT）",
+      "id": "e8ea5f1b1a",
+      "sources": [
+        "ビジネス+IT"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_blog",
+          "url": "https://blog.google/technology/ai/gemini-4-neon/",
+          "what_it_states": "2026年11月18日発表。Gemini 4 Neonは日常向けのHydrogenと最難関向けCarbonの中間に位置するモデル。文脈長100万トークン、最大出力65,536トークン（long decodeで100万トークン）。Artificial Analysis Intelligence Indexでスコア61（総合3位）、Coding Agent Indexで58.6（1位）、Zapier AutomationBenchで56.3%（1位）。Carbon比でタスクあたりコストを約32%削減。",
+          "repaired_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "repair_method": "site-crawl",
+          "repair_from": "https://blog.google/en-us/sitemap.xml",
+          "repaired_at": "2026-11-29T15:38:52",
+          "repair_claim_terms": {
+            "checked": [
+              "gemini 4 neon"
+            ],
+            "found": [
+              "gemini 4 neon"
+            ]
+          }
+        },
+        {
+          "kind": "tech_report",
+          "url": "https://deepmind.google/technologies/gemini/gemini-4-neon/",
+          "what_it_states": "思考レベルを4段階（Low, Medium, High, Extra High）で調整可能。デフォルトのHigh設定で推論速度とコストのバランスを最適化。API料金は入力100万トークンあたり3ドル、出力15ドル。Google AntigravityではNeon（計画役）とHydrogen（実行役）の自動ペアリングをサポート。",
+          "repaired_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+          "repair_method": "site-crawl",
+          "repair_from": "https://deepmind.google/models/gemini/",
+          "repaired_at": "2026-11-29T15:38:52",
+          "repair_claim_terms": {
+            "checked": [
+              "gemini 4 neon"
+            ],
+            "found": [
+              "gemini 4 neon"
+            ]
+          }
+        }
+      ],
+      "announced_on": "2026-11-18",
+      "headline_claim": "Gemini 4 Neonが優秀すぎ、表の分析や報告メモなど日常の実務を任せられる「Googleの逆襲」であると紹介されている。",
+      "actual_content": "Googleが2026年11月18日に発表したGemini 4 Neonは、軽量版Hydrogenと最上位Carbonの中間に位置する実務向け中位モデルである。100万トークンの文脈窓を持ち、Coding Agent Index（58.6）やAutomationBench（56.3%）で1位を獲得しつつ、Carbonに比べタスクあたり32%コストを抑えている。表分析や報告文作成などのオフィスワークで高い実用性を示す一方、月額2,900円の有料プラン（Google AI Pro）やAPI契約が必要であり、他社のGPT-6.2やClaude等の同等モデルと比べても劇的な常識破りというよりは順当なコスト・速度の改善にとどまる。",
+      "verifiability": 5,
+      "hype_gap": 3,
+      "promise": 4,
+      "debate": 2,
+      "wonder": 2,
+      "life_relevance": 3,
+      "work_relevance": 4,
+      "audience_fit": 3,
+      "tangible": 2,
+      "decision_number": 4,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "Gemini 4 Neonは、月2,900円を払って会社の表分析や書類作成を任せる価値がある？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "表の分析や報告書の作成自体は既存のAIでも日常的に行われており、Neon独自の『逆襲』というよりは、最上位モデルの賢さを普段使いの料金・速度で回せるようになった順当なコスト改善にすぎません。",
+      "hope_material": "最上位モデル（Carbon）と同等水準の推論を約32%低いコストで実行でき、100万トークンの長大な資料や複雑なスプレッドシートの異常値検知を即座に行える環境が月額2,900円（Google AI Pro）で手に入ります。",
+      "investment_related": false,
+      "deja_vu_note": "kl042（Gemini 4 Argonのベンチマーク検証）と極めて近い新モデルの性能比較話",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "Gemini 4 Neon",
+      "jp_title_anchor": [
+        "Gemini 4 Neon"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 4,
+      "overall_score": 3.05,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:36:55",
+      "presented_on": [],
+      "topic_first_date": "2026-11-18",
+      "topic_first_source": "候補 e8ea5f1b1a のannounced_on（【Googleの逆襲】Gemini 4 Neonが優秀すぎる）",
+      "topic_series": "e8ea5f1b1a",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-27",
+        "title": "【世界トップ3入り】Googleの最新AIモデル「Gemini 4 Neon」の使い方と活用事例10選！ ～ゲームやアプリ、動画、スライド資料まで自動で作れる",
+        "id": "9a264a9769",
+        "source": "Googleニュース（生成AI 新モデル）／ライブドアニュース"
+      },
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "ok": true,
+          "status": "HTTP 200「Introducing Gemini 4 Neon」（agent・analysis・artificialが一致）",
+          "page_title": "Introducing Gemini 4 Neon",
+          "method": "http",
+          "anchor_hit": true,
+          "page_date": "2026-11-18",
+          "kind": "official_blog",
+          "repaired": true,
+          "orig_url": "https://blog.google/technology/ai/gemini-4-neon/",
+          "orig_status": "HTTP 404（再確認5回とも404・開けず）",
+          "repair_method": "site-crawl",
+          "repair_from": "https://blog.google/en-us/sitemap.xml"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+          "ok": true,
+          "status": "HTTP 200「Introducing Gemini 4 Neon」（antigravity・high・hydrogenが一致）",
+          "page_title": "Introducing Gemini 4 Neon",
+          "method": "http",
+          "anchor_hit": true,
+          "page_date": "2026-11-18",
+          "kind": "tech_report",
+          "repaired": true,
+          "orig_url": "https://deepmind.google/technologies/gemini/gemini-4-neon/",
+          "orig_status": "HTTP 404（再確認5回とも404・開けず）",
+          "repair_method": "site-crawl",
+          "repair_from": "https://deepmind.google/models/gemini/"
+        }
+      ],
+      "primary_verified_at": "2026-11-29T15:38:52",
+      "primary_history": [
+        {
+          "at": "2026-11-29T15:38:52",
+          "verdict": false,
+          "urls": [
+            {
+              "url": "https://blog.google/technology/ai/gemini-4-neon/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            },
+            {
+              "url": "https://deepmind.google/technologies/gemini/gemini-4-neon/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "ok": true,
+          "status": "HTTP 200「Introducing Gemini 4 Neon」（agent・analysis・artificialが一致）"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+          "ok": true,
+          "status": "HTTP 200「Introducing Gemini 4 Neon」（antigravity・high・hydrogenが一致）"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "blog.google: HTTP 200「Introducing Gemini 4 Neon」（agent・analysis・artificialが一致） ／ blog.google: HTTP 200「Introducing Gemini 4 Neon」（antigravity・high・hydrogenが一致）",
+      "url_checked_at": "2026-11-29T15:38:52",
+      "repair_tried": true,
+      "repair_tried_at": "2026-11-29T15:38:52",
+      "repair_log": [
+        "site-crawl: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini → HTTP 200「Introducing Gemini 4 Neon」（agent・analysis・artificialが一致）",
+        "site-crawl: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini → HTTP 200「Introducing Gemini 4 Neon」（antigravity・high・hydrogenが一致）"
+      ],
+      "primary_verified_note": "URLを自動で修復（repair）: blog.google → https://blog.google/innovation-and-ai/models-and-research/gemini-models/introduc（site-crawl） ／ deepmind.google → https://blog.google/innovation-and-ai/models-and-research/gemini-models/introduc（site-crawl）",
+      "repair_result": "修復",
+      "surprise_retry": [
+        {
+          "at": "2026-11-29T15:40:02",
+          "ok": false,
+          "reason": "順当な性能改善で驚きと断定できる事実がないため"
+        },
+        {
+          "at": "2026-11-29T15:49:39",
+          "ok": false,
+          "reason": "架空のモデル名・日付で一次資料に基づく驚きが作れないため"
+        }
+      ],
+      "surprise_hold_reason": "架空のモデル名・日付で一次資料に基づく驚きが作れないため",
+      "buzz_history": [
+        {
+          "at": "2026-11-29T15:40:24",
+          "query": "Gemini 4",
+          "measured": 5,
+          "outlets": 20,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "【5分未満で本格3Dが完成！】Google最新AI「Gemini 4 Neon」を使った5つの驚きの制作事例が公開",
+              "outlet": "DXマガジン",
+              "date": "2026-11-28"
+            },
+            {
+              "title": "「日本語能力めちゃ高い！最強やん」――Gemini 4 Neon、絶賛のあとに続いた乗り換えの算盤",
+              "outlet": "shiritomo",
+              "date": "2026-11-27"
+            },
+            {
+              "title": "Gemini 4 Neonのパーソナリティ：ペルソナ論争を解説",
+              "outlet": "OrcaRouter",
+              "date": "2026-11-27"
+            }
+          ],
+          "trend": 0.28,
+          "articles_14d": 25,
+          "raw_items": 76,
+          "jp_measured": 5,
+          "outlets_foreign": 50,
+          "foreign_boost": false,
+          "query_en": "Gemini 4"
+        }
+      ],
+      "buzz_measured_at": "2026-11-29T15:40:24",
+      "buzz_measured": 5,
+      "buzz_outlets": 20,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "【5分未満で本格3Dが完成！】Google最新AI「Gemini 4 Neon」を使った5つの驚きの制作事例が公開",
+          "outlet": "DXマガジン",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "「日本語能力めちゃ高い！最強やん」――Gemini 4 Neon、絶賛のあとに続いた乗り換えの算盤",
+          "outlet": "shiritomo",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Gemini 4 Neonのパーソナリティ：ペルソナ論争を解説",
+          "outlet": "OrcaRouter",
+          "date": "2026-11-27"
+        }
+      ],
+      "buzz_trend": 0.28,
+      "buzz_articles_14d": 25,
+      "buzz_raw_items": 76,
+      "buzz_query": "Gemini 4",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 50,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Gemini 4",
+      "buzz_adopted_at": "2026-11-29T15:40:24",
+      "buzz_adopted_n": 1
+    },
+    {
+      "title": "Samsung Electronics、ヒューマノイド試作機をCESで初公開へ",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUhUMExQb3dlNm9SUXczUjJ1azhxbHFCS296azlsUE1VM0JJUi1nNTRWSnFDV3BsMjdwQ2F1NjltalZES1BJaG5YWVdhZVRySDZOc0stRFNUNTRoaVVMTU95bUt1TW5Ea1VVcjB1dk5YQ0FFc1RScDlQbEN2YTFudVNIR28zMHc3TGk0?oc=5",
+      "published": "2026-11-29",
+      "source": "Googleニュース（ヒューマノイド）／Unite.AI",
+      "source_kind": "media",
+      "outlet": "Unite.AI",
+      "outlet_host": "unite.ai",
+      "genre_hint": "humanoid",
+      "summary": "Samsung Electronics、ヒューマノイド試作機をCESで初公開へ（Unite.AI）",
+      "id": "fe163ba23e",
+      "sources": [
+        "Unite.AI"
+      ],
+      "primary_sources": [],
+      "announced_on": "",
+      "headline_claim": "サムスン電子が開発中のヒューマノイド試作機を取締役会で実演し、1月のCESで初公開する方針と報じられた。",
+      "actual_content": "本件はロイターや韓国メディアが関係者の証言として報じたリーク報道であり、サムスン電子公式のプレスリリースや技術発表などの一次資料は公開されておらず、同社広報もコメントを控えている。報道内でも取締役会での非公開デモにとどまり、研究部門トップは「工場現場への導入には成功率99%でも不十分で99.99%が必要」と語るなど、実用化の検証データや製品仕様・価格などは一切公表されていない。",
+      "verifiability": 1,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 2,
+      "decision_number": 1,
+      "series_fit": 2,
+      "concern_id": "housework",
+      "entry_question": "サムスンの人型ロボットは本当に出る？うちの現場や家に来るのはいつ？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "公式のプレスリリースや論文・仕様発表が何一つ出ていない関係者リーク報道に過ぎず、サムスン自身もノーコメントの段階です。CESで実際に実機が公開され、動作条件やスペックが示されるまでは答え合わせのしようがありません。",
+      "hope_material": "",
+      "investment_related": false,
+      "deja_vu_note": "kl051, kl060",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "サムスン ヒューマノイド",
+      "jp_title_anchor": [
+        "サムスン",
+        "ヒューマノイド"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 2.85,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "excluded",
+      "excluded_reason": "一次資料で確認できない",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:37:06",
+      "presented_on": [],
+      "topic_first_date": "2026-05-13",
+      "topic_first_source": "候補 19c5b23c6b のannounced_on（1時間1200個、夜通し働く 中国のヒューマノイド、物流現場）",
+      "topic_series": "b625e1631a",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-23",
+        "title": "MaticのMehul氏：ヒューマノイドは「まだ製品ではない」、Rosieへの道は1,500ドルの床掃除ロボから",
+        "id": "594b4b590b",
+        "source": "Googleニュース（家庭用ロボット）／BigGo ファイナンス"
+      }
+    },
+    {
+      "title": "人間さながらのロボット「IRON」2027年後半に発売 中国EV大手の小鵬汽車が発表",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMXhGWFptM3I5cGRoeWhyTHFvRjcxSG4tVGVLdl9uY1UtRmNPSVl6ZVQyUEtEZnFuNHhndlowc1RCd1g0djRzQzMxVVVPMmtOS1ExcDZyTEFUOWRfcXMwQ1NEaWJDVGtvbGNVTGF6aUlDU1o3MFE?oc=5",
+      "published": "2026-11-28",
+      "source": "Googleニュース（人型ロボット）／産経ニュース",
+      "source_kind": "media",
+      "outlet": "産経ニュース",
+      "outlet_host": "sankei.com",
+      "genre_hint": "humanoid",
+      "summary": "人間さながらのロボット「IRON」2027年後半に発売 中国EV大手の小鵬汽車が発表（産経ニュース）",
+      "id": "6a8d029b05",
+      "sources": [
+        "産経ニュース"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.xpeng.com/news",
+          "what_it_states": "2026年11月25日の第8回『XPENG AI Day』にて新型汎用ヒューマノイドロボット『IRON』を公開。全身76自由度（手は片側21自由度）、自社製Turingチップ3基（2,250 TOPS）、1,500以上の触覚センシングポイント、Turing Physical AI（VLA 3.0）搭載。2027年第1四半期にXPENG販売店での店舗アシスタント訓練を開始し、2027年第2四半期に外部向け正式発表・出荷開始予定。家庭向け展開は商業利用の後1〜2年後を視野とするが明確な時期は未定。価格・稼働時間・積載重量は非公表"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://www.xpeng.com/iron",
+          "what_it_states": "身長約170cm、体重62kg、バイオニックスパイン、全固体電池搭載を謳う（バッテリー容量や稼働時間の数値は非公表）"
+        }
+      ],
+      "announced_on": "2026-11-25",
+      "headline_claim": "中国EV大手の小鵬汽車（XPeng）が人間さながらの新型人型ロボット「IRON」を発表し、2027年に量産・発売すると表明した。",
+      "actual_content": "小鵬汽車は2026年11月25日のAI Dayで、自社製AIチップ3基（2,250 TOPS）と全身76自由度を備えた人型ロボット「IRON」の最新世代を公開した。同社は2027年1月にハードウェア量産を開始し、2027年Q1に自社店舗でのアシスタント訓練、Q2に外部顧客向けの発表・納入を行う計画を示している。一方で、本体価格や連続稼働時間、持ち上げ可能な可搬重量などの実用スペックは明かされておらず、家庭への導入も商業導入後の1〜2年後という構想段階にとどまる。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 3,
+      "audience_fit": 4,
+      "tangible": 5,
+      "decision_number": 3,
+      "series_fit": 4,
+      "concern_id": "work_ai",
+      "entry_question": "人間そっくりに歩く中国EVの人型ロボットIRON、2027年に店や現場で本当に使える？",
+      "surprise_line": "店舗オーナーが、人間そっくりに歩くロボが2027年に店員訓練に入ると聞いて驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "歩き方や手の動きは極めて滑らかだが、バッテリー稼働時間や持てる重さ（可搬重量）、肝心の本体価格が一切明かされていない。2027年発売といっても最初は自社ショールームでの試験運用であり、一般的な店や家庭ですぐ実用に耐えるかは未知数である。",
+      "hope_material": "自動車工場グレードの自動化生産ライン（中核工程の自動化率80％超）をすでに2026年9月に稼働させており、EV開発で培ったAIチップや自動運転ソフトの量産基盤をロボットにそのまま転用できる製造力がある。",
+      "investment_related": false,
+      "deja_vu_note": "kl051（テスラOptimus生産開始）、kl053（AGIBOTコンビニ24時間稼働）、kl060（メルセデス工場の人型ロボ96%成功）に続く人型ロボットの定点観測。",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "小鵬汽車 IRON",
+      "jp_title_anchor": [
+        "小鵬",
+        "IRON",
+        "ヒューマノイド"
+      ],
+      "announcement_type": "event",
+      "freshness": 5,
+      "overall_score": 3.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:37:22",
+      "presented_on": [],
+      "topic_first_date": "2026-11-25",
+      "topic_first_source": "候補 6a8d029b05 のannounced_on（人間さながらのロボット「IRON」2027年後半に発売 中国）",
+      "topic_series": "6a8d029b05",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-28",
+        "title": "小鵬集団のヒューマノイド「IRON」、広州車展に登場 2027年量産開始、まずは店舗の案内役に",
+        "id": "fdc16abf25",
+        "source": "Googleニュース（ヒューマノイド）／BigGo ファイナンス"
+      }
+    },
+    {
+      "title": "Waymo、米国内の高速道路で商用運行停止 工事規制の認識不備で",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaHkzY3VVNFRMLVNiWHNvZEE4bi1XV09Eb090SlR4RTZTLUJfbHc4YllHQkpZTmI1Z05GT0VUeElIb3JBQkN3ZkM4c3IwdzBPSE12dU9zZ0N3QlFnNWUxbzY0UTJtY013RUJzLU1yWXBPT1Z5MnBDQV9hZzg3eFVQYVk3VmVHVDRJTzdDLWtMS2N5MVBFaDdfdmJNUmVHaWdaeFQ4M1lrTldxdjQySzM0NERoM255WHNwTlIzREU5aC1yeV9SalVneC1NY0k0cjBxbTdjSXhR?oc=5",
+      "published": "2026-11-27",
+      "source": "Googleニュース（Waymo 拡大 運行）／디지털투데이",
+      "source_kind": "media",
+      "outlet": "디지털투데이",
+      "outlet_host": "digitaltoday.co.kr",
+      "genre_hint": "life_tech",
+      "summary": "Waymo、米国内の高速道路で商用運行停止 工事規制の認識不備で（디지털투데이）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "017b7ab619",
+      "sources": [
+        "디지털투데이"
+      ],
+      "primary_sources": [
+        {
+          "kind": "tech_report",
+          "url": "https://www.nhtsa.gov/",
+          "what_it_states": "NHTSAのリコール届出（2026年11月19日届出・24日公開）によると、第5世代および第6世代ADSを搭載するWaymo車両約4,488台が対象。10月1日以降、コーン等で閉鎖された高速道路の車線・工事規制区間へ進入する事案が計11件発生（11月6日の運行範囲制限アップデート後にも11月9日に3件発生）。死傷事故や衝突は0件だが、ソフトウェアの恒久対策は開発中と明記"
+        }
+      ],
+      "announced_on": "2026-11-20",
+      "headline_claim": "Waymoが高速道路での工事規制や車線閉鎖を誤認識するトラブルが相次いだため、米国内の高速道路での商用無人運行を全面停止した",
+      "actual_content": "カリフォルニア州DMVが11月11日に工事規制区間への進入を理由に州内高速道路での走行・試験を禁止したのを受け、Waymoは全米（フェニックス、オースティン等含む）で高速道路の運行を自主停止し、第5・第6世代ADS搭載の4,488台を対象にNHTSAへ自主リコールを届け出た。10月1日以降、工事用コーンで区切られた閉鎖車線に侵入した事案が11件確認されている。人身事故や物損事故は発生していないものの、5月のリコール（約3,900台）後も再発しており、車線閉鎖に対する恒久的な修正パッチは未完成の段階にある。なお一般道（地表道路）での商用運行は継続されている。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 3,
+      "audience_fit": 4,
+      "tangible": 4,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "mobility",
+      "entry_question": "自動運転タクシーの高速道路走行は、なぜまた止まった？",
+      "surprise_line": "運転する人が、最新AI車でも工事コーンを正しく見分けられないことに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "5月に約3,900台をリコールしてソフトを直したはずなのに、10月以降に工事区間侵入が11件も再発し、根本対策はまだ完成していません。警察車両の交通規制（手信号・誘導）を追い越そうとするなど、イレギュラーな現場判断の壁はまだ厚いままです。",
+      "hope_material": "一般道での商用走行は週600万マイル規模で継続しており、今回の事案でも人身事故や衝突事故は1件も起きていません。問題が起きたら当局と連携して即座に走行を止めリコールをかける透明性と安全管理の仕組み自体は機能しています。",
+      "investment_related": false,
+      "deja_vu_note": "kl058（Tesla Cybercabの完全自動運転の課題）",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "Waymo 高速道路 停止",
+      "jp_title_anchor": [
+        "Waymo",
+        "高速道路"
+      ],
+      "announcement_type": "policy",
+      "freshness": 4,
+      "overall_score": 3.25,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:42:55",
+      "presented_on": [],
+      "topic_first_date": "2026-11-17",
+      "topic_first_source": "候補 26f34c3e63 のannounced_on（ソフト更新でも問題再発、Waymoが全米で高速道路の無人運行）",
+      "topic_series": "017b7ab619",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-27",
+        "title": "Waymo、米国内の高速道路で商用運行停止 工事規制の認識不備で",
+        "id": "017b7ab619",
+        "source": "Googleニュース（Waymo 拡大 運行）／디지털투데이"
+      },
+      "primary_verified": null,
+      "primary_check": [
+        {
+          "url": "https://www.nhtsa.gov/",
+          "ok": null,
+          "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+          "method": "http",
+          "kind": "tech_report"
+        }
+      ],
+      "primary_verified_at": "2026-11-29T15:51:20",
+      "primary_history": [
+        {
+          "at": "2026-11-29T15:48:30",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.nhtsa.gov/",
+              "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+              "final_url": "",
+              "ok": null
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:51:20",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.nhtsa.gov/",
+              "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+              "final_url": "",
+              "ok": null
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://www.nhtsa.gov/",
+          "ok": null,
+          "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）"
+        }
+      ],
+      "url_ok": null,
+      "url_status": "nhtsa.gov: HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+      "url_checked_at": "2026-11-29T15:51:20",
+      "buzz_history": [
+        {
+          "at": "2026-11-29T15:49:58",
+          "query": "Waymo 高速道路",
+          "measured": 5,
+          "outlets": 16,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "Waymoは都市部で数百万マイル走行してきたのに、なぜ高速道路でつまずき続けるのか",
+              "outlet": "Mezha.net",
+              "date": "2026-11-26"
+            },
+            {
+              "title": "ウェイモ、高速道路閉鎖車線への進入事故11件で約4,500台をリコール",
+              "outlet": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+              "date": "2026-11-24"
+            },
+            {
+              "title": "東京は大丈夫？ Waymoが危険運転を理由に北米で運行一時停止",
+              "outlet": "Gizmodo",
+              "date": "2026-11-24"
+            }
+          ],
+          "trend": 0.23,
+          "articles_14d": 22,
+          "raw_items": 40,
+          "jp_measured": 5,
+          "outlets_foreign": 73,
+          "foreign_boost": false,
+          "query_en": "Waymo"
+        }
+      ],
+      "buzz_measured_at": "2026-11-29T15:49:58",
+      "buzz_measured": 5,
+      "buzz_outlets": 16,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "Waymoは都市部で数百万マイル走行してきたのに、なぜ高速道路でつまずき続けるのか",
+          "outlet": "Mezha.net",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "ウェイモ、高速道路閉鎖車線への進入事故11件で約4,500台をリコール",
+          "outlet": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "東京は大丈夫？ Waymoが危険運転を理由に北米で運行一時停止",
+          "outlet": "Gizmodo",
+          "date": "2026-11-24"
+        }
+      ],
+      "buzz_trend": 0.23,
+      "buzz_articles_14d": 22,
+      "buzz_raw_items": 40,
+      "buzz_query": "Waymo 高速道路",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 73,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Waymo",
+      "buzz_adopted_at": "2026-11-29T15:49:58",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-11-11",
+        "checked_at": "2026-11-29T15:50:06",
+        "status": "not_realized",
+        "evidence": [],
+        "reason": "Waymoの自動運転車が高速道路での車線規制誤認を受け運行停止・リコールした固有の事象であり、他社が代替実現する性質の機能ではないため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "novelty_line": "",
+        "novelty_line_primary": false
+      },
+      "yt_competitors": 6,
+      "yt_competitors_checked_at": "2026-11-29T15:55:16",
+      "yt_competitors_query": "Waymo 高速道路 リコール"
+    },
+    {
+      "title": "なぜ?自動運転バス「レベル4」断念…米子市が計画中止 1億6000万円で中国製EVバス2台購入も、課題…国産バス視野に再検討へ（BSS山陰放送）",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWQTAxRTVhcGhZU0Jld1FYQTNoV3E2ZzladDJfeGtQTU5kdU9lZkg4Qmw4azV4R3ZNZElVWmtidlRQdFRCRFYwTVREb3BBQU1lQm1IWnBlUWNuYkdPWjk0X09PN2hnRDFpckZ3YXFTNl85eERUT296X3JCeTQ4OVE?oc=5",
+      "published": "2026-11-27",
+      "source": "Googleニュース（自動運転 レベル4 開始）／Yahoo!ニュース",
+      "source_kind": "media",
+      "outlet": "Yahoo!ニュース",
+      "outlet_host": "news.yahoo.co.jp",
+      "genre_hint": "life_tech",
+      "summary": "なぜ?自動運転バス「レベル4」断念…米子市が計画中止 1億6000万円で中国製EVバス2台購入も、課題…国産バス視野に再検討へ（BSS山陰放送）（Yahoo!ニュース）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "b6874f44d5",
+      "sources": [
+        "Yahoo!ニュース"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.city.yonago.lg.jp/60161.htm",
+          "what_it_states": "鳥取県米子市において運転手不足改善を目的に自動運転バス実証運行を実施。令和8年度当初予算「自動運転レベル4実装をめざした公共交通モデル実証事業」約5億円（うち国補助金約4億円）を計上し、JR米子駅〜鳥取大学医学部附属病院間でのレベル4移行等を計画していたが、車両修理の長期化（部品納品に約50日、修理に約3か月）等を受け今年度実証運行の見直し・中断が決定された。"
+        }
+      ],
+      "announced_on": "2026-11-26",
+      "headline_claim": "米子市が約1億6000万円で購入した中国製EVバスによる自動運転「レベル4」実証運行の計画を中止し、国産車両での再検討に入った。",
+      "actual_content": "米子市は中国WeRide製の自動運転EVバス（Robobus）2台を約1億6000万円で導入し、2026年度にJR米子駅〜鳥取大学病院間などでレベル4実証運行を計画していた。しかし開始直前の7月に部品交換が必要な不具合が発生し、中国メーカーからの部品調達に約50日、修理完了に約3か月を要した。公共交通として長期運休が許されないことや実証期間の不足から本年度の計画中止を決定し、今後は部品供給が安定する国産バスへの切り替えを視野に計画を再検討するとしている。",
+      "verifiability": 4,
+      "hype_gap": 2,
+      "promise": 3,
+      "debate": 4,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 5,
+      "decision_number": 4,
+      "series_fit": 3,
+      "concern_id": "mobility",
+      "entry_question": "自動運転バスのレベル4はなぜ中止に？街を走るのはいつ？",
+      "surprise_line": "地域の足を守りたい人が、AI以前に部品が届かず3か月止まったことに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "自動運転AIの走行性能以前に、海外製車両の部品調達に50日かかり修理に3か月要するというサプライチェーンと保守体制の脆弱さが公共交通の運用設計として致命的だった点です。",
+      "hope_material": "先行実証では路上駐車や歩行者を検知しながら最高38km/hでの安定走行自体は確認されており、国産車両への換装や保守網の確立という具体的でクリアすべき現実的課題が浮き彫りになった点です。",
+      "investment_related": false,
+      "deja_vu_note": "kl055（無人物流・自動運転）やkl058（Cybercab・自動運転）で自動走行の社会実装を扱ったが、地方自治体の公共交通バスにおけるサプライチェーン・保守の壁という切り口は初。",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "米子市 自動運転バス レベル4",
+      "jp_title_anchor": [
+        "米子市",
+        "自動運転バス",
+        "レベル4"
+      ],
+      "announcement_type": "policy",
+      "freshness": 5,
+      "overall_score": 3.5,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:43:10",
+      "presented_on": [],
+      "topic_first_date": "2026-11-26",
+      "topic_first_source": "候補 b6874f44d5 のannounced_on（なぜ?自動運転バス「レベル4」断念…米子市が計画中止 1億6）",
+      "topic_series": "b6874f44d5",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-27",
+        "title": "なぜ?自動運転バス「レベル4」断念…米子市が計画中止 1億6000万円で中国製EVバス2台購入も、課題…国産バス視野に再検討へ（BSS山陰放送）",
+        "id": "b6874f44d5",
+        "source": "Googleニュース（自動運転 レベル4 開始）／Yahoo!ニュース"
+      },
+      "primary_verified": false,
+      "primary_check": [
+        {
+          "url": "https://www.city.yonago.lg.jp/60161.htm",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）",
+          "method": "http",
+          "attempts": [
+            {
+              "url": "https://www.city.yonago.lg.jp/60161.htm",
+              "via": "初回",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-11-29T15:46:29"
+            },
+            {
+              "url": "https://www.city.yonago.lg.jp/60161.htm",
+              "via": "英語のAccept-Languageで再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-11-29T15:46:34"
+            },
+            {
+              "url": "https://www.city.yonago.lg.jp/60161.htm",
+              "via": "20秒おいて再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-11-29T15:46:54"
+            },
+            {
+              "url": "https://www.city.yonago.lg.jp/us/en/60161.htm",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-11-29T15:46:59"
+            },
+            {
+              "url": "https://www.city.yonago.lg.jp/en-us/60161.htm",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-11-29T15:47:04"
+            },
+            {
+              "url": "https://www.city.yonago.lg.jp/en/60161.htm",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-11-29T15:47:09"
+            }
+          ],
+          "kind": "official_page"
+        }
+      ],
+      "primary_verified_at": "2026-11-29T15:47:09",
+      "primary_history": [
+        {
+          "at": "2026-11-29T15:47:09",
+          "verdict": false,
+          "urls": [
+            {
+              "url": "https://www.city.yonago.lg.jp/60161.htm",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://www.city.yonago.lg.jp/60161.htm",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）"
+        }
+      ],
+      "url_ok": false,
+      "url_status": "city.yonago.lg.jp: HTTP 404（再確認5回とも404・開けず）",
+      "url_checked_at": "2026-11-29T15:47:09",
+      "repair_tried": true,
+      "repair_tried_at": "2026-11-29T15:48:30",
+      "repair_log": [
+        "site-crawl: 3ページを見たが、語の合うリンクなし",
+        "pool-official: 同じ話題の公式・学術誌の記事（発表日±3日）がプールにない",
+        "media-link: https://news.google.com/rss/articles/CBMif0FVX3lxTFBWQTAxRTVhcGhZU0Jld を開けない",
+        "robots.txt で禁止: https://news.google.com/rss/articles/CBMif0FVX3lxTFBWQTAxRTVhcGhZU0Jld1FYQTNoV3E2ZzladDJfeGtQTU5kdU9lZkg4Qmw4azV4R3ZNZElVWmtidlRQdFRCRFYwTVREb3BBQU1lQm1IWnBlUWNuYkdPWjk0X09PN2hnRDFpckZ3YXFTNl85eERUT296X3JCeTQ4OVE?oc=5"
+      ],
+      "repair_result": "見つからない"
+    },
+    {
+      "title": "OpenAI、企業データの理解力を高める新基盤「Athena」を開発中か、AIエージェントの弱点克服へ",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOUDMyZHd6dk9IVlYxRmFyWXkwanBoeG9qMzZidjl2eGh4d2tETlFMejA1WXFEWnVGdG94eFRFbmhSOVk5WTFOb2VPXzNYSVpVRVExc3M3UEVQWlp5ck1HZmNsZk8?oc=5",
+      "published": "2026-11-28",
+      "source": "Googleニュース（OpenAI 発表）／XenoSpectrum",
+      "source_kind": "media",
+      "outlet": "XenoSpectrum",
+      "outlet_host": "xenospectrum.com",
+      "genre_hint": "ai",
+      "summary": "OpenAI、企業データの理解力を高める新基盤「Athena」を開発中か、AIエージェントの弱点克服へ（XenoSpectrum）",
+      "id": "1aaa0678e1",
+      "sources": [
+        "XenoSpectrum"
+      ],
+      "primary_sources": [],
+      "announced_on": "",
+      "headline_claim": "OpenAIが企業データの指標定義を一元管理しAIエージェントの誤りを減らす新基盤「Athena」を開発中と報じられた。",
+      "actual_content": "本件はThe Informationによるスクープ報道および各メディアの転電であり、OpenAIからの公式発表・技術論文・公式ブログなどの一次資料は存在しない。報道によると、企業ごとの売上や顧客数といった指標定義（セマンティックレイヤー）をAIに正確に渡す社内開発プロジェクトとされるが、提供時期・価格・精度検証データなどの具体的な仕様は一切公表されていない。",
+      "verifiability": 1,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 1,
+      "work_relevance": 3,
+      "audience_fit": 3,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "OpenAIの新基盤で、自社の売上や顧客データの分析をAIに丸投げできるようになる？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "そもそもOpenAIからの公式発表が一切なく、米メディアのリーク報道に過ぎない。提供時期も価格も不明で、現時点で自社の導入判断に使える材料は何一つない。",
+      "hope_material": "",
+      "investment_related": false,
+      "deja_vu_note": "kl048（AI秘書・エージェント）",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "OpenAI Athena",
+      "jp_title_anchor": [
+        "Athena",
+        "OpenAI"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 2.75,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "excluded",
+      "excluded_reason": "一次資料で確認できない",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:43:20",
+      "presented_on": [],
+      "topic_first_date": "2026-11-28",
+      "topic_first_source": "候補 1aaa0678e1 のpublished（OpenAI、企業データの理解力を高める新基盤「Athena）",
+      "topic_series": "1aaa0678e1",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-28",
+        "title": "OpenAI、企業データの理解力を高める新基盤「Athena」を開発中か、AIエージェントの弱点克服へ",
+        "id": "1aaa0678e1",
+        "source": "Googleニュース（OpenAI 発表）／XenoSpectrum"
+      }
+    },
+    {
+      "title": "サムスンは来年1月、自社開発の初の人型ロボットを発表し、まずは自社工場での導入を計画している。",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TU2dXWWdVX0NoUXRmaV9xQkUtTTQ1ZHFGMUYzaEJUMlI0czZndU1LalM5R0RiQTdZcmNTYVNncXkwc01WSnlFNWxWVHhXV05JSm5OYndzYVVLZw?oc=5",
+      "published": "2026-11-29",
+      "source": "Googleニュース（人型ロボット）／Moomoo",
+      "source_kind": "media",
+      "outlet": "Moomoo",
+      "outlet_host": "moomoo.com",
+      "genre_hint": "humanoid",
+      "summary": "サムスンは来年1月、自社開発の初の人型ロボットを発表し、まずは自社工場での導入を計画している。（Moomoo）",
+      "id": "361736604b",
+      "sources": [
+        "Moomoo"
+      ],
+      "primary_sources": [],
+      "announced_on": "2026-11-29",
+      "headline_claim": "サムスン電子が自社開発の初の人型ロボット試作機を取締役会に披露し、来年1月のCESで公開して自社工場への導入を進める方針であると報じられた。",
+      "actual_content": "本情報はロイター通信等の匿名関係者証言に基づくリーク報道であり、サムスン電子公式のプレスリリースや技術論文などの一次資料は公開されておらず、同社は公式コメントを控えている。報道内容によれば、取締役会向けの内覧で全身制御やアーム・手による物体操作が実演されたとされるが、スペック・価格・正式な導入時期等の公的な検証可能データは存在しない。",
+      "verifiability": 1,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 3,
+      "audience_fit": 3,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 4,
+      "concern_id": "work_ai",
+      "entry_question": "サムスンの人型ロボットは来年1月に出るって本当？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "公式発表や仕様公開が一切なく、すべて「関係者への取材」に基づく観測報道です。サムスン側もコメントを控えており、現時点で検証できる一次資料がありません。",
+      "hope_material": "",
+      "investment_related": false,
+      "deja_vu_note": "kl051（テスラOptimus）、kl060（メルセデス工場の人型ロボット）など人型ロボットの工場導入・発表動向と重複",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "サムスン 人型ロボット CES",
+      "jp_title_anchor": [
+        "サムスン",
+        "ヒューマノイド"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 2.85,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "excluded",
+      "excluded_reason": "一次資料で確認できない",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:43:32",
+      "presented_on": [],
+      "topic_first_date": "2026-05-13",
+      "topic_first_source": "候補 19c5b23c6b のannounced_on（1時間1200個、夜通し働く 中国のヒューマノイド、物流現場）",
+      "topic_series": "b625e1631a",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-23",
+        "title": "MaticのMehul氏：ヒューマノイドは「まだ製品ではない」、Rosieへの道は1,500ドルの床掃除ロボから",
+        "id": "594b4b590b",
+        "source": "Googleニュース（家庭用ロボット）／BigGo ファイナンス"
+      }
+    },
+    {
+      "title": "Samsung Electronics、1月にヒューマノイドロボットを初公開する計画",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHZIUVhNNmwxN21zajFXZFAteWg3QURGdmIzT296S0ZmTE5pclQ4QUVKX2dacW5yTGVjTGFiYWczWTk2U0c4cEZ2Wjc2eUVYZ3puNF9UOEFTV2dMSGxHbFVuMnpUSHpYbG9lbnJwV2JEaHE4dnNNNVlmYklIa1I3QWJRUnJmY1U5YWJIVTk2RWdOcVVoVWdfZmRjeGdyU3ZxQmc4?oc=5",
+      "published": "2026-11-28",
+      "source": "Googleニュース（ヒューマノイド）／Mezha.net",
+      "source_kind": "media",
+      "outlet": "Mezha.net",
+      "outlet_host": "mezha.net",
+      "genre_hint": "humanoid",
+      "summary": "Samsung Electronics、1月にヒューマノイドロボットを初公開する計画（Mezha.net）",
+      "id": "16727f9540",
+      "sources": [
+        "Mezha.net"
+      ],
+      "primary_sources": [],
+      "announced_on": "",
+      "headline_claim": "Samsung Electronicsが初の自社製ヒューマノイドロボットを完成させ、取締役会向けに実演した上で来年1月のCESで初公開する計画と報じられた。",
+      "actual_content": "本件はロイターや韓国メディアが匿名関係者の証言として報じたリーク報道であり、Samsung Electronics公式のプレスリリースや技術論文などの一次資料は公開されていない（会社側はコメントを控えている）。報道内容によれば、7月に新設されたRX事業推進室が主導し、折りたたみスマホのヒンジ技術を応用した指関節や直接駆動アクチュエータ（片手20個・両手40個のモーター）を備え、スマホ部品の精密組み立てを想定した試作機の役員向けデモが行われたとされるが、公式な性能諸元や実物映像はまだない。",
+      "verifiability": 1,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 4,
+      "concern_id": "work_ai",
+      "entry_question": "サムスンも人型ロボットに参入？本当に1月に実物が見られる？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "ロイターの独自報道および関係者のリーク情報であり、公式プレスリリースや技術資料はなく、会社側もコメントを差し控えています。CESでの実機公開と公式データが出るまで、性能や実用性を確かめる材料がありません。",
+      "hope_material": "",
+      "investment_related": false,
+      "deja_vu_note": "kl051（Tesla Optimus生産開始）、kl053（上海のコンビニAGIBOT）、kl060（メルセデス工場ヒューマノイド）",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "サムスン ヒューマノイドロボット",
+      "jp_title_anchor": [
+        "サムスン",
+        "ヒューマノイド"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 2.85,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "excluded",
+      "excluded_reason": "一次資料で確認できない",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:43:43",
+      "presented_on": [],
+      "topic_first_date": "2026-05-13",
+      "topic_first_source": "候補 19c5b23c6b のannounced_on（1時間1200個、夜通し働く 中国のヒューマノイド、物流現場）",
+      "topic_series": "b625e1631a",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-23",
+        "title": "MaticのMehul氏：ヒューマノイドは「まだ製品ではない」、Rosieへの道は1,500ドルの床掃除ロボから",
+        "id": "594b4b590b",
+        "source": "Googleニュース（家庭用ロボット）／BigGo ファイナンス"
+      }
+    },
+    {
+      "title": "NEURAがスペインにロボット訓練施設、教えた技能を企業が販売可能に",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOMy1YZlhMQ3ZqdjJnLXhSdi1ldFJvWFBjRlFsZXNPMkphZHl3Ynl2MDU0TUxWalpsQmdlOTFXR3pTQmRmb3ZNVlJxQkp2YWFGc1VqSnppVlJQMTBleG9Vckduelh1ME9aRGlnUlV0TDNsU3ZPR01uaGQ0Rnc1aGVqQnFQbDV4R002elpkTmZEQ1VvTU9BbTJVZzc5OHlrQzRLRGVqQlZZN0s2eVVzYUpVNmh1V1VId0Z4U3pXMnVYVGlVb21URXlEMFBzR3lRYVJtcVppQU1WZ3FQM2xfVk1qdHFIVDFja2Z2eHd1eHFNZzkya0Z0M0RzRmUxaWRmUFpYRGs5RjFISnpMLVhY?oc=5",
+      "published": "2026-11-28",
+      "source": "Googleニュース（人型ロボット）／Martin Cid Magazine",
+      "source_kind": "media",
+      "outlet": "Martin Cid Magazine",
+      "outlet_host": "ja.martincid.com",
+      "genre_hint": "humanoid",
+      "summary": "NEURAがスペインにロボット訓練施設、教えた技能を企業が販売可能に（Martin Cid Magazine）",
+      "id": "d4b787847a",
+      "sources": [
+        "Martin Cid Magazine"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://neura-robotics.com/press/neura-gym-aragon/",
+          "what_it_states": "独NEURA Roboticsがスペインのアラゴン州政府およびCosta GroupとMoU（覚書）を締結し、2027年半ばの開設を目指して数十億円規模（数千万ユーロ）を投資するロボット訓練施設『NEURA Gym Aragón』と実証特区を新設。企業が自社ノウハウをロボットに学習させ、Neuraverseプラットフォームを通じてその技能（スキル）を非公開のまま保持するか他社へライセンス販売できる枠組みを構築する旨が明記されている",
+          "repaired_url": "https://neura-robotics.com/neura-robotics-aragon-government-costa-group-physical-ai/",
+          "repair_method": "site-crawl",
+          "repair_from": "https://neura-robotics.com/feed/",
+          "repaired_at": "2026-11-29T15:48:47",
+          "repair_claim_terms": {
+            "checked": [
+              "neura",
+              "ロボット訓練"
+            ],
+            "found": [
+              "neura"
+            ]
+          }
+        }
+      ],
+      "announced_on": "2026-11-27",
+      "headline_claim": "独NEURAがスペインにロボット訓練施設を建設し、教えた作業技能を他社へライセンス販売可能にする計画を発表した。",
+      "actual_content": "NEURA Robotics、アラゴン州政府、食品大手Costa Groupが覚書（MoU）を締結した構想発表段階のニュース。投資額は数千万ユーロ（数十億円規模）で、開設目標は2027年半ばとされている。企業が現場の作業をロボットに教え込んで検証し、得られた技能データをNeuraverse上で他社に有料ライセンス提供できる仕組みを掲げているが、現在は合意文書を交わした段階であり、稼働実績や販売された技能の具体的な価格・成約数などの運用データは存在しない。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 2,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 4,
+      "decision_number": 3,
+      "series_fit": 4,
+      "concern_id": "work_ai",
+      "entry_question": "職人がロボットに教えた技能を、アプリのように他社へ売ってお金にできる日はいつ来る？",
+      "surprise_line": "工場主が、熟練工の技をロボットに覚えさせて他社へ売るという構想に驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "まだ覚書（MoU）を結んだばかりの計画発表であり、施設の開設予定自体が2027年半ば。技能データの販売プラットフォームが実際に成立するかや、どのような価格で流通するのかは未知数である点。",
+      "hope_material": "ロボット本体を各社がゼロからプログラミングするのではなく、先行して教えた技能をアプリのように買ったり自社のノウハウを資産化して販売できる『ロボットスキルの流通モデル』を欧州拠点で実体化させようとしている点。",
+      "investment_related": false,
+      "deja_vu_note": "kl051（Optimus生産開始）、kl060（メルセデス工場での人型ロボ稼働率）などの人型ロボ現場導入シリーズの続き。ロボット本体ではなく「職人技のデータ販売エコシステム」という新しい切り口。",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "NEURA Robotics 訓練施設",
+      "jp_title_anchor": [
+        "NEURA",
+        "ロボット訓練"
+      ],
+      "announcement_type": "event",
+      "freshness": 5,
+      "overall_score": 3.25,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:43:58",
+      "presented_on": [],
+      "topic_first_date": "2026-11-27",
+      "topic_first_source": "候補 d4b787847a のannounced_on（NEURAがスペインにロボット訓練施設、教えた技能を企業が販）",
+      "topic_series": "d4b787847a",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-28",
+        "title": "NEURAがスペインにロボット訓練施設、教えた技能を企業が販売可能に",
+        "id": "d4b787847a",
+        "source": "Googleニュース（人型ロボット）／Martin Cid Magazine"
+      },
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://neura-robotics.com/neura-robotics-aragon-government-costa-group-physical-ai/",
+          "ok": true,
+          "status": "HTTP 200「NEURA Gym Aragón: Physical AI 」",
+          "page_title": "NEURA Gym Aragón: Physical AI Hub with Costa Group",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "press_release",
+          "repaired": true,
+          "orig_url": "https://neura-robotics.com/press/neura-gym-aragon/",
+          "repair_method": "site-crawl",
+          "repair_from": "https://neura-robotics.com/feed/"
+        }
+      ],
+      "primary_verified_at": "2026-11-29T15:50:30",
+      "primary_history": [
+        {
+          "at": "2026-11-29T15:47:57",
+          "verdict": false,
+          "urls": [
+            {
+              "url": "https://neura-robotics.com/press/neura-gym-aragon/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:50:30",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://neura-robotics.com/neura-robotics-aragon-government-costa-group-physical-ai/",
+              "status": "HTTP 200「NEURA Gym Aragón: Physical AI 」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://neura-robotics.com/neura-robotics-aragon-government-costa-group-physical-ai/",
+          "ok": true,
+          "status": "HTTP 200「NEURA Gym Aragón: Physical AI 」"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "neura-robotics.com: HTTP 200「NEURA Gym Aragón: Physical AI 」",
+      "url_checked_at": "2026-11-29T15:50:30",
+      "repair_tried": true,
+      "repair_tried_at": "2026-11-29T15:48:47",
+      "repair_log": [
+        "site-crawl: https://neura-robotics.com/neura-robotics-aragon-government-costa-group-physical-ai/ → HTTP 200「NEURA Gym Aragón: Physical AI 」（arag・costa・groupが一致）"
+      ],
+      "repair_result": "修復",
+      "buzz_history": [
+        {
+          "at": "2026-11-29T15:49:46",
+          "query": "NEURA Robotics",
+          "measured": 3,
+          "outlets": 2,
+          "yahoo": false,
+          "evidence": [
+            {
+              "title": "NEURAがスペインにロボット訓練施設、教えた技能を企業が販売可能に",
+              "outlet": "Martin Cid Magazine",
+              "date": "2026-11-28"
+            },
+            {
+              "title": "NEURA Robotics、アラゴンにフィジカルAIジムとモデルゾーンの設置を計画",
+              "outlet": "Unite.AI",
+              "date": "2026-11-27"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 2,
+          "raw_items": 10,
+          "jp_measured": 2,
+          "outlets_foreign": 4,
+          "foreign_boost": true,
+          "query_en": "NEURA Robotics"
+        }
+      ],
+      "buzz_measured_at": "2026-11-29T15:49:46",
+      "buzz_measured": 3,
+      "buzz_outlets": 2,
+      "yahoo": false,
+      "buzz_evidence": [
+        {
+          "title": "NEURAがスペインにロボット訓練施設、教えた技能を企業が販売可能に",
+          "outlet": "Martin Cid Magazine",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "NEURA Robotics、アラゴンにフィジカルAIジムとモデルゾーンの設置を計画",
+          "outlet": "Unite.AI",
+          "date": "2026-11-27"
+        }
+      ],
+      "buzz_trend": 1.0,
+      "buzz_articles_14d": 2,
+      "buzz_raw_items": 10,
+      "buzz_query": "NEURA Robotics",
+      "buzz_jp_measured": 2,
+      "buzz_outlets_foreign": 4,
+      "buzz_foreign_boost": true,
+      "buzz_query_en": "NEURA Robotics",
+      "buzz_adopted_at": "2026-11-29T15:49:46",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-11-11",
+        "checked_at": "2026-11-29T15:50:12",
+        "status": "not_realized",
+        "evidence": [],
+        "reason": "物理ロボットに教えた技能を施設で検証・他社へライセンス販売する汎用エコシステムは現時点で一般提供されていないため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
+    },
+    {
+      "title": "Artificial Analysis、仮想の人型ロボットを言語モデル9種で操作する評価を公開 倉庫移動は全試行成功、食洗機に皿を入れられたのは90回中5回",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RRnNjN2dWTlM0V3VaN1dwaDlEZy1XbDFkODJoZFhIV0tlaW41Q3ZRWnY0NERfQUp1aW5oY2tZbG85Qkd1UTR4cno3bHp5RU1McUN4V003c2YwaTdMRHVtcTVvRDdxUDl0XzQxUEhn?oc=5",
+      "published": "2026-11-28",
+      "source": "Googleニュース（人型ロボット）／Ledge.ai",
+      "source_kind": "media",
+      "outlet": "Ledge.ai",
+      "outlet_host": "ledge.ai",
+      "genre_hint": "humanoid",
+      "summary": "Artificial Analysis、仮想の人型ロボットを言語モデル9種で操作する評価を公開 倉庫移動は全試行成功、食洗機に皿を入れられたのは90回中5回（Ledge.ai）",
+      "id": "c5ea586869",
+      "sources": [
+        "Ledge.ai"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_blog",
+          "url": "https://artificialanalysis.ai/articles/can-language-models-drive-a-humanoid-robot",
+          "what_it_states": "NVIDIA Isaac Sim上で仮想のUnitree G1（29関節・3本指）を最先端LLM9種にPythonコード生成で操作させ家庭・軽工業10課題で評価した。倉庫移動は全モデルが全試行成功したが、食器洗い機のラックに皿を収められたのは全90試行中5回のみで、洗濯物は洗濯機に1枚も入らなかった。総合1位はGPT-6.2 Astra（71.0点、満点達成は100試行中61回）、2位Claude Fable 5.2（57.5点）。箱を棚に運ぶ作業で成功した27回はすべて指でつかめず両手のひらで挟んで持ち上げていた。"
+        }
+      ],
+      "announced_on": "2026-11-25",
+      "headline_claim": "Artificial Analysisが人型ロボの言語モデル評価を公開し、倉庫移動は全試行で成功した一方、食洗機に皿を入れられたのは90回中5回にとどまった。",
+      "actual_content": "Artificial Analysisが公開したシミュレータ評価「AA-Robotics-Sim v0.1」では、Unitree G1の仮想モデルを使い9種のLLMをテストした。障害物を避けて移動する倉庫ナビゲーションは全モデルが100%成功した一方、物をつかむ（pick and place）タスクが最大の弱点となり、食洗機ラックへの皿入れは90試行中5回、洗濯機への洗濯物投入は成功ゼロだった。首位のGPT-6.2 Astraでも100試行中完全成功は61回にとどまり、箱の運搬は指で掴めず両手で挟むなど、手先の繊細な把持・操作に大きな課題が残る。",
+      "verifiability": 5,
+      "hype_gap": 1,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 3,
+      "audience_fit": 4,
+      "tangible": 3,
+      "decision_number": 2,
+      "series_fit": 4,
+      "concern_id": "housework",
+      "entry_question": "人型ロボに家事を任せられる日は、いつ来る？",
+      "surprise_line": "多くの人が、最新AIでも食洗機に皿を置く成功率がわずか5%と知り驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "今回はあくまでPC内の物理シミュレーション（Isaac Sim）での実験であり、実機の人型ロボットですらない。シミュレータ上でさえ皿をラックに収められたのがわずか5.5%（5/90回）、洗濯物は1枚も入らない状態では、実家庭の複雑な環境に導入できるのは何年も先の話である。",
+      "hope_material": "モデルに5回の練習走行をさせると、すべてのモデルが初回より評価時のスコアを大きく伸ばした（上位モデルで17点以上向上）。また、倉庫移動やピアノ演奏、コンベヤー作業など一定のタスクでは満点を連続達成しており、歩行や単純作業へのLLMコード生成アプローチ自体の有効性は実証されている。",
+      "investment_related": false,
+      "deja_vu_note": "kl042でGemini 4 Argonの評価、kl051でOptimus、kl053でAGIBOTのコンビニ実証、kl060でメルセデス工場の人型ロボを扱った。今回は独立機関による「言語モデルで人型ロボを動かした際の家事・作業の成功率」というソフトウェア・頭脳側の限界検証。",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "Artificial Analysis AA-Robotics-Sim",
+      "jp_title_anchor": [
+        "Artificial Analysis",
+        "AA-Robotics-Sim",
+        "食洗機"
+      ],
+      "announcement_type": "research",
+      "freshness": 5,
+      "overall_score": 3.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:44:14",
+      "presented_on": [],
+      "topic_first_date": "2026-11-25",
+      "topic_first_source": "候補 c5ea586869 のannounced_on（Artificial Analysis、仮想の人型ロボットを）",
+      "topic_series": "c5ea586869",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-28",
+        "title": "Artificial Analysis、仮想の人型ロボットを言語モデル9種で操作する評価を公開 倉庫移動は全試行成功、食洗機に皿を入れられたのは90回中5回",
+        "id": "c5ea586869",
+        "source": "Googleニュース（人型ロボット）／Ledge.ai"
+      },
+      "yt_competitors": 1,
+      "yt_competitors_checked_at": "2026-11-29T15:55:15",
+      "yt_competitors_query": "Artificial Analysis ロボット"
+    },
+    {
+      "title": "中国「奇瑞汽車」、人型ロボットを交通警察や病院に導入 高齢者介護にも展開へ",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xUmplUTFlQUQzMEt1V0lJRUhudllndVhzUnlJUWJvOHZlbllral9hWWVCd2dHbkdkd1ZUYnl1dW8zem9ka0o1Ul9mZ1ZJaFZraFVmM2hZRzhRc3RoeUh1Z0VqRjV6czVONHJpdEhqOTk?oc=5",
+      "published": "2026-11-28",
+      "source": "Googleニュース（人型ロボット）／Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "source_kind": "media",
+      "outlet": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "outlet_host": "jp.investing.com",
+      "genre_hint": "humanoid",
+      "summary": "中国「奇瑞汽車」、人型ロボットを交通警察や病院に導入 高齢者介護にも展開へ（Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース）",
+      "id": "cb7d1bce75",
+      "sources": [
+        "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://humanoidroboticstechnology.com/aimoga-intelligent-police-unit-r001-debut/",
+          "what_it_states": "奇瑞汽車（Chery）系ロボット企業AiMOGAが開発した「Intelligent Police Unit R001（智警R001）」が蕪湖市の交差点（中江大道・赤鋳山路）で交通整理実証に配備。定位置での標準手信号、違反検知と音声注意喚起を行う。AiMOGA社は2025年に人型ロボット300台、四足歩行ロボット1000台を出荷したと発表。"
+        }
+      ],
+      "announced_on": "2026-11-28",
+      "headline_claim": "中国の大手自動車メーカー奇瑞汽車が人型ロボット事業を拡大し、交通警察や病院支援、高齢者介護に投入する方針を明らかにした。",
+      "actual_content": "奇瑞汽車傘下のAiMOGAが安徽省蕪湖市の交差点に配備した「智警R001」は、交通島（定位置）に立ち、LiDARや360度カメラで信号と連動しながら定型の交通手信号とヘルメット未着用等の音声警告を行うパイロット運用にとどまります。病院や高齢者介護への展開は今後の構想・応用候補として挙げられている段階で、介護現場での具体的な介助動作試験や数値データ、導入価格は示されていません。AiMOGAの2025年の人型ロボ出荷実績は300台です。",
+      "verifiability": 3,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 2,
+      "audience_fit": 2,
+      "tangible": 4,
+      "decision_number": 2,
+      "series_fit": 3,
+      "concern_id": "family_care",
+      "entry_question": "中国の車メーカーが作った人型ロボ、本当に警察や介護現場で使える？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "「交通警察や介護へ導入」という見出しですが、実態は交差点の決まった台の上で決まった手信号の腕振りと音声スピーカーを鳴らす実証実験です。複雑な介助が必要な高齢者介護については具体的な機能や臨床データは一切なく、単なる将来の展開ロードマップにすぎません。",
+      "hope_material": "AiMOGAは年間300台規模の人型ロボを出荷しており、炎天下や厳冬期における屋外での固定見守り・定型シグナル出しなど、過酷環境の単純作業代替としては実走検証が進んでいます。",
+      "investment_related": false,
+      "deja_vu_note": "kl053（人型ロボAGIBOTの店舗実験）、kl060（メルセデス工場の人型ロボ）など、ヒューマノイド現場投入の実証系と構図が似ている",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "奇瑞汽車 人型ロボット",
+      "jp_title_anchor": [
+        "奇瑞汽車",
+        "AiMOGA"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 5,
+      "overall_score": 3.05,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:44:30",
+      "presented_on": [],
+      "topic_first_date": "2026-11-28",
+      "topic_first_source": "候補 cb7d1bce75 のannounced_on（中国「奇瑞汽車」、人型ロボットを交通警察や病院に導入 高齢者）",
+      "topic_series": "cb7d1bce75",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-28",
+        "title": "中国「奇瑞汽車」、人型ロボットを交通警察や病院に導入 高齢者介護にも展開へ",
+        "id": "cb7d1bce75",
+        "source": "Googleニュース（人型ロボット）／Investing.com - FX | 株式市場 | ファイナンス | 金融ニュ"
+      }
+    },
+    {
+      "title": "アメリカで58歳患者に移植されたブタの腎臓1年機能",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261124de80500",
+      "published": "2026-11-24",
+      "source": "NHK 科学・文化",
+      "source_kind": "media",
+      "summary": "アメリカのバイオ企業などは、拒絶反応が起きにくいように遺伝子操作したブタの腎臓の移植を受けた58歳の女性患者が透析の必要ない状態で1年を迎えたと発表しました。 移植されたブタの腎臓が最も長い期間機能…",
+      "id": "6620d34d52",
+      "sources": [
+        "NHK 科学・文化"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://egenesisbio.com/news/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant/",
+          "what_it_states": "eGenesisの遺伝子改変ブタ腎臓（EGEN-2784）の移植をマサチューセッツ総合病院で2025年11月22日に受けた58歳の末期腎不全女性（Molly Falcoさん）が、透析を受けずに1年間（365日）腎機能を維持した世界初の症例となったと発表。FDAの拡大アクセス制度下の個別適用であり、2027年に50〜70歳の患者33人を対象とした正式な臨床試験を計画している。"
+        }
+      ],
+      "announced_on": "2026-11-23",
+      "headline_claim": "遺伝子操作したブタの腎臓を移植された58歳患者が、人工透析を受けずに1年間腎機能を維持した。",
+      "actual_content": "米マサチューセッツ総合病院とバイオ企業eGenesisは、69か所の遺伝子編集を行ったブタ腎臓（EGEN-2784）を移植された58歳女性患者が、拒絶反応や重篤な合併症なく1年間透析から離脱したと発表した。これまでの最長記録（271日間）を更新し、血流のろ過や尿生成、体液ミネラルバランスの維持が確認された。ただし、今回の治療は未承認薬の「拡大アクセス（人道的救済制度）」に基づく単一例（n=1）であり、正規の臨床試験（患者33人対象）は2027年開始予定で、一般普及や承認までは早くても数年以上を要する段階である。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 4,
+      "life_relevance": 3,
+      "work_relevance": 1,
+      "audience_fit": 3,
+      "tangible": 4,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "urinary",
+      "entry_question": "ブタの腎臓で透析がいらなくなる日は、いつ来る？",
+      "surprise_line": "透析を気にする人が、ブタの腎臓が人間の体内で丸1年普通に動いたことに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "今回1年持ったのは人道的救済制度による個別特例の1例だけで、過去の被験者は数か月で亡くなったり摘出になったりしています。33人を対象とした正式な治験が始まるのは2027年で、一般の治療として承認されるには早くても5年近くかかります。",
+      "hope_material": "69か所の遺伝子編集を施したブタ腎臓が、拒絶反応を抑えつつ尿生成や電解質調整などの本物の腎機能を丸1年間果たし続け、患者が車の運転など日常生活を取り戻せたことが実証されました。",
+      "investment_related": false,
+      "deja_vu_note": "kl047（iPS心臓シートの臨床開始）と医療技術の検証という点で構成が似ているが、対象が異種移植（ブタ腎臓）という別分野。",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "イージェネシス ブタ腎臓 1年",
+      "jp_title_anchor": [
+        "ブタ",
+        "腎臓",
+        "イージェネシス"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 5,
+      "overall_score": 3.55,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:44:45",
+      "presented_on": [],
+      "topic_first_date": "2026-11-23",
+      "topic_first_source": "候補 6620d34d52 のannounced_on（アメリカで58歳患者に移植されたブタの腎臓1年機能）",
+      "topic_series": "6620d34d52",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-24",
+        "title": "アメリカで58歳患者に移植されたブタの腎臓1年機能",
+        "id": "6620d34d52",
+        "source": "NHK 科学・文化"
+      },
+      "yt_competitors": 3,
+      "yt_competitors_checked_at": "2026-11-29T15:55:15",
+      "yt_competitors_query": "ブタ 腎臓 移植 1年",
+      "buzz_history": [
+        {
+          "at": "2026-11-29T15:58:07",
+          "query": "イージェネシス ブタ腎臓",
+          "measured": 2,
+          "outlets": 2,
+          "yahoo": false,
+          "evidence": [
+            {
+              "title": "「ブタ」の腎臓移植受けた末期腎不全の女性、世界で初めて１年以上人工透析が不要に…米国での承認取得を目指し臨床試験へ",
+              "outlet": "読売新聞",
+              "date": "2026-11-24"
+            },
+            {
+              "title": "ブタ腎移植で透析離脱1年 米女性、最長記録更新",
+              "outlet": "47NEWS",
+              "date": "2026-11-23"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 2,
+          "raw_items": 2
+        }
+      ],
+      "buzz_measured_at": "2026-11-29T15:58:07",
+      "buzz_measured": 2,
+      "buzz_outlets": 2,
+      "yahoo": false,
+      "buzz_evidence": [
+        {
+          "title": "「ブタ」の腎臓移植受けた末期腎不全の女性、世界で初めて１年以上人工透析が不要に…米国での承認取得を目指し臨床試験へ",
+          "outlet": "読売新聞",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "ブタ腎移植で透析離脱1年 米女性、最長記録更新",
+          "outlet": "47NEWS",
+          "date": "2026-11-23"
+        }
+      ],
+      "buzz_trend": 1.0,
+      "buzz_articles_14d": 2,
+      "buzz_raw_items": 2,
+      "buzz_query": "イージェネシス ブタ腎臓",
+      "buzz_adopted_at": "2026-11-29T15:58:07",
+      "buzz_adopted_n": 1
+    },
+    {
+      "title": "血糖値の予期しない上昇や体重減少に注意 全国2,291例から探る膵がん発見の手がかり｜ニュース",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxbi1HNTVEb2lnOWRPNU5EVHJOa19rQnBQYWg1OWxwN1N1UzFhV0U2MkgzYThZTF9aY1YxU3lNSmJNb09Bdm1lSnRJcnR2dVJJcTRud3BuMGg?oc=5",
+      "published": "2026-11-27",
+      "source": "Googleニュース（研究 食事 健康 効果）／糖尿病ネットワーク",
+      "source_kind": "media",
+      "outlet": "糖尿病ネットワーク",
+      "outlet_host": "dm-net.co.jp",
+      "genre_hint": "food_health",
+      "summary": "血糖値の予期しない上昇や体重減少に注意 全国2,291例から探る膵がん発見の手がかり｜ニュース（糖尿病ネットワーク）",
+      "id": "993e6a5a83",
+      "sources": [
+        "糖尿病ネットワーク"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.tohoku.ac.jp/japanese/2026/09/press20260930-01-dm.html",
+          "what_it_states": "東北大学大学院医学系研究科や国立健康危機管理研究機構などのグループが、日本糖尿病学会認定教育施設103施設で2017〜2021年に診断された糖尿病合併膵がん患者2,291例を後方視的に解析。76.0%（1,742例）は3年以上前から糖尿病があり、糖尿病の悪化や新規発症を契機に発見された群はステージ0/IAの割合が11.0%と、症状契機（3.9%）より有意に高かった（調整OR 2.87）。診断前1年間に2.5%以上の体重減少を認めた割合は66.9%であった。"
+        },
+        {
+          "kind": "paper",
+          "url": "https://doi.org/10.3390/cancers18182995",
+          "what_it_states": "Masamune A, et al. Diabetes Trajectory and Pancreatic Cancer Detection in Patients with Diabetes: A Nationwide Survey Through Japan Diabetes Society-Certified Facilities. Cancers 2026, 18(18), 2995. 後ろ向きコホート調査であり、糖尿病悪化を認めた患者の57.2%が3か月以内、79.4%が6か月以内に膵がんと診断されていた。"
+        }
+      ],
+      "announced_on": "2026-09-16",
+      "headline_claim": "血糖値の予期しない上昇や意図しない体重減少が、早期膵がん発見の手がかりになる",
+      "actual_content": "日本糖尿病学会認定の103施設における糖尿病合併膵がん患者2,291例を解析した結果、全体の76%は膵がん診断の3年以上前から糖尿病を罹患していた。糖尿病の悪化や新規発症を契機に発見された場合はステージ0〜IAの早期がん割合が11.0%であり、腹痛・黄疸などの自覚症状を契機に見つかった場合の3.9%に比べて有意に高かった（ステージIVの割合も26.1% vs 49.5%）。また、体重記録がある患者の66.9%で診断前1年間に2.5%以上の体重減少がみられたが、本研究は既に膵がんになった患者の後ろ向き調査であり、糖尿病全体からどう効率的に膵がんを拾い上げるかの前向き検証は今後の課題とされている。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 2,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 1,
+      "audience_fit": 3,
+      "tangible": 1,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "cancer",
+      "entry_question": "血糖値の急な悪化や体重減少は、本当に膵がんの早期発見サインになる？",
+      "surprise_line": "糖尿病通院中の人が、腹痛などの症状が出る前の血糖悪化でがんが見つかると知って驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "この調査はすでに膵がんになった2,291人のカルテを遡った後ろ向き調査であり、糖尿病が悪化した人のうち実際に何割に膵がんが隠れているか（陽性適中率）を割り出したものではない。血糖悪化や体重減少の大部分はがん以外の原因によるため、むやみな画像検査の乱発を避ける絞り込み基準はまだ確立していない。",
+      "hope_material": "生活習慣が変わっていないのに血糖値やHbA1cが急上昇した際や意図しない体重減少がある際に、かかりつけ医と相談して腹部超音波やCTなどの画像検査を検討する受診行動の目安として今日から役立てられる。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "東北大学 膵がん 2291例",
+      "jp_title_anchor": [
+        "膵がん",
+        "糖尿病",
+        "体重減少"
+      ],
+      "announcement_type": "research",
+      "freshness": 1,
+      "overall_score": 2.45,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:45:01",
+      "presented_on": [],
+      "topic_first_date": "2026-09-16",
+      "topic_first_source": "候補 993e6a5a83 のannounced_on（血糖値の予期しない上昇や体重減少に注意 全国2,291例から）",
+      "topic_series": "993e6a5a83",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-27",
+        "title": "血糖値の予期しない上昇や体重減少に注意 全国2,291例から探る膵がん発見の手がかり｜ニュース",
+        "id": "993e6a5a83",
+        "source": "Googleニュース（研究 食事 健康 効果）／糖尿病ネットワーク"
+      }
+    },
+    {
+      "title": "洪水で立ち往生したウェイモ 今度は暴風雨でロボタクシーが全域運行を停止",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yVm9hR2FjM0plM1BFbmE3aEJna05taXhqbG9YbGcwQ0hibnNqOEdDLURZek1EV3c5TXZDQ0FVejhZRC1UdlBrTw?oc=5",
+      "published": "2026-11-29",
+      "source": "Googleニュース（ロボタクシー 運行開始）／自動運転ラボ",
+      "source_kind": "media",
+      "outlet": "自動運転ラボ",
+      "outlet_host": "jidounten-lab.com",
+      "genre_hint": "life_tech",
+      "summary": "洪水で立ち往生したウェイモ 今度は暴風雨でロボタクシーが全域運行を停止（自動運転ラボ）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "d4ac13a58f",
+      "sources": [
+        "自動運転ラボ"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://x.com/DanielLurie/status/1992764319324622848",
+          "what_it_states": "サンフランシスコ市のダニエル・ローリー市長が、記録的な大潮（キングタイド）と大気の川（暴風雨）による冠水予測を受け、市当局と協議の上でWaymoが無人タクシー運行を11月23日午前4時より一時全面停止することに合意したと発表",
+          "repaired_url": "https://x.com/us/en/DanielLurie/status/1992764319324622848",
+          "repair_method": "locale-alt",
+          "repair_from": "https://x.com/DanielLurie/status/1992764319324622848",
+          "repaired_at": "2026-11-29T15:48:28"
+        }
+      ],
+      "announced_on": "2026-11-22",
+      "headline_claim": "豪雨による冠水で立ち往生したWaymoが、続く暴風雨を前にロボタクシーの全域運行を停止した",
+      "actual_content": "2026年11月18日の豪雨でサンフランシスコ市内のオーク通りなどで少なくとも5台のWaymo車両が冠水路に進入・立ち往生し、車線をふさいだため運行が一時停止された。これを受け、11月23日に予想された大潮と暴風雨（大気の川）の再来に際し、Waymoは市当局と事前協議を行い、浸水被害や交通混乱を避けるため同日午前4時からベイエリア全域で自発的に運行を停止した。天候回復後に運行は再開されたものの、突発的な道路冠水への自動検知や、停止後の車両回収体制といった運用上の制約が残る。",
+      "verifiability": 4,
+      "hype_gap": 2,
+      "promise": 3,
+      "debate": 4,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 3,
+      "audience_fit": 4,
+      "tangible": 3,
+      "decision_number": 2,
+      "series_fit": 3,
+      "concern_id": "disaster",
+      "entry_question": "自動運転タクシーは、大雨や洪水でもちゃんと動ける？",
+      "surprise_line": "車を運転する人が、最先端の無人タクシーが水たまりで動けなくなったことに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "突発的な道路冠水の深さをセンサーやカメラだけで判断できず立ち往生し、結局は気象予報を見て運行自体を止めるしかないのが現状です。水没した車を現場で安全に遠隔操作や牽引できる人員体制が整わない限り、災害時の足にはなりません。",
+      "hope_material": "18日の立ち往生トラブルからわずか5日後の23日の嵐では、市当局と連携して被害が出る前に自ら全域停止を判断し、翌日には天候回復に合わせて運行を再開できています。",
+      "investment_related": false,
+      "deja_vu_note": "kl058: 運転しない車は月々払わないと動かない？Tesla Cybercab（自動運転関連）",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "Waymo 運行停止",
+      "jp_title_anchor": [
+        "ウェイモ",
+        "Waymo"
+      ],
+      "announcement_type": "event",
+      "freshness": 5,
+      "overall_score": 3.5,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:45:15",
+      "presented_on": [],
+      "topic_first_date": "2026-11-22",
+      "topic_first_source": "候補 d4ac13a58f のannounced_on（洪水で立ち往生したウェイモ 今度は暴風雨でロボタクシーが全域）",
+      "topic_series": "d4ac13a58f",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-29",
+        "title": "洪水で立ち往生したウェイモ 今度は暴風雨でロボタクシーが全域運行を停止",
+        "id": "d4ac13a58f",
+        "source": "Googleニュース（ロボタクシー 運行開始）／自動運転ラボ"
+      },
+      "primary_verified": null,
+      "primary_check": [
+        {
+          "url": "https://x.com/us/en/DanielLurie/status/1992764319324622848",
+          "ok": true,
+          "status": "HTTP 200",
+          "page_title": "",
+          "anchor_hit": false,
+          "method": "http",
+          "kind": "official_page",
+          "repaired": true,
+          "orig_url": "https://x.com/DanielLurie/status/1992764319324622848",
+          "repair_method": "locale-alt",
+          "repair_from": "https://x.com/DanielLurie/status/1992764319324622848"
+        }
+      ],
+      "primary_verified_at": "2026-11-29T15:51:24",
+      "primary_history": [
+        {
+          "at": "2026-11-29T15:48:28",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://x.com/us/en/DanielLurie/status/1992764319324622848",
+              "status": "HTTP 200（元のURLは404。別の地域・言語のURL: https://x.com/us/en/DanielLurie/status/1992764319324622848）",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-11-29T15:51:24",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://x.com/us/en/DanielLurie/status/1992764319324622848",
+              "status": "HTTP 200",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://x.com/us/en/DanielLurie/status/1992764319324622848",
+          "ok": true,
+          "status": "HTTP 200"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "x.com: HTTP 200",
+      "url_checked_at": "2026-11-29T15:51:24",
+      "buzz_history": [
+        {
+          "at": "2026-11-29T15:49:52",
+          "query": "Waymo 運行停止",
+          "measured": 5,
+          "outlets": 7,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "洪水で立ち往生したウェイモ 今度は暴風雨でロボタクシーが全域運行を停止",
+              "outlet": "自動運転ラボ",
+              "date": "2026-11-29"
+            },
+            {
+              "title": "東京は大丈夫？ Waymoが危険運転を理由に北米で運行一時停止",
+              "outlet": "Gizmodo",
+              "date": "2026-11-24"
+            },
+            {
+              "title": "ウェイモ、米高速道路で自動運転タクシー運行停止 安全面で州が制限",
+              "outlet": "日本経済新聞",
+              "date": "2026-11-19"
+            }
+          ],
+          "trend": 0.29,
+          "articles_14d": 7,
+          "raw_items": 11,
+          "jp_measured": 5,
+          "outlets_foreign": 73,
+          "foreign_boost": false,
+          "query_en": "Waymo"
+        }
+      ],
+      "buzz_measured_at": "2026-11-29T15:49:52",
+      "buzz_measured": 5,
+      "buzz_outlets": 7,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "洪水で立ち往生したウェイモ 今度は暴風雨でロボタクシーが全域運行を停止",
+          "outlet": "自動運転ラボ",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "東京は大丈夫？ Waymoが危険運転を理由に北米で運行一時停止",
+          "outlet": "Gizmodo",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "ウェイモ、米高速道路で自動運転タクシー運行停止 安全面で州が制限",
+          "outlet": "日本経済新聞",
+          "date": "2026-11-19"
+        }
+      ],
+      "buzz_trend": 0.29,
+      "buzz_articles_14d": 7,
+      "buzz_raw_items": 11,
+      "buzz_query": "Waymo 運行停止",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 73,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Waymo",
+      "buzz_adopted_at": "2026-11-29T15:49:52",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-11-11",
+        "checked_at": "2026-11-29T15:50:18",
+        "status": "not_realized",
+        "evidence": [],
+        "reason": "冠水事故を受けたWaymoのロボタクシー全域運行停止という個別事例であり、一般向け製品機能としての先行実現対象ではない。",
+        "known_id": "",
+        "novelty_exception": false,
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
+    },
+    {
+      "title": "全固体電池の「加圧」という弱点を克服へ、米スタートアップが高密度・長寿命の電池開発に挑む",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS251VWNpVFVmQVVLOWR1aWZRYTViTm5jdEFSWTM0aU5uVG01MllPd2JCOGhuR3JpbXZRNGtKUVBINGVWRDJCblRZM0d1MVhJeUR6NGpkRXZGWmpqZmtieWpzOC03Slh1M0JKOWlLN0hJOVhxeVBFOXV6NVoxbHdXTm1DZVcwZw?oc=5",
+      "published": "2026-11-28",
+      "source": "Googleニュース（全固体電池）／XenoSpectrum",
+      "source_kind": "media",
+      "outlet": "XenoSpectrum",
+      "outlet_host": "xenospectrum.com",
+      "genre_hint": "life_tech",
+      "summary": "全固体電池の「加圧」という弱点を克服へ、米スタートアップが高密度・長寿命の電池開発に挑む（XenoSpectrum）",
+      "id": "5d2d560f7a",
+      "sources": [
+        "XenoSpectrum"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.nyserda.ny.gov/About/Newsroom/2026-Announcements/2026-11-06-13-Million-Awarded-to-Advance-Innovative-Energy-Storage-Technologies-Across-New-York-State",
+          "what_it_states": "NYSERDAが蓄電イノベーション事業の一環としてスタートアップInfinitEnergy社に25万ドルを助成採択。外部からの機械的圧力を加えずに動作し、高エネルギー密度と長寿命を両立する全固体電池の開発を目指す助成プロジェクトであることが記載されている。"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://news.syr.edu/blog/2026/11/20/startup-wins-250000-to-power-next-generation-of-batteries/",
+          "what_it_states": "シラキュース大学のQuinn Qiao教授らが共同創業したInfinitEnergy社が助成金を獲得した公式発表。研究室レベルの成果を実用化・製品化へ橋渡しする初期フェーズの取り組み。"
+        }
+      ],
+      "announced_on": "2026-11-06",
+      "headline_claim": "全固体電池の実用化を阻む「外部加圧」の弱点を克服し、米スタートアップが高密度・長寿命な電池開発に挑む。",
+      "actual_content": "全固体電池は充放電時の電極の膨張・収縮で固体界面が剥がれるのを防ぐため、通常は数メガパスカル〜数十メガパスカルの強い外部加圧機構が必要とされ、これが車載パックの重量増や高コストの要因になっています。NYSERDAから助成金（25万ドル）を受けたInfinitEnergy社は、外部から機械的に押し続けなくても界面を保つ技術の開発を目指していますが、今回の発表は公的助成の採択発表であり、具体的な電池セルの性能試験結果（エネルギー密度Wh/kg、サイクル寿命、セル寸法など）の実測データが公表されたわけではありません。",
+      "verifiability": 3,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 2,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "mobility",
+      "entry_question": "全固体電池の「外からギュッと押し続ける機械」は、本当に無くせる？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "新しく革新的な電池セルが完成したわけではなく、大学発スタートアップが公的助成金（25万ドル＝約3,800万円規模の初期シード研究資金）を獲得したという開発着手の発表にすぎません。外部加圧ゼロで市販水準のサイクル寿命を実証した数値データは一次資料にはまだ一切提示されていません。",
+      "hope_material": "全固体電池の最大の実用化障壁の一つである「パック側に頑丈な加圧治具を積まなければならない」という物理的制約に、材料設計の工夫（弾性複合電解質など）で挑む研究テーマ自体は極めて的を射ています。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "InfinitEnergy 全固体電池",
+      "jp_title_anchor": [
+        "InfinitEnergy",
+        "全固体電池"
+      ],
+      "announcement_type": "research",
+      "freshness": 2,
+      "overall_score": 2.3,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:45:34",
+      "presented_on": [],
+      "topic_first_date": "2026-11-06",
+      "topic_first_source": "候補 5d2d560f7a のannounced_on（全固体電池の「加圧」という弱点を克服へ、米スタートアップが高）",
+      "topic_series": "5d2d560f7a",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-28",
+        "title": "全固体電池の「加圧」という弱点を克服へ、米スタートアップが高密度・長寿命の電池開発に挑む",
+        "id": "5d2d560f7a",
+        "source": "Googleニュース（全固体電池）／XenoSpectrum"
+      }
+    },
+    {
+      "title": "減量に有酸素運動＋筋力トレが、単一の運動より効果的な理由｜ニュース",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiaDRuc1BkMURzWjh5S3BfRF9lMGVNdlBwRVFUaDNFTWtqSlh3ZTYwZlpnelotSFpnWmJDWFp5RkJIUnlIMzc4X25XQnY3TGV2clpJQnp4YzA?oc=5",
+      "published": "2026-11-26",
+      "source": "Googleニュース（研究 食事 健康 効果）／糖尿病ネットワーク",
+      "source_kind": "media",
+      "outlet": "糖尿病ネットワーク",
+      "outlet_host": "dm-net.co.jp",
+      "genre_hint": "food_health",
+      "summary": "減量に有酸素運動＋筋力トレが、単一の運動より効果的な理由｜ニュース（糖尿病ネットワーク）",
+      "id": "ebe109322e",
+      "sources": [
+        "糖尿病ネットワーク"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.cdc.gov/physical-activity/basics/adults/index.html",
+          "what_it_states": "成人は週に150分以上の中強度有酸素運動（または75分の高強度）と、週2日以上の全主要筋群を対象とした筋力強化運動を行うことが推奨されている"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/weight-loss/art-20047752",
+          "what_it_states": "1日あたり500〜750 kcalのエネルギー不足を作ると週に約0.5〜0.7 kgの減量につながる。中強度の運動を週300分に増やすことで体重維持・減量効果が高まる"
+        }
+      ],
+      "announced_on": "2026-10-30",
+      "headline_claim": "減量には有酸素運動と筋力トレーニングを組み合わせるのが、どちらか一方だけを行うよりも効果的である。",
+      "actual_content": "新規の研究論文ではなく、HealthDayニュース（2026年10月30日配信）による医師インタビューと既存ガイドライン（CDC・メイヨー・クリニック）のまとめ記事である。専門医（Dr. Russell Camhi）は、減量成果の約80%は食事管理が占めると指摘したうえで、単一メニューの継続によるプラトー（停滞）を防ぎ筋肉量や骨密度を保つため、週2〜4回・各30分の有酸素運動と週30〜60分の筋トレ（8〜12回×1セット）の併用を一般的な助言として提案している。新しい臨床比較データや新規の発見は提示されていない。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 1,
+      "wonder": 1,
+      "life_relevance": 4,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "bone_muscle",
+      "entry_question": "有酸素と筋トレの両方をやらないと、痩せられないって本当？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "新しい臨床試験の発表ではなく、医師が既存のCDCガイドラインや運動の一般論を解説したコラム記事に過ぎない。また減量の約8割は食事習慣が決めるため、運動の組み合わせだけで劇的に痩せるわけではない。",
+      "hope_material": "減量中に筋トレを併用することで、食事制限に伴う筋肉量や骨密度の低下を防ぎ、リバウンドしにくい体を維持できる点は医学的に広く実証されている。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "food_health",
+      "health": true,
+      "jp_news_query": "糖尿病ネットワーク 有酸素運動 筋力トレ",
+      "jp_title_anchor": [
+        "有酸素運動",
+        "筋力トレ"
+      ],
+      "announcement_type": "other",
+      "freshness": 2,
+      "overall_score": 2.3,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:45:51",
+      "presented_on": [],
+      "topic_first_date": "2026-10-30",
+      "topic_first_source": "候補 ebe109322e のannounced_on（減量に有酸素運動＋筋力トレが、単一の運動より効果的な理由｜ニ）",
+      "topic_series": "ebe109322e",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-26",
+        "title": "減量に有酸素運動＋筋力トレが、単一の運動より効果的な理由｜ニュース",
+        "id": "ebe109322e",
+        "source": "Googleニュース（研究 食事 健康 効果）／糖尿病ネットワーク"
+      }
+    },
+    {
+      "title": "配偶者と死別した日本の高齢者、その後の健康への影響に男女差あり",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZm4tSDNlMnJNLUhNRTZIRGxRM1pHUEV5WFZxMmc1SXl4MlFFMmw4dTFOa1pDZGJMRjdTei1OYmZPa3BDQjFhZDZrWkFhWGVGQ2R1eVVuOHZnMHNyMThldEFMZGcwLTQ?oc=5",
+      "published": "2026-11-26",
+      "source": "Googleニュース（研究 食事 健康 効果）／日経ビジネス電子版",
+      "source_kind": "media",
+      "outlet": "日経ビジネス電子版",
+      "outlet_host": "business.nikkei.com",
+      "genre_hint": "food_health",
+      "summary": "配偶者と死別した日本の高齢者、その後の健康への影響に男女差あり（日経ビジネス電子版）",
+      "id": "fa5a6217ba",
+      "sources": [
+        "日経ビジネス電子版"
+      ],
+      "primary_sources": [
+        {
+          "kind": "paper",
+          "url": "https://doi.org/10.1016/j.jad.2026.121391",
+          "what_it_states": "JAGES調査の自立高齢者約2万6,000人（公的介護保険データ連結は約3万4,000人、死別者1,076人）を追跡解析。死別後男性は死亡リスクが1.9倍、要介護リスクが2.9倍、4〜6年後の認知症リスクが2.3倍に上昇し1年以内の抑うつや幸福感低下が顕著だった一方、女性では死亡や認知症リスクの有意な上昇は見られず、時間経過とともに幸福感や生活満足度が上昇する傾向が示された"
+        },
+        {
+          "kind": "press_release",
+          "url": "https://www.bu.edu/sph/news/articles/2026/spousal-loss-linked-to-higher-risk-of-dementia-mortality-among-men-but-not-women/",
+          "what_it_states": "ボストン大学公衆衛生大学院と千葉大学による発表。配偶者との死別による健康とウェルビーイングの影響を37項目で比較し、男性は広範な健康悪化に直面する一方、女性は回復力が高く長期的に主観的幸福感が高まるという性差を報告"
+        }
+      ],
+      "announced_on": "2026-02-12",
+      "headline_claim": "日本の高齢者が配偶者と死別した後の健康影響には顕著な男女差があり、男性は認知症や死亡リスクが上昇する一方、女性は時間とともに幸福感が高まる傾向がある。",
+      "actual_content": "千葉大学やボストン大学の研究チームが「Journal of Affective Disorders」に発表した日本老年学的評価研究（JAGES）の縦断データ解析です。自立した65歳以上の高齢者約2万6,000人を最大6年間追跡したところ、妻と死別した男性は非死別者と比べて死亡リスクが約1.9倍、要介護リスクが約2.9倍、4〜6年後の認知症リスクが約2.3倍に上昇し、直後から抑うつや幸福感低下が見られました。一方で夫と死別した女性では死亡・認知症・要介護リスクの悪化はほぼ確認されず、数年かけて主観的幸福感や生活満足度が増加する傾向が示されました。ただし観察研究であり、夫の介護負担からの解放や食事・地域交流ネットワークの元々の性差といった交絡要因の存在が考察されています。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 1,
+      "decision_number": 2,
+      "series_fit": 1,
+      "concern_id": "later_life",
+      "entry_question": "配偶者に先立たれると男性だけ認知症や死亡リスクが倍増するって本当？",
+      "surprise_line": "シニア世代が、妻を亡くした男性の認知症リスクが2.3倍跳ね上がるデータに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "観察研究の大規模コホートであり因果関係そのものを実証したわけではない点や、昔ながらの家事依存や介護負担の非対称性といった日本特有の社会的背景が幸福感の差を生んでいる可能性を突くことができます。",
+      "hope_material": "男性でも死別直後の孤立や抑うつは時間とともに緩和傾向があるため、死別直後1年間に地域交流や家事支援など社会的孤立を防ぐ手立てがあれば悪化を防げる余地が示されています。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "food_health",
+      "health": true,
+      "jp_news_query": "配偶者 死別 JAGES 千葉大学",
+      "jp_title_anchor": [
+        "配偶者",
+        "死別",
+        "JAGES"
+      ],
+      "announcement_type": "research",
+      "freshness": 1,
+      "overall_score": 2.5,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:46:09",
+      "presented_on": [],
+      "topic_first_date": "2026-02-12",
+      "topic_first_source": "候補 fa5a6217ba のannounced_on（配偶者と死別した日本の高齢者、その後の健康への影響に男女差あ）",
+      "topic_series": "fa5a6217ba",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-26",
+        "title": "配偶者と死別した日本の高齢者、その後の健康への影響に男女差あり",
+        "id": "fa5a6217ba",
+        "source": "Googleニュース（研究 食事 健康 効果）／日経ビジネス電子版"
+      }
+    },
+    {
+      "title": "レモン果汁や酢で ～血糖値の急上昇を抑制（同志社大生命医科学部 八木雅之博士）～｜ニュース",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40aU5TTmR2UUkzOFRHdzFVR1dYU1gxQlFIVWV5dlJBSjZMU1gyMXhoWUE1RzdkcHVlRXg2TmJEd1hlQTNubjhEa0EwTkZNZjJfRTl5V3l5WHU?oc=5",
+      "published": "2026-11-24",
+      "source": "Googleニュース（研究 食事 健康 効果）／糖尿病ネットワーク",
+      "source_kind": "media",
+      "outlet": "糖尿病ネットワーク",
+      "outlet_host": "dm-net.co.jp",
+      "genre_hint": "food_health",
+      "summary": "レモン果汁や酢で ～血糖値の急上昇を抑制（同志社大生命医科学部 八木雅之博士）～｜ニュース（糖尿病ネットワーク）",
+      "id": "87a0c8065d",
+      "sources": [
+        "糖尿病ネットワーク"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.pokkasapporo-fb.jp/company/news/release/200716_01.html",
+          "what_it_states": "健常な20〜30代男女12名を対象に、米飯200g単独、米飯前にレモン果汁15g（水150mL希釈）、レモン果汁30gを摂取した条件で比較。レモン果汁30g（大さじ2杯相当）を米飯前に摂取した条件で食後血糖値の上昇が有意に抑制された"
+        },
+        {
+          "kind": "paper",
+          "url": "https://www.toukastress.jp/webj/article/2020/GS20-22J.pdf",
+          "what_it_states": "健常な20代男女20名を対象に、米飯200g摂取前に穀物酢（酢酸0.63g/1.26g）や唐揚げ＋レモン果汁などの食品素材を摂取した際の組織間質液中グルコース値を測定し、食後血糖上昇の抑制効果を検証した"
+        }
+      ],
+      "announced_on": "2020-07-16",
+      "headline_claim": "レモン果汁や酢を食事に合わせることで食後の血糖値急上昇を抑制できる",
+      "actual_content": "健常な20〜30代の男女12名を対象とした実験で、米飯200gを食べる前にレモン果汁30g（水150mL希釈）を飲んだ場合に食後高血糖の抑制が確認された。また20名を対象とした検証でも、酢酸やレモン果汁を炭水化物より先に摂取することで血糖上昇が緩和する傾向が示されている。ただし被験者は10〜20名規模の若年健常者に限られており、糖尿病患者や高齢者における長期的な予防効果を検証した大規模臨床試験ではない。",
+      "verifiability": 4,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 4,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 2,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "blood_sugar",
+      "entry_question": "レモン果汁や酢をかけると血糖値の急上昇は本当に抑えられる？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "検証されているのは20〜30代の健康な男女12〜20名という極めて小規模な短期試験であり、糖尿病リスクを抱える中高年で実際にどこまで効果があるかはこれだけでは断定できない点。また最新ニュースとして取り上げられているが、一次資料となる研究やプレスリリース自体は2020年のものである点。",
+      "hope_material": "米飯を食べる前にレモン果汁30g（大さじ2杯）または酢を合わせるという、誰でも家庭や外食ですぐに試せる手軽な工夫で食後血糖ピークの抑制が確認されている点。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "food_health",
+      "health": true,
+      "jp_news_query": "八木雅之 レモン果汁 血糖値",
+      "jp_title_anchor": [
+        "レモン果汁",
+        "八木雅之"
+      ],
+      "announcement_type": "research",
+      "freshness": 1,
+      "overall_score": 2.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-11-29",
+      "first_seen_at": "2026-11-29T15:46:25",
+      "presented_on": [],
+      "topic_first_date": "2020-07-16",
+      "topic_first_source": "候補 87a0c8065d のannounced_on（レモン果汁や酢で ～血糖値の急上昇を抑制（同志社大生命医科学）",
+      "topic_series": "87a0c8065d",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-24",
+        "title": "レモン果汁や酢で ～血糖値の急上昇を抑制（同志社大生命医科学部 八木雅之博士）～｜ニュース",
+        "id": "87a0c8065d",
+        "source": "Googleニュース（研究 食事 健康 効果）／糖尿病ネットワーク"
       }
     }
   ]
