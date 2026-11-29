@@ -77846,7 +77846,9 @@
         {
           "kind": "official_blog",
           "url": "https://artificialanalysis.ai/articles/can-language-models-drive-a-humanoid-robot",
-          "what_it_states": "NVIDIA Isaac Sim上で仮想のUnitree G1（29関節・3本指）を最先端LLM9種にPythonコード生成で操作させ家庭・軽工業10課題で評価した。倉庫移動は全モデルが全試行成功したが、食器洗い機のラックに皿を収められたのは全90試行中5回のみで、洗濯物は洗濯機に1枚も入らなかった。総合1位はGPT-6.2 Astra（71.0点、満点達成は100試行中61回）、2位Claude Fable 5.2（57.5点）。箱を棚に運ぶ作業で成功した27回はすべて指でつかめず両手のひらで挟んで持ち上げていた。"
+          "what_it_states": "NVIDIA Isaac Sim上で仮想のUnitree G1（29関節・3本指）を最先端LLM9種にPythonコード生成で操作させ家庭・軽工業10課題で評価した。倉庫移動は全モデルが全試行成功したが、食器洗い機のラックに皿を収められたのは全90試行中5回のみで、洗濯物は洗濯機に1枚も入らなかった。総合1位はGPT-6.2 Astra（71.0点、満点達成は100試行中61回）、2位Claude Fable 5.2（57.5点）。箱を棚に運ぶ作業で成功した27回はすべて指でつかめず両手のひらで挟んで持ち上げていた。",
+          "repaired_url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+          "repair_method": "kl-planner が開いて確認（2026-11-29）"
         }
       ],
       "announced_on": "2026-11-25",
@@ -77887,7 +77889,7 @@
       "overall_score": 3.35,
       "scan_version": "2026-11-07-interest",
       "interest_version": "2026-11-07",
-      "status": "available",
+      "status": "used",
       "excluded_reason": "",
       "scored_at": "2026-11-29",
       "first_seen_at": "2026-11-29T15:44:14",
@@ -77904,7 +77906,8 @@
       },
       "yt_competitors": 1,
       "yt_competitors_checked_at": "2026-11-29T15:55:15",
-      "yt_competitors_query": "Artificial Analysis ロボット"
+      "yt_competitors_query": "Artificial Analysis ロボット",
+      "used_in": "kl062"
     },
     {
       "title": "中国「奇瑞汽車」、人型ロボットを交通警察や病院に導入 高齢者介護にも展開へ",

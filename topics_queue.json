@@ -3591,8 +3591,44 @@
         "emma": "見たい（1位、2案中）。指摘: 驚きの中心は『留守の家に、オートロックの内側まで入って置いていく』ところ",
         "question": "留守でも、ロボットがエレベーターで玄関の前まで荷物を届けるマンション。どこまで来ていて、何がそろえば身近な建物に来る？"
       }
+    },
+    {
+      "episode_id": "kl062",
+      "status": "confirmed",
+      "slot_type": "news",
+      "genre": "humanoid",
+      "health": false,
+      "domain": "life",
+      "concern_id": null,
+      "entry_question": "人型ロボに家事を任せられる日は、いつ来る？",
+      "title": "AIが動かす人型ロボ、倉庫は満点で洗濯物は0枚。家事はいつ？（11月時点）",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-11-25",
+      "references": [
+        {
+          "title": "AA-Robotics-Sim v0.1（Artificial Analysis、仮想の人型ロボットを言語モデルに操作させる評価）",
+          "year": 2026,
+          "venue": "Artificial Analysis（2026年11月25日）",
+          "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+          "source_kind": "official_blog",
+          "is_preprint": false,
+          "institution": "Artificial Analysis"
+        }
+      ],
+      "hook_idea": "最新のAIに人型ロボの体を動かさせたら、倉庫の移動は満点、洗濯物は1枚も洗濯機に入らなかった。",
+      "notes": "2026-11-29 弱い週（本命0）。3案からなるさんが2を選択（Muse経由、re=1795935510.856109）。life/work_relevance 3 でゲート外の条件を外して採用。シミュレーションのみ。候補データの数字（9モデル・皿90回中5回）は一次資料（10モデル・皿100回で6枚、母数の読み方があいまい）と食い違うので、原文で確かめるまで使わない。シリーズ回にはしない。先行事例: Figure の専用モデルは実機で食洗機に皿を入れるデモがある。鮮度期限 12/16。",
+      "topic_pattern": "reversal",
+      "candidate_id": "c5ea586869",
+      "pitch": {
+        "title": "AIが動かす人型ロボ、倉庫は満点で洗濯物は0枚。家事はいつ？（11月時点）",
+        "hook": "大輔「最新のAIに人型ロボの体を動かさせてみた。倉庫の中を歩くのは、全部満点」／沙織「でも洗濯機には、洗濯物を1枚も入れられなかった」",
+        "surprise_line": "家事ロボを待つ人が、最新AIでも倉庫の移動は満点なのに、洗濯物を1枚も洗濯機に入れられないことに驚く",
+        "emma": "見たい（3案中1位）。指摘: 『最新のAI』がどのAIかを最初に一言ほしい"
+      }
     }
   ],
-  "total_topics": 61,
-  "last_updated": "2026-11-24"
+  "total_topics": 62,
+  "last_updated": "2026-11-29"
 }
