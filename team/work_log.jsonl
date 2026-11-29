@@ -715,3 +715,9 @@
 {"ts": "2026-11-29T18:05:30+09:00", "kind": "call", "agent": "kl-art-director", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
 {"ts": "2026-11-29T18:23:19+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "8", "result": "ok", "retries": 0, "note": "音声113＋Shorts5。読みの不一致9行は編集長が判定"}
 {"ts": "2026-11-29T18:37:32+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "10", "result": "retry", "retries": 0, "note": "BGM: 最終検証2回不合格（新曲intro・kl047main）→ライブラリ（kl034 intro/kl037 main/kl043 outro）で合格"}
+{"ts": "2026-11-29T18:41:01+09:00", "kind": "call", "agent": "kl-manager", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T18:41:42+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl062", "step": "11", "result": "ok", "retries": 0, "note": "直してから可: A 持ち帰りの主語（言い過ぎ）B S12の画面74秒 C 字幕の切れ。読みQA 9行は許容"}
+{"ts": "2026-11-29T18:41:45+09:00", "kind": "feedback", "agent": "kl-writer", "episode": "kl062", "source": "manager", "severity": "major", "text": "STEP11: S12持ち帰りの行が一番点の高いAIの成績を『最新のAI』全部の話に聞こえる言い方にしていた（言い過ぎ）"}
+{"ts": "2026-11-29T18:41:45+09:00", "kind": "feedback", "agent": "kl-coordinator", "episode": "kl062", "source": "manager", "severity": "minor", "text": "STEP11: checkの『S12でカフェの静止画が長く続く』の⚠が出たままSTEP11まで進んだ。字幕の語の途中の分割も残っていた"}
+{"ts": "2026-11-29T18:42:21+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T18:42:30+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl062", "step": "5.5", "result": "ok", "retries": 0, "note": "STEP11の直し（S12）差分r8: 直す0。合格"}
