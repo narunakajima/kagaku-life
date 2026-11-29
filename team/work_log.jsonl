@@ -724,3 +724,12 @@
 {"ts": "2026-11-29T18:44:27+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "11", "result": "ok", "retries": 0, "note": "編集長の直し3点を反映・確認しzoom_anchorとDrive格納"}
 {"ts": "2026-11-29T18:56:55+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "12", "result": "retry", "retries": 0, "note": "フレーム確認: 判定の札がまとめのカードに重なる→札は18行目から。Shorts字幕のChatGPT分割を修正し再生成"}
 {"ts": "2026-11-29T19:08:57+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "12", "result": "ok", "retries": 0, "note": "再生成後のフレーム確認OK"}
+{"ts": "2026-11-29T21:06:27+09:00", "kind": "work", "agent": "kl-community", "episode": "kl062", "step": "3.6", "result": "ok", "retries": 0, "note": "未返信コメント0件（進行担当が確認）"}
+{"ts": "2026-11-29T21:06:28+09:00", "kind": "call", "agent": "kl-community", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T21:07:00+09:00", "kind": "call", "agent": "kl-manager", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T21:07:03+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl059", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案OK"}
+{"ts": "2026-11-29T21:07:03+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl060", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案OK"}
+{"ts": "2026-11-29T21:07:03+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl061", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案OK"}
+{"ts": "2026-11-29T21:09:45+09:00", "kind": "work", "agent": "kl-community", "episode": "kl062", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント投稿・固定 kl059/kl060/kl061（kl062は公開後）"}
+{"ts": "2026-11-29T21:09:45+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "進行", "result": "retry", "retries": 0, "note": "報告漏れ: アップロード後にSTEP2の状態記録が遅れStopフックで検知1回／停止なし／承認の取り込みまで 動画確認の回答は受信後すぐ・立ち会いはチャットで即時。ファクトチェック誤検知5回の免除、画像・BGMの作り直し、完成後の直し1回"}
+{"ts": "2026-11-29T21:09:45+09:00", "kind": "applied", "agent": "kl-coordinator", "episode": "kl062", "ids": ["KL2611-06"], "skipped": [], "reason": ""}
