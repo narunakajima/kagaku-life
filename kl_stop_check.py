@@ -25,7 +25,8 @@ import sys
 import time
 from pathlib import Path
 
-STATE = Path(__file__).resolve().parent / "team" / "session_state.json"
+import os
+STATE = Path(os.environ.get("KL_STATE_PATH") or Path(__file__).resolve().parent / "team" / "session_state.json")
 STALE_SEC = 6 * 3600
 
 

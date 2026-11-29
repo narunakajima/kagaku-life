@@ -379,4 +379,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import kl_report
+    kl_report.run_guarded("kl_fact_check.py", main)
