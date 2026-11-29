@@ -802,6 +802,8 @@ def main():
         print(f"❌ {ep_path} がありません", file=sys.stderr)
         sys.exit(1)
     ep = json.loads(ep_path.read_text())
+    import kl_qa_gate
+    kl_qa_gate.preflight("image_qa", args.episode)   # 停止中なら画像を作り始めずに終了コード11（案件D）
 
     out_dir = DESKTOP_DIR / "images"
     DESKTOP_DIR.mkdir(parents=True, exist_ok=True)
@@ -1101,18 +1103,42 @@ def main():
                 r["name"] = out_path.name
                 qa_results.append(r)
 
-    if not args.no_qa and qa_results:
-        ng = [r for r in qa_results if not r["ok"]]
-        print(f"\n画像QA結果: {len(qa_results) - len(ng)}/{len(qa_results)} 件 OK")
-        if ng:
-            print(f"⚠️ 要確認: {len(ng)}件")
-            for r in ng:
-                print(f"  - {r['name']}: " + "; ".join(r["issues"]))
-        qa_report_path = out_dir.parent / "image_qa_result.json"
-        qa_report_path.write_text(
-            json.dumps({"total": len(qa_results), "ng_count": len(ng), "results": qa_results},
-                       ensure_ascii=False, indent=2)
-        )
+    import kl_qa_gate
+    qa_report_path = out_dir.parent / "image_qa_result.json"
+    if args.no_qa:
+        # --no-qa でもQAをしない画像の「生成失敗（画像データなし）」は不合格に拾う（exit 0 の失敗だった）
+        kl_qa_gate.gate("image_qa", args.episode,
+                        fails=[f"{r['name']}: 画像データなし" for r in qa_results if not r.get("ok")])
+    else:
+        # 作り直していない画像の前回のNGを引き継ぐ（引数なし再実行で「既存スキップ＝ok」になって合格扱いになる、
+        # --scenes で一部だけ直すと他のNGが判定から消える、を防ぐ。編集長の指摘、2026-11-29）
+        now_names = {r["name"] for r in qa_results if not r.get("skipped")}   # 既存スキップは今回の判定ではない
+        try:
+            prev = json.loads(qa_report_path.read_text(encoding="utf-8")).get("results", [])
+        except Exception:
+            prev = []
+        carried = [r for r in prev if not r.get("ok") and r.get("name") not in now_names
+                   and (out_dir / str(r.get("name"))).exists()]
+        carried_names = {r["name"] for r in carried}
+        merged = carried + [r for r in qa_results if r["name"] not in carried_names]
+        ng = [r for r in merged if not r["ok"]]
+        if merged:
+            print(f"\n画像QA結果: {len(merged) - len(ng)}/{len(merged)} 件 OK"
+                  + (f"（うち前回のNG {len(carried)}件を引き継ぎ）" if carried else ""))
+            if ng:
+                print(f"⚠️ 要確認: {len(ng)}件")
+                for r in ng:
+                    print(f"  - {r['name']}: " + "; ".join(map(str, r["issues"])))
+            qa_report_path.write_text(
+                json.dumps({"total": len(merged), "ng_count": len(ng), "results": merged},
+                           ensure_ascii=False, indent=2)
+            )
+        # 共通のQA判定（kl_qa_gate、案件D）。不合格: QAがNGのまま上限（MAX_QA_ATTEMPTS）で終えた画像・生成できなかった画像。
+        # 注意: QA自体がAPIエラーで判定できなかった画像（生成済み。目視確認）。連続3回の不合格で停止。
+        kl_qa_gate.gate(
+            "image_qa", args.episode,
+            fails=[f"{r['name']}: " + "; ".join(map(str, r["issues"]))[:120] for r in ng if not r.get("qa_error")],
+            warns=[f"{r['name']}: QA判定できず（目視確認）" for r in ng if r.get("qa_error")])
 
     print(f"\n完了。保存先: {out_dir}")
 

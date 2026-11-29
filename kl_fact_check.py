@@ -255,7 +255,37 @@ def check_health_tone(client: genai.Client, ep: dict, retries: int = 3) -> dict:
             return {"issues": [], "overall": "caution", "reasoning": f"チェックに失敗（{retries}回試行）: {e}"}
 
 
+def _unjudged(v: dict) -> bool:
+    """Gemini 呼び出しの失敗・解析失敗で判定できなかった結果（overall は caution で返るため、exit 0 の失敗になっていた）。"""
+    r = str(v.get("reasoning", ""))
+    return r.startswith("Gemini呼び出しが") or r.startswith("チェックに失敗") or r.startswith("Geminiの応答をJSONとして解析できなかった")
+
+
+def gate_fact_check(episode_id: str, results: list, health_tone: dict, jargon_hits: list) -> None:
+    """共通のQA判定（kl_qa_gate）へ。不合格: high_risk の資料・健康の語り方が high_risk・判定できなかった資料。
+    注意（合否に影響しない）: caution の資料・専門用語の混入。不合格なら終了コード10（上限到達で11）で止まる。"""
+    fails, warns = [], []
+    for r in results:
+        tag = f"資料[{r.get('reference_index')}]"
+        if r.get("overall") == "high_risk":
+            fails.append(f"{tag} high_risk: " + "; ".join(map(str, r.get("issues", [])))[:120])
+        elif _unjudged(r):
+            fails.append(f"{tag} 判定できなかった（API失敗）。--ref {r.get('reference_index')} で照合し直す")
+        elif r.get("overall") == "caution":
+            warns.append(f"{tag} caution")
+    if health_tone:
+        if health_tone.get("overall") == "high_risk":
+            fails.append("健康の語り方 high_risk")
+        elif _unjudged(health_tone):
+            fails.append("健康の語り方を判定できなかった（API失敗）。再実行する")
+    warns += [f"専門用語: {h}" for h in jargon_hits or []]
+    import kl_qa_gate
+    kl_qa_gate.gate("fact_check", episode_id, fails=fails, warns=warns)
+
+
 def run(episode_id: str, only_refs: "list | None" = None, timeout_ms: "int | None" = None):
+    import kl_qa_gate
+    kl_qa_gate.preflight("fact_check", episode_id)   # 停止中なら課金のある照合を始めずに終了コード11（案件D）
     if not API_KEY:
         print("❌ GEMINI_API_KEY が設定されていません", file=sys.stderr)
         sys.exit(1)
@@ -338,6 +368,7 @@ def run(episode_id: str, only_refs: "list | None" = None, timeout_ms: "int | Non
         out_path.write_text(json.dumps(prev, ensure_ascii=False, indent=2))
         print(f"\n=== 資料 {only_refs} だけを照合し直した。全体: ok={total['ok']} caution={total['caution']} "
               f"high_risk={total['high_risk']} ===\n結果を保存しました: {out_path}")
+        gate_fact_check(episode_id, merged, prev.get("health_tone") or {}, prev.get("jargon_hits") or [])
         return
 
     jargon_hits = check_jargon(scenes)
@@ -366,6 +397,7 @@ def run(episode_id: str, only_refs: "list | None" = None, timeout_ms: "int | Non
                    ensure_ascii=False, indent=2)
     )
     print(f"\n結果を保存しました: {out_path}")
+    gate_fact_check(episode_id, results, health_tone, jargon_hits)
 
 
 def main():

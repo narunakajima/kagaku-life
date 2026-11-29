@@ -50,6 +50,8 @@ import os
 
 ROOT = Path(__file__).resolve().parent
 STATE = Path(os.environ.get("KL_STATE_PATH") or ROOT / "team" / "session_state.json")
+QA_FAIL_EXIT = 10   # kl_qa_gate: QA不合格（直して再実行）。run_guarded は二重に報告しない
+QA_HALT_EXIT = 11   # kl_qa_gate: 上限到達で停止（gate が報告済み）
 SLACK_CONFIG = Path.home() / ".config" / "handoff-poller" / "slack.json"   # kl_related_auto.py と同じ設定
 
 
@@ -95,7 +97,7 @@ def _post_cc_reports(text):
         return False
 
 
-def record_failure(case, step, reason, script="", post=True):
+def record_failure(case, step, reason, script="", post=True, quiet=False):
     """失敗を状態（state=failed・理由・時刻）に記録し、同じ内容を1行で #cc-reports に投稿する。
     返り値: (1行の文面, 投稿できたか)。Stop フックの判定材料（active_case・waiting・pending_next・updated_at）は
     変えない。案件IDは failure.case にだけ書く。投稿結果は failure.posted に残し、投稿できなかったときは
@@ -105,7 +107,7 @@ def record_failure(case, step, reason, script="", post=True):
     msg = line(case or "-", "step_failed", step, script or "-", "failed", "原因確認と再実行", "-", "要確認",
                "なし") + f" / reason={reason}"
     ok = _post_cc_reports(msg) if post else False
-    if not ok:
+    if not ok and not quiet:
         print("▼ 失敗報告が #cc-reports に届いていない。この1行を投稿すること:\n" + msg, file=sys.stderr)
     s = load()
     s["state"] = "failed"
@@ -140,7 +142,7 @@ def run_guarded(script, fn, step=None, case=None):
     try:
         return fn()
     except SystemExit as e:
-        if e.code not in (None, 0):
+        if e.code not in (None, 0, QA_FAIL_EXIT, QA_HALT_EXIT):   # 10/11 は kl_qa_gate が記録・報告済み
             try:
                 record_failure(case or _guess_case(sys.argv), step or script, f"exit={e.code}", script)
             except Exception:

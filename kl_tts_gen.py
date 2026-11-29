@@ -273,6 +273,21 @@ def synth(client: genai.Client, text: str, voice_name: str, out_path: Path, narr
     return True
 
 
+def gate_tts(episode: str, failed: list, reading_log: dict) -> None:
+    """共通のQA判定（kl_qa_gate、案件D）へ。これまで exit 0 で通っていた「音声を作れなかった行」（API失敗の上限）を
+    不合格にする。連続3回の不合格（同じ案件のTTS工程）で停止。不合格は終了コード10、停止は11。
+    読みの不一致が作り直し上限後も残った行は、不合格にせず注意（warns）として記録する（編集長ケビンの判断、2026-11-29）:
+    誤検知が多く、作り直しても変わらない（スタンプがあり再実行されない）ため。判定は従来どおり STEP 11 で
+    編集長が reading_qa.json を見て行う。【数字】の不一致は注意の先頭に並べる。"""
+    import kl_qa_gate
+    fails = [f"{n} 音声を作れなかった" for n in failed]
+    bad = [(n, r) for n, r in sorted((reading_log or {}).items()) if not r.get("ok", True)]
+    bad.sort(key=lambda x: not any(d.get("number") for d in x[1].get("mismatches", [])))   # 【数字】を先頭に（安定ソート）
+    warns = [("【数字】" if any(d.get("number") for d in r.get("mismatches", [])) else "") + f"{n} 読みの不一致が残った"
+             for n, r in bad]
+    kl_qa_gate.gate("tts", episode, fails=fails, warns=warns)
+
+
 def guard_desktop_episode(desktop_dir: Path, episode: str) -> None:
     """Desktopに別エピソードの素材が残っているまま生成を始めると、.current_episode が新しいエピソードに
     書き換わり、kl_finalize.py の取り違え防止（マーカー照合）をすり抜けて、残っていた素材が新しい
@@ -435,6 +450,7 @@ def run_dialogue(args, ep: dict, ep_path: Path, client) -> None:
         print(f"\n読み照合QA: {len(reading_log)}行の記録 → {reading_log_path}"
               + (f"（不一致が残った行 {n}）" if n else "（不一致なし）")
               + f"、読みの取得 {reading_qa.llm_calls}回")
+    gate_tts(args.episode, failed, reading_log)
     print(f"\n完了。保存先: {out_dir}")
 
 
@@ -457,6 +473,9 @@ def main():
     global MODEL
     MODEL = TTS_MODELS[args.tts_model]
     print(f"TTSモデル: {MODEL}")
+
+    import kl_qa_gate
+    kl_qa_gate.preflight("tts", args.episode)   # 上限到達で停止中なら、課金のある処理を始めずに終了コード11で止まる（案件D）
 
     # 初見レビューの確認は、APIキーの確認・ファイルの書き込み・API呼び出しより先に行う（2026-10-19）
     _ep_path = BASE_DIR / "episodes" / f"{args.episode}.json"
@@ -514,6 +533,7 @@ def main():
     # 「生成済みならスキップ」（2026-09-04〜、sc_tts_gen.pyと同じ考え方）:
     # --scenes未指定のフル実行では、既に音声が存在するシーンは再生成しない。
     skip_existing = target_ids is None and not args.force
+    legacy_failed = []
 
     if not shorts_only:
         for scene in ep["scenes"]:
@@ -527,7 +547,8 @@ def main():
             narrator = scene["narrator"]
             voice_name = voices[narrator]
             style_override = persona_style if narrator == "persona" else None
-            synth(client, scene["narration"], voice_name, out_path, narrator=narrator, style_override=style_override)
+            if not synth(client, scene["narration"], voice_name, out_path, narrator=narrator, style_override=style_override):
+                legacy_failed.append(out_path.name)
 
     if shorts_only or args.scenes is None:
         # 本編シーンと一言一句同じナレーションなら、別々に生成し直さず本編の
@@ -554,8 +575,10 @@ def main():
                     continue
                 voice_name = voices[s["narrator"]]
                 style_override = persona_style if s["narrator"] == "persona" else None
-                synth(client, s["narration"], voice_name, out_path, narrator=s["narrator"], style_override=style_override)
+                if not synth(client, s["narration"], voice_name, out_path, narrator=s["narrator"], style_override=style_override):
+                    legacy_failed.append(out_path.name)
 
+    gate_tts(args.episode, legacy_failed, {})
     print(f"\n完了。保存先: {out_dir}")
 
 

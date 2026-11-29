@@ -2662,6 +2662,8 @@ def main():
     ap.add_argument("--rounds", type=int, help="review-pass: 初見レビューを何周して合格したか")
     ap.add_argument("--report", help="review-pass: 合格した回の初見レビュー結果のパス")
     ap.add_argument("--episode", required=True)
+    ap.add_argument("--no-gate", action="store_true",
+                    help="check: 直しの回数の上限（kl_qa_gate、案件D）に数えない。過去回の回帰確認・試し実行用")
     ap.add_argument("--path", help="episodes/ 以外のJSONを確認するとき（試し書き・テスト用）。指定したファイルに narration を同期する")
     args = ap.parse_args()
     path = Path(args.path) if args.path else BASE_DIR / "episodes" / f"{args.episode}.json"
@@ -2744,7 +2746,13 @@ def main():
         print(f"❌ {len(errs)}件の問題:")
         for e in errs:
             print("  - " + e)
+        if not args.path and not args.no_gate:   # 実エピソードのときだけ、直しの回数に上限を設ける（案件D。--path・--no-gate は従来どおり exit 1）
+            import kl_qa_gate
+            kl_qa_gate.gate("script_check", args.episode, fails=errs, warns=episode_warnings(ep) + rw)
         sys.exit(1)
+    if not args.path and not args.no_gate:
+        import kl_qa_gate
+        kl_qa_gate.gate("script_check", args.episode, warns=episode_warnings(ep) + rw)
     print("✅ 構造チェックOK（narration/narrator を同期しました）")
 
 
