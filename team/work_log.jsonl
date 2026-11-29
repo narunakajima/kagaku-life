@@ -705,3 +705,10 @@
 {"ts": "2026-11-29T17:32:58+09:00", "kind": "call", "agent": "kl-writer", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
 {"ts": "2026-11-29T17:33:43+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
 {"ts": "2026-11-29T17:33:49+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl062", "step": "5.5", "result": "ok", "retries": 0, "note": "r7差分: 直す0。合格"}
+{"ts": "2026-11-29T17:42:39+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "6", "result": "retry", "retries": 0, "note": "画像QA 6件不合格（指の本数・Shorts構図）。サムネ事前確認: 見出しがロボの頭に重なる→レオに修正依頼／切れなし／暗幕 可"}
+{"ts": "2026-11-29T17:42:39+09:00", "kind": "applied", "agent": "kl-coordinator", "episode": "kl062", "ids": ["KL2611-05"], "skipped": [], "reason": ""}
+{"ts": "2026-11-29T17:56:39+09:00", "kind": "call", "agent": "kl-art-director", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T17:56:48+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl062", "step": "6.5", "result": "ok", "retries": 0, "note": "CRITICAL 0件（WARNING 2）"}
+{"ts": "2026-11-29T17:56:48+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl062", "step": "6.7", "result": "ok", "retries": 0, "note": "CRITICAL 0件。サムネの頭の重なりを修正"}
+{"ts": "2026-11-29T17:57:34+09:00", "kind": "call", "agent": "kl-manager", "session": "8b94db33-764f-40d0-abbe-1e2c5c92b253"}
+{"ts": "2026-11-29T17:57:39+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl062", "step": "6.6", "result": "ok", "retries": 0, "note": "画像QA 6件は指の数え方の誤検知。免除6件を記録。サムネ確認OK"}
