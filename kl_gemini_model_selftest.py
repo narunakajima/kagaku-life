@@ -18,6 +18,28 @@ from google import genai
 
 import kl_gemini_model as gm
 
+if "--ids" in sys.argv:
+    # 2026-11-29 案件E: API を呼ばないダミー検証。固定IDの値が従来から変わっていないことと、各スクリプトが集約元を参照していること。
+    assert gm.tts_models() == {"lite": "gemini-3.8-flash-lite-tts", "flash": "gemini-3.8-flash-tts"}, gm.tts_models()
+    assert gm.TTS_LEGACY_SIG_MODEL == "gemini-3.8-flash-tts"
+    assert gm.image_model() == "gemini-nano-banana-2.1"
+    assert gm.bgm_tag_model() == "gemini-3.1-pro-preview"
+    os.environ["KL_GEMINI_IMAGE_MODEL"] = "models/x-image"
+    assert gm.image_model() == "x-image"          # 環境変数での上書きと models/ 除去
+    del os.environ["KL_GEMINI_IMAGE_MODEL"]
+    import re
+    from pathlib import Path
+    base = Path(__file__).parent
+    for f in ("kl_tts_gen.py", "kl_voice_recommend.py", "kl_image_gen.py", "kl_cast_gen.py", "kl_bgm_tag_library.py"):
+        src = (base / f).read_text(encoding="utf-8")
+        code = "\n".join(l for l in src.splitlines() if not l.lstrip().startswith("#"))
+        code = re.sub(r'""".*?"""', "", code, flags=re.S)
+        # コメント・docstring を除いたコードに gemini-*/nano-banana のID直書きが無いこと
+        assert not re.search(r'["\']gemini-[0-9a-z.-]+["\']', code), f"{f} にID直書きが残っている"
+        assert "kl_gemini_model" in src, f"{f} が集約元を import していない"
+    print("ids OK")
+    sys.exit(0)
+
 key = os.environ.get("GEMINI_API_KEY_KL") or os.environ.get("GEMINI_API_KEY", "")
 if not key:
     sys.exit("APIキーが環境変数にありません")

@@ -27,6 +27,7 @@ import os
 import sys
 from pathlib import Path
 
+import kl_gemini_model as gm
 from google import genai
 from google.genai import types
 from PIL import Image, ImageFilter
@@ -39,7 +40,7 @@ OUT_DIR = BASE_DIR / "assets" / "cast"
 RAW_DIR = OUT_DIR / "raw"
 
 API_KEY = os.environ.get("GEMINI_API_KEY_KL") or os.environ.get("GEMINI_API_KEY", "")
-MODEL = "gemini-nano-banana-2.1"
+MODEL = gm.image_model()   # 2026-11-29 案件E: ID は kl_gemini_model.py に集約
 
 KEY_COLOR = (255, 0, 255)
 # 立ち絵の最終サイズ（高さ固定、幅は内容に合わせて切り詰める）

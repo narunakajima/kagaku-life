@@ -34,7 +34,7 @@ API_KEY = os.environ.get("GEMINI_API_KEY_KL") or os.environ.get("GEMINI_API_KEY"
 # （Fable 5.1監査の指摘）。本番と同じモデルに統一する。
 # 2026-09-28: kl_tts_gen.pyのgemini-3.8-flash-tts移行に合わせて更新（本番と同一モデルを維持）。
 # 2026-11-15: 本番既定を Flash に戻した（Lite化は保留、指示 2026-11-15-003）。--tts-model lite で Lite。
-TTS_MODELS = {"lite": "gemini-3.8-flash-lite-tts", "flash": "gemini-3.8-flash-tts"}
+TTS_MODELS = gm.tts_models()   # 2026-11-29 案件E: ID は kl_gemini_model.py に集約
 TTS_MODEL = TTS_MODELS["flash"]
 RECOMMEND_MODEL = gm.primary()
 MAX_RETRIES = 5  # TTSは稀にfinish_reason=OTHERで空データを返すことがある

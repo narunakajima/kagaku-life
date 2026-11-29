@@ -39,6 +39,32 @@ LIGHT_CANDIDATES = [
     "gemini-3.5-flash-lite",
 ]
 
+# --- TTS・画像生成・BGMタグ付け用の固定ID（2026-11-29 案件E。値は従来のまま、参照だけここに集約） ---
+# これらは自動フォールバックしない（候補外は素通し）。声・画風・タグ品質が黙って変わるのを避けるため。
+# 環境変数での上書きは検証用（KL_GEMINI_TTS_FLASH / KL_GEMINI_TTS_LITE / KL_GEMINI_IMAGE_MODEL / KL_BGM_TAG_MODEL）。
+TTS_MODELS = {"lite": "gemini-3.8-flash-lite-tts", "flash": "gemini-3.8-flash-tts"}
+TTS_LEGACY_SIG_MODEL = "gemini-3.8-flash-tts"   # TTSキャッシュ署名の旧モデル（切替前の既存キャッシュ用。値を変えない）
+IMAGE_MODEL = "gemini-nano-banana-2.1"
+BGM_TAG_MODEL = "gemini-3.1-pro-preview"        # タグ付けだけ Pro 固定（ユーザー決定 2026-11-10）
+
+
+def tts_models() -> dict:
+    d = dict(TTS_MODELS)
+    for k, ev in (("flash", "KL_GEMINI_TTS_FLASH"), ("lite", "KL_GEMINI_TTS_LITE")):
+        v = _strip(os.environ.get(ev, "").strip())
+        if v:
+            d[k] = v
+    return d
+
+
+def image_model() -> str:
+    return _strip(os.environ.get("KL_GEMINI_IMAGE_MODEL", "").strip()) or IMAGE_MODEL
+
+
+def bgm_tag_model() -> str:
+    return _strip(os.environ.get("KL_BGM_TAG_MODEL", "").strip()) or BGM_TAG_MODEL
+
+
 LOG_FILE = BASE_DIR / "gemini_model_fallback.log"      # 追記ログ（コミットしない）
 NOTE_FILE = BASE_DIR / "model_fallback.txt"            # 今回の実行での切替メモ（Actions が Slack に出す。コミットしない）
 

@@ -75,10 +75,10 @@ QA_MODEL = gm.primary()  # ナレーション音声が台本通りか判定す�
 # client.models.generate_content に戻してよい。
 # 2026-11-15: 本番の既定を Flash に戻した（Lite化は保留、指示 2026-11-15-003）。Lite は --tts-model lite で選べる。
 # モデルIDは公式モデル一覧（aistudio.google.com/docs/models）で確認。
-TTS_MODELS = {"lite": "gemini-3.8-flash-lite-tts", "flash": "gemini-3.8-flash-tts"}
+TTS_MODELS = gm.tts_models()   # 2026-11-29 案件E: ID は kl_gemini_model.py に集約
 DEFAULT_TTS_MODEL_KEY = "flash"
 # キャッシュ署名にモデルを含めない（=従来の署名の）モデル。切替前に作った既存キャッシュはこのモデルのもの。
-LEGACY_SIG_MODEL = "gemini-3.8-flash-tts"
+LEGACY_SIG_MODEL = gm.TTS_LEGACY_SIG_MODEL
 MODEL = TTS_MODELS[DEFAULT_TTS_MODEL_KEY]
 MODEL_REST_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
 REQUEST_TIMEOUT_MS = 60_000

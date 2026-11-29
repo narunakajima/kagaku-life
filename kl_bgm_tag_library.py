@@ -41,7 +41,7 @@ API_KEY = os.environ.get("GEMINI_API_KEY_KL") or os.environ.get("GEMINI_API_KEY"
 # タグ付けだけ Pro 固定（Flash は dreamy が付きやすく role_fit が空になる。ユーザー決定 2026-11-10 指示007）。
 # -latest 系は使わない。モデル不存在(404)でも Flash へ自動フォールバックしない（タグ品質が黙って落ちるため）。
 # → kl_gemini_model.wrap_client は使わず、404 は止めて異常終了する。
-DEFAULT_MODEL = os.environ.get("KL_BGM_TAG_MODEL", "gemini-3.1-pro-preview")
+DEFAULT_MODEL = gm.bgm_tag_model()
 CLIP_SECONDS = 90
 
 PROMPT = """あなたは番組のBGMを整理する音楽担当です。添付の音声（曲の頭90秒）を実際に聴いて、次のJSONだけを出力してください。
