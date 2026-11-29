@@ -10,7 +10,7 @@
   "health": false,
   "topic_pattern": "reversal",
   "episode_title": "ChatGPTのような文章のAIが人型ロボの「頭」になったら、皿洗いや洗濯を任せられる日はいつ来る？ 残りの壁はどこ？",
-  "youtube_title": "ChatGPT級のAIで人型ロボ、歩くのは満点・洗濯物0枚。家事はいつ？（11月時点）",
+  "youtube_title": "ピアノは弾けても洗濯物は入れられない。AIの人型ロボ、家事はいつ？（11月時点）",
   "entry_question": "ChatGPTのような文章のAIが人型ロボの「頭」になったら、皿洗いや洗濯を任せられる日はいつ来る？ 残りの壁はどこ？",
   "claim_verdict": {
     "dreamer": "soon",
@@ -21,11 +21,11 @@
     "skeptic": "pending"
   },
   "hook_lines": [
-    "最新AIが人型ロボを操作",
+    "AI 10種類が人型ロボを操作",
     "洗濯物は100回で0枚"
   ],
   "thumbnail_prompt": "A bright, simple virtual laundry room that clearly looks like a computer simulation (clean synthetic 3D-rendered surfaces, perfectly even lighting, a faint thin grid pattern on the floor), continuous across the whole frame with no panels, boxes or borders. The top 38% of the frame is only a plain softly lit wall — nothing important there. The bottom 30% is ONLY the empty plain floor with the faint grid. Keep the left 25% and the right 25% quiet and uncluttered. Main subject, LARGE and clearly visible, centered, in the middle band between 40% and 68% of the frame height: a slim child-height humanoid robot with silver-gray shell panels, dark mechanical joints, a dark gray rounded helmet-like head with a single glowing light-blue horizontal light band and no face, and black three-fingered hands, standing beside a white front-loading washing machine with its round door wide open, holding a single colorful towel awkwardly pinched between its two flat palms, the towel slipping. A wooden chair with a small pile of clothes right next to it. Hopeful and slightly comic. No people, no text, no logos.",
-  "thumbnail_headline": "歩くのは満点\n洗濯物は0枚",
+  "thumbnail_headline": "ピアノは弾ける\n洗濯物は入れられない",
   "thumbnail_exprs": {
     "dreamer": "surprised",
     "skeptic": "doubt"
@@ -121,11 +121,11 @@
       "lines": [
         {
           "speaker": "dreamer",
-          "text": "人型ロボの体を動かさせた。歩くのは、どのAIも満点。",
+          "text": "人型ロボを動かさせた。ピアノを10回とも弾けたAIもある。",
           "expression": "excited"
         }
       ],
-      "narration": "大輔「人型ロボの体を動かさせた。歩くのは、どのAIも満点。」",
+      "narration": "大輔「人型ロボを動かさせた。ピアノを10回とも弾けたAIもある。」",
       "narrator": "dialogue"
     },
     {
@@ -139,11 +139,11 @@
       "lines": [
         {
           "speaker": "skeptic",
-          "text": "でも洗濯物は0枚。お皿も、100回で6枚だけ。",
+          "text": "洗濯物入れは全敗。お皿が食洗機に入ったのは100回で6枚。",
           "expression": "doubt"
         }
       ],
-      "narration": "沙織「でも洗濯物は0枚。お皿も、100回で6枚だけ。」",
+      "narration": "沙織「洗濯物入れは全敗。お皿が食洗機に入ったのは100回で6枚。」",
       "narrator": "dialogue"
     },
     {
@@ -1243,8 +1243,13 @@
   ],
   "beginner_review": {
     "passed_at": "2026-11-29",
-    "rounds": 4,
-    "report": "script_prep/review_reports/kl062_beginner_review_r4.md",
-    "lines_digest": "953ba93d06e0"
+    "rounds": 7,
+    "report": "script_prep/review_reports/kl062_beginner_review_r7.md",
+    "lines_digest": "3688965ed933",
+    "rechecked_scenes": [
+      "1",
+      "2",
+      "3"
+    ]
   }
 }
