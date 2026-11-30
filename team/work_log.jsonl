@@ -733,3 +733,69 @@
 {"ts": "2026-11-29T21:09:45+09:00", "kind": "work", "agent": "kl-community", "episode": "kl062", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント投稿・固定 kl059/kl060/kl061（kl062は公開後）"}
 {"ts": "2026-11-29T21:09:45+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl062", "step": "進行", "result": "retry", "retries": 0, "note": "報告漏れ: アップロード後にSTEP2の状態記録が遅れStopフックで検知1回／停止なし／承認の取り込みまで 動画確認の回答は受信後すぐ・立ち会いはチャットで即時。ファクトチェック誤検知5回の免除、画像・BGMの作り直し、完成後の直し1回"}
 {"ts": "2026-11-29T21:09:45+09:00", "kind": "applied", "agent": "kl-coordinator", "episode": "kl062", "ids": ["KL2611-06"], "skipped": [], "reason": ""}
+{"ts": "2026-11-30T06:45:11+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "1 トピック確定（指定ネタ）", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-11-30T06:52:49+09:00", "kind": "applied", "agent": "kl-planner", "episode": "kl063", "ids": ["KL2611-01"], "skipped": [], "reason": ""}
+{"ts": "2026-11-30T06:53:17+09:00", "kind": "call", "agent": "kl-planner", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T06:54:21+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T06:54:24+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl063", "step": "1.5", "result": "ok", "retries": 0, "note": "見たい2／見たくない1。順位 案3(使い続けるか)>案1(使い分け)>案2(つながる先)（question.mdの番号）"}
+{"ts": "2026-11-30T06:56:37+09:00", "kind": "call", "agent": "kl-manager", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T06:56:43+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl063", "step": "1.5", "result": "ok", "retries": 0, "note": "推奨=案3(使い続けるか。問いを『何を残し何をやめたか』に修正)、次点=案1。エマを採用。STEP2前にT1動画・T2原文・日本の試用報告・Sparkの確認"}
+{"ts": "2026-11-30T06:57:00+09:00", "kind": "feedback", "agent": "kl-planner", "episode": "kl048", "source": "qa", "severity": "minor", "text": "kl048の調査で日本で同じことができる大手(Google Gemini Spark、7/29に日本公式ブログ)を確かめておらず、『大手4社』の紹介から抜けた(kl063のSTEP1.5でミアが発見、編集長が確認)。型9はkl059後に追加済みで今回は機能した"}
+{"ts": "2026-11-30T07:13:22+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl048", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメントに Gemini Spark の補足を追記（2026-11-30、Muse経由の承認 re=1795989416.136079）。文面は承認案のうち日付表記のみ12月→11月に修正。固定は維持を画面で確認"}
+{"ts": "2026-11-30T07:15:37+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl063", "step": "1.5", "result": "ok", "retries": 0, "note": "選ばれた案=案1(一つで足りるか、提示番号2)。落とした型: 5・6／7／9・6／1・9"}
+{"ts": "2026-11-30T07:15:37+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "1.5 問いゲート確定", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-11-30T07:26:48+09:00", "kind": "applied", "agent": "kl-planner", "episode": "kl063", "ids": [], "skipped": ["KL2611-01"], "reason": "資料確認の工程でベスト3を出さないため（Shorts 1カット目の数字の根拠は sources の G1 に残した）"}
+{"ts": "2026-11-30T07:27:15+09:00", "kind": "call", "agent": "kl-planner", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T07:27:21+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl063", "step": "1.5", "result": "ok", "retries": 0, "note": "台本前の資料確認 script_prep/kl063_sources.md"}
+{"ts": "2026-11-30T07:43:42+09:00", "kind": "applied", "agent": "kl-writer", "episode": "kl063", "ids": ["KL2611-02", "KL2611-07"], "skipped": [], "reason": ""}
+{"ts": "2026-11-30T07:44:26+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T07:44:33+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl063", "step": "2", "result": "ok", "retries": 0, "note": "台詞4873字・14シーン。規則・チェックリスト18項目の報告あり。規則ファイルはパス指定で全文を読ませた"}
+{"ts": "2026-11-30T07:55:58+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "4", "result": "ok", "retries": 0, "note": "ok8 caution2 high_risk0。S12カードを『日本は7月に有料向けで開始』に修正(ヘルプは米国のベータが5月)。残る注意2件は照合済み: ref4の引用はryandoser.comに一字一句あり(curlで確認)=誤検知、ref9の7月は日本公式ブログ(ref10)が根拠"}
+{"ts": "2026-11-30T08:00:45+09:00", "kind": "call", "agent": "kl-script-reviewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:00:49+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl063", "step": "5", "result": "ok", "retries": 0, "note": "GO。論点3のカタログ化解消、Geminiタスクを発表時の説明に、4775字。事実の言い方・グラフ表記を変更"}
+{"ts": "2026-11-30T08:09:54+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "4", "result": "ok", "retries": 0, "note": "再実行ok(注意のみ)。ref4の引用は本文H2直下に一字一句あり=誤検知。ref9カードの7月は出典違いになるため改名の記載に修正"}
+{"ts": "2026-11-30T08:09:54+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "4.5", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-11-30T08:12:14+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:12:26+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "r1 致命的0・直す9"}
+{"ts": "2026-11-30T08:17:38+09:00", "kind": "applied", "agent": "kl-writer", "episode": "kl063", "ids": ["KL2611-02", "KL2611-07"], "skipped": [], "reason": ""}
+{"ts": "2026-11-30T08:18:31+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:18:43+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl063", "step": "5.5", "result": "retry", "retries": 0, "note": "r1反映(全18件)。グラフの足し算(0.5+1)と為替換算を戻すよう差し戻し"}
+{"ts": "2026-11-30T08:19:27+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:27:50+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "4", "result": "ok", "retries": 0, "note": "指摘反映後の再照合ok9・caution1(ref4の引用は本文に一字一句あり=誤検知)"}
+{"ts": "2026-11-30T08:29:40+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:29:46+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "差分r2 前回9件すべて直った・致命的0・新規直す1・できれば7"}
+{"ts": "2026-11-30T08:31:18+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:31:22+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "差分r2の指摘8件反映(S06,07,12,13)"}
+{"ts": "2026-11-30T08:40:22+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:41:46+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:41:52+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "差分2回目 前回8件すべて直った・致命的0・直す1・できれば3"}
+{"ts": "2026-11-30T08:43:45+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:43:50+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "差分2回目の指摘反映と同種の全文確認。5076字"}
+{"ts": "2026-11-30T08:53:13+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:53:16+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "差分3回目 前回4件すべて直った・致命的0・直す1・できれば3"}
+{"ts": "2026-11-30T08:54:38+09:00", "kind": "call", "agent": "kl-manager", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T08:54:47+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "差分3回上限。残【直す】1(S10 ミューズ移行と結論の食い違い)は、結論をT4原文(Don't go get a subscription / use the one you're already in)どおり『新しく契約を増やすな。払っているものを使え』に言い換え4日半→数日。4回目の差分レビューは省略して許容、合格記録へ。理由は資料に無いので作らない。できれば3件は任意。尺は削らない"}
+{"ts": "2026-11-30T08:55:13+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T09:04:00+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "合格(全文1・差分3、編集長判断)。ファクトチェック注意2件は照合済み"}
+{"ts": "2026-11-30T09:05:07+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T09:05:16+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl063", "step": "5.6", "result": "ok", "retries": 0, "note": "パッケージ評価 上位5>6>4、最下位3"}
+{"ts": "2026-11-30T09:06:24+09:00", "kind": "call", "agent": "kl-manager", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T09:06:31+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl063", "step": "5.6", "result": "ok", "retries": 0, "note": "F（決め手は性能より『もう払っている契約』？）。約束はS10・S13で回収。エマ1位のEは約束がS09だけで本題に入らないため次点。冒頭は変更なし"}
+{"ts": "2026-11-30T09:13:33+09:00", "kind": "applied", "agent": "kl-coordinator", "episode": "kl063", "ids": ["KL2611-05"], "skipped": [], "reason": ""}
+{"ts": "2026-11-30T09:13:33+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "6", "result": "ok", "retries": 0, "note": "画像20/20 OK。サムネ事前確認: 見出しが主題の掲示板の上段に重なっていた→背景を下げて再生成し解消／1語・切れ なし／暗幕 可"}
+{"ts": "2026-11-30T09:17:39+09:00", "kind": "call", "agent": "kl-art-director", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T09:17:43+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl063", "step": "6.5", "result": "ok", "retries": 0, "note": "可読性3件修正(グラフ注記のはみ出し、まとめカードの切れ端箇条書き、step_card足元のはみ出し)"}
+{"ts": "2026-11-30T09:17:43+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl063", "step": "6.7", "result": "ok", "retries": 0, "note": "CRITICAL 0件。要相談: 体験記の種類見出し/S14写真の演出"}
+{"ts": "2026-11-30T09:42:52+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T09:43:03+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "S13再確認 致命的0・直す2・できれば6"}
+{"ts": "2026-11-30T09:43:39+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T09:43:52+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T09:44:39+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T09:44:48+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl063", "step": "5.5", "result": "ok", "retries": 0, "note": "S10・12・13の差分: 前回3点解消・致命的0。直す1は前後不足(記者はS09で紹介済み)で進行担当が不採用"}
+{"ts": "2026-11-30T09:47:38+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "8", "result": "ok", "retries": 0, "note": "121行。読みの注意4件はSTEP11で編集長が判定。合格後の聞こえ方の直し(主に・デュエット・渡すもの)でS10/12/13を再確認・再合格"}
+{"ts": "2026-11-30T09:50:15+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "9", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-11-30T10:01:36+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "10", "result": "retry", "retries": 0, "note": "新曲mainが最終検証で不合格→ライブラリに切替(2回失敗ルール)。intro kl037/main kl047/outro kl041 合格。introのボーカル指摘はproモデルで声なし確認"}
+{"ts": "2026-11-30T10:04:22+09:00", "kind": "call", "agent": "kl-manager", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-11-30T10:04:36+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl063", "step": "11", "result": "ok", "retries": 0, "note": "GO。読みQA不一致4行は期待読みの誤りで許容。体験記カードの見出しを体験記に。kl048固定コメントの直し文案あり"}
+{"ts": "2026-11-30T10:15:54+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "12", "result": "ok", "retries": 0, "note": "本編13:30・Shorts28秒。フレーム確認で問題なし。周回: 初見 全文1+差分3+聞こえ方の再確認2。進行: 報告漏れ0/停止0(Stopフック指摘1回、待ち状態の記録漏れ)/承認の取り込み約2分"}
+{"ts": "2026-11-30T11:40:58+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl063", "step": "13", "result": "ok", "retries": 0, "note": ""}

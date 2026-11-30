@@ -3628,8 +3628,152 @@
         "emma": "見たい（3案中1位）。指摘: 『最新のAI』がどのAIかを最初に一言ほしい",
         "question": "ChatGPTのような文章のAIが人型ロボの「頭」になったら、皿洗いや洗濯を任せられる日はいつ来る？ 残りの壁はどこ？"
       }
+    },
+    {
+      "episode_id": "kl063",
+      "status": "produced",
+      "slot_type": "news",
+      "genre": "ai",
+      "health": false,
+      "domain": "life",
+      "concern_id": null,
+      "entry_question": "秘書AIが何社からも出そろった。一つで家の用事も仕事も全部まかなえる？ それとも頼み分ける？",
+      "title": "秘書AI選び、決め手は性能より「もう払っている契約」？（11月時点）",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-10-29",
+      "references": [
+        {
+          "title": "Grok vs Dot vs Muse vs Claude Duet: nine tasks, four agents, no universal winner",
+          "year": 2026,
+          "venue": "ChatPRD / How I AI（2026年10月29日）",
+          "url": "https://www.chatprd.ai/how-i-ai/grok-vs-dot-vs-muse-vs-claude-duet-nine-tasks-four-agents-no-universal-winner",
+          "is_preprint": false,
+          "institution": "ChatPRD（How I AI）",
+          "source_kind": "official_blog"
+        },
+        {
+          "title": "I tested 4 AI agents on 9 real tasks. Here’s who won.（動画）",
+          "year": 2026,
+          "venue": "YouTube How I AI（2026年10月29日）",
+          "url": "https://www.youtube.com/watch?v=hnCoQ5wB-GU",
+          "is_preprint": false,
+          "institution": "How I AI",
+          "source_kind": "video"
+        },
+        {
+          "title": "Claude Duet is beautiful. I still forgot to use it",
+          "year": 2026,
+          "venue": "Lenny's Newsletter / How I AI（2026年10月21日）",
+          "url": "https://www.lennysnewsletter.com/p/claude-duet-is-beautiful-i-still",
+          "is_preprint": false,
+          "institution": "Lenny's Newsletter",
+          "source_kind": "official_blog"
+        },
+        {
+          "title": "I've used Meta Muse and ChatGPT Dots, and I'll be sticking with the former (for now)",
+          "year": 2026,
+          "venue": "Android Authority（2026年11月14日）",
+          "url": "https://www.androidauthority.com/i-used-meta-muse-and-chatgpt-dots-3733591/",
+          "is_preprint": false,
+          "institution": "Android Authority",
+          "source_kind": "news"
+        },
+        {
+          "title": "Best Personal AI Agent（Ryan Doser）",
+          "year": 2026,
+          "venue": "ryandoser.com（2026年11月13日）",
+          "url": "https://ryandoser.com/best-personal-ai-agent/",
+          "is_preprint": false,
+          "institution": "個人のブログ（ポッドキャストの書き起こし）",
+          "source_kind": "blog"
+        },
+        {
+          "title": "Best AI Personal Assistant（Aaron Makelky）",
+          "year": 2026,
+          "venue": "aaronmakelky.com（2026年11月13日）",
+          "url": "https://aaronmakelky.com/blog/best-ai-personal-assistant",
+          "is_preprint": false,
+          "institution": "個人のブログ（ポッドキャストの書き起こし）",
+          "source_kind": "blog"
+        },
+        {
+          "title": "MetaのAIエージェント「Muse」を約1週間使ってみた（リベシティ ノウハウ図書館）",
+          "year": 2026,
+          "venue": "リベシティ ノウハウ図書館（2026年11月）",
+          "url": "https://library.libecity.com/articles/01M706EKWD6KBNN7AKSQ7ZVKE3",
+          "is_preprint": false,
+          "institution": "個人の体験記",
+          "source_kind": "blog"
+        },
+        {
+          "title": "パーソナルAIエージェント「Muse」、日本で提供開始",
+          "year": 2026,
+          "venue": "Meta 日本公式（2026年10月23日）",
+          "url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/",
+          "is_preprint": false,
+          "institution": "Meta",
+          "source_kind": "press"
+        },
+        {
+          "title": "Museのサブスクリプションについて（Meta ヘルプセンター）",
+          "year": 2026,
+          "venue": "Meta ヘルプセンター",
+          "url": "https://www.meta.com/ja-jp/help/subscriptions/1021145227643680/",
+          "is_preprint": false,
+          "institution": "Meta",
+          "source_kind": "docs"
+        },
+        {
+          "title": "Gemini のタスク（Gemini アプリ ヘルプ）",
+          "year": 2026,
+          "venue": "Google Gemini ヘルプ",
+          "url": "https://support.google.com/gemini/answer/17094507",
+          "is_preprint": false,
+          "institution": "Google",
+          "source_kind": "docs"
+        },
+        {
+          "title": "Gemini Spark が日本に登場",
+          "year": 2026,
+          "venue": "Google 日本公式ブログ（2026年7月29日）",
+          "url": "https://blog.google/intl/ja-jp/company-news/technology/gemini-spark-comes-to-japan/",
+          "is_preprint": false,
+          "institution": "Google",
+          "source_kind": "official_blog"
+        },
+        {
+          "title": "Get started with Claude Duet",
+          "year": 2026,
+          "venue": "Anthropic ヘルプセンター",
+          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "is_preprint": false,
+          "institution": "Anthropic",
+          "source_kind": "docs"
+        },
+        {
+          "title": "Getting started with your dot",
+          "year": 2026,
+          "venue": "OpenAI ヘルプセンター",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "is_preprint": false,
+          "institution": "OpenAI",
+          "source_kind": "docs"
+        }
+      ],
+      "hook_idea": "同じ9つの用事を4つの秘書AIに頼んだ比べっこで、全部の用事で一番になったAIは無かった。",
+      "notes": "なるさん指定ネタ（handoff 2026-11-30-001、Muse・dots・Duet の米国先行ユーザーの使い分け）。問いゲートで案2『一つで足りるか』を選択（Muse経由、re=1795989416.136079）。構成テンプレート myth_buster、予想される判定 大輔 soon／沙織 pending。資料一覧と根拠の強さ・申し送りは script_prep/kl063_question.md。過去回 kl034・kl038・kl048・kl059 の言い直しをしない。",
+      "topic_pattern": "reversal",
+      "pitch": {
+        "title": "秘書AI4つに同じ9つの用事。全部に勝つAIは無かった（11月時点）",
+        "hook": "大輔「家の用事も仕事も、秘書AIは一番いいのを一つ選べば全部やってくれる。そう思ってた。」／沙織「同じ9つの用事を、4つの秘書AIに頼んだ人がいるの。全部の用事で一番になったAIは、一つも無かった。」",
+        "surprise_line": "秘書AIは一番賢いものを一つ選べば足りると思っている人が、9つの用事の比べっこで全部に勝つAIが無かったことに驚く",
+        "emma": "見たい（3案中2位）。指摘: どの道具でもそうなので驚きはやや弱い。問いが二つで本題に迷う。秘書AIが何をするものかの説明がほしい",
+        "question": "秘書AIが何社からも出そろった。一つで家の用事も仕事も全部まかなえる？ それとも頼み分ける？"
+      }
     }
   ],
-  "total_topics": 62,
-  "last_updated": "2026-11-29"
+  "total_topics": 63,
+  "last_updated": "2026-11-30"
 }
