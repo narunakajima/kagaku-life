@@ -3772,8 +3772,65 @@
         "emma": "見たい（3案中2位）。指摘: どの道具でもそうなので驚きはやや弱い。問いが二つで本題に迷う。秘書AIが何をするものかの説明がほしい",
         "question": "秘書AIが何社からも出そろった。一つで家の用事も仕事も全部まかなえる？ それとも頼み分ける？"
       }
+    },
+    {
+      "episode_id": "kl064",
+      "status": "confirmed",
+      "slot_type": "news",
+      "genre": "life_tech",
+      "health": false,
+      "domain": "life",
+      "concern_id": null,
+      "entry_question": "無人タクシーは、世界でどこまで来た？ 日本の街や高速道路に乗れるのはいつ？",
+      "title": "無人タクシー、中国は30都市へ、米国は高速道路で停止（12月時点・定点観測 第3回）",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-11-16",
+      "series": "autonomy_logistics_watch",
+      "references": [
+        {
+          "title": "Baidu Announces Third Quarter 2026 Results",
+          "year": 2026,
+          "venue": "Baidu IR（2026年11月16日）",
+          "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+          "is_preprint": false,
+          "institution": "Baidu, Inc.",
+          "source_kind": "press_release"
+        },
+        {
+          "title": "NHTSA Recall 26E086（Waymo 5th/6th Generation ADS: closed freeway lane）",
+          "year": 2026,
+          "venue": "NHTSA（2026年11月20日受付）",
+          "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E086",
+          "is_preprint": false,
+          "institution": "Waymo LLC / NHTSA",
+          "source_kind": "tech_report"
+        },
+        {
+          "title": "NHTSA Recall 26E087（Waymo ADS: law enforcement hand gestures）",
+          "year": 2026,
+          "venue": "NHTSA（2026年11月20日受付）",
+          "url": "https://www.nhtsa.gov/recalls?nhtsaId=26E087",
+          "is_preprint": false,
+          "institution": "Waymo LLC / NHTSA",
+          "source_kind": "tech_report"
+        }
+      ],
+      "topic_pattern": "reversal",
+      "pitch": {
+        "title": "無人タクシー、中国は30都市へ、米国は高速道路で停止（12月時点・定点観測 第3回）",
+        "hook": "大輔「中国のバイドゥの無人タクシーが、世界30都市まで広がった。走った距離は、地球を1万周近く回るほど。」沙織「同じ頃、アメリカのウェイモは、高速道路での運行を全部止めたよね。」",
+        "surprise_line": "無人タクシーはまだ実験の話だと思っている人が、1社だけで30都市に広がり、地球1万周分を走っていることに驚く",
+        "emma": "見たい（3案で一番。『高速で停止』は事故と読み違えやすい→『高速道路での運行を停止』に）"
+      },
+      "news_candidate_ids": [
+        "d18fc6817b",
+        "017b7ab619"
+      ],
+      "notes": "弱い週（本命0）→追加収集後のミア1番手（条件付き推奨）。一次資料確認済み: バイドゥ決算本文（30都市・3億9000万km超・Q3約3400万km・深圳完全無人+170%・ドバイ車両倍増・ロンドン実証・香港空港島テスト）、NHTSA API で 26E086（4,488台、閉鎖車線に入り走り続ける恐れ、11/11から運行範囲変更、最終対策は開発中）・26E087（警察の手信号で止まり続けない、9/17以前のソフト、11/6までに全車修正）。11件の内訳（8件10/1〜11/6＋11/9に3件）は Part573 本文で要確認。30都市は実証都市を含む（営業と言わない）。投資の話にしない。予想判定 大輔soon／沙織decade（3年規則に注意）。テンプレ myth_buster。"
     }
   ],
-  "total_topics": 63,
-  "last_updated": "2026-11-30"
+  "total_topics": 64,
+  "last_updated": "2026-12-01"
 }

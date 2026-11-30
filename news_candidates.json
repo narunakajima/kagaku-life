@@ -65086,29 +65086,35 @@
           "trend": 0.0,
           "articles_14d": 1,
           "raw_items": 5
+        },
+        {
+          "at": "2026-12-01T07:32:29",
+          "query": "ゾーホー AI",
+          "measured": 1,
+          "outlets": 0,
+          "yahoo": false,
+          "evidence": [],
+          "trend": null,
+          "articles_14d": 0,
+          "raw_items": 3
         }
       ],
-      "buzz_measured_at": "2026-11-29T15:40:36",
-      "buzz_measured": 3,
-      "buzz_outlets": 2,
-      "yahoo": true,
+      "buzz_measured_at": "2026-12-01T07:32:29",
+      "buzz_measured": 2,
+      "buzz_outlets": 1,
+      "yahoo": false,
       "buzz_evidence": [
         {
           "title": "AI人材「85％不足」の時代 ゾーホーが「自前の学校」で技術者を育てる理由（1/2 ページ）",
           "outlet": "ITmedia",
           "date": "2026-11-15"
-        },
-        {
-          "title": "ゾーホー、AIによるIT運用とセキュリティ運用の連携を訴求",
-          "outlet": "ZDNET Japan",
-          "date": "2026-11-09"
         }
       ],
-      "buzz_trend": 0.33,
-      "buzz_articles_14d": 3,
-      "buzz_raw_items": 6,
+      "buzz_trend": 0.0,
+      "buzz_articles_14d": 2,
+      "buzz_raw_items": 5,
       "buzz_query": "ゾーホー AI",
-      "buzz_adopted_at": "2026-11-23T04:54:15",
+      "buzz_adopted_at": "2026-11-24T08:43:22",
       "buzz_adopted_n": 3
     },
     {
@@ -70569,9 +70575,40 @@
           "outlets_foreign": 2,
           "foreign_boost": false,
           "query_en": "Gemini Plaid"
+        },
+        {
+          "at": "2026-12-01T07:32:20",
+          "query": "Gemini Googleウォレット",
+          "measured": 5,
+          "outlets": 8,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "「Gemini」に「Googleウォレット」のアクセス権--すぐに節約がスタート",
+              "outlet": "ZDNET Japan",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "サブスクの解約忘れ、Geminiが見つけてくれますよ",
+              "outlet": "ライフハッカー",
+              "date": "2026-11-27"
+            },
+            {
+              "title": "GoogleのAIモード、Personal IntelligenceにWalletを追加 DriveやGeminiアプリも順次対応",
+              "outlet": "AntenneFrance",
+              "date": "2026-11-27"
+            }
+          ],
+          "trend": 0.75,
+          "articles_14d": 8,
+          "raw_items": 16,
+          "jp_measured": 5,
+          "outlets_foreign": 3,
+          "foreign_boost": false,
+          "query_en": "Gemini Plaid"
         }
       ],
-      "buzz_measured_at": "2026-11-29T15:40:33",
+      "buzz_measured_at": "2026-12-01T07:32:20",
       "buzz_measured": 5,
       "buzz_outlets": 16,
       "yahoo": true,
@@ -72992,7 +73029,11 @@
       "yt_competitors_query": "ブロッコリースプラウト 酪酸",
       "dup_ids": [
         "9c6a2df302"
-      ]
+      ],
+      "repair_tried": true,
+      "repair_tried_at": "2026-12-01T07:31:46",
+      "repair_log": [],
+      "repair_result": "見つからない"
     },
     {
       "title": "MINDダイエットとは？ 脳を守る食事法とその仕組みについて専門家が解説",
@@ -73917,9 +73958,40 @@
           "outlets_foreign": 43,
           "foreign_boost": false,
           "query_en": "GPT-6.2 Astra"
+        },
+        {
+          "at": "2026-12-01T07:31:57",
+          "query": "GPT-6.2 Astra",
+          "measured": 5,
+          "outlets": 32,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "GPT-6.2 Astra、200年以上前の作者不明の画帳をわずか22分で解明へ：歴史家が史料で裏付け",
+              "outlet": "XenoSpectrum",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "ChatGPTチャットのGPT-6.2 Sol：ユーザーにとって何が変わったか",
+              "outlet": "OrcaRouter",
+              "date": "2026-11-29"
+            },
+            {
+              "title": "OpenAIがAPIのFlexティアを終了へ、GPT-6.2 AstraとSolに割引なし",
+              "outlet": "Pasquale Pillitteri",
+              "date": "2026-11-28"
+            }
+          ],
+          "trend": 0.46,
+          "articles_14d": 52,
+          "raw_items": 78,
+          "jp_measured": 5,
+          "outlets_foreign": 47,
+          "foreign_boost": false,
+          "query_en": "GPT-6.2 Astra"
         }
       ],
-      "buzz_measured_at": "2026-11-29T15:40:12",
+      "buzz_measured_at": "2026-12-01T07:31:57",
       "buzz_measured": 5,
       "buzz_outlets": 40,
       "yahoo": true,
@@ -73957,9 +74029,9 @@
         "novelty_line": "",
         "novelty_line_primary": false
       },
-      "yt_competitors": 15,
-      "yt_competitors_checked_at": "2026-11-24T07:50:40",
-      "yt_competitors_query": "GPT-6.2 Sol",
+      "yt_competitors": 18,
+      "yt_competitors_checked_at": "2026-12-01T07:17:02",
+      "yt_competitors_query": "GPT-6.2 Astra",
       "buzz_jp_measured": 5,
       "buzz_outlets_foreign": 48,
       "buzz_foreign_boost": false,
@@ -76566,9 +76638,40 @@
           "outlets_foreign": 17,
           "foreign_boost": false,
           "query_en": "Pony.ai"
+        },
+        {
+          "at": "2026-12-01T07:32:26",
+          "query": "トヨタ Pony.ai",
+          "measured": 5,
+          "outlets": 6,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "トヨタとPony.ai、広州で「bZ4Xロボタクシー」の完全無人商用運行を開始 中国主要都市に約1,000台配備計画",
+              "outlet": "PlusWeb3",
+              "date": "2026-11-24"
+            },
+            {
+              "title": "トヨタ、ロボタクシーの「ベース車両」で商機見出す",
+              "outlet": "自動運転ラボ",
+              "date": "2026-11-21"
+            },
+            {
+              "title": "中国の高速鉄道が時速400キロ時代へ 、試験車は453キロを記録。トヨタ×Pony.aiのロボタクシー、広州で完全無人運行へ⋯【中国テック＆ビジネス最前線】 –",
+              "outlet": "https://connec2.jp/",
+              "date": "2026-11-21"
+            }
+          ],
+          "trend": 0.17,
+          "articles_14d": 6,
+          "raw_items": 10,
+          "jp_measured": 5,
+          "outlets_foreign": 15,
+          "foreign_boost": false,
+          "query_en": "Pony.ai"
         }
       ],
-      "buzz_measured_at": "2026-11-29T15:40:18",
+      "buzz_measured_at": "2026-12-01T07:32:26",
       "buzz_measured": 5,
       "buzz_outlets": 7,
       "yahoo": true,
@@ -76593,12 +76696,8 @@
       "buzz_articles_14d": 7,
       "buzz_raw_items": 12,
       "buzz_query": "トヨタ Pony.ai",
-      "buzz_jp_measured": 5,
-      "buzz_outlets_foreign": 17,
-      "buzz_foreign_boost": false,
-      "buzz_query_en": "Pony.ai",
       "buzz_adopted_at": "2026-11-29T15:40:18",
-      "buzz_adopted_n": 1,
+      "buzz_adopted_n": 2,
       "prior_art": {
         "version": "2026-11-11",
         "checked_at": "2026-11-29T15:40:51",
@@ -76620,7 +76719,11 @@
         "novelty_exception": true,
         "novelty_line": "トヨタ製EV「bZ4X」をベースにしたPony.aiの第7世代完全無人商用サービス開始",
         "novelty_line_primary": true
-      }
+      },
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 17,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Pony.ai"
     },
     {
       "title": "テスラの人型ロボ「Optimus」、皿洗いやゴミ捨ては「12～18カ月後」とマスク氏",
@@ -76921,39 +77024,70 @@
           "outlets_foreign": 50,
           "foreign_boost": false,
           "query_en": "Gemini 4"
+        },
+        {
+          "at": "2026-12-01T07:32:02",
+          "query": "Gemini 4",
+          "measured": 5,
+          "outlets": 24,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "SUPERNOVA、「Stella AI/for Biz」でGPT-6.2 Sol、Gemini 4 Neonを提供",
+              "outlet": "株式会社インプレス",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "「GPT-6.2 Sol」「Gemini 4 Neon」がStella AIで利用可能に",
+              "outlet": "マイナビニュース",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "Stella AIがGPT-6.2 SolとGemini 4 Neonを提供へ",
+              "outlet": "Dellows News",
+              "date": "2026-11-30"
+            }
+          ],
+          "trend": 0.44,
+          "articles_14d": 34,
+          "raw_items": 83,
+          "jp_measured": 5,
+          "outlets_foreign": 38,
+          "foreign_boost": false,
+          "query_en": "Gemini 4"
         }
       ],
-      "buzz_measured_at": "2026-11-29T15:40:24",
+      "buzz_measured_at": "2026-12-01T07:32:02",
       "buzz_measured": 5,
-      "buzz_outlets": 20,
+      "buzz_outlets": 24,
       "yahoo": true,
       "buzz_evidence": [
         {
-          "title": "【5分未満で本格3Dが完成！】Google最新AI「Gemini 4 Neon」を使った5つの驚きの制作事例が公開",
-          "outlet": "DXマガジン",
-          "date": "2026-11-28"
+          "title": "SUPERNOVA、「Stella AI/for Biz」でGPT-6.2 Sol、Gemini 4 Neonを提供",
+          "outlet": "株式会社インプレス",
+          "date": "2026-11-30"
         },
         {
-          "title": "「日本語能力めちゃ高い！最強やん」――Gemini 4 Neon、絶賛のあとに続いた乗り換えの算盤",
-          "outlet": "shiritomo",
-          "date": "2026-11-27"
+          "title": "「GPT-6.2 Sol」「Gemini 4 Neon」がStella AIで利用可能に",
+          "outlet": "マイナビニュース",
+          "date": "2026-11-30"
         },
         {
-          "title": "Gemini 4 Neonのパーソナリティ：ペルソナ論争を解説",
-          "outlet": "OrcaRouter",
-          "date": "2026-11-27"
+          "title": "Stella AIがGPT-6.2 SolとGemini 4 Neonを提供へ",
+          "outlet": "Dellows News",
+          "date": "2026-11-30"
         }
       ],
-      "buzz_trend": 0.28,
-      "buzz_articles_14d": 25,
-      "buzz_raw_items": 76,
+      "buzz_trend": 0.44,
+      "buzz_articles_14d": 34,
+      "buzz_raw_items": 83,
       "buzz_query": "Gemini 4",
+      "buzz_adopted_at": "2026-12-01T07:32:02",
+      "buzz_adopted_n": 2,
       "buzz_jp_measured": 5,
-      "buzz_outlets_foreign": 50,
+      "buzz_outlets_foreign": 38,
       "buzz_foreign_boost": false,
-      "buzz_query_en": "Gemini 4",
-      "buzz_adopted_at": "2026-11-29T15:40:24",
-      "buzz_adopted_n": 1
+      "buzz_query_en": "Gemini 4"
     },
     {
       "title": "Samsung Electronics、ヒューマノイド試作機をCESで初公開へ",
@@ -77165,7 +77299,7 @@
       "overall_score": 3.25,
       "scan_version": "2026-11-07-interest",
       "interest_version": "2026-11-07",
-      "status": "available",
+      "status": "used",
       "excluded_reason": "",
       "scored_at": "2026-11-29",
       "first_seen_at": "2026-11-23T04:49:13",
@@ -77192,7 +77326,7 @@
           "kind": "tech_report"
         }
       ],
-      "primary_verified_at": "2026-11-30T08:22:30",
+      "primary_verified_at": "2026-12-01T08:28:32",
       "primary_history": [
         {
           "at": "2026-11-29T15:48:30",
@@ -77229,6 +77363,18 @@
               "ok": null
             }
           ]
+        },
+        {
+          "at": "2026-12-01T08:28:32",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.nhtsa.gov/",
+              "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+              "final_url": "",
+              "ok": null
+            }
+          ]
         }
       ],
       "url_check": [
@@ -77240,7 +77386,7 @@
       ],
       "url_ok": null,
       "url_status": "nhtsa.gov: HTTP 403（ボット拒否の可能性。ブラウザで確認）",
-      "url_checked_at": "2026-11-30T08:22:30",
+      "url_checked_at": "2026-12-01T08:28:32",
       "buzz_history": [
         {
           "at": "2026-11-29T15:49:58",
@@ -77272,9 +77418,40 @@
           "outlets_foreign": 73,
           "foreign_boost": false,
           "query_en": "Waymo"
+        },
+        {
+          "at": "2026-12-01T07:32:09",
+          "query": "Waymo 高速道路",
+          "measured": 5,
+          "outlets": 16,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "Waymoは都市部で数百万マイル走行してきたのに、なぜ高速道路でつまずき続けるのか",
+              "outlet": "Mezha.net",
+              "date": "2026-11-26"
+            },
+            {
+              "title": "東京は大丈夫？ Waymoが危険運転を理由に北米で運行一時停止",
+              "outlet": "Gizmodo",
+              "date": "2026-11-24"
+            },
+            {
+              "title": "Waymoの自動運転車が冠水した道路で立ち往生",
+              "outlet": "GIGAZINE",
+              "date": "2026-11-22"
+            }
+          ],
+          "trend": 0.1,
+          "articles_14d": 20,
+          "raw_items": 39,
+          "jp_measured": 5,
+          "outlets_foreign": 67,
+          "foreign_boost": false,
+          "query_en": "Waymo"
         }
       ],
-      "buzz_measured_at": "2026-11-29T15:49:58",
+      "buzz_measured_at": "2026-12-01T07:32:09",
       "buzz_measured": 5,
       "buzz_outlets": 16,
       "yahoo": true,
@@ -77299,12 +77476,8 @@
       "buzz_articles_14d": 22,
       "buzz_raw_items": 40,
       "buzz_query": "Waymo 高速道路",
-      "buzz_jp_measured": 5,
-      "buzz_outlets_foreign": 73,
-      "buzz_foreign_boost": false,
-      "buzz_query_en": "Waymo",
       "buzz_adopted_at": "2026-11-29T15:49:58",
-      "buzz_adopted_n": 1,
+      "buzz_adopted_n": 2,
       "prior_art": {
         "version": "2026-11-11",
         "checked_at": "2026-11-29T15:50:06",
@@ -77316,12 +77489,17 @@
         "novelty_line": "",
         "novelty_line_primary": false
       },
-      "yt_competitors": 6,
-      "yt_competitors_checked_at": "2026-11-29T15:55:16",
-      "yt_competitors_query": "Waymo 高速道路 リコール",
+      "yt_competitors": 7,
+      "yt_competitors_checked_at": "2026-12-01T07:17:01",
+      "yt_competitors_query": "Waymo 高速道路 / ウェイモ 高速道路 / Waymo 高速道路 リコール（11/17以降・日本語）",
       "dup_ids": [
         "26f34c3e63"
-      ]
+      ],
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 73,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Waymo",
+      "used_in": "kl064"
     },
     {
       "title": "なぜ?自動運転バス「レベル4」断念…米子市が計画中止 1億6000万円で中国製EVバス2台購入も、課題…国産バス視野に再検討へ（BSS山陰放送）",
@@ -77925,7 +78103,12 @@
         "novelty_exception": false,
         "novelty_line": "",
         "novelty_line_primary": false
-      }
+      },
+      "yt_competitors": 0,
+      "yt_competitors_checked_at": "2026-12-01T07:17:02",
+      "yt_competitors_query": "NEURA Robotics / NEURA ロボット スペイン",
+      "buzz_error": "HTTP 429",
+      "buzz_error_at": "2026-12-01T07:31:50"
     },
     {
       "title": "Artificial Analysis、仮想の人型ロボットを言語モデル9種で操作する評価を公開 倉庫移動は全試行成功、食洗機に皿を入れられたのは90回中5回",
@@ -78463,11 +78646,42 @@
           "outlets_foreign": 73,
           "foreign_boost": false,
           "query_en": "Waymo"
+        },
+        {
+          "at": "2026-12-01T07:32:14",
+          "query": "Waymo 運行停止",
+          "measured": 5,
+          "outlets": 9,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "洪水で立ち往生したウェイモ 今度は暴風雨でロボタクシーが全域運行を停止",
+              "outlet": "自動運転ラボ",
+              "date": "2026-11-29"
+            },
+            {
+              "title": "東京は大丈夫？ Waymoが危険運転を理由に北米で運行一時停止",
+              "outlet": "Gizmodo",
+              "date": "2026-11-24"
+            },
+            {
+              "title": "自動運転タクシーの米ウェイモ、高速道走行を停止 安全懸念で州当局が禁じる",
+              "outlet": "産経ニュース",
+              "date": "2026-11-20"
+            }
+          ],
+          "trend": 0.22,
+          "articles_14d": 9,
+          "raw_items": 12,
+          "jp_measured": 5,
+          "outlets_foreign": 67,
+          "foreign_boost": false,
+          "query_en": "Waymo"
         }
       ],
-      "buzz_measured_at": "2026-11-29T15:49:52",
+      "buzz_measured_at": "2026-12-01T07:32:14",
       "buzz_measured": 5,
-      "buzz_outlets": 7,
+      "buzz_outlets": 9,
       "yahoo": true,
       "buzz_evidence": [
         {
@@ -78481,21 +78695,17 @@
           "date": "2026-11-24"
         },
         {
-          "title": "ウェイモ、米高速道路で自動運転タクシー運行停止 安全面で州が制限",
-          "outlet": "日本経済新聞",
-          "date": "2026-11-19"
+          "title": "自動運転タクシーの米ウェイモ、高速道走行を停止 安全懸念で州当局が禁じる",
+          "outlet": "産経ニュース",
+          "date": "2026-11-20"
         }
       ],
-      "buzz_trend": 0.29,
-      "buzz_articles_14d": 7,
-      "buzz_raw_items": 11,
+      "buzz_trend": 0.22,
+      "buzz_articles_14d": 9,
+      "buzz_raw_items": 12,
       "buzz_query": "Waymo 運行停止",
-      "buzz_jp_measured": 5,
-      "buzz_outlets_foreign": 73,
-      "buzz_foreign_boost": false,
-      "buzz_query_en": "Waymo",
-      "buzz_adopted_at": "2026-11-29T15:49:52",
-      "buzz_adopted_n": 1,
+      "buzz_adopted_at": "2026-12-01T07:32:14",
+      "buzz_adopted_n": 2,
       "prior_art": {
         "version": "2026-11-11",
         "checked_at": "2026-11-29T15:50:18",
@@ -78506,7 +78716,14 @@
         "novelty_exception": false,
         "novelty_line": "",
         "novelty_line_primary": false
-      }
+      },
+      "yt_competitors": 0,
+      "yt_competitors_checked_at": "2026-12-01T07:17:02",
+      "yt_competitors_query": "Waymo 暴風雨 / ウェイモ 冠水",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 67,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Waymo"
     },
     {
       "title": "全固体電池の「加圧」という弱点を克服へ、米スタートアップが高密度・長寿命の電池開発に挑む",
@@ -79844,10 +80061,10 @@
       "topic_series": "5cd84324c6",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
-        "date": "2026-11-27",
-        "title": "有酸素運動と筋力トレーニングの順番が血糖値調節に影響するとの研究結果",
-        "id": "5cd84324c6",
-        "source": "GIGAZINE"
+        "date": "2026-11-26",
+        "title": "減量に有酸素運動＋筋力トレが、単一の運動より効果的な理由｜ニュース",
+        "id": "ebe109322e",
+        "source": "Googleニュース（研究 食事 健康 効果）／糖尿病ネットワーク"
       }
     },
     {
@@ -80074,6 +80291,651 @@
       "dup_ids": [
         "ab2d799a69"
       ]
+    },
+    {
+      "title": "中国バイドゥのロボタクシー、世界30都市に展開 ドバイで車両倍増、ロンドンでも実証",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE43RTc3T3l3ZlVrdDh1YmhYM0FvejRsYW5pNzl4RzdZRWNud2I3Y3JDTFItQWNJNFZRbDlz?oc=5",
+      "published": "2026-11-30",
+      "source": "Googleニュース（ロボタクシー 運行開始）／36Kr Japan",
+      "source_kind": "media",
+      "outlet": "36Kr Japan",
+      "outlet_host": "36kr.jp",
+      "genre_hint": "life_tech",
+      "summary": "中国バイドゥのロボタクシー、世界30都市に展開 ドバイで車両倍増、ロンドンでも実証（36Kr Japan）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "d18fc6817b",
+      "sources": [
+        "36Kr Japan"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+          "what_it_states": "2026年10月時点でApollo Goの展開先が世界30都市に到達。累計自動運転距離は10月31日時点で3億9000万km超。第3四半期の自動運転走行距離は約3400万km。深圳での完全無人乗車数が前四半期比約170%増。ドバイで商用運行エリアを拡大しフリート（運行車両数）を倍増。ロンドンではUber・Lyftと公道走行実証を継続しテスト区域を拡大、香港空港島でも完全無人テストを継続。"
+        }
+      ],
+      "announced_on": "2026-11-16",
+      "headline_claim": "中国バイドゥのロボタクシーが世界30都市へ拡大し、ドバイで車両を倍増させロンドンでも実証実験を進めている。",
+      "actual_content": "バイドゥの2026年第3四半期決算発表によると、ロボタクシー「Apollo Go」の累計走行距離は2026年10月末で3億9000万kmを超え、対象地域は30都市に拡大した。ただし30都市の内訳には完全無人の商用運行だけでなく、公道実証テストや初期段階の検証都市（ロンドンや香港など）も含まれている。また、ドバイでの車両数倍増とエリア拡大、深圳での無人運行170%増を報告したものの、各都市における具体的な配備車両数や総乗車回数、事故・インシデント率といった安全管理データは開示されていない。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 4,
+      "life_relevance": 4,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 4,
+      "decision_number": 3,
+      "series_fit": 3,
+      "concern_id": "mobility",
+      "entry_question": "中国のロボタクシーが30都市に拡大したというのは本当？",
+      "surprise_line": "タクシーや送迎を使う人が、無人タクシーがすでに30都市に広がったことに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "「世界30都市」とアピールするが、多くは公道実証テスト段階を含んだ数字であり、都市ごとの実稼働台数や事故対応などの安全データは決算発表で一切明かされていない。",
+      "hope_material": "累計3億9000万kmを超える走行実績があり、中国本土だけでなくドバイではUberアプリ連携による一般向け完全無人商用運行が実際に定着しつつある。",
+      "investment_related": false,
+      "deja_vu_note": "kl055（無人物流・空港走行）、kl058（テスラCybercab定点観測）とロボタクシー・自動運転の文脈で関連するが、中国メガテックの海外実用展開（中東・欧州）に焦点を当てた回は初。",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "バイドゥ ロボタクシー",
+      "jp_title_anchor": [
+        "バイドゥ",
+        "ロボタクシー",
+        "Apollo Go"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 3,
+      "overall_score": 3.1,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "used",
+      "excluded_reason": "",
+      "scored_at": "2026-12-01",
+      "first_seen_at": "2026-12-01T07:29:46",
+      "presented_on": [],
+      "topic_first_date": "2026-11-16",
+      "topic_first_source": "候補 d18fc6817b のannounced_on（中国バイドゥのロボタクシー、世界30都市に展開 ドバイで車両）",
+      "topic_series": "d18fc6817b",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-30",
+        "title": "中国バイドゥのロボタクシー、世界30都市に展開 ドバイで車両倍増、ロンドンでも実証",
+        "id": "d18fc6817b",
+        "source": "Googleニュース（ロボタクシー 運行開始）／36Kr Japan"
+      },
+      "primary_verified": null,
+      "primary_check": [
+        {
+          "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+          "ok": null,
+          "status": "取得失敗（timeout: The read operation timed out）（再試行）",
+          "method": "http",
+          "kind": "press_release"
+        }
+      ],
+      "primary_verified_at": "2026-12-01T08:29:12",
+      "primary_history": [
+        {
+          "at": "2026-12-01T07:31:46",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+              "status": "取得失敗（timeout: The read operation timed out）（再試行）",
+              "final_url": "",
+              "ok": null
+            }
+          ]
+        },
+        {
+          "at": "2026-12-01T08:29:12",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+              "status": "取得失敗（timeout: The read operation timed out）（再試行）",
+              "final_url": "",
+              "ok": null
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+          "ok": null,
+          "status": "取得失敗（timeout: The read operation timed out）（再試行）"
+        }
+      ],
+      "url_ok": null,
+      "url_status": "ir.baidu.com: 取得失敗（timeout: The read operation timed out）（再試行）",
+      "url_checked_at": "2026-12-01T08:29:12",
+      "buzz_history": [
+        {
+          "at": "2026-12-01T07:32:32",
+          "query": "バイドゥ ロボタクシー",
+          "measured": 4,
+          "outlets": 3,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "中国バイドゥのロボタクシー、世界30都市に展開 ドバイで車両倍増、ロンドンでも実証",
+              "outlet": "36Kr Japan",
+              "date": "2026-11-30"
+            },
+            {
+              "title": "ロボタクシー株式、本命の銘柄は？｜米国・日本・中国",
+              "outlet": "自動運転ラボ",
+              "date": "2026-11-25"
+            },
+            {
+              "title": "バイドゥ、世界モデル初公開 1日で実車3年分の10万kmを仮想走行",
+              "outlet": "日経クロステック",
+              "date": "2026-11-25"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 3,
+          "raw_items": 6
+        }
+      ],
+      "buzz_measured_at": "2026-12-01T07:32:32",
+      "buzz_measured": 4,
+      "buzz_outlets": 3,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "中国バイドゥのロボタクシー、世界30都市に展開 ドバイで車両倍増、ロンドンでも実証",
+          "outlet": "36Kr Japan",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "ロボタクシー株式、本命の銘柄は？｜米国・日本・中国",
+          "outlet": "自動運転ラボ",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "バイドゥ、世界モデル初公開 1日で実車3年分の10万kmを仮想走行",
+          "outlet": "日経クロステック",
+          "date": "2026-11-25"
+        }
+      ],
+      "buzz_trend": 1.0,
+      "buzz_articles_14d": 3,
+      "buzz_raw_items": 6,
+      "buzz_query": "バイドゥ ロボタクシー",
+      "buzz_adopted_at": "2026-12-01T07:32:32",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-11-11",
+        "checked_at": "2026-12-01T07:33:15",
+        "status": "not_realized",
+        "evidence": [],
+        "reason": "バイドゥのApollo Goによる世界30都市への展開規模拡大や中東・欧州への実証拡大という実績・進捗の主張であり、他社で代替可能な一般機能ではないため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "novelty_line": "",
+        "novelty_line_primary": false
+      },
+      "yt_competitors": 0,
+      "yt_competitors_checked_at": "2026-12-01T07:34:09",
+      "yt_competitors_query": "バイドゥ ロボタクシー / Apollo Go 30都市 / 百度 自動運転タクシー（11/16以降・日本語）",
+      "used_in": "kl064"
+    },
+    {
+      "title": "岐阜市 自動運転バス2台体制再開 レベル4早期実現目指す",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94YnVmZm5FZ0FmU3F4UGpILWFiU3RucGw0aDUwTU00amM3SVVjRHZaY0dUS3F6Wjh6T0ZINk1nSTJhVWFfNS0zRVZCRE5hX292Tmg4QW5Jc0NxTjRGRzRJ?oc=5",
+      "published": "2026-11-30",
+      "source": "Googleニュース（自動運転 レベル4 開始）／NHKニュース",
+      "source_kind": "media",
+      "outlet": "NHKニュース",
+      "outlet_host": "news.web.nhk",
+      "genre_hint": "life_tech",
+      "summary": "岐阜市 自動運転バス2台体制再開 レベル4早期実現目指す（NHKニュース）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "f953fd2251",
+      "sources": [
+        "NHKニュース"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.city.gifu.lg.jp/kurashi/koutsu/1013444/1023168.html",
+          "what_it_states": "2026年11月24日より中心部ルートにて新型車両「ロボバス」2台体制による運行を開始。現在は運転手が乗車するレベル2で運行しており、実績を積み重ねて必要な許認可を得た上でレベル4移行を目指す方針が明記されている。"
+        }
+      ],
+      "announced_on": "2026-11-24",
+      "headline_claim": "岐阜市が自動運転バスの2台体制を再開し、早期のレベル4無人運行の実現を目指す。",
+      "actual_content": "岐阜市は中心市街地で運行する自動運転バス「GIFU HEART BUS」において、点検等を経て新型車両「ロボバス」2台による1日12便の運行体制を再開した。現段階の運行は運転手が同乗する「レベル2」であり、100%自動走行の実績を積んで許認可を取得した後にレベル4（無人運行）へ移行する計画段階にある。技術的な完全無人化が達成されたわけではなく、既存の継続実証事業の運用再開にとどまる。",
+      "verifiability": 5,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 2,
+      "wonder": 2,
+      "life_relevance": 3,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 4,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "mobility",
+      "entry_question": "岐阜市の自動運転バス、運転手なしのレベル4で本当に走り出した？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "見出しにはレベル4とあるが、実際に行われたのは不具合等による運休からの「運転手が同乗するレベル2運行」の2台体制再開にすぎず、無人運行の許認可はまだ取得していない。",
+      "hope_material": "中心市街地での継続運行として乗車実績が10万人を突破しており、信号協調や障害物自動回避を備えた新車両の運用を着実に積み上げている。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "岐阜市 自動運転 ロボバス",
+      "jp_title_anchor": [
+        "岐阜市",
+        "ロボバス",
+        "自動運転バス"
+      ],
+      "announcement_type": "policy",
+      "freshness": 5,
+      "overall_score": 3.25,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-01",
+      "first_seen_at": "2026-12-01T07:29:57",
+      "presented_on": [],
+      "topic_first_date": "2026-11-24",
+      "topic_first_source": "候補 f953fd2251 のannounced_on（岐阜市 自動運転バス2台体制再開 レベル4早期実現目指す）",
+      "topic_series": "f953fd2251",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-30",
+        "title": "岐阜市 自動運転バス2台体制再開 レベル4早期実現目指す",
+        "id": "f953fd2251",
+        "source": "Googleニュース（自動運転 レベル4 開始）／NHKニュース"
+      }
+    },
+    {
+      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開　人間は「人にしかできない作業を全力で」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
+      "published": "2026-11-30",
+      "source": "ITmedia AI+",
+      "source_kind": "media",
+      "summary": "ハンバーグチェーン「びっくりドンキー」の公式Xアカウントは、ロボットが人間の代わりに調理する「ハンバーグロボットシステム」の実機映像を公開した。",
+      "id": "00e3931c9c",
+      "sources": [
+        "ITmedia AI+"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.aleph-inc.co.jp/news/7924/",
+          "what_it_states": "東京ビッグサイト「食品工場Week 2026」（2026年11月18〜20日）において、自社開発の『びっくりドンキー ハンバーグロボットシステム』を出展し、ロボットが調理したハンバーグディッシュを会場で実演販売した告知"
+        },
+        {
+          "kind": "official_blog",
+          "url": "https://goodday.bikkuri-donkey.com/",
+          "what_it_states": "外食チェーンのアレフが2023年から開発を継続している自動調理システム。ロボットアームがパティの取り出しから焼成、盛り付けまでを担当し、注文から約3分・1時間あたり最大180食の提供を目指す検証段階"
+        }
+      ],
+      "announced_on": "2026-11-09",
+      "headline_claim": "びっくりドンキーが調理から盛り付けまで自動で行う「ハンバーグロボット」の実機映像を公開した。",
+      "actual_content": "びっくりドンキーを運営するアレフが展示会「食品工場Week 2026」で実演販売した自動調理ロボットシステムの映像を公式SNS等で公開した。ロボットアーム3台と自動グリラーが連携し、パティの取り出しから焼成、ライス・サラダの盛り付けまでを担い、注文から約3分、1時間180食の提供を目指している。ただし実際の店舗への正式導入時期や価格・外販予定は明かされておらず、現状は展示会での実証・研究開発段階にとどまる。",
+      "verifiability": 4,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 5,
+      "decision_number": 3,
+      "series_fit": 3,
+      "concern_id": "food",
+      "entry_question": "びっくりドンキーのハンバーグロボットは、いつ実際の店舗に導入される？",
+      "surprise_line": "飲食店の店主が、展示会で3分180食ペースの実演販売まで成功したことに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "展示会場の特設ブースで実演販売できたとはいえ、狭く油煙が舞う既存店舗の厨房への組み込みや、清掃・食材補充のコスト、導入費用は一切公表されておらず、全国展開はまだ先の話です。",
+      "hope_material": "機械メーカー任せではなく外食チェーン自身が開発し、3台のアーム連携で「注文から3分、1時間180食」という実店舗レベルの提供能力をイベント会場で実際に販売稼働させています。",
+      "investment_related": false,
+      "deja_vu_note": "kl053（上海のコンビニロボット稼働）やkl060（メルセデス工場の人型ロボ稼働）などの現場省人化・自動化シリーズと同系統の議論",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "びっくりドンキー ハンバーグロボット",
+      "jp_title_anchor": [
+        "びっくりドンキー",
+        "ハンバーグロボット",
+        "アレフ"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 2,
+      "overall_score": 2.6,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-01",
+      "first_seen_at": "2026-12-01T07:30:13",
+      "presented_on": [],
+      "topic_first_date": "2026-11-09",
+      "topic_first_source": "候補 00e3931c9c のannounced_on（びっくりドンキー「ハンバーグロボット」実機映像を公開　人間は）",
+      "topic_series": "00e3931c9c",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-30",
+        "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開　人間は「人にしかできない作業を全力で」",
+        "id": "00e3931c9c",
+        "source": "ITmedia AI+"
+      }
+    },
+    {
+      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+      "published": "2026-11-29",
+      "source": "ITmedia AI+",
+      "source_kind": "media",
+      "summary": "眼科領域の医薬品で知られる参天製薬は、マイクロソフトのMicrosoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成。MRの面談練習を担う医師役AIの運用や、1人当たりの業務時間削減を実現した。",
+      "id": "111f4f7a75",
+      "sources": [
+        "ITmedia AI+"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.santen.com/ja/ir/library/report",
+          "what_it_states": "Santen Report 2026等において、全社でのMicrosoft Copilot導入やアンバサダー配置による日常業務（情報収集・文書作成・会議整理）支援と付加価値業務への時間シフトを報告"
+        }
+      ],
+      "announced_on": "2026-11-13",
+      "headline_claim": "参天製薬がCopilot導入1年で4000超のAIエージェントを自前構築し、ROI黒字化と1日61分の時間削減を達成した。",
+      "actual_content": "日本マイクロソフトのメディア説明会（2026年11月13日）にて参天製薬が発表した事例。全社員導入から約1年で作成されたAIエージェント累計4000件超の95%以上が現場社員によるノーコード自作（Copilot Studio等を利用）で、週間アクティブ率は85%、社内アンケート集計で1人1日あたり約61分の時間創出を試算しROI黒字化を掲げた。MRの医師役模擬面談など参照元を社内資料・添付文書に限定した安全運用を進める一方、人事など一部部門では「個人の時短にとどまり組織のプロセスや意思決定の改革には至っていない」との課題も同時に言及されている。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 2,
+      "work_relevance": 5,
+      "audience_fit": 4,
+      "tangible": 2,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "社員がAIを4000個も自作して元が取れるって本当？",
+      "surprise_line": "会社の経営者が、現場社員が作ったAIの95%で黒字化したという話に驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "「4000エージェント」の大半は個人のちょっとしたプロンプトや簡易ボットの累計作成数であり、1日61分削減やROI黒字化の根拠は自己申告アンケートに基づく試算に依存している点。また社内でも「個人の時短にとどまり業務プロセス自体の変革にはまだ至っていない」と認めている。",
+      "hope_material": "専門の開発部隊に頼まず、現場の非エンジニア社員が日常の定型業務や営業ロールプレイ用に95%自作して活用率85%を維持している点は、中小企業や店舗の現場主導AI導入の再現可能なモデルケースになる。",
+      "investment_related": false,
+      "deja_vu_note": "kl063（秘書AI選び、決め手は性能より契約）でCopilot等の企業導入を扱っているが、今回は現場社員の自作エージェント運用実態の事例検証。",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "参天製薬 Copilot",
+      "jp_title_anchor": [
+        "参天製薬",
+        "Copilot"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 3,
+      "overall_score": 2.8,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-01",
+      "first_seen_at": "2026-12-01T07:30:27",
+      "presented_on": [],
+      "topic_first_date": "2026-11-13",
+      "topic_first_source": "候補 111f4f7a75 のannounced_on（参天製薬がCopilot導入1年で4000のAIエージェント）",
+      "topic_series": "111f4f7a75",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-29",
+        "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+        "id": "111f4f7a75",
+        "source": "ITmedia AI+"
+      }
+    },
+    {
+      "title": "コーヒーもアイスクリームも人型ロボットが提供…中国・深圳で進む「ロボット店員」の実用化（ニューズウィーク日本版）",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXMXRfMUVHZ2p4VHVpcGpNSVk1bDducFdyV19GNFhCTi12WXdjbHpnUXp1eC1WZWtlQlNlOXZhcGhkX2FRcWFrcWFWblNhLW5XUUw0M3VzV0pQYkdZcElHUnB6Nl9wTUFBUTRKY1NLXzFhOFAwV3F1eGpQTkZta00?oc=5",
+      "published": "2026-11-30",
+      "source": "Googleニュース（人型ロボット）／Yahoo!ニュース",
+      "source_kind": "media",
+      "outlet": "Yahoo!ニュース",
+      "outlet_host": "news.yahoo.co.jp",
+      "genre_hint": "humanoid",
+      "summary": "コーヒーもアイスクリームも人型ロボットが提供…中国・深圳で進む「ロボット店員」の実用化（ニューズウィーク日本版）（Yahoo!ニュース）",
+      "id": "0af5953886",
+      "sources": [
+        "Yahoo!ニュース",
+        "ニューズウィーク日本版"
+      ],
+      "dup_ids": [
+        "2ff76b6857",
+        "8dbcd478e4"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.ai2robotics.com/",
+          "what_it_states": "深圳の智平方（AI² Robotics）による車輪型双腕ロボット「AlphaBot（愛宝）」シリーズおよびモジュール型店舗「智魔方」の仕様。人間用既存厨房機器（市販コーヒーマシン・アイスクリームマシン）をそのまま双腕で操作する設計"
+        }
+      ],
+      "announced_on": "2026-11-18",
+      "headline_claim": "中国・深圳で人型ロボットがコーヒーやアイスクリームを全自動提供し、「ロボット店員」の実用化が進んでいると報じられた。",
+      "actual_content": "2026年11月中旬に深圳で開催されたAPEC首脳会議週間のプレスセンター等で、智平方（AI² Robotics）のロボット「AlphaBot（愛宝）」7台がメディア関係者にコーヒーやアイスを提供した。二足歩行ではなく移動は車輪ベースの双腕型ロボットであり、専用自動機ではなく『人間向けの市販コーヒーマシンや器具を双腕で操作する』方式を採用している。1日500〜600杯規模の提供実績がある一方、氷の補充やトラブル時の人的サポートが介在するケースも見られ、完全自律・完全無人の店舗運営が確立されたわけではない。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 5,
+      "decision_number": 2,
+      "series_fit": 4,
+      "concern_id": "work_ai",
+      "entry_question": "人型ロボットが店番をしてコーヒーを出す時代は、もう現実？",
+      "surprise_line": "飲食店の店主が、人専用のコーヒーマシンをロボットがそのまま扱う姿に驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "二足歩行のヒューマノイドが自由に歩き回っているわけではなく、足元は車輪型のロボットが定位置のブース内で作業している点です。また、豆や氷の補充・清掃など裏方のオペレーションには依然として人間の手が不可欠です。",
+      "hope_material": "高額な専用自動販売機を一から作るのではなく、人間用の既存コーヒーメーカーやアイス機をそのまま汎用ロボットアームが操作できるため、厨房設備を買い替えずに自動化できる柔軟性が実証されています。",
+      "investment_related": false,
+      "deja_vu_note": "kl053（上海コンビニで人型ロボ24時間稼働・AGIBOT）と店舗接客・作業ロボットという点でテーマが近い",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "智平方 AlphaBot",
+      "jp_title_anchor": [
+        "智平方",
+        "AlphaBot",
+        "ロボット店員"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 4,
+      "overall_score": 3.15,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-01",
+      "first_seen_at": "2026-12-01T07:30:44",
+      "presented_on": [],
+      "topic_first_date": "2026-11-18",
+      "topic_first_source": "候補 0af5953886 のannounced_on（コーヒーもアイスクリームも人型ロボットが提供…中国・深圳で進）",
+      "topic_series": "0af5953886",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-30",
+        "title": "コーヒーもアイスクリームも人型ロボットが提供…中国・深圳で進む「ロボット店員」の実用化（ニューズウィーク日本版）",
+        "id": "0af5953886",
+        "source": "Googleニュース（人型ロボット）／Yahoo!ニュース"
+      }
+    },
+    {
+      "title": "Unitreeが全身の動きでヒューマノイドを遠隔操作する「Embodied Avatar V3.0 Guardian」を公開 動画視聴者の意見も紹介",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zZkx2Sk44eUFMbjh1RnlCMVF1TG5pVWY5NnpRaUphdnI2X0xMMG9JeG01Z1hTSVJIQmJHN0lqTVNZeDdaaE5zcHZGeVl5cTBYaE4waU56Z2xZMV91NWdGYTRWTEw?oc=5",
+      "published": "2026-11-30",
+      "source": "Googleニュース（ヒューマノイド）／ロボスタ",
+      "source_kind": "media",
+      "outlet": "ロボスタ",
+      "outlet_host": "robotstart.info",
+      "genre_hint": "humanoid",
+      "summary": "Unitreeが全身の動きでヒューマノイドを遠隔操作する「Embodied Avatar V3.0 Guardian」を公開 動画視聴者の意見も紹介（ロボスタ）",
+      "id": "939b2e266f",
+      "sources": [
+        "ロボスタ"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.youtube.com/watch?v=Ah0pzRtuGUI",
+          "what_it_states": "公式発表動画の仕様説明にて、全身の遠隔操作システム『Embodied Avatar V3.0 Guardian』を公開。同期率は最大99.8%、エンドツーエンドの遅延は最小80ミリ秒（ダイナミックモードで80ms・同期率99.5%、標準モードで100ms・同期率99.8%）と記載。操縦者は体にセンサーベルトや触覚グローブを装着して遠隔操作を行い、安全のためロボットと人との距離を2〜3メートル以上保つよう警告"
+        }
+      ],
+      "announced_on": "2026-11-27",
+      "headline_claim": "Unitreeが全身の動きでヒューマノイドを遠隔操作する新システムを公開し、遅延わずか80ミリ秒でキックやカンフーの動きに同期すると話題に",
+      "actual_content": "UnitreeがSNSやYouTubeで公開したデモ動画で示されたのは、操作者が装着したセンサーストラップと触覚グローブにより、ロボットが全身の動きに追従する遠隔操作システムです。公称値として遅延80ms、最大同期率99.8%と発表されていますが、測定手法や通信環境の検証条件、対応機種の範囲、発売時期や価格は公開されていません。映像では格闘技の蹴りや転回などの派手なアクションが披露されているものの、荷物運搬や家事といった実用的な作業の自律遂行ではなく、あくまで人間によるリアルタイム操縦（テレオペレーション）および学習データ収集用としての実証です。",
+      "verifiability": 2,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 2,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 5,
+      "decision_number": 1,
+      "series_fit": 4,
+      "concern_id": "work_ai",
+      "entry_question": "人と同じ動きで操縦できる人型ロボ、現場の仕事はいつ代われる？",
+      "surprise_line": "自営業の人が、ロボが0.08秒の遅延で人の蹴りや宙返りを真似る姿に驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "ロボットが自律して働くのではなく人間がスーツを着て操縦しているだけであり、遅延80msの測定条件や価格・発売時期などの一次データは一切公表されていません。",
+      "hope_material": "全身の遠隔操作遅延が100ms以下まで縮まれば、AIに作業を教え込むための高品質な動作データ収集や、災害現場・危険地帯での分身ロボット操作が大きく前進します。",
+      "investment_related": false,
+      "deja_vu_note": "kl049（JR西日本の人型ロボ重機・遠隔操作）、kl062（人型ロボの家事・自律動作の壁）",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "Unitree 遠隔操作",
+      "jp_title_anchor": [
+        "Unitree",
+        "Embodied Avatar"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 5,
+      "overall_score": 3.05,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "excluded",
+      "excluded_reason": "一次資料で確認できない",
+      "scored_at": "2026-12-01",
+      "first_seen_at": "2026-12-01T07:30:58",
+      "presented_on": [],
+      "topic_first_date": "2026-05-13",
+      "topic_first_source": "候補 19c5b23c6b のannounced_on（1時間1200個、夜通し働く 中国のヒューマノイド、物流現場）",
+      "topic_series": "89d1125cda",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-27",
+        "title": "シャオペン、1～2年以内に家庭用ヒューマノイドロボットを実現へ : 国際 : 財経日報",
+        "id": "40824366b4",
+        "source": "Googleニュース（家庭用ロボット）／재경일보"
+      }
+    },
+    {
+      "title": "サムスン、ＣＥＳでヒューマノイド初公開へ",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE11N2NULTZvVzVOMTI2bXhfT2NFckZ5ZUN0SDJYV2pSY1UzWTBON2VaQXh6aU9CVGE4aE5WWnl3a0ZNcWlsaVE?oc=5",
+      "published": "2026-11-30",
+      "source": "Googleニュース（ヒューマノイド）／NNAアジア",
+      "source_kind": "media",
+      "outlet": "NNAアジア",
+      "outlet_host": "nna.jp",
+      "genre_hint": "humanoid",
+      "summary": "サムスン、ＣＥＳでヒューマノイド初公開へ（NNAアジア）",
+      "id": "31427784a4",
+      "sources": [
+        "NNAアジア"
+      ],
+      "primary_sources": [],
+      "announced_on": "",
+      "headline_claim": "サムスン電子が自社開発した初の人型ロボット試作機を、来年1月のCES 2027で初公開する方針を固めた。",
+      "actual_content": "ロイター通信や韓国メディアが関係者の話として報じたリーク・観測情報であり、サムスン電子公式のプレスリリースや技術資料は公開されていない（会社側は取材に対しコメントを控えている）。報道によれば、7月に設立されたRX（Robotics eXperience）部門が取締役会向けに全身制御や手先の物体操作の社内デモを実施し、スマホの折りたたみヒンジ技術を応用したハンド機構で工場での精密作業（成功率99.99%基準）を目指しているとされるが、公開された仕様書や第三者検証データは存在しない。",
+      "verifiability": 1,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 2,
+      "concern_id": "work_ai",
+      "entry_question": "サムスンが人型ロボットを初公開するって本当？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "公式発表や一次資料が一切なく、関係者筋からのリークと観測報道にとどまります。実機の公開映像や具体的な性能数値、導入スケジュールも社内デモの話しか出ておらず、答え合わせができません。",
+      "hope_material": "",
+      "investment_related": false,
+      "deja_vu_note": "kl051, kl060（人型ロボットの工場導入・開発状況）",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "サムスン ヒューマノイド CES",
+      "jp_title_anchor": [
+        "サムスン",
+        "ヒューマノイド"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 2.85,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "excluded",
+      "excluded_reason": "一次資料で確認できない",
+      "scored_at": "2026-12-01",
+      "first_seen_at": "2026-12-01T07:31:07",
+      "presented_on": [],
+      "topic_first_date": "2026-05-13",
+      "topic_first_source": "候補 19c5b23c6b のannounced_on（1時間1200個、夜通し働く 中国のヒューマノイド、物流現場）",
+      "topic_series": "89d1125cda",
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-11-27",
+        "title": "シャオペン、1～2年以内に家庭用ヒューマノイドロボットを実現へ : 国際 : 財経日報",
+        "id": "40824366b4",
+        "source": "Googleニュース（家庭用ロボット）／재경일보"
+      }
     }
   ]
 }
