@@ -232,7 +232,8 @@ def selftest() -> int:
     os.environ["KL_COST_OFF"] = "1"
     record_call("gemini-3.8-flash", resp(1, 1), "x.py")
     chk("KL_COST_OFF で記録しない", len(read_rows()) == 4)
-    os.environ["KL_COST_LOG"] = "/nonexistent_dir_zzz/\0bad"
+    (tmp / "not_a_dir").write_text("x")  # ファイルの下には書けない（環境変数にヌル文字は入れられない）
+    os.environ["KL_COST_LOG"] = str(tmp / "not_a_dir" / "log.jsonl")
     os.environ.pop("KL_COST_OFF")
     try:
         record_call("gemini-3.8-flash", resp(1, 1), "x.py")
