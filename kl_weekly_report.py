@@ -7,8 +7,11 @@ Slack #kagaku-life 向けの文面を作る。投稿は team_scheduled.py の po
 - 本編: 公開後7日の窓が完了した回のうち、直近2週に公開した回を対象。imp の段は 100未満／100〜999／1,000以上。
   CTR は imp 500以上の回だけ、クリック（ctr×imp）合算 ÷ imp 合算。
 - Shorts: 公開後3日の窓が完了した回のうち直近2週に公開した回。3日再生の段（同じ3段）と100未満の本数。
-- 旗: 直近の回が、それ以前の同種の回の直前8本（3本以上あるとき）の中央値の3分の1未満、または3倍超なら「いつもと違う動き」。
-  閾値は BASE_N・FLAG_LOW・FLAG_HIGH（実出力を見て調整する）。
+- 旗: 対象の回が、その回より前に公開した同種の直前8本（3本以上あるとき）の中央値の5分の1未満、または5倍超なら「いつもと違う動き」。
+  閾値は BASE_N・FLAG_RATIO。2026-11-30 のセッションで実データ（kl031 以降）を見て決めた:
+  3倍では Shorts の約半数に旗が立つ（Shorts は「フィードに乗って1,000前後」か「乗らずに100未満」の二極で、中央値がその谷に来るため）。
+  10倍では本編 kl055（直前8本の中央値の約7.6倍）を見逃す。基準を「直近2週より前の8本」にすると、伸びた時期の回が
+  古い低い時期と比べられて旗だらけになるので、回ごとに「その回の直前8本」と比べる。
 - 段階1（観察のみ・4週）は「変更なし（観察期間）」。段階2以降は active_change の事前登録内容を載せる。"""
 import json
 import statistics
@@ -32,32 +35,32 @@ def _d(s):
 
 
 def _split(rows, kind, win, latest):
-    """窓が完了した回を (直近2週, それ以前) に分ける。その window_days の行があること自体が窓の完了を意味する。"""
-    rs = [r for r in rows if r["kind"] == kind and r["window_days"] == win and r.get("publish_date")]
+    """窓が完了した回を (直近2週に窓が終わった回, 全部（公開順）) に分ける。その window_days の行があること自体が窓の完了を意味する。"""
+    rs = sorted([r for r in rows if r["kind"] == kind and r["window_days"] == win and r.get("publish_date")],
+                key=lambda r: (r["publish_date"], r["ep"]))
     cutoff = latest - timedelta(days=win + RECENT_DAYS - 1)
     recent = sorted([r for r in rs if _d(r["publish_date"]) >= cutoff], key=lambda r: r["ep"])
-    older = [r for r in rs if _d(r["publish_date"]) < cutoff]
-    return recent, older
+    return recent, rs
 
 
-BASE_N = 8        # 基準線 = 公開日の新しい順に直前 BASE_N 本の中央値（セッションで実出力を見て調整）
-FLAG_LOW = 1 / 3
-FLAG_HIGH = 3
+BASE_N = 8        # 基準線 = その回より前に公開した同種の直前 BASE_N 本の中央値
+FLAG_RATIO = 5    # 中央値の 1/FLAG_RATIO 未満、または FLAG_RATIO 倍超で旗
 
 
-def _flag(recent, older, key, label):
-    older = sorted(older, key=lambda r: r["publish_date"], reverse=True)[:BASE_N]
-    if len(older) < 3 or not recent:
-        return []
-    med = statistics.median(r[key] for r in older)
-    if med <= 0:
-        return []
+def _flag(recent, all_rows, key, label):
     out = []
     for r in recent:
-        if r[key] < med * FLAG_LOW:
-            out.append(f"{r['ep']} の{label} {r[key]:,}（直前{len(older)}本の中央値 {med:,.0f} の3分の1未満）")
-        elif r[key] > med * FLAG_HIGH:
-            out.append(f"{r['ep']} の{label} {r[key]:,}（直前{len(older)}本の中央値 {med:,.0f} の3倍超）")
+        i = all_rows.index(r)
+        prev = all_rows[max(0, i - BASE_N):i]
+        if len(prev) < 3:
+            continue
+        med = statistics.median(p[key] for p in prev)
+        if med <= 0:
+            continue
+        if r[key] < med / FLAG_RATIO:
+            out.append(f"{r['ep']} の{label} {r[key]:,}（直前{len(prev)}本の中央値 {med:,.0f} の{FLAG_RATIO}分の1未満）")
+        elif r[key] > med * FLAG_RATIO:
+            out.append(f"{r['ep']} の{label} {r[key]:,}（直前{len(prev)}本の中央値 {med:,.0f} の{FLAG_RATIO}倍超）")
     return out
 
 
@@ -75,7 +78,7 @@ def build_report(early: dict, config: dict, today: date = None) -> str:
     L = [f"📊 *週次フィードバック（{today.isoformat()}、最新データ {latest.isoformat()}）*", ""]
 
     m_recent, m_older = _split(rows, "main", 7, latest)
-    L.append("*本編（公開後7日値・直近2週に公開した回）*")
+    L.append("*本編（公開後7日値・7日窓が直近2週で終わった回）*")
     if m_recent:
         L.append(_tier_line("imp の段", m_recent, "impressions"))
         for r in m_recent:
@@ -91,9 +94,11 @@ def build_report(early: dict, config: dict, today: date = None) -> str:
         L.append("• 対象の回なし（直近2週に7日窓が完了した本編がない）")
 
     s_recent, s_older = _split(rows, "shorts", 3, latest)
-    L += ["", "*Shorts（公開後3日値・直近2週に公開した回）*"]
+    L += ["", "*Shorts（公開後3日値・3日窓が直近2週で終わった回）*"]
     if s_recent:
         L.append(_tier_line("3日再生の段", s_recent, "views"))
+        for r in s_recent:
+            L.append(f"   ・{r['ep']}: 3日再生 {r['views']:,}（{tier(r['views'])}）")
         low = sum(1 for r in s_recent if r["views"] < 100)
         L.append(f"• 3日再生が100未満: {low}本 / {len(s_recent)}本")
     else:
