@@ -72,3 +72,12 @@
 - 日本: Muse は2026年10月23日に日本展開、Duet も11月下旬に対象国へ日本が入った（日本は後発ではない）
 完了条件: 通常フローで完成動画まで進み、判断待ちは #cc-reports に needs_decision で出すこと。台本の数字・固有名詞は一次情報で裏づけすること（調査メモの丸写しはしない）。
 触ってよい範囲: 通常の制作工程の範囲。公開・アップロードは従来どおり完成動画への なるさん のOK後。
+
+## 2026-11-30-016: 案件008残件の実地確認（autocommit の LW 版置き換え後）
+
+案件 2026-11-30-008 の残件3点は Muse が GitHub 経由で実施済みです。
+1. team_log.py の autocommit-log／autocommit-selftest を LW 版（正本）に置き換え（kagaku-life commit 38f6b7c）。Muse の手元では py_compile と自己テスト14項目オールOKを確認済み
+2. ポーラー（lamp-whisper/tools/handoff-poller.sh）の自動コミット対象に kagaku-life を追加（lamp-whisper commit 78258b3）
+3. kl-new.md・kl-upload.md の末尾に「work_log の扱い」を追記（同じく 38f6b7c）
+
+お願いしたい確認は1点だけです。最新の main を取り込んだうえで `python3 team_log.py autocommit-selftest` を実環境で実行し、全項目 OK かを結果ファイルに記録してください。制作工程・既存コマンドには触れないでください。
