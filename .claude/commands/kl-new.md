@@ -1803,3 +1803,8 @@ python3 kl_video_gen.py --episode kl{NNN}
 制作が完了（`status: "produced"`）したら `/kl-upload` でYouTubeへアップロードする
 （詳細は `.claude/commands/kl-upload.md` 参照）。**例外:** 最終動画の確認に対する Muse 経由の承認に `upload=yes` が付いているとき（上の「アップロードの起動」）は、STEP 12 の手順 5（`kl_finalize.py` の再実行）を終えたあと、`kl-upload` を Skill ツールで呼ぶ（なるさんが `/kl-upload` を呼ぶ必要はない）。**次の制作を始めるときは、先に `/clear` で会話を整理することを
 ユーザーに勧める**（STEP 0 参照）。
+
+
+## work_log の扱い（2026-11-30、案件2026-11-30-008）
+
+ポーラーは無人実行の前に `python3 team_log.py autocommit-log` を呼び、work_log への追記分だけを自動コミットする。追記以外の変更・main 以外・rebase 中は見送る。人の未 push コミットは巻き込まない。自動コミットの失敗は無人実行を止めない。

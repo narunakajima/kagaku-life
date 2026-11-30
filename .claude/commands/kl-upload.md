@@ -286,3 +286,8 @@ Drive同期前（`kl_finalize.py`未実行、または一部ファイルが見�
 ## 再生リスト（2026-10-06〜）
 
 `kl_sns_up.py` は本編のアップロード直後に、`topics_queue.json` の `genre` に対応する再生リスト（`theme_playlists.json`、5ジャンル）へ本編を自動で追加する（`kl_playlists.py`）。`genre` が未設定だとスキップして警告が出るので、`/kl-new` STAGE5で必ず `genre`/`health` を入れておくこと。失敗してもアップロード自体は止まらない。後から入れ直すときは `python3 kl_playlists.py --episode kl{NNN}`。Shortsは再生リストに入れない。
+
+
+## work_log の扱い（2026-11-30、案件2026-11-30-008）
+
+ポーラーは無人実行の前に `python3 team_log.py autocommit-log` を呼び、work_log への追記分だけを自動コミットする。追記以外の変更・main 以外・rebase 中は見送る。人の未 push コミットは巻き込まない。自動コミットの失敗は無人実行を止めない。
