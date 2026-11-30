@@ -70,10 +70,11 @@ def download_all(force: bool):
     jobs = jobs_resp.get("jobs", [])
     if not jobs:
         print("登録済みジョブがありません。kl_yt_reporting_job.py --create で作成してください。")
-        return
+        sys.exit(3)
 
     total_new = 0
     total_skip = 0
+    total_fail = 0
 
     for job in jobs:
         job_id = job["id"]
@@ -98,6 +99,7 @@ def download_all(force: bool):
             http_resp, content = authed_http.request(url)
             if http_resp.status != 200:
                 print(f"  ❌ {date_str}: ダウンロード失敗 (status={http_resp.status})")
+                total_fail += 1
                 continue
 
             # レスポンスが gzip の場合は展開
@@ -109,7 +111,9 @@ def download_all(force: bool):
             print(f"  ✓ {date_str}.csv")
             total_new += 1
 
-    print(f"\n完了: {total_new}件ダウンロード、{total_skip}件スキップ（既存）")
+    print(f"\n完了: {total_new}件ダウンロード、{total_skip}件スキップ（既存）、{total_fail}件失敗")
+    if total_fail:
+        sys.exit(2)  # 自動実行（team_scheduled.py）が失敗を検知できるようにする（2026-11-30）
 
 
 def main():

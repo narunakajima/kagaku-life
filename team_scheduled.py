@@ -4,7 +4,8 @@
 samurai-chronicles / kagaku-life / lamp-whisper の3リポジトリで同じファイルを使う（中身をそろえること）。
 毎週月曜に launchd が3リポジトリの `run` を起動し、各リポジトリは team/schedule.json を見て
 「今日が自分の評価日（第N月曜）で、前月分がまだ」のときだけ、Claude Code を非対話（claude -p）で動かして
-月次のアナリティクスのコマンドを最後まで実行させる。それ以外の月曜は何もしない。
+月次のアナリティクスのコマンドを最後まで実行させる。それ以外の月曜は月次評価は何もしない
+（kagaku-life だけ、毎週月曜に weekly_early_refresh で Reporting CSV の取得と data/early_metrics.json の更新を行う）。
 
   python3 team_scheduled.py install     # iMac で1回だけ。launchd に毎週月曜 08:07 の起動を登録する
   python3 team_scheduled.py uninstall   # 登録を外す
@@ -291,6 +292,71 @@ def due_evaluations(force: bool) -> list:
     return out
 
 
+EARLY_STEPS = [  # 毎週月曜（評価日かどうかに関わらず）: Reporting CSV の取得 → 公開後3日・7日の代理指標の記録
+    ("CSV取得", [sys.executable, "kl_yt_download_reports.py"]),
+    ("代理指標の記録", [sys.executable, "kl_analytics_report.py", "--early"]),
+]
+EARLY_JSON_REL = "data/early_metrics.json"
+
+
+def weekly_early_refresh(dry_run: bool = False) -> None:
+    """案件 2026-11-30-019: 毎週月曜 08:07 の起動のたびに CSV を取り込み、data/early_metrics.json を更新してコミット・プッシュする。
+    kl_analytics_report.py --early があるリポジトリ（kagaku-life）だけで動く。失敗は Slack（post_slack）と通知で知らせ、
+    月次評価の処理は止めない。"""
+    if not (ROOT / "kl_analytics_report.py").exists() or not (ROOT / "kl_yt_download_reports.py").exists():
+        return
+    if dry_run:
+        print("[dry-run] 週次の代理指標の更新: " + " → ".join(n for n, _ in EARLY_STEPS))
+        return
+    for name, cmd in EARLY_STEPS:
+        try:
+            res = run_cmd(cmd, timeout=30 * 60)
+            ok, err = res.returncode == 0, (res.stderr or res.stdout or "").strip()[-300:]
+        except subprocess.TimeoutExpired:
+            ok, err = False, "30分で打ち切り"
+        if not ok:
+            msg = f"週次の代理指標の更新に失敗（{name}）: {err}"
+            record({"repo": REPO, "result": "early_error", "message": msg})
+            notify(f"{REPO} 代理指標", msg[:120])
+            post_slack(f"⚠️ *{REPO} 代理指標（early_metrics）*\n{msg}\n直したら iMac で `python3 kl_yt_download_reports.py && python3 kl_analytics_report.py --early`。")
+            return
+    def fail(msg: str) -> None:
+        msg = f"週次の代理指標の更新に失敗: {msg}"
+        record({"repo": REPO, "result": "early_error", "message": msg})
+        notify(f"{REPO} 代理指標", msg[:120])
+        post_slack(f"⚠️ *{REPO} 代理指標（early_metrics）*\n{msg}")
+
+    # 検証: データの鮮度（5日以上古ければ取得が止まっている）と、更新前（HEAD）からの後退
+    try:
+        new = json.loads((ROOT / EARLY_JSON_REL).read_text(encoding="utf-8"))
+        latest = datetime.strptime(new["latest_data_date"], "%Y-%m-%d").date()
+    except Exception as exc:
+        return fail(f"{EARLY_JSON_REL} を読めない: {exc}")
+    if (now().date() - latest).days >= 5:
+        run_cmd(["git", "checkout", "--", EARLY_JSON_REL])
+        return fail(f"データが更新されていない（最新データ {latest}、今日 {now().date()}）。JSON は元に戻した")
+    old = run_cmd(["git", "show", f"HEAD:{EARLY_JSON_REL}"])
+    if old.returncode == 0:
+        try:
+            o = json.loads(old.stdout)
+            if len(new["rows"]) < len(o["rows"]) or new["latest_data_date"] < o["latest_data_date"]:
+                run_cmd(["git", "checkout", "--", EARLY_JSON_REL])
+                return fail(f"後退を検知（行数 {len(o['rows'])}→{len(new['rows'])}、最新データ {o['latest_data_date']}→{new['latest_data_date']}）。コミットせず元に戻した")
+        except Exception:
+            pass
+    run_cmd(["git", "add", EARLY_JSON_REL])
+    if run_cmd(["git", "diff", "--cached", "--quiet", "--", EARLY_JSON_REL]).returncode == 0:
+        record({"repo": REPO, "result": "early_ok", "message": "変更なし"})
+        return
+    commit = run_cmd(["git", "commit", "-m", "data: early_metrics.json の週次更新", "--", EARLY_JSON_REL])
+    if commit.returncode != 0:
+        return fail(f"git commit に失敗: {(commit.stderr or commit.stdout).strip()[-200:]}")
+    push = run_cmd(["git", "push"])
+    if push.returncode != 0:
+        return fail(f"コミットしたがプッシュに失敗: {push.stderr.strip()[-200:]}")
+    record({"repo": REPO, "result": "early_ok"})
+
+
 def cmd_run(args) -> None:
     LOG_DIR.mkdir(parents=True, exist_ok=True)
     if socket.gethostname() != RUN_HOST and not args.any_host:
@@ -303,6 +369,7 @@ def cmd_run(args) -> None:
         notify(f"{REPO} 月次評価", msg)
         post_slack(f"⚠️ *{REPO} 月次評価*\n{msg}")
         sys.exit(1)
+    weekly_early_refresh(args.dry_run)
     todo = due_evaluations(args.force)
     if not todo:
         print("今日は評価日ではないか、前月分はもう済んでいる")

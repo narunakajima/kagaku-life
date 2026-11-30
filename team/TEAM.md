@@ -144,6 +144,8 @@ CLAUDE.md「モデルの使い分けとOpusへのエスカレーション」の�
 - **はじめに1回だけ（iMac で）:** `python3 team_scheduled.py check` で前提を確かめ、`python3 team_scheduled.py install` で登録する。外すときは `uninstall`
 - **フルディスクアクセス:** launchd から起動した Python は、Google ドライブの同期フォルダを読めないことがある（macOS の権限）。`check` でドライブが NG なら、
   システム設定 → プライバシーとセキュリティ → フルディスクアクセス に、`install` が表示した python と claude を加える
+- **毎週月曜（評価日でなくても）、代理指標も更新する**（kagaku-life のみ、2026-11-30〜）: `kl_yt_download_reports.py` で Reporting CSV を取り込み、
+  `kl_analytics_report.py --early` で `data/early_metrics.json` を更新してコミット・プッシュする。失敗したら Slack（上記 Webhook）と通知で知らせ、月次評価は止めない
 - 二重に走らないよう、iMac（`naru-iMac.local`）だけで動く。評価ファイルがもうある月は何もしない
 
 ## ノート（`team/notebooks/{担当名}.md`）
