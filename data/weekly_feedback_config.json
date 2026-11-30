@@ -1,0 +1,14 @@
+{
+ "stage": 1,
+ "stage1_start": "2026-11-30",
+ "stage1_weeks": 4,
+ "active_change": null,
+ "_active_change_example": {
+  "name": "変更の名前",
+  "hypothesis": "仮説",
+  "metric": "狙う指標",
+  "judge_date": "YYYY-MM-DD",
+  "revert_condition": "戻す条件"
+ },
+ "_note": "段階2以降で走っている変更があれば active_change に事前登録の内容を入れる（週次レポートに載る）。stage を 2 にするのは編集長の判断。"
+}

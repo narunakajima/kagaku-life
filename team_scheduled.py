@@ -365,14 +365,32 @@ def weekly_early_refresh(dry_run: bool = False) -> None:
     run_cmd(["git", "add", EARLY_JSON_REL])
     if run_cmd(["git", "diff", "--cached", "--quiet", "--", EARLY_JSON_REL]).returncode == 0:
         record({"repo": REPO, "result": "early_ok", "message": "変更なし"})
+        post_weekly_report()
         return
     commit = run_cmd(["git", "commit", "-m", "data: early_metrics.json の週次更新", "--", EARLY_JSON_REL])
     if commit.returncode != 0:
-        return fail(f"git commit に失敗: {(commit.stderr or commit.stdout).strip()[-200:]}")
+        fail(f"git commit に失敗: {(commit.stderr or commit.stdout).strip()[-200:]}")
+        return post_weekly_report()
     push = run_cmd(["git", "push"])
     if push.returncode != 0:
-        return fail(f"コミットしたがプッシュに失敗: {push.stderr.strip()[-200:]}")
+        fail(f"コミットしたがプッシュに失敗: {push.stderr.strip()[-200:]}")
+        return post_weekly_report()
     record({"repo": REPO, "result": "early_ok"})
+    post_weekly_report()
+
+
+def post_weekly_report() -> None:
+    """案件 2026-11-30-020: 週次フィードバックレポートを #kagaku-life（月次評価と同じ Webhook）に投稿する。
+    更新の有無にかかわらず毎週投稿する。失敗しても週次処理・月次評価は止めず、失敗は #cc-reports に知らせる。"""
+    try:
+        import kl_weekly_report
+        ok = post_slack(kl_weekly_report.build_from_files())
+        err = "" if ok else "Slack への投稿に失敗、または Webhook が未設定"
+    except Exception as exc:
+        err = f"レポートを作れなかった: {exc}"
+    if err:
+        record({"repo": REPO, "result": "weekly_report_error", "message": err})
+        post_slack(f"⚠️ *{REPO} 週次フィードバックレポート*\n{err}", cc_reports_webhook())
 
 
 def cmd_run(args) -> None:
