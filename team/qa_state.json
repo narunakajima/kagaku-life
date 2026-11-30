@@ -1,0 +1,222 @@
+{
+  "kl062": {
+    "script_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "script_check",
+        "case": "kl062",
+        "fails": [],
+        "warns": [
+          "指示語（情報）: 行頭の指示語 11件。何を指すか、前の行だけで分かるか確認: S05行5「そこが大事。ロボットは本物じ…」、S06行5「そのAIは、何ができたの？…」、S06行9「その2つが、まさに課題にあっ…」、S11行6「それは、会社自身の発表よね。…」、S11行7「その発表には、成功の割合は書…」、S11行11「それも会社自身の数字で、何回…」、S11行12「そこは、その通り。値段も、い…」、S12行16「そのロボでも、本物の家でお皿…」、S12行19「これは、11月29日時点の、…」、S13行4「その失敗のあと、経った時間は…」、S13行7「それが本物かどうか、また一緒…」",
+          "数字: S05 に数字が10つ（1シーンに多い。大きさの感覚を添えるか、カードに任せる）",
+          "数字: S07 に数字が14つ（1シーンに多い。大きさの感覚を添えるか、カードに任せる）",
+          "数字: S12 に数字が14つ（1シーンに多い。大きさの感覚を添えるか、カードに任せる）"
+        ],
+        "limit": 10,
+        "at": "2026-11-29 18:56:55",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "fact_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "fact_check",
+        "case": "kl062",
+        "fails": [],
+        "warns": [
+          "免除済み（ケビン: 誤検知（初見r3の直し後の再照合）。原文を再取得（16:56版とバイト一致）。指摘の9種・90回中5枚・27回・of theirなしはGPT-6.2 Sol (Max)追加前の古い版で、現在の原文は ten models・only six dishes ending in the rack in 100 episodes・6 of the 29 box-to-shelf successes・all 27 of their box-to-shelf successes。S07『成功のほとんどは両手のひらで挟んで運んだ』は29回中少なくとも27回（93%以上、残り2回はcommand dataなし）で言い過ぎなし。S10『1回にとても時間がかかる』は17.3〜39.0分/回・ロボが動くのは1分未満で一致。S11は10月記事（references[1]）far too slow and expensive for any kind of production usage… We expect this to change quickly と一致（前行で実際の仕事の文脈あり）。S13はClaude Opus 5.5のピアノの練習メモ（believed ~55 min had passed… finished early、実際は24分。ALWAYS run date）と一致。数字・原文引用の誤りは無い。）資料[0] high_risk: 評価対象のモデル数および総試行回数の誤り：論文で評価されたモデルは9種類（各課題90試行）ですが、ナレーションおよび資料カード（S05, S07）では「10種類」「100回」と誤認されています。; 食洗機タスクの成功数の誤り：論文では「90"
+        ],
+        "limit": 3,
+        "at": "2026-11-29 17:26:29",
+        "status": "pass",
+        "consecutive_fails": 0
+      },
+      "resets": [
+        {
+          "reason": "STEP5で reference_index 0 の台詞・カードを直したため、免除を消して照合し直す（編集長ケビンの指示 2026-11-29）",
+          "at": "2026-11-29 17:04:00"
+        },
+        {
+          "reason": "初見レビューr1の直しで reference_index 0 の台詞・カードを変えたため照合し直す（編集長ケビンの指示 2026-11-29）",
+          "at": "2026-11-29 17:15:27"
+        },
+        {
+          "reason": "初見レビューr3の直しで reference_index 0/1 の台詞を変えたため照合し直す（編集長ケビンの指示 2026-11-29）",
+          "at": "2026-11-29 17:22:34"
+        }
+      ],
+      "accepted": [
+        {
+          "item": "資料[0]",
+          "by": "ケビン",
+          "reason": "誤検知（初見r3の直し後の再照合）。原文を再取得（16:56版とバイト一致）。指摘の9種・90回中5枚・27回・of theirなしはGPT-6.2 Sol (Max)追加前の古い版で、現在の原文は ten models・only six dishes ending in the rack in 100 episodes・6 of the 29 box-to-shelf successes・all 27 of their box-to-shelf successes。S07『成功のほとんどは両手のひらで挟んで運んだ』は29回中少なくとも27回（93%以上、残り2回はcommand dataなし）で言い過ぎなし。S10『1回にとても時間がかかる』は17.3〜39.0分/回・ロボが動くのは1分未満で一致。S11は10月記事（references[1]）far too slow and expensive for any kind of production usage… We expect this to change quickly と一致（前行で実際の仕事の文脈あり）。S13はClaude Opus 5.5のピアノの練習メモ（believed ~55 min had passed… finished early、実際は24分。ALWAYS run date）と一致。数字・原文引用の誤りは無い。",
+          "at": "2026-11-29 17:25:18"
+        }
+      ]
+    },
+    "image_qa": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "image_qa",
+        "case": "kl062",
+        "fails": [],
+        "warns": [
+          "免除済み（ケビン: S06.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。）S06.png: MISMATCH: The robot gripper hands have only two prongs/fingers instead of the specified three thick cylindrical fingers.",
+          "免除済み（ケビン: S10.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。）S10.png: MISMATCH: the robot's active claw hand attempting to pick up the plate only shows two fingers instead of three",
+          "免除済み（ケビン: shorts1_S01.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。）shorts1_S01.png: MISMATCH: Robot claw hands have two prongs instead of the specified three thick cylindrical fingers",
+          "免除済み（ケビン: shorts1_S03.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。）shorts1_S03.png: DISTORTION: The robot's right hand holding above the plate has only two fingers instead of the specified three-fingered ",
+          "免除済み（ケビン: shorts1_S04.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。）shorts1_S04.png: DISTORTION: The robot's left hand (hanging at its side) has four fingers visible instead of exactly three claw fingers.",
+          "免除済み（ケビン: shorts1_S05.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。）shorts1_S05.png: DISTORTION: The robot's right hand has only two fingers forming a pincer instead of three, and its left hand has four fi"
+        ],
+        "limit": 3,
+        "at": "2026-11-29 17:57:39",
+        "status": "pass",
+        "consecutive_fails": 0
+      },
+      "accepted": [
+        {
+          "item": "S06.png",
+          "by": "ケビン",
+          "reason": "S06.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。",
+          "at": "2026-11-29 17:57:17"
+        },
+        {
+          "item": "S10.png",
+          "by": "ケビン",
+          "reason": "S10.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。",
+          "at": "2026-11-29 17:57:18"
+        },
+        {
+          "item": "shorts1_S01.png",
+          "by": "ケビン",
+          "reason": "shorts1_S01.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。",
+          "at": "2026-11-29 17:57:18"
+        },
+        {
+          "item": "shorts1_S03.png",
+          "by": "ケビン",
+          "reason": "shorts1_S03.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。",
+          "at": "2026-11-29 17:57:18"
+        },
+        {
+          "item": "shorts1_S04.png",
+          "by": "ケビン",
+          "reason": "shorts1_S04.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。",
+          "at": "2026-11-29 17:57:18"
+        },
+        {
+          "item": "shorts1_S05.png",
+          "by": "ケビン",
+          "reason": "shorts1_S05.png: ケビン目視: ロボの手は黒い機械のつかみ具（太い筒状の指・関節が見える）で、肌色の人の手には見えない。角度で指が2本・4本に数えられるだけで、本編の『指3本の手でしっかりつかめない』と食い違わない。CRITICAL 0、映像担当レオの判定と一致。",
+          "at": "2026-11-29 17:57:18"
+        }
+      ]
+    },
+    "tts": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "tts",
+        "case": "kl062",
+        "fails": [],
+        "warns": [
+          "S05_L02.wav 読みの不一致が残った",
+          "S05_L03.wav 読みの不一致が残った",
+          "S05_L06.wav 読みの不一致が残った",
+          "S05_L15.wav 読みの不一致が残った",
+          "S09_L10.wav 読みの不一致が残った",
+          "S10_L10.wav 読みの不一致が残った",
+          "S11_L05.wav 読みの不一致が残った",
+          "S11_L13.wav 読みの不一致が残った",
+          "S12_L01.wav 読みの不一致が残った"
+        ],
+        "limit": 3,
+        "at": "2026-11-29 18:42:52",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    }
+  },
+  "kl061": {
+    "script_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "script_check",
+        "case": "kl061",
+        "fails": [],
+        "warns": [
+          "指示語（情報）: 行頭の指示語 9件。何を指すか、前の行だけで分かるか確認: S07行7「それに今回は、物流の会社が加…」、S09行9「そのうえで言うと、本物なら、…」、S09行13「そのインターホンの会社は、今…」、S10行9「それなら、スマホが苦手な人で…」、S11行2「そこは、その通り。…」、S12行12「これは、11月24日時点の、…」、S13行2「そのうえで、次の通販では、受…」、S13行4「そのときは、配達員が建物の中…」、S13行6「それが本物かどうか、また一緒…」",
+          "数字: S12 に数字が14つ（1シーンに多い。大きさの感覚を添えるか、カードに任せる）"
+        ],
+        "limit": 10,
+        "at": "2026-11-29 16:52:15",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    }
+  },
+  "kl063": {
+    "script_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "script_check",
+        "case": "kl063",
+        "fails": [],
+        "warns": [
+          "指示語（情報）: 行頭の指示語 7件。何を指すか、前の行だけで分かるか確認: S07行7「ただ、これは一人が、自分の環…」、S07行10「その人の番組には、スポンサー…」、S07行13「その2つには、参加していない…」、S10行7「その人は、代わりに何を使って…」、S11行3「それを、日本で、無料で始めら…」、S13行13「これは、11月30日時点の、…」、S14行6「それが本物かどうか、また一緒…」"
+        ],
+        "limit": 10,
+        "at": "2026-11-30 10:04:33",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "fact_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "fact_check",
+        "case": "kl063",
+        "fails": [],
+        "warns": [
+          "資料[4] caution",
+          "資料[6] caution"
+        ],
+        "limit": 3,
+        "at": "2026-11-30 09:03:51",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "image_qa": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "image_qa",
+        "case": "kl063",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-11-30 09:13:26",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "tts": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "tts",
+        "case": "kl063",
+        "fails": [],
+        "warns": [
+          "S05_L05.wav 読みの不一致が残った",
+          "S05_L08.wav 読みの不一致が残った",
+          "S10_L11.wav 読みの不一致が残った",
+          "S13_L11.wav 読みの不一致が残った"
+        ],
+        "limit": 3,
+        "at": "2026-11-30 09:47:34",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    }
+  }
+}
