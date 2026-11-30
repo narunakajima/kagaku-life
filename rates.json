@@ -1,0 +1,57 @@
+{
+  "_comment": "Gemini API の単価（USD）。出典・取得日つき。単価を変えるときは必ず source と fetched_at を更新する。ここに無いモデルは費用を『単価なし』として記録だけ残し、金額には足さない（推測で埋めない）。",
+  "currency": "USD",
+  "unit": "USD / 100万トークン（image_per_image は 1枚あたり）",
+  "source": "https://aistudio.google.com/docs/pricing （https://ai.google.dev/gemini-api/docs/pricing から301で移転。Paid Tier・Standard）",
+  "fetched_at": "2026-11-30",
+  "fetched_by": "kl 案件2026-11-30-014 H1（WebFetch。ページ上に最終更新日の記載なし）",
+  "search_grounding": {
+    "free_queries_per_month": 5000,
+    "usd_per_1000_queries_after_free": 14.0,
+    "note": "無料枠は Gemini 3 以降で共有。日次上限 1,500 件。ここでの超過分の計算は月次の検索クエリ合計で行う"
+  },
+  "models": {
+    "gemini-3.8-flash": {
+      "periods": [
+        {"until": "2026-12-31", "input": 0.75, "output": 3.75},
+        {"from": "2027-01-01", "input": 1.50, "output": 7.50}
+      ],
+      "note": "出力は thinking 込み。入力は音声も同一単価"
+    },
+    "gemini-3.6-flash": {
+      "periods": [
+        {"until": "2026-12-31", "input": 0.75, "output": 3.75},
+        {"from": "2027-01-01", "input": 1.50, "output": 7.50}
+      ],
+      "note": "出力は thinking 込み"
+    },
+    "gemini-3.7-flash": {"unpriced": true, "note": "価格表に記載なし（2026-11-30 時点）。単価が分かるまで金額に足さない"},
+    "gemini-3.5-flash": {"unpriced": true, "note": "価格表に記載なし（2026-11-30 時点）。単価が分かるまで金額に足さない"},
+    "gemini-3.5-flash-lite": {
+      "periods": [{"input": 0.30, "output": 2.50}],
+      "note": "入力は text/image/video/audio 共通。出力は thinking 込み"
+    },
+    "gemini-3.8-flash-tts": {
+      "periods": [
+        {"until": "2026-12-31", "input": 0.50, "audio_output": 9.00},
+        {"from": "2027-01-01", "input": 1.00, "audio_output": 18.00}
+      ],
+      "note": "入力はテキスト。音声出力は 25 トークン/秒"
+    },
+    "gemini-3.8-flash-lite-tts": {
+      "periods": [
+        {"until": "2026-12-31", "input": 0.50, "audio_output": 6.00},
+        {"from": "2027-01-01", "input": 1.00, "audio_output": 12.00}
+      ],
+      "note": "入力はテキスト。音声出力は 25 トークン/秒"
+    },
+    "gemini-nano-banana-2.1": {
+      "periods": [{"input": 1.50, "output": 7.50, "image_output": 30.00}],
+      "note": "画像出力は100万トークン換算（1K=1,120トークン≒$0.0336/枚、2K=1,680≒$0.0504、4K=3,780≒$0.113）。テキスト出力は thinking 込み"
+    },
+    "gemini-3.1-pro-preview": {
+      "periods": [{"input": 2.00, "output": 12.00}],
+      "note": "プロンプト200kトークン超は入力$4.00・出力$18.00（このログでは200k超の区別をしない＝超える呼び出しは過小に出る）"
+    }
+  }
+}

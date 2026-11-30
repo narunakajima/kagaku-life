@@ -22,7 +22,7 @@
 使い方:
   from kl_qa_gate import gate; gate("tts", case, fails=[...], warns=[...])   # 合格なら戻る。不合格なら SystemExit(10/11)
   python3 kl_qa_gate.py show [--case kl060]
-  python3 kl_qa_gate.py reset --case kl060 [--stage tts] --reason "…"   # 停止の解除（連続回数・免除を消し、理由を履歴に）。編集長が実行を決める
+  python3 kl_qa_gate.py reset --case kl060 [--stage tts] --reason "…" [--by ケビン]   # 停止の解除（連続回数・免除を消し、理由を履歴に）。編集長が実行を決める
   python3 kl_qa_gate.py accept --case kl060 --stage fact_check --item "資料[3]" --by ケビン --reason "…"
       # 誤検知の項目を免除（fails の先頭が item と一致するものを注意に回す）。編集長の判断のときだけ。reset まで有効
   preflight(stage, case): 停止中の工程は、課金のある処理の前に終了コード11で止める（TTS・画像・ファクトチェックの入口）
@@ -175,7 +175,7 @@ def _show(case=None):
     print(json.dumps({case: st.get(case)} if case else st, ensure_ascii=False, indent=2))
 
 
-def _reset(case, stage=None, reason=""):
+def _reset(case, stage=None, reason="", by=""):
     """停止の解除。理由を履歴に残し、その工程が残した failed も解除する。免除（accepted）も消す。"""
     if not reason:
         sys.exit("reset には --reason（解除の理由）が必要です")
@@ -185,7 +185,10 @@ def _reset(case, stage=None, reason=""):
         if s in c:
             c[s]["consecutive_fails"] = 0
             c[s].pop("accepted", None)
-            c[s].setdefault("resets", []).append({"reason": reason, "at": time.strftime("%Y-%m-%d %H:%M:%S")})
+            rec = {"reason": reason, "at": time.strftime("%Y-%m-%d %H:%M:%S")}
+            if by:   # 誰の決定か（案件014 G1。省略可。既存の呼び出しは変わらない）
+                rec["by"] = by
+            c[s].setdefault("resets", []).append(rec)
             _clear_failure(case, f"qa:{s}")
     _save(st)
     print(f"連続回数を0に戻しました: {case} {stage or '(全工程)'}（理由: {reason}）")
@@ -241,6 +244,9 @@ def selftest():
     _reset("dummy3", "script_check", "selftest")
     chk("reset で0に（理由が履歴に残る）", _load()["dummy3"]["script_check"]["consecutive_fails"] == 0
         and _load()["dummy3"]["script_check"]["resets"][0]["reason"] == "selftest")
+    _reset("dummy3", "script_check", "selftest-by", by="ケビン")
+    chk("reset の --by が履歴に残る（省略時は by なし）", _load()["dummy3"]["script_check"]["resets"][-1].get("by") == "ケビン"
+        and "by" not in _load()["dummy3"]["script_check"]["resets"][0])
     chk("reason なしの reset は拒否", code(lambda: _reset("dummy3", "script_check", "")) not in (0, None))
     # 6b) 停止後の投稿は1回だけ（n==limit のときだけ post）。出力を数える
     import io
@@ -319,7 +325,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("show"); p.add_argument("--case")
     p = sub.add_parser("reset"); p.add_argument("--case", required=True); p.add_argument("--stage")
-    p.add_argument("--reason", default="")
+    p.add_argument("--reason", default=""); p.add_argument("--by", default="")
     p = sub.add_parser("accept")
     p.add_argument("--case", required=True); p.add_argument("--stage", required=True)
     p.add_argument("--item", default=""); p.add_argument("--by", default=""); p.add_argument("--reason", default="")
@@ -329,7 +335,7 @@ def main():
         _show(a.case)
         return 0
     if a.cmd == "reset":
-        _reset(a.case, a.stage, a.reason)
+        _reset(a.case, a.stage, a.reason, a.by)
         return 0
     if a.cmd == "accept":
         accept(a.case, a.stage, a.item, a.by, a.reason)

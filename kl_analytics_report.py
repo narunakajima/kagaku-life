@@ -536,10 +536,49 @@ def print_report(rows, traffic_stats, label, rows_age_adjusted=None, rows_shorts
             print(f"  {name:<15} {v:>6} views ({v/total_src*100:.1f}%)")
 
 
+EARLY_WINDOWS = (3, 7)          # 代理指標の測定窓（公開後の日数。案件014 L1、2026-11-30）
+EARLY_JSON = BASE / "data" / "early_metrics.json"
+
+
+def early_metrics(vid_info):
+    """公開後3日・7日時点の指標を日次CSVから組み直す（既存の aggregate の age-window をそのまま使う。
+    窓が完了していない動画は含まれない＝公開から N 日たった回だけが入る）。
+    公開日（scheduled_at）が無い回は入らない（既知の穴。kl_analytics_report の他の集計と同じ）。
+    戻り値: {"generated": ISO日付, "latest_data_date": 日付, "rows": [{ep, kind, window_days, ...}]}"""
+    rows = []
+    for w in EARLY_WINDOWS:
+        rs, _ = aggregate(vid_info, None, age_window_days=w)
+        for r in rs:
+            rows.append({
+                "ep": r["ep"], "kind": "shorts" if r["is_shorts"] else "main", "vid": r["vid"],
+                "window_days": w, "publish_date": str(r["publish_date"]) if r["publish_date"] else None,
+                "views": r["views"], "impressions": r["impressions"], "ctr_pct": r["ctr_pct"],
+                "avg_dur_pct": r["avg_dur_pct"], "engaged_rate": r["engaged_rate"],
+                "watch_time_min": r["watch_time_min"], "likes": r["likes"],
+                "subs_gained": r["subs_gained"], "subs_lost": r["subs_lost"],
+                "pattern": r.get("pattern_label"), "domain": r.get("domain_label"),
+            })
+    rows.sort(key=lambda x: (x["ep"], x["kind"], x["window_days"]))
+    return {"generated": date.today().isoformat(), "latest_data_date": str(_latest_data_date()), "rows": rows}
+
+
+def run_early(vid_info):
+    out = early_metrics(vid_info)
+    EARLY_JSON.parent.mkdir(parents=True, exist_ok=True)
+    EARLY_JSON.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"公開後{'・'.join(map(str, EARLY_WINDOWS))}日の代理指標（最新データ {out['latest_data_date']}）→ {EARLY_JSON}")
+    print(f"{'話':<7}{'種別':<7}{'窓':>3} {'再生':>6} {'imp':>7} {'CTR%':>6} {'視聴%':>6} {'engaged%':>8} {'高評価':>5} {'登録±':>6}")
+    for r in out["rows"]:
+        print(f"{r['ep']:<7}{r['kind']:<7}{r['window_days']:>3} {r['views']:>6} {r['impressions']:>7} {r['ctr_pct']:>6} "
+              f"{r['avg_dur_pct']:>6} {r['engaged_rate']:>8} {r['likes']:>5} {r['subs_gained'] - r['subs_lost']:>6}")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--after", help="このエピソード番号以降のみ集計（例: kl004）")
     parser.add_argument("--before", help="このエピソード番号未満のみ集計")
+    parser.add_argument("--early", action="store_true",
+                        help="公開後3日・7日時点の代理指標だけを出して data/early_metrics.json に記録する（通常のレポートは出さない）")
     args = parser.parse_args()
 
     if not GDRIVE_ROOT.exists():
@@ -548,6 +587,9 @@ def main():
         sys.exit(1)
 
     vid_info = load_episode_map()
+    if args.early:
+        run_early(vid_info)
+        return
 
     def norm(ep):
         if not ep:

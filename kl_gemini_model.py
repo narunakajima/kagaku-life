@@ -171,11 +171,21 @@ def wrap_client(client):
     if getattr(orig, "_kl_fallback", False):
         return client
 
+    def recording(*args, **kwargs):
+        """実際に呼んだモデル名で費用を記録する（案件014 H1。記録の失敗は握りつぶす。応答はそのまま返す）。"""
+        res = orig(*args, **kwargs)
+        try:
+            import kl_cost
+            kl_cost.record_call(kwargs.get("model") or (args[0] if args else "?"), res)
+        except Exception:  # noqa: BLE001
+            pass
+        return res
+
     def generate_content(*args, **kwargs):
         model = kwargs.pop("model", None)
         if model is None and args:
             model, args = args[0], args[1:]
-        return generate_with_fallback(orig, model, *args, **kwargs)
+        return generate_with_fallback(recording, model, *args, **kwargs)
 
     generate_content._kl_fallback = True
     models.generate_content = generate_content
