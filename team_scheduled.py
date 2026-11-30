@@ -49,6 +49,10 @@ MODEL = "sonnet"                  # メイン（進行担当）。解釈と評�
 ALLOWED_TOOLS = "Bash,Read,Edit,Write,Glob,Grep,Agent,WebFetch,WebSearch"
 # Slack の Incoming Webhook の URL を1行だけ書いたファイル（リポジトリには置かない）。リポジトリ別のファイルがあれば優先する
 SLACK_WEBHOOK_FILES = [f"~/.claude/secrets/slack_webhook_team_reports_{REPO}.txt", "~/.claude/secrets/slack_webhook_team_reports.txt"]
+# 週次の代理指標の失敗通知だけは #cc-reports へ送る（2026-11-30、案件 2026-11-30-019）。月次評価の投稿先（上）とは分ける。
+# 専用ファイルがあれば優先し、無ければ handoff ポーラーが #cc-reports への投稿に使う Webhook を使う。
+EARLY_WEBHOOK_FILE = f"~/.claude/secrets/slack_webhook_early_failure_{REPO}.txt"
+POLLER_SLACK_JSON = "~/.config/handoff-poller/slack.json"
 NEEDS = {  # check で存在を確かめるファイル（無くても run は止めない）
     "samurai-chronicles": ["~/.claude/secrets/yt_token_sc_reporting.json", "~/.claude/secrets/yt_token_sc.json",
                            "~/.claude/secrets/yt_token_learn_reporting.json", "~/.claude/secrets/yt_token_learn.json",
@@ -104,9 +108,23 @@ def slack_webhook() -> str:
     return ""
 
 
-def post_slack(text: str) -> bool:
-    """Slack に投稿する。URL が無い・失敗したときは False（自動実行は止めない）。"""
-    url = slack_webhook()
+def cc_reports_webhook() -> str:
+    """#cc-reports 向けの Webhook の URL。見つからなければ空文字。"""
+    path = Path(os.path.expanduser(EARLY_WEBHOOK_FILE))
+    if path.exists():
+        return path.read_text(encoding="utf-8").strip()
+    poller = Path(os.path.expanduser(POLLER_SLACK_JSON))
+    if poller.exists():
+        try:
+            return str(json.loads(poller.read_text(encoding="utf-8")).get("cc_reports_webhook_url", "")).strip()
+        except (OSError, ValueError):
+            pass
+    return ""
+
+
+def post_slack(text: str, url: str = "") -> bool:
+    """Slack に投稿する。url を省くと月次評価の投稿先。URL が無い・失敗したときは False（自動実行は止めない）。"""
+    url = url or slack_webhook()
     if not url:
         return False
     body = json.dumps({"text": text[:39000]}, ensure_ascii=False).encode("utf-8")
@@ -301,7 +319,7 @@ EARLY_JSON_REL = "data/early_metrics.json"
 
 def weekly_early_refresh(dry_run: bool = False) -> None:
     """案件 2026-11-30-019: 毎週月曜 08:07 の起動のたびに CSV を取り込み、data/early_metrics.json を更新してコミット・プッシュする。
-    kl_analytics_report.py --early があるリポジトリ（kagaku-life）だけで動く。失敗は Slack（post_slack）と通知で知らせ、
+    kl_analytics_report.py --early があるリポジトリ（kagaku-life）だけで動く。失敗は Slack の #cc-reports（URL が見つからなければ月次評価の投稿先）と通知で知らせ、
     月次評価の処理は止めない。"""
     if not (ROOT / "kl_analytics_report.py").exists() or not (ROOT / "kl_yt_download_reports.py").exists():
         return
@@ -318,13 +336,13 @@ def weekly_early_refresh(dry_run: bool = False) -> None:
             msg = f"週次の代理指標の更新に失敗（{name}）: {err}"
             record({"repo": REPO, "result": "early_error", "message": msg})
             notify(f"{REPO} 代理指標", msg[:120])
-            post_slack(f"⚠️ *{REPO} 代理指標（early_metrics）*\n{msg}\n直したら iMac で `python3 kl_yt_download_reports.py && python3 kl_analytics_report.py --early`。")
+            post_slack(f"⚠️ *{REPO} 代理指標（early_metrics）*\n{msg}\n直したら iMac で `python3 kl_yt_download_reports.py && python3 kl_analytics_report.py --early`。", cc_reports_webhook())
             return
     def fail(msg: str) -> None:
         msg = f"週次の代理指標の更新に失敗: {msg}"
         record({"repo": REPO, "result": "early_error", "message": msg})
         notify(f"{REPO} 代理指標", msg[:120])
-        post_slack(f"⚠️ *{REPO} 代理指標（early_metrics）*\n{msg}")
+        post_slack(f"⚠️ *{REPO} 代理指標（early_metrics）*\n{msg}", cc_reports_webhook())
 
     # 検証: データの鮮度（5日以上古ければ取得が止まっている）と、更新前（HEAD）からの後退
     try:
@@ -420,6 +438,8 @@ def cmd_check(_args) -> None:
         print(f"{'OK ' if exists else 'NG '} {item}")
         ok &= exists
     print(f"launchd: {'登録済み' if PLIST.exists() else '未登録'}（{PLIST}）")
+    if (ROOT / "kl_analytics_report.py").exists():
+        print(f"週次の代理指標の失敗通知（#cc-reports）: {'設定済み' if cc_reports_webhook() else '未設定（月次評価の投稿先に送る）'}")
     print(f"Slack: {'設定済み' if slack_webhook() else '未設定（報告は投稿されない。' + SLACK_WEBHOOK_FILES[-1] + ' に Webhook の URL を書く）'}")
     for e in json.loads(SCHEDULE.read_text(encoding="utf-8")).get("evaluations", []):
         today = now().date()

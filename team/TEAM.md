@@ -145,7 +145,7 @@ CLAUDE.md「モデルの使い分けとOpusへのエスカレーション」の�
 - **フルディスクアクセス:** launchd から起動した Python は、Google ドライブの同期フォルダを読めないことがある（macOS の権限）。`check` でドライブが NG なら、
   システム設定 → プライバシーとセキュリティ → フルディスクアクセス に、`install` が表示した python と claude を加える
 - **毎週月曜（評価日でなくても）、代理指標も更新する**（kagaku-life のみ、2026-11-30〜）: `kl_yt_download_reports.py` で Reporting CSV を取り込み、
-  `kl_analytics_report.py --early` で `data/early_metrics.json` を更新してコミット・プッシュする。失敗したら Slack（上記 Webhook）と通知で知らせ、月次評価は止めない
+  `kl_analytics_report.py --early` で `data/early_metrics.json` を更新してコミット・プッシュする。失敗したら Slack の #cc-reports と通知で知らせ、月次評価は止めない（月次評価の投稿先とは別。Webhook は `~/.claude/secrets/slack_webhook_early_failure_kagaku-life.txt` があればそれ、無ければ `~/.config/handoff-poller/slack.json` の `cc_reports_webhook_url`。どちらも無ければ上記 Webhook）
 - 二重に走らないよう、iMac（`naru-iMac.local`）だけで動く。評価ファイルがもうある月は何もしない
 
 ## ノート（`team/notebooks/{担当名}.md`）
