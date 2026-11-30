@@ -54,6 +54,7 @@ model: claude-fable-5-2
    - 狙う指標と、判定の方法・時期（どの回の何と比べるか、何月の評価で見るか）を必ず決める
    - 登録: `python3 team_log.py action add --agent {担当} --text "やること" --metric "狙う指標" --judge "判定の方法と時期"`
    - 「続けること・やめること」のような、行動に落とせない感想はノートの「編集長からのフィードバック」に短く書く
+6b. **基準の効き目点検**: `team/evaluations/TEMPLATE_L2_criteria_check.md` の手順で QA ゲート等の基準が効いているかを点検し、`YYYY-MM.md` に「基準の効き目点検」の節を書く。変更案は「ユーザーの承認が要る提案」へ
 7. 書き出す:
    - `team/evaluations/YYYY-MM.md`（下の形式）
    - 各担当の点: `python3 team_log.py score --month YYYY-MM --agent {担当} --outcome N --quality N --improvement N --overall X --summary "1文"`
@@ -96,6 +97,9 @@ model: claude-fable-5-2
 - 根拠: ...
 - 新しい改善アクション: {ID} やること ／ 狙う指標 ／ 判定の方法と時期
 - フィードバック（行動に落とせない所感）: ...
+
+## 基準の効き目点検
+（基準ごとに: 置いた基準／数字／判定（効いている／空振り／過敏／要変更）／根拠。変更案は「ユーザーの承認が要る提案」へ）
 
 ## ユーザーの承認が要る提案
 1. ...

@@ -94,9 +94,13 @@ STEP2の出力だけで判断がつかない場合、以下を人手で深掘り
 ```bash
 /usr/bin/python3 team_stats.py --since {前月1日} > {scratchpad}/team_stats.md     # 高評価・コメント数（Reporting の集計には無い）
 python3 team_log.py summary --month {評価する月 YYYY-MM} > {scratchpad}/team_log.md
+python3 kl_cost.py month {YYYY-MM} > {scratchpad}/cost.md
+python3 kl_analytics_report.py --early > {scratchpad}/early.md
+python3 kl_qa_gate.py show > {scratchpad}/qa_state.md
 ```
 
 `team_stats.py` はコメント返信用のトークン（`yt_token_kl.json`）を使う。
+請求額が分かる月は `python3 kl_cost.py reconcile {YYYY-MM} --billed {USD}` で突き合わせる。
 
 ## STEP 4 — 解釈・提言とチーム評価を編集長に委任（2026-10-27〜 編集長）
 
