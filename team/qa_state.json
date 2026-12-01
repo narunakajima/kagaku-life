@@ -263,6 +263,34 @@
         "status": "pass",
         "consecutive_fails": 0
       }
+    },
+    "tts": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "tts",
+        "case": "kl064",
+        "fails": [],
+        "warns": [
+          "【数字】S09_L05.wav 読みの不一致が残った",
+          "S05_L12.wav 読みの不一致が残った",
+          "S05_L13.wav 読みの不一致が残った",
+          "S07_L02.wav 読みの不一致が残った",
+          "S08_L01.wav 読みの不一致が残った",
+          "S08_L04.wav 読みの不一致が残った",
+          "S08_L06.wav 読みの不一致が残った",
+          "S08_L13.wav 読みの不一致が残った",
+          "S08_L14.wav 読みの不一致が残った",
+          "S09_L02.wav 読みの不一致が残った",
+          "S09_L06.wav 読みの不一致が残った",
+          "S09_L07.wav 読みの不一致が残った",
+          "S13_L02.wav 読みの不一致が残った",
+          "shorts1_S03.wav 読みの不一致が残った"
+        ],
+        "limit": 3,
+        "at": "2026-12-01 10:11:22",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
     }
   }
 }
