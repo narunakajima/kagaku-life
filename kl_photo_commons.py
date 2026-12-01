@@ -289,7 +289,8 @@ def _fit_credit_lines(d: ImageDraw.ImageDraw, credit: str, note: str, font) -> l
 def compose_vertical(photo: Image.Image, credit: str, note: str = "", view: dict | None = None,
                      allow_crop: bool = True) -> Image.Image:
     """写真から Shorts の 9:16（768×1376）の画像を作る。AI は使わない。
-    view: {"fit": "contain"|"fill", "focus": [x, y]（0〜1、fill の切り抜きの中心）, "zoom": 1.0〜}
+    view: {"fit": "contain"|"fill", "focus": [x, y]（0〜1、fill の切り抜きの中心）, "zoom": 1.0〜,
+           "credit_top": クレジットの上端 px（任意。既定 V_CREDIT_TOP）}
       contain = 写真の全体を縦の枠の中に置く（既定）。fill = 枠（768×V_PHOTO_MAX_H）いっぱいに切り抜く（同じ写真が
       続くときに構図を変えるため）。allow_crop=False のときは常に contain"""
     photo = photo.convert("RGB")
@@ -322,7 +323,11 @@ def compose_vertical(photo: Image.Image, credit: str, note: str = "", view: dict
     lines = _fit_credit_lines(d, credit, note, font)
     wmax = max(d.textlength(t, font=font) for t in lines)
     pad, lh = 10, 30
-    x0, y0 = V_CREDIT_X, V_CREDIT_TOP
+    # view["credit_top"]（px）があればクレジットの上端をそこに移す（既定は V_CREDIT_TOP）。クレジットが3行になると
+    # 下端が y≈918 まで伸び、最後のカットの「↓ 続きは本編で」（y≈0.66H=908）に接して重なる（kl064 shorts1_S05）。
+    # そのカットだけ写真の上端の内側（左上）に移すために使う。判定ラベル（y=330〜516）と hook_lines（1カット目の
+    # y=96〜275）に掛からない位置を選ぶこと
+    x0, y0 = V_CREDIT_X, int(view.get("credit_top", V_CREDIT_TOP))
     x1, y1 = x0 + wmax + pad * 2, y0 + lh * len(lines) + pad * 2 - 4
     d.rounded_rectangle((x0, y0, x1, y1), radius=8, fill=(0, 0, 0, 175))
     for n, t in enumerate(lines):

@@ -1048,7 +1048,7 @@ def main():
                     # 実物の写真のシーン（real_photo）は AI で描き直さない（2026-11-08、kl054）。描き直すと「実物ではない
                     # 写真風の画像」になり、実物の写真を使ったと言いながら偽の写真を出すことになる（画風の QA にも通らない）。
                     # 元の写真を縦の枠に置き、余白を同じ写真のぼかしで埋め、クレジットを焼き込む（kl_photo_commons）。
-                    # カットに photo_view（{"fit": "contain"|"fill", "focus": [x, y], "zoom": z}）があればその構図にする
+                    # カットに photo_view（{"fit": "contain"|"fill", "focus": [x, y], "zoom": z, "credit_top": px}）があればその構図にする
                     import kl_photo_commons
                     try:
                         info = kl_photo_commons.vertical_from_asset(photo_asset, out_path, view=s.get("photo_view"),
