@@ -1,0 +1,1357 @@
+{
+  "episode_id": "kl064",
+  "format": "dialogue",
+  "structure": "rounds_v4",
+  "template": "basic",
+  "source_type": "news",
+  "news_date": "2026-11-16",
+  "verdict_as_of": "2026-12-01",
+  "genre": "life_tech",
+  "health": false,
+  "topic_pattern": "reversal",
+  "series": "autonomy_logistics_watch",
+  "series_no": 3,
+  "episode_title": "無人タクシー、中国は30都市に広がり、米国は高速道路で足踏み。日本の街には、いつ・どこから来る？",
+  "youtube_title": "無人タクシー、中国は30都市、米国は高速道路で足踏み。日本の街にはいつ？（12月時点・定点観測 第3回）",
+  "entry_question": "無人タクシー、中国は30都市に広がり、米国は高速道路で足踏み。日本の街には、いつ・どこから来る？",
+  "claim_verdict": {
+    "dreamer": "soon",
+    "skeptic": "pending"
+  },
+  "verdict": {
+    "dreamer": "soon",
+    "skeptic": "decade"
+  },
+  "hook_lines": [
+    "中国は無人タクシー30都市",
+    "米国は高速道路で足踏み"
+  ],
+  "thumbnail_prompt": "A wide downtown intersection in a modern Asian city at early evening, continuous across the whole frame with no panels, boxes or borders. The top 48% of the frame is only a plain, softly glowing deep-blue evening sky with nothing in it. In the lower middle of the frame, with its top edge below the vertical midpoint: a generic white compact electric car with a small rounded sensor dome on its roof (not any specific brand or real product, no logos, no lettering) waits at a pedestrian crossing with nobody in the driver's seat, the empty driver's seat clearly visible through the side window. Behind it, slightly blurred, an elevated highway crosses the scene, where a row of bright orange traffic cones closes off one lane. City buildings with warm lit windows continue to the left and right edges. Calm, hopeful mood. No people, no readable text, no signs, no logos. Warm editorial illustration style.",
+  "thumbnail_headline": "中国30都市、米国は足踏み\n日本はいつ？",
+  "thumbnail_exprs": {
+    "dreamer": "excited",
+    "skeptic": "doubt"
+  },
+  "youtube_tags": [
+    "無人タクシー",
+    "自動運転タクシー",
+    "ロボタクシー",
+    "自動運転",
+    "ウェイモ",
+    "Waymo",
+    "バイドゥ",
+    "百度",
+    "Apollo Go",
+    "高速道路",
+    "リコール",
+    "東京",
+    "日本交通",
+    "GO",
+    "定点観測",
+    "科学ニュース"
+  ],
+  "references": [
+    {
+      "title": "Baidu Announces Third Quarter 2026 Results",
+      "authors": [],
+      "year": 2026,
+      "venue": "Baidu IR（2026年11月16日）",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results",
+      "is_preprint": false,
+      "institution": "Baidu, Inc.",
+      "source_kind": "press_release"
+    },
+    {
+      "title": "Part 573 Safety Recall Report 26E086（Waymo 5th/6th Generation ADS: closed freeway lane）",
+      "authors": [],
+      "year": 2026,
+      "venue": "NHTSA（2026年11月19日提出、11月20日受付）",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E086-1357.pdf",
+      "is_preprint": false,
+      "institution": "Waymo LLC / NHTSA",
+      "source_kind": "tech_report"
+    },
+    {
+      "title": "NHTSA Recall 26E035（Waymo 5th Generation ADS: closed freeway construction zone）",
+      "authors": [],
+      "year": 2026,
+      "venue": "NHTSA（2026年6月13日受付）",
+      "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26E035",
+      "is_preprint": false,
+      "institution": "Waymo LLC / NHTSA",
+      "source_kind": "tech_report"
+    },
+    {
+      "title": "Part 573 Safety Recall Report 26E087（Waymo ADS: law enforcement hand gestures）",
+      "authors": [],
+      "year": 2026,
+      "venue": "NHTSA（2026年11月20日受付）",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E087-0776.pdf",
+      "is_preprint": false,
+      "institution": "Waymo LLC / NHTSA",
+      "source_kind": "tech_report"
+    },
+    {
+      "title": "Waymo 日本版「東京への進出」と記事「Opening our doors to Tokyo riders in 2027 with Nihon Kotsu and GO」",
+      "authors": [],
+      "year": 2026,
+      "venue": "Waymo 公式サイト（2026年9月14日の記事、12月1日確認）",
+      "url": "https://waymo.com/intl/jp/waymo-in-japan",
+      "is_preprint": false,
+      "institution": "Waymo LLC",
+      "source_kind": "company_website"
+    }
+  ],
+  "youtube_description": "2026年11月16日のバイドゥ（百度）の決算発表と、11月19日にウェイモ（Waymo）が米国の交通安全の役所（NHTSA）に出したリコールの届け出を、12月1日時点で確認した二人の見立てです。\nシリーズ「自動運転・物流無人化の定点観測」第3回。\n\n運転席に誰もいないタクシー（無人タクシー）。中国のバイドゥは、2026年10月時点で世界30都市に広げ、10月末までの累計の走行距離は3億9,000万kmを超えました（地球およそ1万周近く。二人の計算）。一方、米国で15都市に無人タクシーを走らせるウェイモは、工事などで閉じた高速道路の車線に入ってしまう問題で、高速道路でお客を乗せる予定の乗車を一時制限しました。日本の街には、いつ、どこから来るのか。期待担当の大輔と、確かめ担当の沙織が、(1) 30都市、お客を乗せているのは？ (2) 高速道路のほうが、簡単じゃない？ (3) 日本の街には、どこから？ の3つで確かめます。\n\n■ 定点観測の記録（第3回、2026年12月1日時点）\n物差しは第1回から同じ3つです。(1) どこで、何が無人になったか (2) 人はどの段階まで手を離したか (3) 次はどこへ行く、と言っているか（書かれていない項目は「まだ発表されていない」とします）。\n第3回の記録: (1) バイドゥの無人タクシー（Apollo Go）は世界30都市（試しの走行の都市を含む。営業と試しの内訳は決算の発表に無し）。深圳では、運転席に誰もいない営業の乗車が、7〜9月に前の3か月比で約170%増（約2.7倍。元の回数は書かれていません）。ドバイでは運転席に誰もいない営業を広げ、走る範囲を拡大し、車を倍に。米国のウェイモは、高速道路でお客を乗せる予定の乗車を一時制限（11月11日から） (2) ウェイモの東京は、日本交通の乗務員が運転席に同乗し、車が自動で運転する段階。深圳・ドバイは運転席に誰もいない営業 (3) バイドゥ: ロンドン（Uber・Lyftと組んで公道で試し）、香港（空港の島で、運転席に誰もいない試し）。ウェイモ: 東京で2027年に、一般のお客を乗せる最初の無人の乗車を始めるつもり（国と自治体の許可などが条件）\n（第2回 kl058 はテスラのサイバーキャブで、判定は 大輔「もうすぐ来る」、沙織「根拠待ち」。第1回 kl055 は福岡空港の無人の貨物の車で、大輔「もうすぐ来る」、沙織「3年はかかる」）\n\n■ この回の判定（2026年12月1日時点の、二人の見立て）\n札は4つです。「もうすぐ来る」「3年はかかる」は、いつ来るかの札。「根拠待ち」は、時期を言える資料がまだ無い、という札。「まだ眉唾」は、資料と食い違う、という札です。\n判定するのは：東京の真ん中の街なかで、ふつうの人がアプリで呼べば、運転席に誰もいないタクシーに乗れるようになるのは、いつか\n大輔: もうすぐ来る（1年ほど、2027年のうちに。東京の7つの区の街なかで1年走って慣らしてきて、ウェイモ自身が2027年と書いている。最初の予想「日本は高速道路から来る」は外れ、来る場所の見立てを街なかに変えた。東京の始まりが2027年より後に延びると発表されたら「3年はかかる」に下げる）\n沙織: 3年はかかる（最初の予想と同じ札で、理由が変わった。中国の営業の伸びを見て、来ること自体は疑っていない。3年は「ふつうの人が呼べばすぐ乗れる」になるまでの見立て。東京の許可がいつ出るかはどの資料にも書かれておらず、最初は少ない台数から約100台へ少しずつ増やすため。東京で許可が出て、走る範囲と台数が発表されたら「もうすぐ来る」に上げる）\nウェイモは「2027年に東京で、一般のお客を乗せる最初の無人の乗車を始めるつもり」と書き、時期は国と自治体の許可などが条件だとしています。札は、その先の「ふつうの人が乗れるようになるのはいつか」に付けています。\n\n■ 補足\n・ウェイモの届け出（26E086）の経過: 2026年10月1日〜11月6日に8台、11月9日に3台が、コーン・パトカー・工事車両で閉じた高速道路の車線に入りました。どの件も衝突・けが人はありませんでした。11月11日、閉じた車線に出会いやすい時間・場所での自動運転を制限し、高速道路でお客を乗せる予定の乗車を一時制限する、とりあえずの対策（経路と地図の変更）を、対象の4,488台すべてにかけました。最後の対策は開発中です。\n・同じ問題で、2026年6月にも届け出（26E035、3,871台）があり、ソフトを直して6月25日に高速道路の運行を再開していました。今回は2回目です。\n・同じ時期の別の届け出（26E087）: 警察官の手の合図で止まった後、進んでしまう恐れ。2026年5月8日に交差点で衝突が1件あり（この問題で知られている衝突はこの1件）、9月17日〜11月6日に全部の車のソフトを更新済みです。\n・バイドゥは安全について「outstanding safety record（とても良い記録）」と書いていますが、事故の件数などの数字は決算の発表にありません。中国と米国の安全を比べる材料は、今回の資料にはありません。\n・ウェイモの東京の計画は、日本交通・GO との3社の取り組みです。最初は少ない台数で始め、東京の主な街で約100台まで少しずつ増やすとしています。空港・高速道路の扱いは、確認した資料には書かれていません。\n・円の換算・株価・投資の話はしていません。この動画は発表の紹介で、特定のサービスの利用や投資をすすめるものではありません。\n\n■ 参考資料（一次資料）\n・Baidu「Baidu Announces Third Quarter 2026 Results」（2026年11月16日） https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results\n・NHTSA Part 573 Safety Recall Report 26E086（Waymo、2026年11月19日提出） https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E086-1357.pdf\n・NHTSA Recall 26E035（Waymo、2026年6月） https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26E035\n・NHTSA Part 573 Safety Recall Report 26E087（Waymo） https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E087-0776.pdf\n・Waymo 日本版「東京への進出」・記事「Opening our doors to Tokyo riders in 2027 with Nihon Kotsu and GO」（2026年9月14日） https://waymo.com/intl/jp/waymo-in-japan\n\n#無人タクシー #自動運転 #幸せな未来のサイエンス\n\n【写真クレジット】\nS06: 「(CHN-Hubei) Apollo Go Apollo RT6 Temporary-鄂A1395试 2025-12-17.jpg」 / S5A-0043 / CC BY 4.0 / https://commons.wikimedia.org/wiki/File:(CHN-Hubei)_Apollo_Go_Apollo_RT6_Temporary-%E9%84%82A1395%E8%AF%95_2025-12-17.jpg\nS08: 「Waymo car on a freeway.jpg」 / Eric Polk / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Waymo_car_on_a_freeway.jpg\nS10: 「Tokyo-Higashiginza---2026-06-28 082.jpg」 / RuinDig/Yuki Uchida / CC BY 4.0 / https://commons.wikimedia.org/wiki/File:Tokyo-Higashiginza---2026-06-28_082.jpg\nS07-b: 「Apollo Go Autonomous Driving testing 17-11-2025.jpg」 / LN9267 / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Apollo_Go_Autonomous_Driving_testing_17-11-2025.jpg\nS13-b: 「Waymo Ojai robotaxi on Mission Street San Francisco 2026 dllu.jpg」 / Daniel Lu (User:dllu) / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Waymo_Ojai_robotaxi_on_Mission_Street_San_Francisco_2026_dllu.jpg\n",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 6,
+      "ken_burns": "zoom_out",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "中国のバイドゥの無人タクシー、もう世界30都市。",
+          "expression": "excited"
+        }
+      ],
+      "narration": "大輔「中国のバイドゥの無人タクシー、もう世界30都市。」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 2,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 6,
+      "ken_burns": "zoom_out",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "走った距離は、地球1万周近く。",
+          "expression": "excited"
+        }
+      ],
+      "narration": "大輔「走った距離は、地球1万周近く。」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 3,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 8,
+      "ken_burns": "zoom_out",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "なのにアメリカで15都市を走る会社は、高速道路で足踏み。",
+          "expression": "doubt"
+        }
+      ],
+      "narration": "沙織「なのにアメリカで15都市を走る会社は、高速道路で足踏み。」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 4,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 10,
+      "ken_burns": "zoom_out",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "日本の街には、いつ、どこから来るの？",
+          "expression": "thinking",
+          "tag": "question"
+        }
+      ],
+      "narration": "沙織「日本の街には、いつ、どこから来るの？」",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 5,
+      "type": "setup",
+      "bgm_role": "intro",
+      "image_asset": "base_cafe_b",
+      "ken_burns": "zoom_out",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "今日は、運転席に誰もいないタクシーの話。この回では、無人タクシーと呼ぶね。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "運転手が乗っていなくて、アプリで呼ぶと、車だけが来るタクシーね。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "そう。中国のネット検索の大手、バイドゥが、11月16日の決算の発表に書いた。バイドゥの無人タクシーは、10月の時点で、世界30都市に広がった。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "走った距離も、合わせて3億9000万キロを超えた。地球の周りに直すと、1万周近くになる計算。",
+          "expression": "excited",
+          "display": "走った距離も、合わせて3億9,000万キロを超えた。地球の周りに直すと、1万周近くになる計算。"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ただ、同じ11月に、逆の向きのニュースもある。アメリカのウェイモ。アメリカの15の都市で、無人タクシーを走らせている会社。",
+          "expression": "doubt",
+          "display": "ただ、同じ11月に、逆の向きのニュースもある。アメリカのウェイモ（Waymo）。アメリカの15の都市で、無人タクシーを走らせている会社。"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そのウェイモが、高速道路でお客を乗せるのを、一時、制限した。工事で閉じた車線に、入ってしまったから。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "中国では広がって、アメリカでは高速道路で足踏み、か。",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "今日の問いはこれ。無人タクシーは、日本の街には、いつ、どこから来るのか。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "この話は、続けて追っている回の3回目なんだ。前回は、アメリカのテスラの、ハンドルの無い車を見た。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "この番組は最後に、もうすぐ来る、3年はかかる、といった札で見立てを出す。前回は、招待されていない人もその車を買えるようになるか、に札を付けた。あなたが、もうすぐ来る。私は、根拠待ち。",
+          "expression": "amused"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "確かめる点は、毎回同じ3つ。どこで、運転する人がいなくなったか。人が乗って見張っているか。次はどこへ広げると言っているか。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕の予想。日本でも、まず高速道路から来る。信号も歩行者もない道のほうが、無人の車には簡単だから。この1年で、高速道路を走る無人タクシーに乗れると見てる。",
+          "expression": "excited",
+          "tag": "prediction"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私の予想は、3年はかかる。30都市には、試しに走らせているだけの都市も混ざってるはず。それに、ウェイモでさえ、高速道路でつまずいた。",
+          "expression": "doubt",
+          "tag": "prediction"
+        }
+      ],
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 3,
+          "image_asset": "photos/kl064_S06",
+          "real_photo": true
+        },
+        {
+          "from_line": 4,
+          "source_card": {
+            "kind": "press",
+            "source": "バイドゥの決算の発表（2026年11月16日）",
+            "quote": "As of October 2026, Apollo Go's global footprint has reached 30 cities",
+            "quote_type": "原文",
+            "highlight": "30 cities",
+            "items": [
+              "Apollo Go＝バイドゥの無人タクシー",
+              "10月31日時点の累計: 3億9,000万km超",
+              "30都市には、試しの走行の都市も入る"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 5,
+          "image_asset": "photos/kl064_S13_b",
+          "real_photo": true
+        },
+        {
+          "from_line": 6,
+          "source_card": {
+            "kind": "report",
+            "source": "ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日）",
+            "quote": "including by temporarily restricting planned commercial freeway trips",
+            "quote_type": "原文",
+            "highlight": "temporarily restricting",
+            "items": [
+              "高速道路でお客を乗せる予定の乗車を、一時制限",
+              "工事などで閉じた車線に入ってしまうため"
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 8,
+          "recap_card": {
+            "title": "今日の問い",
+            "items": [
+              "中国は30都市に広がった",
+              "アメリカは高速道路で足踏み",
+              "日本の街には、いつ・どこから来る？"
+            ]
+          }
+        },
+        {
+          "from_line": 9,
+          "recap_card": {
+            "title": "前回（第2回）の判定の札",
+            "items": [
+              "テスラのハンドルの無い車",
+              "招待の外の人も買えるようになるか",
+              "大輔: もうすぐ来る",
+              "沙織: 根拠待ち"
+            ]
+          }
+        },
+        {
+          "from_line": 11,
+          "recap_card": {
+            "title": "毎回の物差し（3つ）",
+            "items": [
+              "1 どこで、運転する人がいなくなったか",
+              "2 人が乗って見張っているか",
+              "3 次はどこへ広げると言っているか"
+            ]
+          }
+        },
+        {
+          "from_line": 12,
+          "recap_card": {
+            "title": "二人の予想",
+            "badge": "予想",
+            "items": [
+              "大輔: 高速道路から。この1年で乗れる",
+              "沙織: 3年はかかる"
+            ]
+          }
+        }
+      ],
+      "narration": "大輔「今日は、運転席に誰もいないタクシーの話。この回では、無人タクシーと呼ぶね。」\n沙織「運転手が乗っていなくて、アプリで呼ぶと、車だけが来るタクシーね。」\n大輔「そう。中国のネット検索の大手、バイドゥが、11月16日の決算の発表に書いた。バイドゥの無人タクシーは、10月の時点で、世界30都市に広がった。」\n大輔「走った距離も、合わせて3億9000万キロを超えた。地球の周りに直すと、1万周近くになる計算。」\n沙織「ただ、同じ11月に、逆の向きのニュースもある。アメリカのウェイモ。アメリカの15の都市で、無人タクシーを走らせている会社。」\n沙織「そのウェイモが、高速道路でお客を乗せるのを、一時、制限した。工事で閉じた車線に、入ってしまったから。」\n大輔「中国では広がって、アメリカでは高速道路で足踏み、か。」\n沙織「今日の問いはこれ。無人タクシーは、日本の街には、いつ、どこから来るのか。」\n大輔「この話は、続けて追っている回の3回目なんだ。前回は、アメリカのテスラの、ハンドルの無い車を見た。」\n沙織「この番組は最後に、もうすぐ来る、3年はかかる、といった札で見立てを出す。前回は、招待されていない人もその車を買えるようになるか、に札を付けた。あなたが、もうすぐ来る。私は、根拠待ち。」\n大輔「確かめる点は、毎回同じ3つ。どこで、運転する人がいなくなったか。人が乗って見張っているか。次はどこへ広げると言っているか。」\n大輔「僕の予想。日本でも、まず高速道路から来る。信号も歩行者もない道のほうが、無人の車には簡単だから。この1年で、高速道路を走る無人タクシーに乗れると見てる。」\n沙織「私の予想は、3年はかかる。30都市には、試しに走らせているだけの都市も混ざってるはず。それに、ウェイモでさえ、高速道路でつまずいた。」\n［画面の資料カード］バイドゥの決算の発表（2026年11月16日） 「As of October 2026, Apollo Go's global footprint has reached 30 cities」（原文） ・Apollo Go＝バイドゥの無人タクシー ・10月31日時点の累計: 3億9,000万km超 ・30都市には、試しの走行の都市も入る\n［画面の資料カード］ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日） 「including by temporarily restricting planned commercial freeway trips」（原文） ・高速道路でお客を乗せる予定の乗車を、一時制限 ・工事などで閉じた車線に入ってしまうため\n［画面のまとめカード（ふりかえり）］今日の問い ・中国は30都市に広がった ・アメリカは高速道路で足踏み ・日本の街には、いつ・どこから来る？\n［画面のまとめカード（ふりかえり）］前回（第2回）の判定の札 ・テスラのハンドルの無い車 ・招待の外の人も買えるようになるか ・大輔: もうすぐ来る ・沙織: 根拠待ち\n［画面のまとめカード（ふりかえり）］毎回の物差し（3つ） ・1 どこで、運転する人がいなくなったか ・2 人が乗って見張っているか ・3 次はどこへ広げると言っているか\n［画面のまとめカード（予想）］二人の予想 ・大輔: 高速道路から。この1年で乗れる ・沙織: 3年はかかる",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 6,
+      "type": "paper",
+      "round": 1,
+      "round_title": "30都市、お客を乗せているのは？",
+      "bgm_role": "main",
+      "image_asset": "photos/kl064_S06",
+      "real_photo": true,
+      "ken_burns": "gentle_zoom",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "まず、30都市が、どこまで本当の営業なのか。ここで言う営業は、お客を乗せて、お金をもらって走ること。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "正直に言うと、30都市には、試しに走らせている都市も入ってる。発表の言い方は、世界に広げた先が30都市、なんだ。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "やっぱり。どこが試し？",
+          "expression": "amused"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "たとえば、イギリスのロンドン。配車アプリのウーバーやリフトと組んで、公道で試してる。香港は、空港のある島で、運転席に誰もいない状態で試してる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "30都市のうち、いくつが営業で、いくつが試しなのか。その内訳は、決算の発表には書いてない。",
+          "expression": "doubt",
+          "tag": "weakness"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "でも、試しだけじゃないんだ。シンセン。中国の南の大きな街で、バイドゥの一番大きな市場の一つ。",
+          "expression": "excited",
+          "display": "でも、試しだけじゃないんだ。深圳（シンセン）。中国の南の大きな街で、バイドゥの一番大きな市場の一つ。"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "そこでは、運転席に誰もいない状態でお客を乗せた回数が、直近の3か月で、その前の3か月の約2.7倍になった。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "2.7倍？ 元の回数は？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "元の回数は書いてない。発表にあるのは、増え方だけ。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "試しが混ざってる、は当たり。でも、お客を乗せる営業がこの勢いで伸びてる街がある、とは読めてなかった。そこは認める。",
+          "expression": "convinced",
+          "tag": "turn"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "次は、どこで使える？ 僕は、旅行先だと思う。空港に着いて、言葉が通じない街でも、アプリで呼べば、無人の車が来る。",
+          "expression": "excited",
+          "tag": "use_case"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "旅行で行くような街で、運転席に誰もいない営業をしているところ、もうあるの？",
+          "expression": "doubt"
+        }
+      ],
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 4,
+          "source_card": {
+            "kind": "press",
+            "source": "バイドゥの決算の発表（2026年11月16日）",
+            "quote": "In Hong Kong, Apollo Go continued fully driverless testing on Airport Island",
+            "quote_type": "原文",
+            "highlight": "testing on Airport Island",
+            "items": [
+              "香港: 空港のある島で、運転席に誰もいない試し",
+              "ロンドン: ウーバー・リフトと組んで公道で試し"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 6,
+          "chart": {
+            "kind": "number",
+            "title": "シンセン: 運転席に誰もいない営業の乗車",
+            "value": 170,
+            "unit": "%増",
+            "caption": "7〜9月、前の3か月比。元の回数は書かれていない",
+            "source": "バイドゥの決算の発表（2026年11月16日）",
+            "reference_index": 0
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 10,
+          "scene_image": true
+        }
+      ],
+      "narration": "沙織「まず、30都市が、どこまで本当の営業なのか。ここで言う営業は、お客を乗せて、お金をもらって走ること。」\n大輔「正直に言うと、30都市には、試しに走らせている都市も入ってる。発表の言い方は、世界に広げた先が30都市、なんだ。」\n沙織「やっぱり。どこが試し？」\n大輔「たとえば、イギリスのロンドン。配車アプリのウーバーやリフトと組んで、公道で試してる。香港は、空港のある島で、運転席に誰もいない状態で試してる。」\n沙織「30都市のうち、いくつが営業で、いくつが試しなのか。その内訳は、決算の発表には書いてない。」\n大輔「でも、試しだけじゃないんだ。シンセン。中国の南の大きな街で、バイドゥの一番大きな市場の一つ。」\n大輔「そこでは、運転席に誰もいない状態でお客を乗せた回数が、直近の3か月で、その前の3か月の約2.7倍になった。」\n沙織「2.7倍？ 元の回数は？」\n大輔「元の回数は書いてない。発表にあるのは、増え方だけ。」\n沙織「試しが混ざってる、は当たり。でも、お客を乗せる営業がこの勢いで伸びてる街がある、とは読めてなかった。そこは認める。」\n大輔「次は、どこで使える？ 僕は、旅行先だと思う。空港に着いて、言葉が通じない街でも、アプリで呼べば、無人の車が来る。」\n沙織「旅行で行くような街で、運転席に誰もいない営業をしているところ、もうあるの？」\n［画面の資料カード］バイドゥの決算の発表（2026年11月16日） 「In Hong Kong, Apollo Go continued fully driverless testing on Airport Island」（原文） ・香港: 空港のある島で、運転席に誰もいない試し ・ロンドン: ウーバー・リフトと組んで公道で試し\n［画面のグラフ］バイドゥの決算の発表（2026年11月16日） シンセン: 運転席に誰もいない営業の乗車 170%増 7〜9月、前の3か月比。元の回数は書かれていない",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 7,
+      "type": "check",
+      "image_asset": "cards/kl064_S07_v1",
+      "round": 1,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "ある。中東のドバイ。運転席に誰もいない営業を広げた。走る範囲を広くして、車の数を倍にした、と発表にある。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ドバイなら、仕事や旅行で行く人も多いわね。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "でも、香港は、空港の島で試している段階。空港から乗れる、とはまだ言えない。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "そこは、まだ試しだね。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それに安全は、とても良い記録を保っている、と自分で書いているだけ。事故の件数は、発表には出ていない。",
+          "expression": "doubt",
+          "tag": "barrier"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、都市の数で数えるのをやめよう。運転席に誰もいない営業を、どこでやっているかで数える。発表から言えるのは、少なくともシンセンとドバイ。",
+          "expression": "excited",
+          "tag": "workaround",
+          "display": "だったら、都市の数で数えるのをやめよう。運転席に誰もいない営業を、どこでやっているかで数える。発表から言えるのは、少なくとも深圳とドバイ。"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "少なくとも2つ、ね。その数え方なら正直。安全の数字は、次の発表で出てくるかを見ればいい。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "30都市には、試しも入ってる。でも少なくともシンセンとドバイでは、運転席に誰もいないタクシーが、お客を乗せる商売になって、増えている。",
+          "expression": "convinced",
+          "tag": "hope",
+          "display": "30都市には、試しも入ってる。でも少なくとも深圳とドバイでは、運転席に誰もいないタクシーが、お客を乗せる商売になって、増えている。"
+        }
+      ],
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "press",
+            "source": "バイドゥの決算の発表（2026年11月16日）",
+            "quote": "broadening its operating area and doubling its fleet size",
+            "quote_type": "原文",
+            "highlight": "doubling its fleet size",
+            "items": [
+              "ドバイ: 運転席に誰もいない営業を拡大",
+              "走る範囲を広げ、車の数を倍に"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 3,
+          "image_asset": "photos/kl064_S07_b",
+          "real_photo": true
+        },
+        {
+          "from_line": 5,
+          "source_card": {
+            "kind": "press",
+            "source": "バイドゥの決算の発表（2026年11月16日）",
+            "quote": "while maintaining an outstanding safety record",
+            "quote_type": "原文",
+            "highlight": "outstanding safety record",
+            "items": [
+              "累計3億9,000万km超（10月31日時点）",
+              "事故の件数は、この発表には無い"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 6,
+          "recap_card": {
+            "title": "運転席に誰もいない営業（発表から）",
+            "items": [
+              "深圳: 営業の乗車が前の3か月比 約170%増",
+              "ドバイ: 走る範囲を広げ、車を倍に",
+              "ロンドン・香港: まだ試しの走行"
+            ]
+          }
+        }
+      ],
+      "narration": "大輔「ある。中東のドバイ。運転席に誰もいない営業を広げた。走る範囲を広くして、車の数を倍にした、と発表にある。」\n沙織「ドバイなら、仕事や旅行で行く人も多いわね。」\n沙織「でも、香港は、空港の島で試している段階。空港から乗れる、とはまだ言えない。」\n大輔「そこは、まだ試しだね。」\n沙織「それに安全は、とても良い記録を保っている、と自分で書いているだけ。事故の件数は、発表には出ていない。」\n大輔「だったら、都市の数で数えるのをやめよう。運転席に誰もいない営業を、どこでやっているかで数える。発表から言えるのは、少なくともシンセンとドバイ。」\n沙織「少なくとも2つ、ね。その数え方なら正直。安全の数字は、次の発表で出てくるかを見ればいい。」\n大輔「30都市には、試しも入ってる。でも少なくともシンセンとドバイでは、運転席に誰もいないタクシーが、お客を乗せる商売になって、増えている。」\n［画面の資料カード］バイドゥの決算の発表（2026年11月16日） 「broadening its operating area and doubling its fleet size」（原文） ・ドバイ: 運転席に誰もいない営業を拡大 ・走る範囲を広げ、車の数を倍に\n［画面の資料カード］バイドゥの決算の発表（2026年11月16日） 「while maintaining an outstanding safety record」（原文） ・累計3億9,000万km超（10月31日時点） ・事故の件数は、この発表には無い\n［画面のまとめカード（ふりかえり）］運転席に誰もいない営業（発表から） ・深圳: 営業の乗車が前の3か月比 約170%増 ・ドバイ: 走る範囲を広げ、車を倍に ・ロンドン・香港: まだ試しの走行",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 8,
+      "type": "paper",
+      "round": 2,
+      "round_title": "高速道路のほうが、簡単じゃない？",
+      "bgm_role": "main",
+      "image_asset": "photos/kl064_S08",
+      "real_photo": true,
+      "ken_burns": "gentle_zoom",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "次は、あなたの予想。高速道路のほうが簡単、は本当か。",
+          "expression": "amused"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "信号も、歩行者も、自転車もない。みんな同じ向きに走るだけ。街なかより簡単でしょ。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "確かめる材料は、ウェイモ自身が出してる。11月19日に、アメリカの国の交通安全の役所に出した、リコールの届け出。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "その届け出には、こうある。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "10月1日から11月6日までに、ウェイモの車8台が、高速道路の閉じた車線に入った。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "閉じた車線って？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "工事やパトカーで、コーンを並べて通れなくした車線のこと。そこに入って、そのままの速さで走り続ける恐れがある、と届け出にある。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "それで、ウェイモは？",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "11月6日に、走る範囲を絞った。それでも11月9日に、また3台が、工事で閉じた車線に入った。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "合わせて11回か。ぶつかったの？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "この11回は、どれも衝突もけが人もなかった、と届け出にある。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ただ、これは2回目。6月にも、工事で閉じた高速道路の区間に入る問題で届け出を出して、ソフトを直してる。高速道路に戻ったのは、6月25日。",
+          "expression": "doubt",
+          "tag": "barrier"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "一度直して戻ったのに、5か月で、また。……高速道路のほうが簡単、は、僕の思い込みだった。",
+          "expression": "deflated",
+          "tag": "turn"
+        }
+      ],
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 5,
+          "chart": {
+            "kind": "bar",
+            "title": "高速道路の閉じた車線に入った車",
+            "unit": "台",
+            "highlight": 1,
+            "source": "ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日）",
+            "reference_index": 1,
+            "items": [
+              {
+                "label": "10月1日〜11月6日",
+                "value": 8
+              },
+              {
+                "label": "11月9日",
+                "value": 3
+              }
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 11,
+          "source_card": {
+            "kind": "report",
+            "source": "ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日）",
+            "quote": "There were no collisions or injuries in any of these events.",
+            "quote_type": "原文",
+            "highlight": "no collisions or injuries",
+            "items": [
+              "11回とも、衝突・けが人なし"
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 12,
+          "source_card": {
+            "kind": "report",
+            "source": "ウェイモの届け出 26E035（2026年6月）",
+            "quote": "Waymo resumed vehicle operations on freeway June 25, 2026.",
+            "quote_type": "原文",
+            "highlight": "resumed vehicle operations on freeway",
+            "items": [
+              "6月の届け出: 3,871台",
+              "工事で閉じた高速道路の区間に入る恐れ",
+              "ソフトを直して、6月25日に高速道路へ"
+            ]
+          },
+          "reference_index": 2
+        },
+        {
+          "from_line": 13,
+          "scene_image": true
+        }
+      ],
+      "narration": "沙織「次は、あなたの予想。高速道路のほうが簡単、は本当か。」\n大輔「信号も、歩行者も、自転車もない。みんな同じ向きに走るだけ。街なかより簡単でしょ。」\n大輔「確かめる材料は、ウェイモ自身が出してる。11月19日に、アメリカの国の交通安全の役所に出した、リコールの届け出。」\n沙織「その届け出には、こうある。」\n沙織「10月1日から11月6日までに、ウェイモの車8台が、高速道路の閉じた車線に入った。」\n大輔「閉じた車線って？」\n沙織「工事やパトカーで、コーンを並べて通れなくした車線のこと。そこに入って、そのままの速さで走り続ける恐れがある、と届け出にある。」\n大輔「それで、ウェイモは？」\n沙織「11月6日に、走る範囲を絞った。それでも11月9日に、また3台が、工事で閉じた車線に入った。」\n大輔「合わせて11回か。ぶつかったの？」\n沙織「この11回は、どれも衝突もけが人もなかった、と届け出にある。」\n沙織「ただ、これは2回目。6月にも、工事で閉じた高速道路の区間に入る問題で届け出を出して、ソフトを直してる。高速道路に戻ったのは、6月25日。」\n大輔「一度直して戻ったのに、5か月で、また。……高速道路のほうが簡単、は、僕の思い込みだった。」\n［画面のグラフ］ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日） 高速道路の閉じた車線に入った車 ・10月1日〜11月6日 8台 ・11月9日 3台\n［画面の資料カード］ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日） 「There were no collisions or injuries in any of these events.」（原文） ・11回とも、衝突・けが人なし\n［画面の資料カード］ウェイモの届け出 26E035（2026年6月） 「Waymo resumed vehicle operations on freeway June 25, 2026.」（原文） ・6月の届け出: 3,871台 ・工事で閉じた高速道路の区間に入る恐れ ・ソフトを直して、6月25日に高速道路へ",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 9,
+      "type": "check",
+      "image_asset": "cards/kl064_S09_v1",
+      "round": 2,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "じゃあ、ウェイモは、今回どうしたの？",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "11月11日に、高速道路でお客を乗せる予定の乗車を、一時、制限した。閉じた車線に出会いやすい時間と場所では、自動で走らせない。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "走る道の選び方と、地図も変えた。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "その対策を、何台に？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "届け出では、11月11日の1日で、対象の車すべてにかけた。約4500台。全部ウェイモ自身の車だから、持ち主に知らせる必要もない、と書いてある。",
+          "expression": "neutral",
+          "display": "届け出では、11月11日の1日で、対象の車すべてにかけた。約4,500台。全部ウェイモ自身の車だから、持ち主に知らせる必要もない、と書いてある。"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "そこが、無人の車の強みだと思う。これは僕の見方だけど、人の運転手が何千人もいたら、1日で全員の走り方を変えるのは難しい。ソフトと地図なら、全部の車に一度に届く。",
+          "expression": "excited",
+          "tag": "workaround"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "最後の直し方は、まだ作っている途中。今かけているのは、とりあえずの対策ね。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それと、事故は1件も無い、とまとめるのは言い過ぎ。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "ほかにも何か？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "同じ時に出た、別の届け出。警察官が手で合図をする交差点で、止まった後に進んでしまう問題。こちらは5月に、衝突が1件あった。11月6日までに、全部の車のソフトを直してる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "資料には無い、私の願いだけど。本物なら、運転をやめた親の、駅から家までの足に使いたい。だから、まれな場面のつまずきを、こうして公開で確かめてほしい。",
+          "expression": "thinking",
+          "tag": "skeptic_wish"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "届け出は、誰でも読める。何が起きて、いつ範囲を絞って、何台に対策をかけたか。全部書いてある。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "まちがいを見つけたら、約4500台すべての走り方を、1日で変えられる。その中身も、誰でも読める形で出てくる。",
+          "expression": "convinced",
+          "tag": "hope",
+          "display": "まちがいを見つけたら、約4,500台すべての走り方を、1日で変えられる。その中身も、誰でも読める形で出てくる。"
+        }
+      ],
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "report",
+            "source": "ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日）",
+            "quote": "including by temporarily restricting planned commercial freeway trips",
+            "quote_type": "原文",
+            "highlight": "temporarily restricting",
+            "items": [
+              "出会いやすい時間・場所で自動運転を制限",
+              "走る道の選び方と地図を変更"
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 5,
+          "chart": {
+            "kind": "number",
+            "title": "11月11日に、とりあえずの対策をかけた車",
+            "value": 4488,
+            "unit": "台",
+            "caption": "全部ウェイモ自身の車",
+            "source": "ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日）",
+            "reference_index": 1
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 7,
+          "source_card": {
+            "kind": "report",
+            "source": "ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日）",
+            "quote": "Waymo is developing the final remedy for this recall.",
+            "quote_type": "原文",
+            "highlight": "developing the final remedy",
+            "items": [
+              "最後の直し方は、作っている途中"
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 10,
+          "source_card": {
+            "kind": "report",
+            "source": "ウェイモの届け出 26E087（2026年11月）",
+            "quote": "this was the only known collision involving this issue",
+            "quote_type": "原文",
+            "highlight": "the only known collision",
+            "items": [
+              "5月8日、警察官が手で合図する交差点で衝突1件",
+              "9月17日〜11月6日に全部の車のソフトを更新"
+            ]
+          },
+          "reference_index": 3
+        },
+        {
+          "from_line": 12,
+          "recap_card": {
+            "title": "ここまでで分かったこと",
+            "items": [
+              "閉じた車線に11回。衝突・けが人なし",
+              "6月に続いて2回目。高速道路のお客を一時制限",
+              "11月11日に、約4,500台すべてに対策"
+            ]
+          }
+        }
+      ],
+      "narration": "大輔「じゃあ、ウェイモは、今回どうしたの？」\n沙織「11月11日に、高速道路でお客を乗せる予定の乗車を、一時、制限した。閉じた車線に出会いやすい時間と場所では、自動で走らせない。」\n沙織「走る道の選び方と、地図も変えた。」\n大輔「その対策を、何台に？」\n沙織「届け出では、11月11日の1日で、対象の車すべてにかけた。約4500台。全部ウェイモ自身の車だから、持ち主に知らせる必要もない、と書いてある。」\n大輔「そこが、無人の車の強みだと思う。これは僕の見方だけど、人の運転手が何千人もいたら、1日で全員の走り方を変えるのは難しい。ソフトと地図なら、全部の車に一度に届く。」\n沙織「最後の直し方は、まだ作っている途中。今かけているのは、とりあえずの対策ね。」\n沙織「それと、事故は1件も無い、とまとめるのは言い過ぎ。」\n大輔「ほかにも何か？」\n沙織「同じ時に出た、別の届け出。警察官が手で合図をする交差点で、止まった後に進んでしまう問題。こちらは5月に、衝突が1件あった。11月6日までに、全部の車のソフトを直してる。」\n沙織「資料には無い、私の願いだけど。本物なら、運転をやめた親の、駅から家までの足に使いたい。だから、まれな場面のつまずきを、こうして公開で確かめてほしい。」\n大輔「届け出は、誰でも読める。何が起きて、いつ範囲を絞って、何台に対策をかけたか。全部書いてある。」\n大輔「まちがいを見つけたら、約4500台すべての走り方を、1日で変えられる。その中身も、誰でも読める形で出てくる。」\n［画面の資料カード］ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日） 「including by temporarily restricting planned commercial freeway trips」（原文） ・出会いやすい時間・場所で自動運転を制限 ・走る道の選び方と地図を変更\n［画面のグラフ］ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日） 11月11日に、とりあえずの対策をかけた車 4488台 全部ウェイモ自身の車\n［画面の資料カード］ウェイモの届け出 26E086（米国の交通安全の役所、2026年11月19日） 「Waymo is developing the final remedy for this recall.」（原文） ・最後の直し方は、作っている途中\n［画面の資料カード］ウェイモの届け出 26E087（2026年11月） 「this was the only known collision involving this issue」（原文） ・5月8日、警察官が手で合図する交差点で衝突1件 ・9月17日〜11月6日に全部の車のソフトを更新\n［画面のまとめカード（ふりかえり）］ここまでで分かったこと ・閉じた車線に11回。衝突・けが人なし ・6月に続いて2回目。高速道路のお客を一時制限 ・11月11日に、約4,500台すべてに対策",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 10,
+      "type": "paper",
+      "round": 3,
+      "round_title": "日本の街には、どこから？",
+      "bgm_role": "main",
+      "image_asset": "photos/kl064_S10",
+      "real_photo": true,
+      "ken_burns": "gentle_zoom",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "最後に、日本の街には、どこから来るのか。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "日本では、ウェイモが、東京のタクシー会社の日本交通と、タクシーアプリのゴーと組んで、準備してる。",
+          "expression": "neutral",
+          "display": "日本では、ウェイモが、東京のタクシー会社の日本交通と、タクシーアプリのGOと組んで、準備してる。"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "試しに走っているのは、港区、新宿区、渋谷区など、東京の真ん中の7つの区。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "道は？ 高速道路も走ってるの？",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "ウェイモの日本のページに出てくるのは、街なかの狭い道と、人ごみ。高速道路の話は、そのページには出てこない。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "日本は、高速道路じゃなくて、街なかから慣らしてるのね。",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "前回も見たけど、今は、日本交通の乗務員が運転席で見守って、車が自分で運転しているのよね。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "そう。その形で、去年から、街なかを走ってきた。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "東京で走り出したら、僕の期待はその先。羽田空港に着いて、そのままアプリで呼んで、街なかの宿や会社まで。出張の人にも、旅行の人にも効く。",
+          "expression": "excited",
+          "tag": "use_case"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "空港まで行くなら、高速道路を通る道も多いわよ。",
+          "expression": "amused"
+        }
+      ],
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 2,
+          "source_card": {
+            "kind": "web",
+            "source": "ウェイモ 日本のページ（2026年9月14日の記事）",
+            "quote": "日本交通の乗務員が運転席に同乗する Waymo の自動運転車が、港区、新宿区、渋谷区、千代田区、中央区、品川区、江東区を走行し",
+            "quote_type": "原文",
+            "highlight": "港区、新宿区、渋谷区、千代田区、中央区、品川区、江東区",
+            "items": [
+              "ウェイモ・日本交通・GO の3社",
+              "東京の真ん中の7つの区"
+            ]
+          },
+          "reference_index": 4
+        },
+        {
+          "from_line": 5,
+          "source_card": {
+            "kind": "web",
+            "source": "ウェイモ 日本のページ（2026年9月14日の記事）",
+            "quote": "navigating narrow neighborhood roads and safely maneuvering through dense crowds",
+            "quote_type": "原文",
+            "highlight": "narrow neighborhood roads",
+            "items": [
+              "日本交通の乗務員が見守り、車が自分で運転",
+              "街なかの狭い道と人ごみ（去年からの東京）"
+            ]
+          },
+          "reference_index": 4
+        },
+        {
+          "from_line": 9,
+          "scene_image": true
+        }
+      ],
+      "narration": "沙織「最後に、日本の街には、どこから来るのか。」\n大輔「日本では、ウェイモが、東京のタクシー会社の日本交通と、タクシーアプリのゴーと組んで、準備してる。」\n大輔「試しに走っているのは、港区、新宿区、渋谷区など、東京の真ん中の7つの区。」\n沙織「道は？ 高速道路も走ってるの？」\n大輔「ウェイモの日本のページに出てくるのは、街なかの狭い道と、人ごみ。高速道路の話は、そのページには出てこない。」\n沙織「日本は、高速道路じゃなくて、街なかから慣らしてるのね。」\n沙織「前回も見たけど、今は、日本交通の乗務員が運転席で見守って、車が自分で運転しているのよね。」\n大輔「そう。その形で、去年から、街なかを走ってきた。」\n大輔「東京で走り出したら、僕の期待はその先。羽田空港に着いて、そのままアプリで呼んで、街なかの宿や会社まで。出張の人にも、旅行の人にも効く。」\n沙織「空港まで行くなら、高速道路を通る道も多いわよ。」\n［画面の資料カード］ウェイモ 日本のページ（2026年9月14日の記事） 「日本交通の乗務員が運転席に同乗する Waymo の自動運転車が、港区、新宿区、渋谷区、千代田区、中央区、品川区、江東区を走行し」（原文） ・ウェイモ・日本交通・GO の3社 ・東京の真ん中の7つの区\n［画面の資料カード］ウェイモ 日本のページ（2026年9月14日の記事） 「navigating narrow neighborhood roads and safely maneuvering through dense crowds」（原文） ・日本交通の乗務員が見守り、車が自分で運転 ・街なかの狭い道と人ごみ（去年からの東京）",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 11,
+      "type": "check",
+      "image_asset": "cards/kl064_S11_v1",
+      "round": 3,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "ウェイモのページには、こうある。東京で、一般のお客を乗せる最初の無人の乗車を、2027年に始めるつもり。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ただし、この時期は条件つき。国と自治体の許可が取れること。それと、今やっている確かめが終わること。",
+          "expression": "doubt",
+          "tag": "barrier"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "台数は？",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "最初は少ない台数で、少しずつ100台くらいまで。場所は、東京の主な街。空港は、書いてない。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "空港は、まだ書いてないか。高速道路では、アメリカでつまずいたばかりだしね。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、順番はこう。まず、7つの区の街なかの、決まった範囲から。高速道路と空港は、アメリカで最後の直し方ができて、高速道路のお客が戻ってから。",
+          "expression": "excited",
+          "tag": "workaround"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それなら、見ておく目印もはっきりする。アメリカで、高速道路でお客を乗せるのが戻るか。東京で、許可が出るか。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それに、ゴーのアプリ一つで、ふつうのタクシーと、ウェイモの無人のタクシーを、両方呼べるようになる、と書いてある。",
+          "expression": "neutral",
+          "display": "それに、GOのアプリ一つで、ふつうのタクシーと、ウェイモの無人のタクシーを、両方呼べるようになる、と書いてある。"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "日本の無人タクシーは、高速道路じゃなく、東京の真ん中の街なかから来る。ゴーのアプリで、ふつうのタクシーと並べて呼ぶ形で、2027年を目指してる。",
+          "expression": "convinced",
+          "tag": "hope",
+          "display": "日本の無人タクシーは、高速道路じゃなく、東京の真ん中の街なかから来る。GOのアプリで、ふつうのタクシーと並べて呼ぶ形で、2027年を目指してる。"
+        }
+      ],
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "web",
+            "source": "ウェイモ 日本のページ（2026年9月14日の記事）",
+            "quote": "Our intent is to serve our first fully autonomous trips to public riders in Tokyo in 2027.",
+            "quote_type": "原文",
+            "highlight": "in Tokyo in 2027",
+            "items": [
+              "東京で、一般のお客を乗せる最初の無人の乗車"
+            ]
+          },
+          "reference_index": 4
+        },
+        {
+          "from_line": 2,
+          "source_card": {
+            "kind": "web",
+            "source": "ウェイモ 日本のページ（2026年9月14日の記事）",
+            "quote": "contingent on securing regulatory approval from national and local authorities",
+            "quote_type": "原文",
+            "highlight": "contingent on securing regulatory approval",
+            "items": [
+              "条件1: 国と自治体の許可",
+              "条件2: 今やっている確かめが終わること"
+            ]
+          },
+          "reference_index": 4
+        },
+        {
+          "from_line": 4,
+          "source_card": {
+            "kind": "web",
+            "source": "ウェイモ 日本のページ（2026年9月14日の記事）",
+            "quote": "gradually expanding to around 100 vehicles across key Tokyo neighborhoods",
+            "quote_type": "原文",
+            "highlight": "around 100 vehicles",
+            "items": [
+              "最初は少ない台数から、約100台へ",
+              "場所は東京の主な街（空港の記載は無い）"
+            ]
+          },
+          "reference_index": 4
+        },
+        {
+          "from_line": 7,
+          "recap_card": {
+            "title": "見ておく目印",
+            "items": [
+              "アメリカ: 高速道路でお客を乗せるのが戻るか",
+              "東京: 国と自治体の許可が出るか"
+            ]
+          }
+        },
+        {
+          "from_line": 8,
+          "source_card": {
+            "kind": "web",
+            "source": "ウェイモ 日本のページ（2026年9月14日の記事）",
+            "quote": "hail both conventional taxis and autonomous trips with Waymo",
+            "quote_type": "原文",
+            "highlight": "both conventional taxis and autonomous trips",
+            "items": [
+              "タクシーアプリ「GO」から直接（GOの社長のコメント）"
+            ]
+          },
+          "reference_index": 4
+        }
+      ],
+      "narration": "沙織「ウェイモのページには、こうある。東京で、一般のお客を乗せる最初の無人の乗車を、2027年に始めるつもり。」\n沙織「ただし、この時期は条件つき。国と自治体の許可が取れること。それと、今やっている確かめが終わること。」\n大輔「台数は？」\n沙織「最初は少ない台数で、少しずつ100台くらいまで。場所は、東京の主な街。空港は、書いてない。」\n大輔「空港は、まだ書いてないか。高速道路では、アメリカでつまずいたばかりだしね。」\n大輔「だったら、順番はこう。まず、7つの区の街なかの、決まった範囲から。高速道路と空港は、アメリカで最後の直し方ができて、高速道路のお客が戻ってから。」\n沙織「それなら、見ておく目印もはっきりする。アメリカで、高速道路でお客を乗せるのが戻るか。東京で、許可が出るか。」\n沙織「それに、ゴーのアプリ一つで、ふつうのタクシーと、ウェイモの無人のタクシーを、両方呼べるようになる、と書いてある。」\n大輔「日本の無人タクシーは、高速道路じゃなく、東京の真ん中の街なかから来る。ゴーのアプリで、ふつうのタクシーと並べて呼ぶ形で、2027年を目指してる。」\n［画面の資料カード］ウェイモ 日本のページ（2026年9月14日の記事） 「Our intent is to serve our first fully autonomous trips to public riders in Tokyo in 2027.」（原文） ・東京で、一般のお客を乗せる最初の無人の乗車\n［画面の資料カード］ウェイモ 日本のページ（2026年9月14日の記事） 「contingent on securing regulatory approval from national and local authorities」（原文） ・条件1: 国と自治体の許可 ・条件2: 今やっている確かめが終わること\n［画面の資料カード］ウェイモ 日本のページ（2026年9月14日の記事） 「gradually expanding to around 100 vehicles across key Tokyo neighborhoods」（原文） ・最初は少ない台数から、約100台へ ・場所は東京の主な街（空港の記載は無い）\n［画面のまとめカード（ふりかえり）］見ておく目印 ・アメリカ: 高速道路でお客を乗せるのが戻るか ・東京: 国と自治体の許可が出るか\n［画面の資料カード］ウェイモ 日本のページ（2026年9月14日の記事） 「hail both conventional taxis and autonomous trips with Waymo」（原文） ・タクシーアプリ「GO」から直接（GOの社長のコメント）",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 12,
+      "type": "verdict",
+      "bgm_role": "outro",
+      "image_asset": "base_cafe",
+      "ken_burns": "zoom_out",
+      "verdict_from_line": 10,
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "先に、僕の予想から。日本でも高速道路から来る、と言った。これは外れ。東京の準備は、街なかから。",
+          "expression": "deflated",
+          "tag": "vs_prediction"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "じゃあ、3つの物差しで今日の記録を残すね。1つ目、どこで運転する人がいなくなったか。中国のシンセンとドバイでは、運転席に誰もいない営業。アメリカは、高速道路のお客を一時制限して、一歩下がった。",
+          "expression": "neutral",
+          "display": "じゃあ、3つの物差しで今日の記録を残すね。1つ目、どこで運転する人がいなくなったか。中国の深圳とドバイでは、運転席に誰もいない営業。アメリカは、高速道路のお客を一時制限して、一歩下がった。"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "2つ目、人が乗って見張っているか。東京は今、日本交通の乗務員が運転席で見守ってる。3つ目、次はどこか。バイドゥは、ロンドンと香港で試している。ウェイモは東京。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そのウェイモは、2027年に始めるつもり、と書いて、許可が取れることを条件にしてる。判定するのは、その先。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "札は4つ。もうすぐ来る、と、3年はかかる、は、いつ来るかの札。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "根拠待ちは、時期を言える資料がまだ無い、という札。まだ眉唾は、資料と食い違う、という札。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "札を付ける問いは、これ。東京の真ん中の街なかで、ふつうの人が、アプリで呼べば、運転席に誰もいないタクシーに乗れるようになる。それは、いつか。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕は、もうすぐ来る。時期は予想と同じ、1年ほど。2027年のうちに乗れると見てる。変わったのは、来る場所。予想は高速道路から、今は街なかから。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "東京の街なかで、去年から走って慣らしてきた。ウェイモ自身も、2027年と書いてる。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私は、3年はかかる。札は予想と同じ。でも、理由が変わった。",
+          "expression": "thinking",
+          "tag": "vs_prediction"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "予想では、30都市は試しの寄せ集めかも、と疑ってた。でも、営業は伸びてた。来ること自体は、もう疑ってない。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "割れたね。じゃあ、その3年は、何までの3年？",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ふつうの人が、呼べばすぐ乗れる、になるまでの3年。東京の許可がいつ出るかは、どの資料にも書いてない。それに、最初は少ない台数から、100台くらいまで少しずつ増やす。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それでも、去年から街なかで準備してるから、3年の内には来ると見てる。東京で許可が出て、走る範囲と台数が発表されたら、私は、もうすぐ来る、に上げる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕は、東京の始まりが2027年より後に延びる、と発表されたら、3年はかかる、に下げる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "今日の答え。日本の無人タクシーは、東京の真ん中の街なかから来る。最初は少ない台数で、ふつうのタクシーと同じアプリで呼ぶ形。高速道路と空港は、その後。",
+          "expression": "convinced",
+          "tag": "takeaway"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "今日の話は、バイドゥの決算の発表と、ウェイモの国への届け出、それにウェイモの日本のページ。12月1日時点の、二人の見立てね。",
+          "expression": "neutral"
+        }
+      ],
+      "visuals": [
+        {
+          "from_line": 1,
+          "recap_card": {
+            "title": "二人の予想",
+            "badge": "予想",
+            "items": [
+              "大輔: 高速道路から。この1年で乗れる",
+              "沙織: 3年はかかる"
+            ]
+          }
+        },
+        {
+          "from_line": 2,
+          "recap_card": {
+            "title": "第3回の記録（3つの物差し）",
+            "items": [
+              "1 どこで: 深圳・ドバイは無人で営業",
+              "　米国は高速道路のお客を一時制限",
+              "2 見張る人: 東京は今、乗務員が運転席に",
+              "3 次: バイドゥはロンドン・香港で試し",
+              "　ウェイモは東京で2027年のつもり"
+            ]
+          }
+        },
+        {
+          "from_line": 5,
+          "recap_card": {
+            "title": "判定の札（4つ）",
+            "items": [
+              "もうすぐ来る・3年はかかる: いつ来るか",
+              "根拠待ち: 時期を言える資料がまだ無い",
+              "まだ眉唾: 資料と食い違う"
+            ]
+          }
+        },
+        {
+          "from_line": 7,
+          "recap_card": {
+            "title": "札を付ける問い",
+            "badge": "札の対象",
+            "items": [
+              "どこで: 東京の真ん中の街なか",
+              "誰が: ふつうの人が、アプリで呼んで",
+              "何に: 運転席に誰もいないタクシーに乗る",
+              "いつ: それは、いつか"
+            ]
+          }
+        },
+        {
+          "from_line": 8,
+          "image_asset": "photos/kl064_S10",
+          "real_photo": true
+        },
+        {
+          "from_line": 13,
+          "image_asset": "photos/kl064_S06",
+          "real_photo": true
+        },
+        {
+          "from_line": 16,
+          "image_asset": "base_cafe"
+        }
+      ],
+      "narration": "大輔「先に、僕の予想から。日本でも高速道路から来る、と言った。これは外れ。東京の準備は、街なかから。」\n沙織「じゃあ、3つの物差しで今日の記録を残すね。1つ目、どこで運転する人がいなくなったか。中国のシンセンとドバイでは、運転席に誰もいない営業。アメリカは、高速道路のお客を一時制限して、一歩下がった。」\n大輔「2つ目、人が乗って見張っているか。東京は今、日本交通の乗務員が運転席で見守ってる。3つ目、次はどこか。バイドゥは、ロンドンと香港で試している。ウェイモは東京。」\n沙織「そのウェイモは、2027年に始めるつもり、と書いて、許可が取れることを条件にしてる。判定するのは、その先。」\n大輔「札は4つ。もうすぐ来る、と、3年はかかる、は、いつ来るかの札。」\n沙織「根拠待ちは、時期を言える資料がまだ無い、という札。まだ眉唾は、資料と食い違う、という札。」\n沙織「札を付ける問いは、これ。東京の真ん中の街なかで、ふつうの人が、アプリで呼べば、運転席に誰もいないタクシーに乗れるようになる。それは、いつか。」\n大輔「僕は、もうすぐ来る。時期は予想と同じ、1年ほど。2027年のうちに乗れると見てる。変わったのは、来る場所。予想は高速道路から、今は街なかから。」\n大輔「東京の街なかで、去年から走って慣らしてきた。ウェイモ自身も、2027年と書いてる。」\n沙織「私は、3年はかかる。札は予想と同じ。でも、理由が変わった。」\n沙織「予想では、30都市は試しの寄せ集めかも、と疑ってた。でも、営業は伸びてた。来ること自体は、もう疑ってない。」\n大輔「割れたね。じゃあ、その3年は、何までの3年？」\n沙織「ふつうの人が、呼べばすぐ乗れる、になるまでの3年。東京の許可がいつ出るかは、どの資料にも書いてない。それに、最初は少ない台数から、100台くらいまで少しずつ増やす。」\n沙織「それでも、去年から街なかで準備してるから、3年の内には来ると見てる。東京で許可が出て、走る範囲と台数が発表されたら、私は、もうすぐ来る、に上げる。」\n大輔「僕は、東京の始まりが2027年より後に延びる、と発表されたら、3年はかかる、に下げる。」\n大輔「今日の答え。日本の無人タクシーは、東京の真ん中の街なかから来る。最初は少ない台数で、ふつうのタクシーと同じアプリで呼ぶ形。高速道路と空港は、その後。」\n沙織「今日の話は、バイドゥの決算の発表と、ウェイモの国への届け出、それにウェイモの日本のページ。12月1日時点の、二人の見立てね。」\n［画面のまとめカード（予想）］二人の予想 ・大輔: 高速道路から。この1年で乗れる ・沙織: 3年はかかる\n［画面のまとめカード（ふりかえり）］第3回の記録（3つの物差し） ・1 どこで: 深圳・ドバイは無人で営業 ・　米国は高速道路のお客を一時制限 ・2 見張る人: 東京は今、乗務員が運転席に ・3 次: バイドゥはロンドン・香港で試し ・　ウェイモは東京で2027年のつもり\n［画面のまとめカード（ふりかえり）］判定の札（4つ） ・もうすぐ来る・3年はかかる: いつ来るか ・根拠待ち: 時期を言える資料がまだ無い ・まだ眉唾: 資料と食い違う\n［画面のまとめカード（札の対象）］札を付ける問い ・どこで: 東京の真ん中の街なか ・誰が: ふつうの人が、アプリで呼んで ・何に: 運転席に誰もいないタクシーに乗る ・いつ: それは、いつか",
+      "narrator": "dialogue"
+    },
+    {
+      "scene_id": 13,
+      "type": "closing",
+      "bgm_role": "outro",
+      "image_asset": "base_cafe_b",
+      "ken_burns": "zoom_out",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "今月の一歩。次に東京へ行く用事があったら、タクシーアプリで呼んで乗る、を一度やっておく。発表では、無人のタクシーも、ふつうのタクシーと同じアプリで呼ぶ形になる。",
+          "expression": "excited",
+          "tag": "next_step"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それと、目印を2つ、覚えておいて。アメリカで高速道路のお客が戻るか。東京で許可が出るか。どちらかが動いたら、また同じ物差しで確かめよう。",
+          "expression": "amused"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "次はどんな研究が、誰かの幸せな未来を運んでくるのか。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それが本物かどうか、また一緒に確かめましょう。元の発表は概要欄に載せています。チャンネル登録して、待っていてください。",
+          "expression": "amused"
+        }
+      ],
+      "visuals": [
+        {
+          "from_line": 1,
+          "step_card": {
+            "title": "今月の一歩",
+            "badge": "次の一歩",
+            "items": [
+              "次に東京へ行くとき、タクシーアプリで呼んで乗ってみる",
+              "無人のタクシーも、同じアプリで呼ぶ形になる計画",
+              "目印: 米国の高速道路の再開、東京の許可"
+            ]
+          },
+          "bg_asset": "photos/kl064_S10"
+        },
+        {
+          "from_line": 3,
+          "image_asset": "photos/kl064_S13_b",
+          "real_photo": true
+        },
+        {
+          "from_line": 4,
+          "image_asset": "base_cafe_b"
+        }
+      ],
+      "narration": "大輔「今月の一歩。次に東京へ行く用事があったら、タクシーアプリで呼んで乗る、を一度やっておく。発表では、無人のタクシーも、ふつうのタクシーと同じアプリで呼ぶ形になる。」\n沙織「それと、目印を2つ、覚えておいて。アメリカで高速道路のお客が戻るか。東京で許可が出るか。どちらかが動いたら、また同じ物差しで確かめよう。」\n大輔「次はどんな研究が、誰かの幸せな未来を運んでくるのか。」\n沙織「それが本物かどうか、また一緒に確かめましょう。元の発表は概要欄に載せています。チャンネル登録して、待っていてください。」\n［画面のまとめカード（次の一歩）］今月の一歩 ・次に東京へ行くとき、タクシーアプリで呼んで乗ってみる ・無人のタクシーも、同じアプリで呼ぶ形になる計画 ・目印: 米国の高速道路の再開、東京の許可",
+      "narrator": "dialogue"
+    }
+  ],
+  "shorts": [
+    {
+      "shorts_id": 1,
+      "scenes": [
+        {
+          "narrator": "dreamer",
+          "narration": "地球1万周の無人タクシー",
+          "expression": "excited",
+          "scene_id": 6
+        },
+        {
+          "narrator": "dreamer",
+          "narration": "中国のバイドゥの無人タクシーは、世界30都市に広がった。走った距離は、地球1万周近く。",
+          "expression": "excited",
+          "scene_id": 6
+        },
+        {
+          "narrator": "skeptic",
+          "narration": "なのに、アメリカで15都市を走るウェイモは、高速道路でお客を乗せるのを、一時制限した。",
+          "expression": "doubt",
+          "scene_id": 8
+        },
+        {
+          "narrator": "skeptic",
+          "narration": "工事で閉じた車線に、11回入った。6月に直したのに、2回目。",
+          "expression": "thinking",
+          "scene_id": 8
+        },
+        {
+          "narrator": "dreamer",
+          "narration": "日本の街には、いつ、どこから来る？ 判定は本編で。",
+          "expression": "thinking",
+          "scene_id": 10
+        }
+      ]
+    }
+  ]
+}
