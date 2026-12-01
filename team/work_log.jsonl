@@ -842,3 +842,8 @@
 {"ts": "2026-12-01T09:26:43+09:00", "kind": "applied", "agent": "kl-first-viewer", "episode": "kl064", "ids": ["KL2611-03"], "skipped": [], "reason": ""}
 {"ts": "2026-12-01T09:29:14+09:00", "kind": "call", "agent": "kl-writer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
 {"ts": "2026-12-01T09:29:20+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl064", "step": "5.5", "result": "ok", "retries": 0, "note": "r2反映: 直す2・できれば10（1件は固定文で見送り）"}
+{"ts": "2026-12-01T09:31:08+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-12-01T09:31:31+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl064", "step": "5.5", "result": "ok", "retries": 0, "note": "r3（全文） 致命的0・直す1・できれば6"}
+{"ts": "2026-12-01T09:31:47+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl064", "step": "5.5", "result": "ok", "retries": 0, "note": "直して再レビュー（差分のみ）。全文3周目の残り【直す】1件（S13『同じアプリで呼ぶ』が地方の自分の町のアプリと誤解される）は1行の語替えで直り、ウェイモ日本版ページ（GOアプリで両方呼べる）の範囲で言えるため許容しない。S13を『東京の無人のタクシーは、ゴーのアプリで、ふつうのタクシーと並べて呼ぶ形』に。できればはS08『合わせて11回』とS12『見立ての違い。』の2件だけ任意で反映、S05/S09/S10/S08『2回目』/S05物差しの重複は許容。差分レビューは触ったシーンだけ1周、新しい【直す】が出なければ合格"}
+{"ts": "2026-12-01T09:32:04+09:00", "kind": "call", "agent": "kl-manager", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
+{"ts": "2026-12-01T09:32:15+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
