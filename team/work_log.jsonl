@@ -858,3 +858,6 @@
 {"ts": "2026-12-01T09:38:07+09:00", "kind": "call", "agent": "kl-manager", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}
 {"ts": "2026-12-01T09:39:09+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl064", "step": "6 静止画生成", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-01T09:39:09+09:00", "kind": "applied", "agent": "kl-coordinator", "episode": "kl064", "ids": ["KL2611-05", "KL2611-06"], "skipped": [], "reason": ""}
+{"ts": "2026-12-01T09:44:23+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl064", "step": "6.5", "result": "ok", "retries": 0, "note": "CRITICAL 3件（カード S05_v3・S09_v4 の英単語の途中改行、S13_v1 の足元の注記が紙の外にはみ出し）すべて修正。続きの行の余分な点（S07_v4・S12_v2）も修正"}
+{"ts": "2026-12-01T09:44:23+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl064", "step": "6.7", "result": "ok", "retries": 0, "note": "CRITICAL 0件。S12 で武漢の Apollo 写真が東京の台数・許可の台詞に重なっていたので visuals の順を直した（台詞は不変）"}
+{"ts": "2026-12-01T09:44:51+09:00", "kind": "call", "agent": "kl-art-director", "session": "4f93531d-7a51-47f6-85e8-f6193ce90207"}

@@ -84,6 +84,14 @@ def _footer(dr, text):
     x0, y0, x1, y1 = D.CARD_BOX
     ff = D._font(D.FONT_MEDIUM, 22)
     fw = D._text_w(dr, text, ff)
+    if fw > (x1 - x0) - 72 and "　" in text:
+        # 紙の幅に収まらないとき（まとめの注記＋背景写真のクレジット）は、注記の前で2行に分ける
+        # （kl064 S13: 1行のまま右寄せにして、左端が紙の外にはみ出した）
+        head, tail = text.split("　", 1)
+        for k, t in enumerate((head, tail)):
+            tw = D._text_w(dr, t, ff)
+            dr.text((x1 - 36 - tw, y1 - 22 - 28 - 28 * (1 - k)), t, font=ff, fill=(120, 126, 138))
+        return
     dr.text((x1 - 36 - fw, y1 - 22 - 28), text, font=ff, fill=(120, 126, 138))
 
 
@@ -146,7 +154,8 @@ def card_parts(card: dict, W: int = W0, H: int = H0) -> dict:
     for rows, it in zip(i_rows, items):
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ld = ImageDraw.Draw(layer)
-        ld.ellipse((x0 + pad + 4, y + size_i // 2 - 6, x0 + pad + 16, y + size_i // 2 + 6), fill=kcol)
+        if not it.startswith("　"):  # 全角空白で始まる項目は前の項目の続き（点を打たない。kl064 S07・S12 で続きの行に点が付いた）
+            ld.ellipse((x0 + pad + 4, y + size_i // 2 - 6, x0 + pad + 16, y + size_i // 2 + 6), fill=kcol)
         for a, b in rows:
             ld.text((x0 + pad + 34, y), it[a:b], font=fi, fill=INK)
             y += i_lh

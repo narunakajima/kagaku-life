@@ -2013,6 +2013,9 @@ def _wrap_chars(text: str, font, max_w: int) -> list:
                 j += 1
             while j < n and text[j] in _NO_HEAD and text[j] != " " and j - i > 1:  # 次の行頭に句読点を置かない
                 j -= 1
+                # 戻った先が英単語の途中なら、単語の頭まで戻る（"citie|s」" "collisio|n」" と切れた。kl064、2026-12-01）
+                while j - i > 1 and alnum(text[j - 1]) and alnum(text[j]):
+                    j -= 1
         rows.append((i, j))
         i = j
     return rows
