@@ -869,3 +869,7 @@
 {"ts": "2026-12-01T15:32:25+09:00", "kind": "work", "agent": "kl-community", "episode": "kl064", "step": "3.6", "result": "ok", "retries": 0, "note": "未返信コメント0件（返信0・見送り0）"}
 {"ts": "2026-12-01T15:32:41+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl064", "step": "進行", "result": "retry", "retries": 0, "note": "初見レビュー5周（S12直しで不整合を作り再修正）、BGM新曲2回不合格→ライブラリ、承認監視の時間切れ1回→張り直し"}
 {"ts": "2026-12-02T10:26:00+09:00", "kind": "applied", "agent": "kl-planner", "episode": "kl065", "ids": ["KL2611-01"], "skipped": [], "reason": ""}
+{"ts": "2026-12-02T10:27:03+09:00", "kind": "call", "agent": "kl-planner", "session": "84e353e5-5ef3-442b-a74d-102b702aa799"}
+{"ts": "2026-12-02T10:27:12+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl065", "step": "1", "result": "ok", "retries": 0, "note": "弱い日。1位 小鵬IRON・2位 NEURA・3位 GPT-6.2（答え合わせ）。リーマン予想は報道が一次資料超えで除外"}
+{"ts": "2026-12-02T10:28:08+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "84e353e5-5ef3-442b-a74d-102b702aa799"}
+{"ts": "2026-12-02T10:28:22+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl065", "step": "1", "result": "ok", "retries": 0, "note": "見たい2（NEURA・IRON弱め）／見たくない1（GPT-6.2、既知・狭い）。一番はNEURA"}
