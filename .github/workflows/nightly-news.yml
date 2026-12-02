@@ -5,8 +5,9 @@
 # 必要な Secrets（値はチャット・ファイルに書かない。gh secret set で登録）:
 #   GEMINI_API_KEY_KL    … Gemini の API キー
 #   SLACK_WEBHOOK_URL_KL … Slack の Incoming Webhook URL（KL News アプリ）
-# 手順: collect → score → verify（一次資料URLの実在確認、2026-10-15）→ repair（404のURLの自動修復、2026-10-15）→ tag → enrich → buzz → list。
-# verify・repair は Secrets 不要（HTTPのみ）
+# 手順: collect → score → links（記事の中のリンクから一次資料、2026-12-02）→ verify（一次資料URLの実在確認、2026-10-15）→ repair（404のURLの自動修復、2026-10-15）
+#       → tag → enrich → buzz → dedupe → metrics（週ごとの効果測定、2026-12-02）→ list。
+# links・verify・repair・metrics は Secrets 不要（HTTPのみ・手元の計算のみ）
 name: nightly-news
 
 on:
@@ -68,6 +69,9 @@ jobs:
           [ "$(date +%u)" = "1" ] && TREND_OPT=""
           python3 kl_news_scan.py collect --days 21 $TREND_OPT
           python3 kl_news_scan.py score --top 30 $WEEKLY_OPT || STALL=1  # 0件採点は非0終了。後の工程・コミットは続け、最後に失敗にする（2026-11-09）
+          # 週次回は予備採点に最大80件、本採点に最大30件（うち約3分の1は公式・学術誌・大学のプレス）。話題の初出が21日を過ぎた記事は本採点の前に外す（2026-12-02、案1）
+          # 一次資料を記事の中のリンク・公式フィードのURLから取る（2026-12-02、案2。HTTPだけで Gemini 不要）。失敗しても後の工程は止めない
+          python3 kl_news_scan.py links --max 40 || echo "links に失敗（続行）"
           # 一次資料URLの実在確認（2026-10-15、NEWS_REDESIGN_2026-10-15.md §3.5。HTTPだけで Gemini 不要）。
           # 全URLが404の候補はゲートで落ち、後の enrich・buzz の対象にもならない。失敗しても後の工程は止めない
           python3 kl_news_scan.py verify --max 60 || echo "verify に失敗（続行）"
@@ -79,6 +83,8 @@ jobs:
           python3 kl_news_scan.py buzz
           # 同一ネタの繰り返し対策（2026-11-08）: 2日提示して選ばれなかった候補の棚上げ・同一ストーリーの重複統合（費用ゼロ、データは消さない）
           python3 kl_news_scan.py dedupe || echo "dedupe に失敗（続行）"
+          # 週ごとの効果測定の1行（2026-12-02、編集長の提案。data/news_weekly_metrics.jsonl に1週1行。費用ゼロ）
+          python3 kl_news_scan.py metrics $WEEKLY_OPT || echo "metrics に失敗（続行）"
           python3 kl_news_scan.py list --top 10 --check-urls $WEEKLY_OPT > nightly_list.txt
           python3 kl_concern_select.py > nightly_concern.txt || true
           if [ -n "$STALL" ]; then echo "採点・付与が止まっています（nightly_stall.txt）"; exit 1; fi
@@ -90,6 +96,7 @@ jobs:
           git config user.email "kl-nightly-bot@users.noreply.github.com"
           git add news_candidates.json
           git add news_prefilter_log.json 2>/dev/null || true
+          git add data/news_weekly_metrics.jsonl 2>/dev/null || true   # 週ごとの効果測定（2026-12-02）
           if git diff --cached --quiet; then
             echo "変更なし"
           else

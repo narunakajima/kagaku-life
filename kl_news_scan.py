@@ -718,7 +718,21 @@ PRELIM_LOG_KEEP_IDS = 2000
 # 週次スレート方式（2026-11-15 指示004）: 収集・本採点・下書きを週1回（月曜）にまとめる。--weekly で有効（ワークフローが月曜だけ付ける）。
 # 戻し方: nightly-news.yml の KL_WEEKLY_GATE を "0" にする（または gate 工程を外す）と、--weekly も付かず毎晩・従来の3件に戻る。
 WEEKLY_MODE = False              # main が --weekly で True にする（試験・夜間では False のまま）
-FULL_SCORE_MAX_WEEKLY = 15       # 週次回の本採点の上限（通常は FULL_SCORE_MAX=7）。--top 30 の予備採点を通った候補のうち、上位この件数まで
+# 2026-12-02（編集長の提案 team/proposals/2026-12-02_news_sourcing.md 案1、なるさん承認）: 週次回の本採点の上限を 15→30。
+# 週次方式にしてから採点まで届く候補が毎晩方式の約3分の1になり、本命が出ない週が続いたため（原因A）。週2回分割は採らなかった（進行担当の選択「a 30件」）。
+FULL_SCORE_MAX_WEEKLY = 30       # 週次回の本採点の上限（通常は FULL_SCORE_MAX=7。毎晩方式は変えない）
+# 2026-12-02（案1）: 週次回は予備採点（検索なし・1回40件の安い呼び出し）にかける件数を --top より広げる。旬切れ（話題の初出が21日超）を
+# 予備採点で外すようにしたため、--top 30 のままだと本採点に届く件数がかえって減る（11/16 以降の採点の57%が旬切れだった）。
+PRELIM_CHECK_MAX_WEEKLY = 80     # 週次回に予備採点へ回す件数（--top がこれより大きければ --top）。2回の呼び出しに収まる
+# 2026-12-02（案1）: 本採点の枠の約3分の1を「公式発表・学術誌・大学のプレス」に取っておく（原因C: 11/16 以降の採点115件中114件が報道入口で、
+# プールの Nature・OpenAI・MIT などの記事に採点の順番が回らなかった）。足りなければ残りの枠に回す。0 にすると従来どおり
+OFFICIAL_KINDS = ("official", "journal", "press")   # news_sources.json の kind（official=企業・研究機関、journal=学術誌、press=大学のプレス・その集約）
+OFFICIAL_RESERVE_RATIO = 1 / 3   # 15件→5件、30件→10件、7件→2件（四捨五入）
+# 2026-12-02（案1）: 本採点の前に、話題の初出（記事が紹介している発表・研究の日付）が21日を過ぎていそうな記事を外す（原因B）。
+# (a) 要約・見出しに「2025年11月3日付で学術誌」のような日付があるとき（無料）、(b) 同じ話題の採点済み候補の初出が21日超のとき（無料）、
+# (c) 予備採点で聞いた topic_date が21日超のとき。日付が分からないものは外さない。False にすると従来どおり
+TOPIC_STALE_PREFILTER = True
+TOPIC_STALE_REASON = "旬切れ"     # 予備採点の記録（news_prefilter_log.json）の理由の頭
 WEEKLY_DRAFT_MIN, WEEKLY_DRAFT_MAX = 6, 9      # 週次下書きの件数（6件に満たなければ緩めて補い、9件で止める。弱い週は無理に埋めない）
 WEEKLY_GENRE_MAX, WEEKLY_GENRE_RELAXED = 2, 3  # 週次下書きの同ジャンル上限（通常→6件に満たないときだけ緩める）
 WEEKLY_HEALTH_MAX = 3            # 週次下書きの健康系の上限（制作は3本、5話に2話の上限は選ぶ側で守る）
@@ -728,6 +742,112 @@ FRESH_DEADLINE_DAYS = 21         # 鮮度期限（freshness_score 3以上＝話�
 
 def full_score_max() -> int:
     return FULL_SCORE_MAX_WEEKLY if WEEKLY_MODE else FULL_SCORE_MAX
+
+
+def prelim_check_count(top: int) -> int:
+    """予備採点にかける件数（select_for_scoring に渡す件数）。週次回だけ PRELIM_CHECK_MAX_WEEKLY まで広げる（2026-12-02）。"""
+    return max(top, PRELIM_CHECK_MAX_WEEKLY) if WEEKLY_MODE else top
+
+
+def official_reserve_n(n: int) -> int:
+    """n 件の枠のうち、公式・学術誌・大学のプレスに取っておく件数（2026-12-02）。"""
+    return int(n * OFFICIAL_RESERVE_RATIO + 0.5) if n > 0 and OFFICIAL_RESERVE_RATIO > 0 else 0
+
+
+def is_official_kind(p: dict) -> bool:
+    return p.get("source_kind") in OFFICIAL_KINDS
+
+
+def reserve_cut(items: list, n: int) -> list:
+    """並び順を保ったまま n 件を選ぶ。うち official_reserve_n(n) 件までは公式・学術誌・プレス（並びの先頭から）に取っておき、
+    足りなければ残りの枠に回す（2026-12-02、案1）。戻り値は元の並び順。"""
+    if n <= 0:
+        return []
+    k = official_reserve_n(n)
+    off = [p for p in items if is_official_kind(p)][:k]
+    keep_ids = {id(p) for p in off}
+    rest_slots = n - len(off)
+    for p in items:
+        if rest_slots <= 0:
+            break
+        if id(p) not in keep_ids:
+            keep_ids.add(id(p))
+            rest_slots -= 1
+    return [p for p in items if id(p) in keep_ids]
+
+
+# 「YYYY年M月D日付で学術誌」「YYYY年M月D日に発表」「published November 3, 2025」のような、記事が紹介している発表の日付（2026-12-02、案1）
+_TEXT_DATE_JA = re.compile(r"(20\d\d)年(\d{1,2})月(\d{1,2})日(?:\([^)]{1,3}\))?\s*(付で|付けで|付の|に|、)?\s*"
+                           r"(?=[^。]{0,24}?(学術誌|科学誌|論文|ジャーナル|発表|公開|掲載|リリース|公表))")
+_EN_MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                           "september", "october", "november", "december"], 1)}
+_TEXT_DATE_EN = re.compile(r"(?:published|announced|released|appeared)\s+(?:on\s+|in\s+[^,.]{0,40}?\s+on\s+)?"
+                           r"(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2}),\s*(20\d\d)", re.I)
+
+
+def text_topic_date(p: dict):
+    """見出し・要約に書かれた「発表・掲載の日付」のうち最も古いもの → (date, 抜き出した文) か (None, "")。
+    年まで書かれた日付で、近くに「付で学術誌／発表／公開／掲載」などがあるものだけ（無料。誤って外さないため、年の無い日付は使わない）。"""
+    t = _nfkc((p.get("title") or "") + " " + (p.get("summary") or ""))
+    found = []
+    for m in _TEXT_DATE_JA.finditer(t):
+        try:
+            d = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3))).date()
+        except ValueError:
+            continue
+        found.append((d, t[max(0, m.start() - 10):m.end() + 20]))
+    for m in _TEXT_DATE_EN.finditer(t):
+        try:
+            d = datetime(int(m.group(3)), _EN_MONTHS[m.group(1).lower()], int(m.group(2))).date()
+        except (ValueError, KeyError):
+            continue
+        found.append((d, t[max(0, m.start() - 10):m.end() + 10]))
+    found = [(d, s) for d, s in found if d <= datetime.now().date()]   # 未来の日付（発売予定など）は使わない
+    return min(found, key=lambda x: x[0]) if found else (None, "")
+
+
+def _days_ago(d) -> int:
+    return (datetime.now().date() - d).days
+
+
+def stale_by_known_topic(todo: list, cands: list) -> dict:
+    """プールの記事のうち、採点済みの候補と同じ話題（重複排除でまとめた dup_ids、または見出しの語の Jaccard が DEDUP_JACCARD 以上で
+    互いに相手に無い数字が無い）で、その候補の話題の初出が FRESH_DEADLINE_DAYS 日を超えているもの → {pool id: 理由}（無料、2026-12-02）。
+    固有の語（jp_title_anchor）だけの一致は使わない（「Waymo」を含むだけの別の発表まで古い話題にしてしまうため）。"""
+    old = []
+    for c in cands:
+        d = _valid_day(fresh_date(c))
+        if d and _days_ago(d) > FRESH_DEADLINE_DAYS:
+            old.append((c, d, _title_tokens(c.get("title", "")), set(c.get("dup_ids") or []) | {c["id"]}))
+    out = {}
+    for p in todo:
+        pids = {p["id"]} | set(p.get("dup_ids") or [])
+        tk = _title_tokens(p.get("title", ""))
+        best = None
+        for c, d, ck, cids in old:
+            same = bool(pids & cids)
+            if not same and len(tk) >= 4 and len(ck) >= 4 and not _distinct_numbers(p.get("title", ""), c.get("title", "")):
+                same = len(tk & ck) / len(tk | ck) >= DEDUP_JACCARD
+            if same and (best is None or d < best[1]):
+                best = (c, d)
+        if best:
+            out[p["id"]] = (f"{TOPIC_STALE_REASON}（同じ話題の採点済み候補の初出 {best[1].isoformat()}、{_days_ago(best[1])}日前: "
+                            f"{best[0].get('title', '')[:30]}）")
+    return out
+
+
+def topic_stale_free(todo: list, cands: list) -> dict:
+    """本採点の前に無料で分かる旬切れ（(a) 本文の日付、(b) 採点済みの同じ話題）→ {pool id: 理由}（2026-12-02、案1）。"""
+    if not TOPIC_STALE_PREFILTER:
+        return {}
+    out = {}
+    for p in todo:
+        d, snip = text_topic_date(p)
+        if d and _days_ago(d) > FRESH_DEADLINE_DAYS:
+            out[p["id"]] = f"{TOPIC_STALE_REASON}（本文の日付 {d.isoformat()}、{_days_ago(d)}日前:「{snip.strip()[:40]}」）"
+    for pid, why in stale_by_known_topic([p for p in todo if p["id"] not in out], cands).items():
+        out[pid] = why
+    return out
 
 
 LEGACY_SCORE_MAX = 15           # 予備採点を使わないときの本採点の上限（従来の --top 15 と同じ）。無効化しても検索代が増えないようにする
@@ -764,14 +884,19 @@ PRELIM_PROMPT = """あなたは日本語の科学解説YouTubeチャンネル「
 - health: 健康系の回として数えるか（true/false）
 - investment_related: 株価・投資判断の話が中心なら true
 - duplicate_of_past: 過去の回と「同じ発表・同じ研究」を扱っているときだけ true（似たテーマというだけなら false）
+- topic_date: 記事が紹介している発表・研究・出来事が最初に公表された日（YYYY-MM-DD）。記事の日付とは別です
+  （日本の媒体が数週間〜数か月前の海外の研究を紹介していることがあります）。タイトル・要約に書かれている、または発表の内容から確実に
+  分かるときだけ書き、分からなければ空文字にする。推測で書かない。記事の日付をそのまま写さない
 - reason: 1文（日本語）
+
+今日は {today} です。
 
 【候補】
 {rows}
 
 JSON配列のみ出力（全候補分）:
 [{{"i": 0, "life_relevance": 0, "work_relevance": 0, "audience_fit": 0, "genre": "", "health": false,
-"investment_related": false, "duplicate_of_past": false, "reason": ""}}]
+"investment_related": false, "duplicate_of_past": false, "topic_date": "", "reason": ""}}]
 """
 
 
@@ -785,7 +910,8 @@ def prelim_judge(client, types, items: list, past: str, concerns_txt: str) -> li
                          f"{(p.get('published') or '')[:10]} ｜ 要約: {(p.get('summary') or '')[:300]}"
                          for i, p in enumerate(chunk))
         prompt = PRELIM_PROMPT.format(audience=AUDIENCE, concerns=concerns_txt, past=past or "（なし）",
-                                      audience_fit_rubric=AUDIENCE_FIT_RUBRIC, genres=genres_brief(), rows=rows)
+                                      audience_fit_rubric=AUDIENCE_FIT_RUBRIC, genres=genres_brief(), rows=rows,
+                                      today=datetime.now().date().isoformat())
         for attempt in range(3):
             try:
                 resp = client.models.generate_content(model=MODEL, contents=prompt, config=_cfg(types))
@@ -813,6 +939,10 @@ def prelim_decision(j, check_duplicate: bool = True) -> tuple:
         return False, "投資・株価が中心", st
     if check_duplicate and j.get("duplicate_of_past"):
         return False, "過去の回と重複", st
+    # 2026-12-02（案1）: 記事が紹介している発表の日付（topic_date）が21日を過ぎていれば本採点に回さない。日付が無い・読めない・未来は通す
+    td = _valid_day(j.get("topic_date") or "") if TOPIC_STALE_PREFILTER else None
+    if td and _days_ago(td) > FRESH_DEADLINE_DAYS:
+        return False, f"{TOPIC_STALE_REASON}（話題の初出 {td.isoformat()}、{_days_ago(td)}日前・予備採点の判定）", st
     return True, "", st
 
 
@@ -836,42 +966,74 @@ def log_prelim(run: dict):
     PRELIM_LOG_JSON.write_text(json.dumps(log, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def prelim_filter(todo: list, prio_ids: set, no_prelim: bool = False) -> list:
-    """select_for_scoring の結果（シリーズ優先枠が先頭）に予備採点をかけ、本採点にかける FULL_SCORE_MAX 件までを返す。
-    シリーズ優先枠は素通り。落とした候補は PRELIM_LOG_JSON に件数・理由つきで記録する。"""
+def _reason_key(why: str) -> str:
+    """理由の集計用のキー（「旬切れ（…日付…）」→「旬切れ」）。"""
+    return (why or "").split("（")[0]
+
+
+def prelim_filter(todo: list, prio_ids: set, no_prelim: bool = False, pre_dropped: list = None) -> list:
+    """select_for_scoring の結果（シリーズ優先枠が先頭）に予備採点をかけ、本採点にかける full_score_max() 件までを返す。
+    シリーズ優先枠は素通り。落とした候補は PRELIM_LOG_JSON に件数・理由つきで記録する。
+    2026-12-02（案1）: pre_dropped（無料で分かった旬切れ。予備採点の前に外したもの）も同じ記録に残す。本採点に回す件数は
+    reserve_cut で、約3分の1を公式・学術誌・プレスに取っておく（通過した候補の並び＝暮らし・仕事→視聴者→選んだ順、は変えない）。"""
+    pre_dropped = pre_dropped or []
     if not prelim_enabled(no_prelim):
         print(f"予備採点: 無効（従来どおり、本採点は先頭{min(len(todo), LEGACY_SCORE_MAX)}件・上限{LEGACY_SCORE_MAX}）")
+        if pre_dropped:
+            log_prelim({"date": datetime.now().isoformat(timespec="seconds"), "checked": 0, "passed": 0, "prio_passthrough": 0,
+                        "scored": min(len(todo), LEGACY_SCORE_MAX), "dropped_n": len(pre_dropped),
+                        "reasons": _tally(pre_dropped), "dropped": pre_dropped})
         return todo[:LEGACY_SCORE_MAX]
     prio = [p for p in todo if p["id"] in prio_ids]
     rest = [p for p in todo if p["id"] not in prio_ids]
     if not rest:
+        if pre_dropped:
+            log_prelim({"date": datetime.now().isoformat(timespec="seconds"), "checked": 0, "passed": 0, "prio_passthrough": len(prio),
+                        "scored": min(len(prio), full_score_max()), "dropped_n": len(pre_dropped),
+                        "reasons": _tally(pre_dropped), "dropped": pre_dropped})
         return prio[:full_score_max()] if prio else []
     concerns = json.loads(CONCERNS_JSON.read_text(encoding="utf-8"))["concerns"]
     concerns_txt = "\n".join(f"- {c['id']}: {c['label']}" for c in concerns)
     client, types = _gemini()
     js = prelim_judge(client, types, rest, past_episodes_brief(), concerns_txt)
-    passed, dropped, reasons = [], [], {}
+    passed, dropped = [], list(pre_dropped)
     for n, (p, j) in enumerate(zip(rest, js)):
         ok, why, st = prelim_decision(j)
         if ok:
+            if j and _valid_day(j.get("topic_date") or ""):
+                p["prelim_topic_date"] = j["topic_date"][:10]      # 予備採点が読んだ話題の初出（本採点の記録に残る。効果測定用）
             passed.append((-(st if st is not None else 5), -(fit(j) if j else 5), n, p))
         else:
-            reasons[why] = reasons.get(why, 0) + 1
             dropped.append({"id": p["id"], "title": p.get("title", ""), "url": p.get("url", ""), "stake": st,
-                            "reason": why, "note": (j or {}).get("reason", "")})
+                            "reason": why, "note": (j or {}).get("reason", ""),
+                            "topic_date": (j or {}).get("topic_date", "")})
     passed.sort(key=lambda t: t[:3])
-    chosen = prio + [t[3] for t in passed]
-    todo2 = chosen[:full_score_max()]
-    print(f"予備採点（検索なし）: 対象{len(rest)}件 → 通過{len(passed)}件・落とした{len(dropped)}件"
-          + (f"（{'、'.join(f'{k} {v}件' for k, v in reasons.items())}）" if reasons else "")
-          + f"。シリーズ優先枠{len(prio)}件は素通り。本採点は先頭{len(todo2)}件（上限{full_score_max()}）")
+    ordered = [t[3] for t in passed]
+    room = max(0, full_score_max() - len(prio))
+    picked = reserve_cut(ordered, room)
+    todo2 = (prio + picked)[:full_score_max()]
+    reasons = _tally(dropped)
+    n_off = sum(1 for p in picked if is_official_kind(p))
+    print(f"予備採点（検索なし）: 対象{len(rest)}件 → 通過{len(passed)}件・落とした{len(dropped) - len(pre_dropped)}件"
+          + (f"（予備採点の前に無料で外した旬切れ{len(pre_dropped)}件は別）" if pre_dropped else "")
+          + (f"。理由: {'、'.join(f'{k} {v}件' for k, v in reasons.items())}" if reasons else "")
+          + f"。シリーズ優先枠{len(prio)}件は素通り。本採点は{len(todo2)}件（上限{full_score_max()}、"
+          f"うち公式・学術・プレス {n_off}件／取り置き{official_reserve_n(room)}件）")
     for d in dropped:
         print(f"   ✗ 予備で落とす [{d['reason']}] {d['title'][:60]}")
     if dropped or passed:
         log_prelim({"date": datetime.now().isoformat(timespec="seconds"), "checked": len(rest), "passed": len(passed),
                     "prio_passthrough": len(prio), "scored": len(todo2), "dropped_n": len(dropped),
-                    "reasons": reasons, "dropped": dropped})
+                    "official_scored": n_off, "reasons": reasons, "dropped": dropped})
     return todo2
+
+
+def _tally(dropped: list) -> dict:
+    out = {}
+    for d in dropped:
+        k = _reason_key(d.get("reason", ""))
+        out[k] = out.get(k, 0) + 1
+    return out
 
 
 def stake(c: dict) -> int:
@@ -1046,7 +1208,31 @@ def pick_series_priority(todo: list, limit: int = SERIES_SCORE_RESERVE) -> list:
     return out
 
 
-def select_for_scoring(todo: list, cands: list, top: int, verbose: bool = True) -> list:
+def _round_robin(items: list, order: list, n: int) -> list:
+    """ジャンルを order の順に1件ずつ回して n 件選ぶ → [(ジャンル, 記事)]。ジャンル内は scoring_priority。
+    「不明」は巡回に入れず、空き枠だけ埋める。"""
+    groups = {g: [] for g in list(order) + [UNKNOWN_GENRE]}
+    for p in items:
+        groups[pool_genre(p)].append(p)
+    for g in groups:
+        groups[g].sort(key=scoring_priority)
+    picked, idx = [], {g: 0 for g in order}
+    while len(picked) < n and any(idx[g] < len(groups[g]) for g in order):
+        for g in order:
+            if len(picked) >= n:
+                break
+            if idx[g] < len(groups[g]):
+                picked.append((g, groups[g][idx[g]]))
+                idx[g] += 1
+    for p in groups[UNKNOWN_GENRE][: max(0, n - len(picked))]:
+        picked.append((UNKNOWN_GENRE, p))
+    return picked
+
+
+def select_for_scoring(todo: list, cands: list, top: int, verbose: bool = True, official_reserve: int = 0) -> list:
+    """採点（予備採点→本採点）に回す候補を選ぶ。official_reserve > 0 のとき（2026-12-02、案1）、通常枠のうちその件数を
+    公式・学術誌・大学のプレス（OFFICIAL_KINDS）にジャンルを回して取っておき、残りを従来の順（日本語の媒体が報じたもの→公式→その他）で選ぶ。
+    公式の記事が足りなければ、余った枠は従来の順で埋める。official_reserve=0 は従来どおり。"""
     used = used_source_urls(cands)
     # 2026-11-10 (handoff 2026-11-10-015): シリーズ候補を先に採点キューへ。通常枠は top - 優先件数（最低 top - SERIES_SCORE_RESERVE = 11件）が残る
     prio = pick_series_priority(todo)
@@ -1064,33 +1250,29 @@ def select_for_scoring(todo: list, cands: list, top: int, verbose: bool = True) 
             have[c["genre"]] += 1
     # 「不明」は巡回に入れず、ジャンルの候補で top に満たないときだけ空き枠を埋める
     order = sorted(GENRE_ORDER, key=lambda g: (have[g], GENRE_ORDER.index(g)))
-    groups = {g: [] for g in order + [UNKNOWN_GENRE]}
-    for p in todo:
-        groups[pool_genre(p)].append(p)
-    for g in groups:
-        groups[g].sort(key=scoring_priority)
-    picked, idx = [], {g: 0 for g in order}
-    while len(picked) < top and any(idx[g] < len(groups[g]) for g in order):
-        for g in order:
-            if len(picked) >= top:
-                break
-            if idx[g] < len(groups[g]):
-                picked.append((g, groups[g][idx[g]]))
-                idx[g] += 1
-    for p in groups[UNKNOWN_GENRE][: max(0, top - len(picked))]:
-        picked.append((UNKNOWN_GENRE, p))
+    reserved = _round_robin([p for p in todo if is_official_kind(p)], order, min(official_reserve, top)) if official_reserve > 0 else []
+    res_ids = {p["id"] for _, p in reserved}
+    picked = _round_robin([p for p in todo if p["id"] not in res_ids], order, top - len(reserved))
     if verbose:
+        gcount = {}
+        for p in todo:
+            gcount[pool_genre(p)] = gcount.get(pool_genre(p), 0) + 1
         print("採点済みの本命候補（available・ゲート通過）の数: " + "、".join(f"{g} {have[g]}" for g in GENRE_ORDER))
         print("回す順: " + " → ".join(order) + f"（{UNKNOWN_GENRE}は空き枠だけ）")
-        print("未採点の候補（ジャンル別）: " + "、".join(f"{g} {len(groups[g])}" for g in order + [UNKNOWN_GENRE]))
+        print("未採点の候補（ジャンル別）: " + "、".join(f"{g} {gcount.get(g, 0)}" for g in order + [UNKNOWN_GENRE]))
+        if official_reserve > 0:
+            n_off_all = sum(1 for p in todo if is_official_kind(p))
+            print(f"公式・学術誌・大学のプレスの取り置き: {len(reserved)}件（枠{official_reserve}件、未採点の該当 {n_off_all}件）。"
+                  f"通常枠 {len(picked)}件（うち公式・学術・プレス {sum(1 for _, p in picked if is_official_kind(p))}件）")
         cnt = {}
-        for g, _ in picked:
+        for g, _ in picked + reserved:
             cnt[g] = cnt.get(g, 0) + 1
-        print(f"選んだ {len(picked)}件: " + "、".join(f"{g} {n}" for g, n in cnt.items()))
-        for n, (g, p) in enumerate(picked, 1):
-            print(f"  {n:2d}. [{g}] {p.get('published', '')} 日本語媒体{jp_outlet_count(p)} {p.get('source_kind', '')}"
+        print(f"選んだ {len(picked) + len(reserved)}件: " + "、".join(f"{g} {n}" for g, n in cnt.items()))
+        for n, (g, p) in enumerate(picked + reserved, 1):
+            slot = "［取り置き］" if p["id"] in res_ids else ""
+            print(f"  {n:2d}. {slot}[{g}] {p.get('published', '')} 日本語媒体{jp_outlet_count(p)} {p.get('source_kind', '')}"
                   f" ｜ {p['title'][:60]} ｜ {p.get('source', '')[:40]}")
-    return [p for _, p in prio] + [p for _, p in picked]
+    return [p for _, p in prio] + [p for _, p in picked] + [p for _, p in reserved]
 
 
 def _neg_date(d: str) -> int:
@@ -1139,12 +1321,30 @@ def cmd_score(top: int, dry_run: bool = False, no_prelim: bool = False):
     if prelim_enabled(no_prelim):   # 予備採点で落とした候補は選び直さない（毎晩の枠を埋めないように、選ぶ前に外す）
         seen = prelim_seen_ids()
         todo = [p for p in todo if p["id"] not in seen]
+    # 2026-12-02（案1）: 話題の初出が21日を過ぎていると無料で分かる記事（本文の日付・採点済みの同じ話題）は、選ぶ前に外す。
+    # 予備採点の記録（news_prefilter_log.json）に理由つきで残し、次回以降も選ばない。予備採点が読む topic_date による除外は prelim_decision
+    stale_free = topic_stale_free(todo, cands["items"])
+    pre_dropped = [{"id": p["id"], "title": p.get("title", ""), "url": p.get("url", ""), "stake": None,
+                    "reason": stale_free[p["id"]], "note": "本採点の前に無料で判定"} for p in todo if p["id"] in stale_free]
+    if pre_dropped:
+        print(f"  話題の初出が{FRESH_DEADLINE_DAYS}日を超えている（本文の日付・採点済みの同じ話題から判定）{len(pre_dropped)}件は採点しません")
+        for d in pre_dropped:
+            print(f"   ✗ [{d['reason']}] {d['title'][:60]}")
+        todo = [p for p in todo if p["id"] not in stale_free]
     prio_ids = {p["id"] for _, p in pick_series_priority(todo)}   # select_for_scoring と同じ入力なので同じ結果（優先枠は予備採点を素通り）
-    todo = select_for_scoring(todo, cands["items"], top)
+    n_check = prelim_check_count(top) if prelim_enabled(no_prelim) else top
+    if n_check != top:
+        print(f"週次回: 予備採点にかける件数を {top}→{n_check}件に広げます（旬切れを予備採点で外すため。本採点の上限は{full_score_max()}件）")
+    todo = select_for_scoring(todo, cands["items"], n_check, official_reserve=official_reserve_n(n_check))
     if dry_run:
-        print("\n--dry-run: 採点せずに終了します（予備採点も課金のため呼びません）")
+        prio = [p for p in todo if p["id"] in prio_ids]
+        sim = reserve_cut([p for p in todo if p["id"] not in prio_ids], max(0, full_score_max() - len(prio)))
+        print(f"\n（参考）予備採点を全件が通ったと仮定した場合の本採点{len(prio) + len(sim)}件の内訳: シリーズ優先 {len(prio)}件・"
+              f"公式・学術・プレス {sum(1 for p in sim if is_official_kind(p))}件・報道ほか {sum(1 for p in sim if not is_official_kind(p))}件"
+              f"（実際は予備採点が 暮らし・仕事<{PRELIM_MIN_STAKE}・旬切れ（topic_date）などで落とし、通過の中から選ぶ）")
+        print("\n--dry-run: 採点せずに終了します（予備採点も課金のため呼びません。旬切れの記録も残しません）")
         return
-    todo = prelim_filter(todo, prio_ids, no_prelim)
+    todo = prelim_filter(todo, prio_ids, no_prelim, pre_dropped=pre_dropped)
     concerns = json.loads(CONCERNS_JSON.read_text(encoding="utf-8"))["concerns"]
     concerns_txt = "\n".join(f"- {c['id']}: {c['label']}" for c in concerns)
     client, types = _gemini()
@@ -1482,6 +1682,18 @@ LOCALE_PREFIXES = ("/us/en", "/en-us", "/en")     # 国別リダイレクトで4
 _LOCALE_RE = re.compile(r"^/([a-z]{2}([-_][a-z]{2})?)(/[a-z]{2})?(/|$)", re.I)
 
 
+# 2026-12-02: HTTP の結果で実在を判断できないホスト（ボットには実在の投稿でも404、でたらめなパスでも中身の無い200を返す）。
+# 確認は「要確認」（None）に留め、ブラウザで確かめる
+UNVERIFIABLE_HOSTS = ("x.com", "twitter.com")
+
+
+def locale_alt_confirmed(r: dict) -> bool:
+    """別の地域・言語のURLで開けた結果を「差し替え（修復済み）」にしてよいか（2026-12-02、案2）。
+    ページの <title>＋本文の先頭に候補の固有の語（jp_title_anchor）がある（anchor_hit が True）ときだけ。
+    固有の語が無い・語を渡していない（anchor_hit が無い）・中身が空（title も無い）ときは差し替えない。"""
+    return r.get("anchor_hit") is True
+
+
 def alt_locale_urls(url: str) -> list:
     """元のURLに地域・言語の接頭辞を付けた別のURL（元のURLが既に /jp/ja/ のような接頭辞を持つときは、それを外した形も）。"""
     try:
@@ -1561,6 +1773,8 @@ def effective_ok(x: dict):
     """URL1件の判定。開けても、トップページへの転送か、候補の固有の語がページに無いときは「要確認」（別のページの可能性）。
     固有の語は jp_title_anchor（日本語の見出し向けの語）なので、英語のページでは当たらないことがある。そのときも要確認に倒す
     （ゲートで落とすのは全URLが404のときだけなので、要確認が増えても候補は消えない）。"""
+    if x.get("ok") and x.get("found_by") in FOUND_BY_TRUSTED and not x.get("redirected_to_top"):
+        return True      # 2026-12-02（案2）: 公式フィードの記事・記事が発表元として張ったリンクは、開ければ確認済み（固有の語の照合は参考）
     if x.get("ok") and (x.get("redirected_to_top") or x.get("anchor_hit") is False):
         return None
     return x.get("ok")
@@ -1592,10 +1806,21 @@ def verify_candidate(c: dict, pacer: "_HostPacer") -> list:
             pacer.wait(url)
             r2 = verify_one_url(url, anchors)
             r = dict(r2, status=r2["status"] + "（再試行）")
-        if r.get("ok") is False and r.get("http404"):
+        if _host_in(_host(url), UNVERIFIABLE_HOSTS):
+            # 2026-12-02: x.com 等は、ボットには実在する投稿でも404、存在しない形のURLでも中身の無い200を返すので、HTTPの結果で判断しない
+            r = {"url": url, "ok": None, "method": "http",
+                 "status": f"{_host(url)} はHTTPで中身を確かめられない（{r.get('status', '')}。ブラウザで確認）"}
+        elif r.get("ok") is False and r.get("http404"):
             # 2026-11-12: 1回の404で「実在しない」にしない。取り直し・別地域のURLを試し、全部404のときだけ False のまま
+            first = r
             r = dict(recheck_404(url, r, anchors, pacer=pacer), method=r.get("method", "http"))
-            if r.get("alt_url") and r.get("ok"):      # 別の地域・言語のURLで開けた → そのURLを一次資料として差し替える
+            if r.get("alt_url") and r.get("ok") and not locale_alt_confirmed(r):
+                # 2026-12-02: 別の地域・言語のURLが開けても、ページに候補の固有の語が無ければ差し替えない（修復済みにしない）。
+                # Waymo の候補で x.com/us/en/... という実在しない形のURLが中身の無い200を返し、「修復済み」になっていた
+                r = dict(first, method=r.get("method", "http"), attempts=r.get("attempts", []),
+                         status=f"{first.get('status', 'HTTP 404')}（別の地域・言語のURL {r['alt_url'][:80]} は開けたが、"
+                                f"固有の語が無いため差し替えない）")
+            elif r.get("alt_url") and r.get("ok"):      # 別の地域・言語のURLで開け、固有の語もある → そのURLを一次資料として差し替える
                 s["repaired_url"], s["repair_method"] = r["alt_url"], "locale-alt"
                 s["repair_from"], s["repaired_at"] = url, datetime.now().isoformat(timespec="seconds")
                 r.update(url=r["alt_url"], repaired=True, orig_url=url, repair_method="locale-alt", repair_from=url)
@@ -1603,6 +1828,10 @@ def verify_candidate(c: dict, pacer: "_HostPacer") -> list:
         r.pop("http", None)
         r.pop("http404", None)
         r["kind"] = s.get("kind", "")
+        if s.get("found_by"):          # 2026-12-02（案2）: 記事の中のリンク・公式フィードから取った資料（effective_ok で扱いを分ける）
+            r["found_by"] = s["found_by"]
+        if s.get("hint"):
+            r["hint"] = True
         if s.get("repaired_url") and not r.get("repaired"):
             if r.get("ok") and _is_pdf(url) and s.get("repair_pdf_text_checked") is False:
                 # PDFの本文は標準ライブラリで読めない（check_primary_url の語の照合は当てにならない）。repair の採用時の照合を引き継ぐ
@@ -1662,6 +1891,9 @@ def reconcile_primary(c: dict, prev: dict, verdict, res: list, now: str):
     return None, "確認が食い違い（以前は開けたが、今回の再確認は全URL404）。落とすかは編集長・ユーザーが判断"
 
 
+FOUND_BY_LABEL = {"article-link": "（記事内のリンク）", "feed-url": "（公式・学術誌のフィード）"}   # 2026-12-02（案2）
+
+
 def _primary_line(c: dict) -> str:
     if "primary_verified" not in c:
         return "一次資料の実在: 未確認（verify 未実行）"
@@ -1675,7 +1907,8 @@ def _primary_line(c: dict) -> str:
             parts.append(f"{x['url']}: {x['status']}{hit}（URLを自動で修復: {REPAIR_METHOD_LABEL.get(x.get('repair_method'), x.get('repair_method', ''))}、"
                          f"元のURL {x.get('orig_url', '')} は404）")
         else:
-            parts.append(f"{_host(x['url'])}: {x['status']}{hit}")
+            tag = FOUND_BY_LABEL.get(x.get("found_by"), "（採点のAIのURL・手がかり）" if x.get("hint") else "")
+            parts.append(f"{tag}{_host(x['url'])}: {x['status']}{hit}")
     body = " ／ ".join(parts) or c.get("primary_verified_note", "")
     if pv is False and c.get("repair_tried"):
         body += f"（自動修復も見つからず、{(c.get('repair_tried_at') or '')[:10]}）"
@@ -4335,6 +4568,414 @@ def cmd_repair(ids: list, all_: bool, force: bool, max_n: int):
     print(f"\n修復 {n_ok}件・見つからない {len(targets) - n_ok}件（{CANDIDATES_JSON.name} に保存）。{REPAIR_CAUTION}")
 
 
+# ============================================================
+# links: 記事の中のリンクから一次資料を取る（2026-12-02、編集長の提案 案2、なるさん承認）
+# 採点のAI（Gemini）が書く一次資料のURLは推測が多く、11/16 以降の採点115件で「確認済み」は11件（10%）だった（原因D）。そこで score の後・
+# verify の前に、無料のHTTPだけで次を一次資料の第一候補にする:
+#   1. feed-url     … 公式フィード（official）・学術誌（journal）の記事は、その記事のURL自体
+#   2. article-link … 報道記事・大学プレスの集約（media・press）のページから、発表元（企業・大学・学術誌・公的機関）へのリンク
+#                     （同じ話題のプールの記事のページも見る。Googleニュース経由の記事は元の記事のURLが分からないので見られない）
+# 報道サイト・まとめ・PR配信・SNSへのリンクは一次資料に数えない（PR_WIRE_HOSTS・AGGREGATOR_HOSTS・SKIP_HOSTS・FOREIGN_HOSTS、
+# news_sources.json の media・press フィードのドメイン、Googleニュースの媒体のドメイン（発表元の名前と合うものを除く））。
+# 見つかって開けたら primary_sources の先頭に足し（found_by）、採点のAIが書いたURLは "hint": true（手がかり）に下げる。
+# 見つからないときは今までどおり採点のAIのURLを使う。verify は found_by の資料を、ページに日本語の固有の語が無くても
+# 開ければ確認済みとみなす（記事が発表元として張ったリンクであることが関連の根拠。英語のページで日本語の語が当たらない問題を避ける）。
+# ============================================================
+
+ARTICLE_LINK_DEFAULT_MAX = 40       # 1回の links で扱う候補の上限
+ARTICLE_LINK_PAGES = 3              # 1候補あたり読む記事ページの上限（候補自身の記事＋同じ話題のプールの記事）
+ARTICLE_LINK_KEEP = 2               # 1候補あたり、一次資料として足すリンクの上限
+ARTICLE_LINK_MIN_SCORE = 4
+ARTICLE_LINK_TIME_BUDGET = 300.0    # 秒。links 全体の上限（夜間の所要時間を数分に収める）
+ARTICLE_LINK_POOL_DAYS = 7          # 同じ話題のプールの記事として見る、発表日との差
+FOUND_BY_TRUSTED = ("feed-url", "article-link")
+JOURNAL_HOSTS = ("doi.org", "nature.com", "science.org", "cell.com", "thelancet.com", "nejm.org", "jamanetwork.com", "pnas.org",
+                 "bmj.com", "wiley.com", "springer.com", "springernature.com", "biomedcentral.com", "sciencedirect.com",
+                 "academic.oup.com", "plos.org", "frontiersin.org", "mdpi.com", "arxiv.org", "biorxiv.org", "medrxiv.org",
+                 "acs.org", "ieee.org", "aps.org", "iop.org", "tandfonline.com", "sagepub.com", "karger.com", "cambridge.org",
+                 "royalsocietypublishing.org", "elifesciences.org", "embopress.org", "ahajournals.org", "jci.org", "acm.org",
+                 "openreview.net", "aclanthology.org", "researchsquare.com", "ssrn.com", "rsc.org", "aip.org", "annualreviews.org",
+                 "jstage.jst.go.jp", "ncbi.nlm.nih.gov")
+ACADEMIC_SUFFIXES = (".ac.jp", ".go.jp", ".lg.jp", ".edu", ".gov", ".ac.uk", ".gov.uk", ".ac.kr", ".edu.au", ".ac.cn",
+                     ".edu.cn", ".edu.sg", ".europa.eu", ".int")
+ACADEMIC_HOSTS = ("riken.jp", "waseda.jp", "keio.jp", "jaxa.jp", "mpg.de", "cnrs.fr", "ethz.ch", "epfl.ch", "inserm.fr",
+                  "helmholtz.de", "fraunhofer.de", "csiro.au", "kaist.ac.kr", "who.int")
+LINK_SKIP_HOSTS = ("line.me", "hatena.ne.jp", "getpocket.com", "linkedin.com", "instagram.com", "tiktok.com", "threads.net",
+                   "reddit.com", "pinterest.com", "t.co", "bit.ly", "google.com", "apple.com", "wikipedia.org", "amazon.co.jp",
+                   "amazon.com", "bsky.app", "feedly.com", "flipboard.com", "doubleclick.net", "addtoany.com", "sharethis.com",
+                   "whatsapp.com", "t.me", "weibo.com", "gravatar.com", "wordpress.org", "wordpress.com", "creativecommons.org",
+                   "w3.org", "schema.org", "gstatic.com", "googleapis.com", "cloudflare.com", "disqus.com", "outbrain.com",
+                   "taboola.com", "scienceportal.jst.go.jp",
+                   # 事典・参考書（背景の説明に張られるリンク。発表の一次資料ではない）
+                   "plato.stanford.edu", "britannica.com", "mathworld.wolfram.com", "kotobank.jp", "weblio.jp")
+# 記事がよく張る主な報道サイト（news_sources.json と Googleニュースの媒体に出てこないもの。2026-12-02 の試しで Scientific American を拾ったため）
+EXTRA_MEDIA_HOSTS = ("scientificamerican.com", "nytimes.com", "theguardian.com", "reuters.com", "bloomberg.com", "wsj.com",
+                     "cnn.com", "bbc.co.uk", "bbc.com", "washingtonpost.com", "theverge.com", "techcrunch.com", "wired.com",
+                     "arstechnica.com", "newscientist.com", "technologyreview.com", "quantamagazine.org", "forbes.com", "cnbc.com",
+                     "apnews.com", "axios.com", "engadget.com", "gizmodo.com", "venturebeat.com", "zdnet.com", "theatlantic.com",
+                     "economist.com", "ft.com", "time.com", "nbcnews.com", "cbsnews.com", "foxnews.com", "usatoday.com",
+                     "independent.co.uk", "telegraph.co.uk", "dailymail.co.uk", "livescience.com", "space.com", "popsci.com",
+                     "smithsonianmag.com", "statnews.com", "fiercebiotech.com", "electrek.co", "insideevs.com", "businessinsider.com",
+                     "nikkei.com", "asahi.com", "yomiuri.co.jp", "mainichi.jp", "sankei.com", "nhk.or.jp", "jiji.com", "kyodonews.jp")
+ARTICLE_LINK_OLD_YEARS = 1          # 学術誌・arXiv のリンクで、文献の年が「発表の年 − この年数」より前（2026年の発表なら2024年以前）のものは背景の引用とみなして採らない
+LINK_NAV_PATH = re.compile(r"^/?$|/(about|privacy|terms|contact|tags?|categor(y|ies)|authors?|subscribe|login|signin|signup|register|"
+                           r"search|feed|rss|help|faq|jobs|careers|policy|advertise|newsletter|cookie)s?(/|$|\.)", re.I)
+LINK_PRESS_WORDS = re.compile(r"プレスリリース|ニュースリリース|報道発表|発表資料|公式(サイト|発表|ブログ|ページ)|論文|研究成果|原著|発表した|"
+                              r"press release|news release|announce|the study|study|paper|journal|published in|source|blog post|official",
+                              re.I)
+_BRAND_STOP = {"the", "new", "how", "with", "and", "for", "from", "its", "this", "that", "will", "into", "what", "why", "news"}
+
+
+def _host_academic(h: str) -> bool:
+    return bool(h) and (h.endswith(ACADEMIC_SUFFIXES) or _host_in(h, ACADEMIC_HOSTS))
+
+
+def _host_journal(h: str) -> bool:
+    return _host_in(h, JOURNAL_HOSTS)
+
+
+def media_host_set(pool: list = None, cands: list = None) -> set:
+    """一次資料に数えない報道側のドメイン（登録ドメイン）。news_sources.json の media・press フィード、Googleニュースの媒体
+    （outlet_host）。大学・公的機関・学術誌のドメインは除く（大学のプレスが Googleニュースの媒体として出てくるため）。
+    Googleニュースの媒体には企業のニュースルームも混ざるので、候補の発表元の名前と合うドメインは呼び出し側（article_link_score）で除外を外す。"""
+    out = set()
+    try:
+        for f in json.loads(SOURCES_JSON.read_text(encoding="utf-8")).get("feeds", []):
+            if f.get("kind") in ("media", "press"):
+                out.add(_reg_domain(_host(f.get("url", ""))))
+    except Exception:  # noqa: BLE001
+        pass
+    for x in (pool or []) + (cands or []):
+        if x.get("outlet_host"):
+            out.add(_reg_domain(x["outlet_host"]))
+    out |= set(EXTRA_MEDIA_HOSTS)
+    return {d for d in out if d and not _host_academic(d) and not _host_journal(d)}
+
+
+def _link_year(url: str):
+    """学術誌・arXiv のリンクから文献の年を読む（arXiv の番号 yymm.xxxxx・旧形式 subject/yymmxxx、DOI の中の .20xx. ）。読めなければ None。"""
+    u = urllib.parse.unquote(url or "")
+    m = re.search(r"arxiv\.org/(?:abs|pdf)/(\d{2})(\d{2})\.\d{4,5}", u, re.I)
+    if m:
+        return 2000 + int(m.group(1))
+    m = re.search(r"arxiv\.org/(?:abs|pdf)/[a-z\-]+(?:\.[A-Z]{2})?/(\d{2})\d{5}", u, re.I)
+    if m:
+        y = int(m.group(1))
+        return (1900 if y >= 90 else 2000) + y
+    doi = extract_doi(u) or (DOI_IN_URL.search(u).group(1) if DOI_IN_URL.search(u) else "")
+    m = re.search(r"[./_-](19[5-9]\d|20[0-4]\d)[./_-]", doi)
+    return int(m.group(1)) if m else None
+
+
+def candidate_brands(c: dict) -> list:
+    """発表元の名前の手がかり（ドメインのラベルと比べる英字の語）。jp_title_anchor の英字の語と、見出しの英字の固有名詞。"""
+    a = c.get("jp_title_anchor") or []
+    a = [a] if isinstance(a, str) else a
+    words = []
+    for s in list(a) + re.findall(r"\b[A-Z][A-Za-z0-9]{2,}\b", c.get("title", "")):
+        for w in re.findall(r"[a-z0-9]{3,}", _nfkc(s)):
+            if w not in _BRAND_STOP and not w.isdigit():
+                words.append(w)
+    return list(dict.fromkeys(words))
+
+
+def _brand_host(h: str, brands: list) -> str:
+    labels = [x for x in (h or "").split(".") if x]
+    for b in brands:
+        if any(lb == b or (len(b) >= 4 and lb.startswith(b)) for lb in labels[:-1] or labels):
+            return b
+    return ""
+
+
+def article_link_score(url: str, text: str, ctx: str, article_host: str, anchors: list, brands: list, media: set,
+                       ann_year: int = None):
+    """記事の中のリンク1本が、発表元の一次資料らしいか → (点, 理由のリスト, 採用してよいか)。2026-12-02（案2）
+    ann_year（発表の年）を渡すと、それより2年以上古い学術誌・arXiv の文献（背景の引用）は採らない。"""
+    try:
+        sp = urllib.parse.urlsplit(url)
+    except ValueError:
+        return 0, ["URLが読めない"], False
+    if sp.scheme not in ("http", "https"):
+        return 0, ["http以外"], False
+    h = _host(url)
+    dom = _reg_domain(h)
+    if not h or dom == _reg_domain(article_host):
+        return 0, ["同じサイトの中のリンク"], False
+    doi = extract_doi(url) or (DOI_IN_URL.search(urllib.parse.unquote(sp.path)) if h in ("doi.org", "dx.doi.org") else None)
+    if _host_in(h, PR_WIRE_HOSTS + AGGREGATOR_HOSTS + SKIP_HOSTS + FOREIGN_HOSTS + LINK_SKIP_HOSTS + UNVERIFIABLE_HOSTS) \
+            or h.endswith(FOREIGN_TLDS):
+        return 0, ["報道・PR配信・まとめ・SNS"], False
+    if not doi and LINK_NAV_PATH.search(sp.path or "/"):
+        return 0, ["トップ・一覧などの案内ページ"], False
+    t = _nfkc(text + " " + ctx)
+    u = _nfkc(urllib.parse.unquote(url))
+    brand = _brand_host(h, brands)
+    journal, academic = bool(doi) or _host_journal(h), _host_academic(h)
+    if dom in media and not brand and not academic and not journal:
+        return 0, ["報道側のドメイン"], False
+    ly = _link_year(url) if journal else None
+    if ly and ann_year and ly < ann_year - ARTICLE_LINK_OLD_YEARS:
+        return 0, [f"古い文献（{ly}年。背景の引用）"], False
+    score, why = 0, []
+    if journal:
+        score += 4
+        why.append("学術誌・DOI")
+    if academic:
+        score += 3
+        why.append("大学・公的機関")
+    if brand:
+        score += 3
+        why.append(f"発表元の名前（{brand}）")
+    anc = [a for a in anchors if a and (a in t or a in u)]
+    if anc:
+        score += 3
+        why.append(f"固有の語「{anc[0]}」")
+    press = bool(LINK_PRESS_WORDS.search(text + " " + ctx))
+    if press:
+        score += 2
+        why.append("発表・論文の語")
+    ok = score >= ARTICLE_LINK_MIN_SCORE and (journal or academic or brand or (anc and press))
+    return score, why, ok
+
+
+def _link_kind(url: str) -> str:
+    h = _host(url)
+    return "paper" if (extract_doi(url) or _host_journal(h)) else "official_page"
+
+
+def find_article_links(c: dict, pool: list, fx: "_RepairFetcher", media: set, deadline: float) -> dict:
+    """候補の記事ページ（と同じ話題のプールの記事ページ）から、一次資料の候補リンクを探す → {found: [...], pages: [...], log: [...]}"""
+    pages = []
+    if c.get("url") and c.get("source_kind") in ("media", "press"):
+        pages.append(c["url"])
+    day0 = _valid_day(c.get("announced_on") or c.get("published"))
+    for p in _same_topic_pool(c, pool):
+        d = _valid_day(p.get("published"))
+        if p.get("url") and p.get("source_kind") in ("media", "press") and (day0 is None or d is None
+                                                                              or abs((d - day0).days) <= ARTICLE_LINK_POOL_DAYS):
+            pages.append(p["url"])
+    pages = list(dict.fromkeys(pages))[:ARTICLE_LINK_PAGES]
+    anchors = _verify_anchors(c)
+    brands = candidate_brands(c)
+    ann_year = day0.year if day0 else None
+    found, log = {}, []
+    if not pages:
+        log.append("読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）")
+    for pg in pages:
+        if time.monotonic() > deadline:
+            log.append("時間の上限に達したため中断")
+            break
+        got = fx.get(pg)
+        if not got or not got[2]:
+            log.append(f"記事を開けない: {pg[:80]}")
+            continue
+        final, _, html = got
+        n = 0
+        for url, text, ctx in _links(final, html):
+            sc, why, ok = article_link_score(url, text, ctx, _host(final), anchors, brands, media, ann_year)
+            if ok:
+                n += 1
+                key = _norm_url(url)
+                if key not in found or found[key]["score"] < sc:
+                    found[key] = {"url": url, "score": sc, "why": why, "text": text[:80], "from": final}
+        log.append(f"{_host(final)} の記事: 発表元らしいリンク {n}本")
+    return {"found": sorted(found.values(), key=lambda x: -x["score"]), "pages": pages, "log": log}
+
+
+def apply_found_sources(c: dict, new_srcs: list):
+    """見つけた一次資料を primary_sources の先頭に足し、採点のAIが書いたURLを手がかり（hint）に下げる（元の欄は消さない）。"""
+    have = {_norm_url(s.get("url", "")): s for s in c.get("primary_sources") or []}
+    added = []
+    for s in new_srcs:
+        k = _norm_url(s["url"])
+        if k in have:                      # 採点のAIが同じURLを書いていた → その資料に印を付けるだけ
+            have[k].update({kk: v for kk, v in s.items() if kk not in ("url", "kind", "what_it_states")})
+            have[k].pop("hint", None)
+            continue
+        added.append(s)
+    srcs = added + [s for s in c.get("primary_sources") or [] if s not in added]
+    for s in srcs:
+        if not s.get("found_by"):
+            s["hint"] = True               # 採点のAIが書いたURL（手がかり）。found_by の資料が見つかったときだけ付ける
+    c["primary_sources"] = srcs
+
+
+def primary_links_candidate(c: dict, pool: list, pacer, media: set, deadline: float) -> dict:
+    """1候補について、feed-url と article-link を探して開けたものを primary_sources に足す → {"added": n, "log": [...]}"""
+    now = datetime.now().isoformat(timespec="seconds")
+    new, log = [], []
+    if c.get("url") and c.get("source_kind") in ("official", "journal"):
+        new.append({"kind": "paper" if c["source_kind"] == "journal" else "official_page", "url": c["url"],
+                    "what_it_states": "", "found_by": "feed-url", "found_from": c.get("source", ""), "found_at": now})
+        log.append(f"公式・学術誌のフィードの記事: {c['url'][:80]}")
+    else:
+        fx = _RepairFetcher(pacer)
+        res = find_article_links(c, pool, fx, media, deadline)
+        log += res["log"]
+        for f in res["found"]:
+            if len(new) >= ARTICLE_LINK_KEEP or time.monotonic() > deadline:
+                break
+            pacer.wait(f["url"])
+            r = verify_one_url(f["url"], _verify_anchors(c))
+            st = r.get("status", "")
+            # 開けた（True）か、403 等で判断できない（None。学術誌のボット拒否に多い）ときは足す。404・ソフト404・トップへの転送は足さない。
+            # None のまま足した資料は verify で「要確認」になる（確認済みに数えるのは開けたものだけ）
+            if r.get("ok") is not False and not r.get("redirected_to_top"):
+                new.append({"kind": _link_kind(f["url"]), "url": f["url"], "what_it_states": "", "found_by": "article-link",
+                            "found_from": f["from"], "link_text": f["text"], "link_why": "・".join(f["why"]), "found_at": now})
+                log.append(f"採用{'' if r.get('ok') else '（要確認）'}: {f['url'][:80]}（{'・'.join(f['why'])}、{st[:40]}）")
+            else:
+                log.append(f"開けず採用しない: {f['url'][:80]}（{st[:60]}）")
+    c["primary_links_checked_at"] = now
+    c["primary_links_log"] = log[-10:]
+    if new:
+        apply_found_sources(c, new)
+    return {"added": len(new), "log": log}
+
+
+def links_targets(items: list, ids: list = None, all_: bool = False) -> list:
+    if ids:
+        return [c for c in items if c["id"] in ids]
+    used = used_source_urls(items)
+    out = []
+    for c in items:
+        if c.get("status") != "available" or (c.get("primary_links_checked_at") and not all_):
+            continue
+        if any(s.get("found_by") for s in c.get("primary_sources") or []) and not all_:
+            continue
+        if [g for g in gate_reasons(c, used) if g.startswith("鮮度")]:      # 旬切れの候補にHTTPを使わない
+            continue
+        out.append(c)
+    return sorted(out, key=lambda c: c.get("scored_at") or "", reverse=True)     # 新しく採点した順
+
+
+def cmd_links(ids: list, all_: bool, max_n: int, dry_run: bool = False):
+    """score の後・verify の前に、記事の中のリンクと公式フィードのURLから一次資料を取る（2026-12-02、案2。HTTPだけで Gemini 不要）。
+    既定は、まだ試していない available の候補（旬のもの）。--id は指定の候補、--all は試した候補も試し直す。
+    確認済みの候補（primary_verified がある）に資料を足したときは、その場で verify し直す。--dry-run は保存しない。"""
+    cands = load_candidates()
+    refresh_topic_ages(cands["items"])
+    targets = links_targets(cands["items"], ids, all_)
+    if len(targets) > max_n:
+        print(f"  対象が{len(targets)}件あるため、新しく採点した順に{max_n}件だけ試します（残りは次回）")
+        targets = targets[:max_n]
+    print(f"一次資料を記事の中のリンク・公式フィードから取る: {len(targets)}件（HTTPのみ、間隔{URL_CHECK_INTERVAL}秒・同じホスト"
+          f"{VERIFY_SAME_HOST_INTERVAL}秒、robots.txt を守る）")
+    if not targets:
+        return
+    pool = _load_pool_items()
+    media = media_host_set(pool, cands["items"])
+    pacer = _HostPacer()
+    deadline = time.monotonic() + ARTICLE_LINK_TIME_BUDGET
+    n_add = n_ver = 0
+    for c in targets:
+        r = primary_links_candidate(c, pool, pacer, media, deadline)
+        if r["added"]:
+            n_add += 1
+            if "primary_verified" in c:
+                verify_candidate(c, pacer)
+            n_ver += c.get("primary_verified") is True
+        mark = f"+{r['added']}" if r["added"] else "なし"
+        print(f"  [{mark}] {c['id']} {c['title'][:44]} — {' ／ '.join(r['log'][-3:])[:220]}")
+    if not dry_run:
+        _save_candidates(cands)
+    print(f"\n一次資料を足した候補 {n_add}/{len(targets)}件" + (f"（うち確認し直して確認済み {n_ver}件）" if n_ver else "")
+          + ("（--dry-run: 保存しない）" if dry_run else f"（{CANDIDATES_JSON.name} に保存）"))
+
+
+# ============================================================
+# 週ごとの効果測定（2026-12-02、編集長の提案「効果の確かめ方」、なるさん承認）
+# 週次回の後に、提案の表1-2と同じ形の1行（週・プール件数・本採点件数・採点時に旬切れだった割合・ゲート通過・驚き4以上の本命・
+# 一次資料の確認済み割合）を data/news_weekly_metrics.jsonl に残す。同じ週は上書き（1週1行）。12月・1月の月次評価で使う
+# ============================================================
+
+WEEKLY_METRICS_JSONL = BASE_DIR / "data" / "news_weekly_metrics.jsonl"
+
+
+def _week_start(d) -> "datetime.date":
+    return d - timedelta(days=d.weekday())      # その週の月曜
+
+
+def weekly_metrics(items: list, week_monday=None, pool_n: int = None) -> dict:
+    """週（月曜〜日曜）に採点した候補の数字。ゲート通過・本命は今の判定（classify と同じ gate_reasons）で数える。
+    本命の形＝ゲート通過・驚き（先行事例の上限適用後）≥HONMEI_MIN_WONDER・視聴者との合い方≥BEST3_MIN_FIT・手応え≥BEST3_MIN_PROMISE（表1-2と同じ）。"""
+    mon = week_monday or _week_start(datetime.now().date())
+    sun = mon + timedelta(days=6)
+    refresh_topic_ages(items)
+    used = used_source_urls(items)
+    scored = [c for c in items if (d := _valid_day(c.get("scored_at"))) and mon <= d <= sun]
+    stale = gate = honmei = verified = official = 0
+    for c in scored:
+        sd, fd = _valid_day(c.get("scored_at")), _valid_day(fresh_date(c))
+        stale_then = bool(sd and fd and (sd - fd).days > FRESH_DEADLINE_DAYS)
+        stale += stale_then
+        # ゲートは「採点した時点」の鮮度で見る（後から見ても週ごとの数字が変わらないように。表1-2と同じ考え方）。他のゲートは今の判定
+        g = [x for x in gate_reasons(c, used) if not x.startswith("鮮度")
+             and not (c.get("status") == "used" and x.startswith("使用済み"))] + (["鮮度"] if stale_then else [])   # 制作に使った候補は自分の資料で落ちない
+        if c.get("status") in ("available", "used") and not g:
+            gate += 1
+            if wonder_eff(c) >= HONMEI_MIN_WONDER and fit(c) >= BEST3_MIN_FIT and promise(c) >= BEST3_MIN_PROMISE:
+                honmei += 1
+        verified += c.get("primary_verified") is True
+        official += is_official_kind(c)
+    pre_stale = 0
+    try:
+        for run in json.loads(PRELIM_LOG_JSON.read_text(encoding="utf-8")).get("runs", []):
+            d = _valid_day(run.get("date"))
+            if d and mon <= d <= sun:
+                pre_stale += sum(1 for x in run.get("dropped", []) if _reason_key(x.get("reason", "")) == TOPIC_STALE_REASON)
+    except Exception:  # noqa: BLE001
+        pass
+    n = len(scored)
+
+    def pct(a):
+        return round(100 * a / n) if n else None
+    return {"week": mon.isoformat(), "recorded_at": datetime.now().isoformat(timespec="seconds"),
+            "mode": "weekly" if WEEKLY_MODE else "nightly",
+            "pool": len(_load_pool_items()) if pool_n is None else pool_n, "scored": n, "scored_official": official,
+            "stale_at_scoring": stale, "stale_at_scoring_pct": pct(stale), "prelim_stale_dropped": pre_stale,
+            "gate_pass": gate, "honmei_wonder4": honmei, "primary_verified": verified, "primary_verified_pct": pct(verified)}
+
+
+def weekly_metrics_line(m: dict) -> str:
+    def p(v):
+        return "—" if v is None else f"{v}%"
+    return (f"週 {m['week']}｜プール {m['pool']}件｜本採点 {m['scored']}件（公式・学術・プレス {m['scored_official']}）｜"
+            f"採点時に旬切れ {p(m['stale_at_scoring_pct'])}（予備で外した旬切れ {m['prelim_stale_dropped']}件）｜"
+            f"ゲート通過 {m['gate_pass']}｜驚き4以上の本命 {m['honmei_wonder4']}｜一次資料の確認済み {p(m['primary_verified_pct'])}")
+
+
+def record_weekly_metrics(m: dict, path: Path = None):
+    path = path or WEEKLY_METRICS_JSONL
+    rows = []
+    if path.exists():
+        for ln in path.read_text(encoding="utf-8").splitlines():
+            try:
+                r = json.loads(ln)
+            except Exception:  # noqa: BLE001
+                continue
+            if r.get("week") != m["week"]:
+                rows.append(r)
+    rows.append(m)
+    rows.sort(key=lambda r: r.get("week", ""))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+
+
+def cmd_metrics(week: str = "", record: bool = True):
+    """今週（または --week の週）の数字を1行で出し、data/news_weekly_metrics.jsonl に残す（--no-record で残さない）。"""
+    items = load_candidates()["items"]
+    mon = _week_start(datetime.fromisoformat(week).date()) if week else None
+    current = mon is None or mon == _week_start(datetime.now().date())
+    m = weekly_metrics(items, mon, pool_n=None if current else 0)
+    if not current:
+        m["pool"] = None      # 過去の週のプール件数は残っていない（news_pool.json は毎回作り直す）
+    print(weekly_metrics_line(m).replace("プール None件", "プール —"))
+    if record:
+        record_weekly_metrics(m)
+        print(f"（{WEEKLY_METRICS_JSONL.relative_to(BASE_DIR)} に記録）")
+
+
 def cmd_yt(ids: list, count, query: str):
     """朝の YouTube 確認（ケースC）で数えた、日本語の解説動画の本数を記録する（手入力、2026-10-15）。YouTube API は使わない。"""
     if not ids or count is None:
@@ -4635,6 +5276,10 @@ def cmd_slack(note_path: str, record: bool = True):
         if n_honmei < 3:
             msg += f"\n*⚠️ 本命が3本に満たない週です（{n_honmei}本）。無理に3本を埋めず、制作は本命の本数に合わせるか、手動で追加収集を指示してください。*"
         blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": esc(msg).replace("&lt;", "<")[:2900]}})
+        try:     # 2026-12-02（編集長の提案の効果測定）: 今週の採点の通り道の数字を1行（記録は metrics コマンド）
+            blocks.append({"type": "context", "elements": [{"type": "mrkdwn", "text": "📈 " + esc(weekly_metrics_line(weekly_metrics(cands["items"])))[:1900]}]})
+        except Exception as e:  # noqa: BLE001
+            print(f"週の数字の計算に失敗（下書きは続ける）: {e}", file=sys.stderr)
     note = Path(note_path) if note_path else None
     if note and note.exists():
         keep = [ln.strip() for ln in note.read_text(encoding="utf-8").splitlines()
@@ -4909,8 +5554,9 @@ def cmd_list_by_genre(per: int):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="ニュース起点のネタ選定（collect → score → verify → repair → tag → enrich → buzz → list）")
-    ap.add_argument("command", choices=["collect", "score", "verify", "repair", "list", "tag", "enrich", "buzz", "check-urls", "slack", "yt", "dedupe", "prior-art"])
+    ap = argparse.ArgumentParser(description="ニュース起点のネタ選定（collect → score → links → verify → repair → tag → enrich → buzz → list → metrics）")
+    ap.add_argument("command", choices=["collect", "score", "links", "verify", "repair", "list", "tag", "enrich", "buzz", "check-urls", "slack", "yt",
+                                        "dedupe", "prior-art", "metrics"])
     ap.add_argument("--days", type=int, default=21)
     ap.add_argument("--top", type=int, default=15)
     ap.add_argument("--by-genre", action="store_true", help="list: 5ジャンルごとに上位を出す（--top はジャンルあたりの件数）")
@@ -4925,16 +5571,17 @@ def main():
     ap.add_argument("--query", default="", help="yt: YouTube で検索した語（任意、記録用）")
     ap.add_argument("--force", action="store_true", help="enrich: 付与済みも付け直す / buzz: 最近測った候補も測り直す / repair: 7日以内に試した候補も試す")
     ap.add_argument("--remeasure-hours", type=float, default=24, help="buzz: これより最近に測った候補は飛ばす（既定24時間）")
-    ap.add_argument("--dry-run", action="store_true", help="buzz: 測るが保存しない / score: 採点する候補を表示するだけ（課金なし）")
+    ap.add_argument("--dry-run", action="store_true", help="buzz: 測るが保存しない / score: 採点する候補を表示するだけ（課金なし） / links: 探すが保存しない")
     ap.add_argument("--no-prelim", action="store_true", help="score: 検索なしの予備採点を使わず従来どおり全件を本採点する（巻き戻し用）")
     ap.add_argument("--sources", type=Path, default=None, help="collect: news_sources.json の代わりに使う設定（試験用）")
     ap.add_argument("--no-gemini", action="store_true", help="collect: Gemini（話題の補完・分野の絞り込み）を呼ばない（試験用）")
     ap.add_argument("--no-trending", action="store_true", help="collect: 話題の補完検索（gemini_trending）だけ止める。分野の絞り込みは行う（--no-gemini と違う）")
-    ap.add_argument("--no-record", action="store_true", help="slack: 提示した日（presented_on）を news_candidates.json に記録しない（試験用）")
+    ap.add_argument("--no-record", action="store_true", help="slack: 提示した日（presented_on）を news_candidates.json に記録しない（試験用） / metrics: data/news_weekly_metrics.jsonl に記録しない")
     ap.add_argument("--confirm", default="", help="prior-art: 例外の確認。一次資料を読んで言い切れた「何が今回初めてか」の1行（--id と --by が必要）")
     ap.add_argument("--by", default="", help="prior-art --confirm: 確認者（例: kl-planner）")
     ap.add_argument("--note", default="", help="slack: ジャンルの間隔などを拾うテキスト（kl_concern_select.py の出力）")
-    ap.add_argument("--weekly", action="store_true", help="週次スレート方式（指示004）: score の本採点上限を15件に、slack/list の下書きを6〜9件に、新規優先を7日以内に。夜間ワークフローが月曜だけ付ける")
+    ap.add_argument("--week", default="", help="metrics: 数える週（その週の任意の日 YYYY-MM-DD。既定は今週）")
+    ap.add_argument("--weekly", action="store_true", help="週次スレート方式（指示004）: score の本採点上限を30件に（2026-12-02。予備採点は80件まで）、slack/list の下書きを6〜9件に、新規優先を7日以内に。夜間ワークフローが月曜だけ付ける")
     args = ap.parse_args()
     if args.weekly:
         global WEEKLY_MODE
@@ -4955,6 +5602,10 @@ def main():
         cmd_prior_art(args.id, args.force, args.confirm, args.by)
     elif args.command == "buzz":
         cmd_buzz(args.max or GNEWS_MAX_PER_RUN, args.force, args.remeasure_hours, args.id, args.dry_run)
+    elif args.command == "links":
+        cmd_links(args.id, args.all, args.max or ARTICLE_LINK_DEFAULT_MAX, args.dry_run)
+    elif args.command == "metrics":
+        cmd_metrics(args.week, not args.no_record)
     elif args.command == "verify":
         cmd_verify(args.id, args.all, args.max or VERIFY_DEFAULT_MAX)
     elif args.command == "repair":

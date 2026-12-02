@@ -97,6 +97,21 @@ check("食い違い → 再確認でも404なら None のまま・conflict 維�
 k.check_primary_url = lambda url, timeout=15, anchors=None, headers=None: {"url": url, "ok": True, "status": "HTTP 200", "anchor_hit": True}
 k.verify_candidate(c3, P())
 check("食い違い → 開ければ True・conflict 解消", c3["primary_verified"] is True and "primary_conflict" not in c3)
+
+# --- 2026-12-02: 別地域URLが開けても固有の語が無ければ差し替えない（Waymo の x.com/us/en/... の誤修復） ---
+k.check_primary_url = lambda url, timeout=15, anchors=None, headers=None: (
+    {"url": url, "ok": True, "status": "HTTP 200", "page_title": "", "anchor_hit": False} if "/us/en/" in url else r404(url))
+c4 = {"id": "w", "title": "t4", "jp_title_anchor": ["Ring Drone Cam"], "primary_sources": [{"kind": "official_page", "url": U}]}
+k.verify_candidate(c4, P())
+check("locale-alt: 固有の語が無い別地域URLは差し替えない", "repaired_url" not in c4["primary_sources"][0]
+      and not c4["primary_check"][0].get("repaired"))
+check("locale-alt: 差し替えないとき、元の404の判定のまま（ゲートで扱う）", c4["primary_verified"] is False
+      and "差し替えない" in c4["primary_check"][0]["status"])
+# x.com は HTTP で判断しない（要確認）
+k.check_primary_url = lambda url, timeout=15, anchors=None, headers=None: r404(url)
+c5 = {"id": "v", "title": "t5", "primary_sources": [{"kind": "official_page", "url": "https://x.com/someone/status/1"}]}
+k.verify_candidate(c5, P())
+check("x.com: 404 でも実在しないにしない（要確認）", c5["primary_verified"] is None and "repaired_url" not in c5["primary_sources"][0])
 k.check_primary_url = real_check
 
 # --- ゲート落ちの理由つき表示 ---

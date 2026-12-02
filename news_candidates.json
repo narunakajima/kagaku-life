@@ -79418,11 +79418,7 @@
         {
           "kind": "official_page",
           "url": "https://x.com/DanielLurie/status/1992764319324622848",
-          "what_it_states": "サンフランシスコ市のダニエル・ローリー市長が、記録的な大潮（キングタイド）と大気の川（暴風雨）による冠水予測を受け、市当局と協議の上でWaymoが無人タクシー運行を11月23日午前4時より一時全面停止することに合意したと発表",
-          "repaired_url": "https://x.com/us/en/DanielLurie/status/1992764319324622848",
-          "repair_method": "locale-alt",
-          "repair_from": "https://x.com/DanielLurie/status/1992764319324622848",
-          "repaired_at": "2026-11-29T15:48:28"
+          "what_it_states": "サンフランシスコ市のダニエル・ローリー市長が、記録的な大潮（キングタイド）と大気の川（暴風雨）による冠水予測を受け、市当局と協議の上でWaymoが無人タクシー運行を11月23日午前4時より一時全面停止することに合意したと発表"
         }
       ],
       "announced_on": "2026-11-22",
@@ -79482,20 +79478,14 @@
       "primary_verified": null,
       "primary_check": [
         {
-          "url": "https://x.com/us/en/DanielLurie/status/1992764319324622848",
-          "ok": true,
-          "status": "HTTP 200",
-          "page_title": "",
-          "anchor_hit": false,
+          "url": "https://x.com/DanielLurie/status/1992764319324622848",
+          "ok": null,
           "method": "http",
           "kind": "official_page",
-          "repaired": true,
-          "orig_url": "https://x.com/DanielLurie/status/1992764319324622848",
-          "repair_method": "locale-alt",
-          "repair_from": "https://x.com/DanielLurie/status/1992764319324622848"
+          "status": "x.com はHTTPで中身を確かめられない（HTTP 404。ブラウザで確認）"
         }
       ],
-      "primary_verified_at": "2026-11-30T08:22:32",
+      "primary_verified_at": "2026-12-02T11:54:06",
       "primary_history": [
         {
           "at": "2026-11-29T15:48:28",
@@ -79532,18 +79522,30 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-12-02T11:54:06",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://x.com/DanielLurie/status/1992764319324622848",
+              "status": "x.com はHTTPで中身を確かめられない（HTTP 404。ブラウザで確認）",
+              "final_url": "",
+              "ok": null
+            }
+          ]
         }
       ],
       "url_check": [
         {
-          "url": "https://x.com/us/en/DanielLurie/status/1992764319324622848",
-          "ok": true,
-          "status": "HTTP 200"
+          "url": "https://x.com/DanielLurie/status/1992764319324622848",
+          "ok": null,
+          "status": "x.com はHTTPで中身を確かめられない（HTTP 404。ブラウザで確認）"
         }
       ],
-      "url_ok": true,
-      "url_status": "x.com: HTTP 200",
-      "url_checked_at": "2026-11-30T08:22:32",
+      "url_ok": null,
+      "url_status": "x.com: x.com はHTTPで中身を確かめられない（HTTP 404。ブラウザで確認）",
+      "url_checked_at": "2026-12-02T11:54:06",
       "buzz_history": [
         {
           "at": "2026-11-29T15:49:52",
@@ -79683,7 +79685,8 @@
       "buzz_jp_measured": 5,
       "buzz_outlets_foreign": 67,
       "buzz_foreign_boost": false,
-      "buzz_query_en": "Waymo"
+      "buzz_query_en": "Waymo",
+      "primary_verified_note": "2026-12-02: locale-alt の誤修復（x.com/us/en/... は実在しない形のURLで、中身の無い200）を元のURLに戻した。x.com はHTTPで判断できないため要確認"
     },
     {
       "title": "全固体電池の「加圧」という弱点を克服へ、米スタートアップが高密度・長寿命の電池開発に挑む",
