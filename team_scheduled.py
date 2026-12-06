@@ -329,7 +329,7 @@ def _failure_text(res) -> str:
 def weekly_early_refresh(dry_run: bool = False) -> None:
     """案件 2026-11-30-019: 毎週月曜 08:07 の起動のたびに CSV を取り込み、data/early_metrics.json を更新してコミット・プッシュする。
     kl_analytics_report.py --early があるリポジトリ（kagaku-life）だけで動く。失敗は Slack の #cc-reports（URL が見つからなければ月次評価の投稿先）と通知で知らせ、
-    月次評価の処理は止めない。"""
+    月次評価の処理は止めない。失敗した週も、JSON を前回の状態に戻したうえで週次レポートは注記つきで投稿する（2026-12-07、編集長判断）。"""
     if not (ROOT / "kl_analytics_report.py").exists() or not (ROOT / "kl_yt_download_reports.py").exists():
         return
     if dry_run:
@@ -346,29 +346,33 @@ def weekly_early_refresh(dry_run: bool = False) -> None:
             record({"repo": REPO, "result": "early_error", "message": msg})
             notify(f"{REPO} 代理指標", msg[:120])
             post_slack(f"⚠️ *{REPO} 代理指標（early_metrics）*\n{msg}\n直したら iMac で `python3 kl_yt_download_reports.py && python3 kl_analytics_report.py --early`。", cc_reports_webhook())
-            return
-    def fail(msg: str) -> None:
+            if name != EARLY_STEPS[0][0]:   # 記録の途中で失敗したら、書きかけの JSON を前回の状態に戻す
+                run_cmd(["git", "checkout", "--", EARLY_JSON_REL])
+            return post_weekly_report(note=_stale_note(name))
+    def fail(msg: str, step: str = "") -> None:
         msg = f"週次の代理指標の更新に失敗: {msg}"
         record({"repo": REPO, "result": "early_error", "message": msg})
         notify(f"{REPO} 代理指標", msg[:120])
         post_slack(f"⚠️ *{REPO} 代理指標（early_metrics）*\n{msg}", cc_reports_webhook())
+        if step:
+            post_weekly_report(note=_stale_note(step))
 
     # 検証: データの鮮度（5日以上古ければ取得が止まっている）と、更新前（HEAD）からの後退
     try:
         new = json.loads((ROOT / EARLY_JSON_REL).read_text(encoding="utf-8"))
         latest = datetime.strptime(new["latest_data_date"], "%Y-%m-%d").date()
     except Exception as exc:
-        return fail(f"{EARLY_JSON_REL} を読めない: {exc}")
+        return fail(f"{EARLY_JSON_REL} を読めない: {exc}", "代理指標の記録")
     if (now().date() - latest).days >= 5:
         run_cmd(["git", "checkout", "--", EARLY_JSON_REL])
-        return fail(f"データが更新されていない（最新データ {latest}、今日 {now().date()}）。JSON は元に戻した")
+        return fail(f"データが更新されていない（最新データ {latest}、今日 {now().date()}）。JSON は元に戻した", "鮮度切れ")
     old = run_cmd(["git", "show", f"HEAD:{EARLY_JSON_REL}"])
     if old.returncode == 0:
         try:
             o = json.loads(old.stdout)
             if len(new["rows"]) < len(o["rows"]) or new["latest_data_date"] < o["latest_data_date"]:
                 run_cmd(["git", "checkout", "--", EARLY_JSON_REL])
-                return fail(f"後退を検知（行数 {len(o['rows'])}→{len(new['rows'])}、最新データ {o['latest_data_date']}→{new['latest_data_date']}）。コミットせず元に戻した")
+                return fail(f"後退を検知（行数 {len(o['rows'])}→{len(new['rows'])}、最新データ {o['latest_data_date']}→{new['latest_data_date']}）。コミットせず元に戻した", "後退検知")
         except Exception:
             pass
     run_cmd(["git", "add", EARLY_JSON_REL])
@@ -388,12 +392,27 @@ def weekly_early_refresh(dry_run: bool = False) -> None:
     post_weekly_report()
 
 
-def post_weekly_report() -> None:
+def _stale_note(step: str) -> str:
+    """データ更新に失敗した週の週次レポートの先頭に付ける注記（2026-12-07、編集長判断）。"""
+    try:
+        latest = json.loads((ROOT / EARLY_JSON_REL).read_text(encoding="utf-8"))["latest_data_date"]
+    except Exception:
+        latest = "不明"
+    return (f"⚠️ 今週はデータ更新に失敗しました（{step}）。下の数字は前回取得分（最新データ {latest}）で、"
+            "先週から更新されていません。復旧後に再投稿します。")
+
+
+def post_weekly_report(note: str = "") -> None:
     """案件 2026-11-30-020: 週次フィードバックレポートを #kagaku-life（月次評価と同じ Webhook）に投稿する。
-    更新の有無にかかわらず毎週投稿する。失敗しても週次処理・月次評価は止めず、失敗は #cc-reports に知らせる。"""
+    データ更新の成否にかかわらず毎週投稿する。更新に失敗・鮮度切れ・後退検知の週は、前回データで作り、先頭に注記
+    （失敗した工程と最新データの日付）を付ける。失敗しても週次処理・月次評価は止めず、失敗は #cc-reports に知らせる。"""
     try:
         import kl_weekly_report
-        ok = post_slack(kl_weekly_report.build_from_files())
+        body = kl_weekly_report.build_from_files()
+        if note:
+            head, _, rest = body.partition("\n")
+            body = f"{head}\n{note}\n{rest}" if rest else f"{head}\n{note}"
+        ok = post_slack(body)
         err = "" if ok else "Slack への投稿に失敗、または Webhook が未設定"
     except Exception as exc:
         err = f"レポートを作れなかった: {exc}"
