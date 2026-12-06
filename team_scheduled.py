@@ -317,6 +317,15 @@ EARLY_STEPS = [  # 毎週月曜（評価日かどうかに関わらず）: Repor
 EARLY_JSON_REL = "data/early_metrics.json"
 
 
+def _failure_text(res) -> str:
+    """失敗の原因文を作る（案件 2026-12-07-001）。stderr だけを見ると Python 3.9 の FutureWarning 等の警告が末尾に来て、
+    stdout に出る本当のエラー（❌ …）が隠れていたので、stdout と stderr を合わせ、警告行を除いた末尾 300 字を返す。"""
+    text = "\n".join(s for s in ((res.stdout or ""), (res.stderr or "")) if s.strip())
+    keep = [ln for ln in text.splitlines()
+            if ln.strip() and "Warning" not in ln and "warnings.warn" not in ln]
+    return ("\n".join(keep) or text).strip()[-300:]
+
+
 def weekly_early_refresh(dry_run: bool = False) -> None:
     """案件 2026-11-30-019: 毎週月曜 08:07 の起動のたびに CSV を取り込み、data/early_metrics.json を更新してコミット・プッシュする。
     kl_analytics_report.py --early があるリポジトリ（kagaku-life）だけで動く。失敗は Slack の #cc-reports（URL が見つからなければ月次評価の投稿先）と通知で知らせ、
@@ -329,7 +338,7 @@ def weekly_early_refresh(dry_run: bool = False) -> None:
     for name, cmd in EARLY_STEPS:
         try:
             res = run_cmd(cmd, timeout=30 * 60)
-            ok, err = res.returncode == 0, (res.stderr or res.stdout or "").strip()[-300:]
+            ok, err = res.returncode == 0, _failure_text(res)
         except subprocess.TimeoutExpired:
             ok, err = False, "30分で打ち切り"
         if not ok:
