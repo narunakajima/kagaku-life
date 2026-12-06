@@ -24,6 +24,7 @@ model: メイン（ユーザーが選んだモデル。いつもの制作は Son
 ## 毎回の進め方（改善のサイクル）
 
 1. 制作コマンドの STEP 0 で、`team/notebooks/kl-coordinator.md` を読む。**「改善アクション（実施中）」は、今回の進行で必ず実行する**
+   あわせて `team/shared_context.md` を読み、未転記の `event=context_note` があれば転記する。試行の記録（防げた判断待ち・手戻り／読んだが使わなかった回）は `python3 team_log.py add --agent kl-coordinator --step shared_context --note "防げた:<項目ID>／未使用"` で残す
 2. 手順書に従って進める
 3. 制作の最後に、自分の進行を記録する（翌月、KLチーム 編集長 ケビンが評価する）:
    - `python3 team_log.py add --agent kl-coordinator --episode {回} --step 進行 --result ok|retry --note "手順の飛ばし・やり直しがあれば"`

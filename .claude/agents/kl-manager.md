@@ -60,6 +60,7 @@ model: claude-fable-5-2
    - 各担当の点: `python3 team_log.py score --month YYYY-MM --agent {担当} --outcome N --quality N --improvement N --overall X --summary "1文"`
    - 各担当のノートの「編集長からのフィードバック」と「続けている教訓」を書き換える（80行以内に保つ）
    - 最後に `python3 team_log.py sync-notebooks`（実施中の改善アクションを各担当のノートに書き出す。担当は次の作業でこれを読んで実行する）
+   - `team/shared_context.md` の失効分の整理（削除・移動は編集長のみ、2026-12-06〜）と、評価報告への「Muse向けの学び（3〜5行）」の節の追加
 8. 報告: 評価の要約、改善アクションの判定と新しいアクション、ユーザーの承認が要る提案（CLAUDE.md・手順書・担当の定義・名簿の変更）を分けて返す
 
 ### 評価の注意

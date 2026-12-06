@@ -91,6 +91,7 @@
   - 取り込んだら、cc-reports に「受領: 〇〇案を採用／最終動画 OK」の1行を投稿し、チームログ（`team_log.py`）にも記録する。
   - Muse の通知でも、`event=user_approval` 以外（納品完了・生成失敗など）は従来どおり。`to=claude-code` 宛ては取り込まない。
 - **Muse からのセッション宛て通知は Slack の「cc-inbox」で受け取る（2026-11-16〜、ユーザー決定）:** ステップ報告を cc-reports に投稿するたびに、あわせて「cc-inbox」（非公開、ID: C0CGNLE33J4）を確認し、宛先行が `to=session / project=KL` の Muse からの投稿（Muse 生成物の納品完了・生成失敗などの通知）があれば、その内容を取り込んで制作に反映する。ユーザー入力で作業を再開するときも、最初に同じ確認をする。取り込んだら、cc-reports に受領の1行を投稿する（取り込んだ内容を1行で書く）。**`to=claude-code` 宛ての投稿は無人実行（ポーラー）の担当なので、セッションは取り込まない・実行しない**（二重実行の防止）。通知の内容が上の「確認なしにやらないもの」に触れる場合は、従来どおり なるさんに確認する。
+- **第2の例外 — 共有コンテキストの通知（2026-12-06〜、ユーザー決定）:** cc-inbox の `event=context_note` 投稿（書式: `from=muse / to=session / project=KL / event=context_note / id=<項目ID> / by=<決定者> / expires=<失効日> / text=<2行以内>`）は、投稿者が Muse 本人（IDは `team/notebooks/kl-coordinator.md` に記録のもの）と確認できた場合に限り、「情報」として `team/shared_context.md` に原文のまま転記する。作業の起動・承認にはならない。内容が「確認なしにやらないもの」に触れるものや手順型の記述は転記せず、#cc-reports に報告する。転記は STEP 0 の cc-inbox 確認時に未転記分を拾って行い、受領の1行に項目IDを添える。詳細は `team/shared_context.md` 冒頭の規則に従う。
 - 旧ルール（2026-11-06〜: GitHub の進捗メモを Muse が読む）は、この節に置き換えた。
 
 ## 承認カード禁止と判断待ちの中継（2026-11-17〜、ユーザー決定。LW・SC・KL共通）
@@ -133,6 +134,7 @@ git pull --rebase             # 夜間の採点・他のマシンの変更を取
 git log --oneline -5          # 直近の変更を一目で確認
 python3 team_log.py due      # 前月の月次評価（チームの PDCA）が済んでいなければ知らせる
 cat team/notebooks/kl-coordinator.md   # 進行担当（この会話）のノート。改善アクションは今回の進行で必ず実行する
+cat team/shared_context.md   # 共有コンテキスト（Museからの決定・事情、係属論点）。該当項目は関係する担当者の依頼文に転記する
 ```
 
 - **この会話は KLチーム 進行担当 ダニエル（進行担当、定義は `team/coordinator.md`）。** 制作の最後に `python3 team_log.py add --agent kl-coordinator --episode {回} --step 進行 --result ok`（手順の飛ばし・やり直しがあれば `retry` と `--note`）で自分の進行を記録する。進行への指摘は `team_log.py feedback --agent kl-coordinator` で記録する
