@@ -3870,8 +3870,38 @@
         "emma": "見たい（1位）",
         "question_gate_approved": "2026-12-07 案A（なるさん、Muse経由）"
       }
+    },
+    {
+      "episode_id": "kl066",
+      "status": "confirmed",
+      "slot_type": "news",
+      "genre": "life_tech",
+      "health": false,
+      "domain": "life",
+      "concern_id": null,
+      "entry_question": "",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売（12月時点）",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-12-02",
+      "references": [
+        {
+          "title": "「鍋さばきロボ」を使用した新商品 一杯399円からのラーメン5品を順次発売",
+          "year": 2026,
+          "venue": "ローソン ニュースリリース",
+          "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
+          "source_kind": "press_release",
+          "institution": "ローソン"
+        }
+      ],
+      "news_candidate_ids": [
+        "3d765c69c2"
+      ],
+      "notes": "12/7週の週次スレートは本命1本（kl065で使用）。次点1を繰り上げ、なるさん選択①（2026-12-08、Muse経由）。次点の残り: d5bcda8d84（安川電機の人型ロボ）。問いは STEP 1.5 で確定。",
+      "topic_pattern": "shop_change"
     }
   ],
-  "total_topics": 65,
-  "last_updated": "2026-12-07"
+  "total_topics": 66,
+  "last_updated": "2026-12-08"
 }

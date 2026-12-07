@@ -84357,7 +84357,7 @@
       "overall_score": 3.55,
       "scan_version": "2026-11-07-interest",
       "interest_version": "2026-11-07",
-      "status": "available",
+      "status": "used",
       "excluded_reason": "",
       "scored_at": "2026-12-07",
       "first_seen_at": "2026-12-07T11:33:40",
@@ -84394,7 +84394,7 @@
           "repair_from": "https://www.lawson.co.jp/company/news/"
         }
       ],
-      "primary_verified_at": "2026-12-07T11:48:40",
+      "primary_verified_at": "2026-12-08T08:06:43",
       "primary_history": [
         {
           "at": "2026-12-07T11:42:05",
@@ -84419,6 +84419,18 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-12-08T08:06:43",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html",
+              "status": "HTTP 200「熟練職人の技術で様々なメニューを提供する<br> 「鍋さばき」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -84430,7 +84442,7 @@
       ],
       "url_ok": true,
       "url_status": "lawson.co.jp: HTTP 200「熟練職人の技術で様々なメニューを提供する<br> 「鍋さばき」",
-      "url_checked_at": "2026-12-07T11:48:40",
+      "url_checked_at": "2026-12-08T08:06:43",
       "repair_tried": true,
       "repair_tried_at": "2026-12-07T11:44:06",
       "repair_log": [
@@ -84505,7 +84517,8 @@
         "novelty_exception": false,
         "novelty_line": "",
         "novelty_line_primary": false
-      }
+      },
+      "used_in": "kl066"
     },
     {
       "title": "SalesforceとOpenAI、ChatGPTforceを発表 音声操作や業務委任に対応",
