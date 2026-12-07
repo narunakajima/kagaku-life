@@ -118,4 +118,89 @@ picks, _ = k.best3(copy.deepcopy(rowsS))
 check("優先枠: 自動運転シリーズ候補も入る", "s" in [p["c"]["id"] for p in picks])
 lines = [ln for p in picks for ln in k._slot_lines(p) if "シリーズ候補" in ln]
 check(f"表示: 自動運転・物流無人化の定点観測 第{AUTO_NO}回候補", len(lines) == 1 and f"自動運転・物流無人化の定点観測 第{AUTO_NO}回候補" in lines[0])
+
+# ---- 話題の初出の判定（handoff 2026-12-07-003）: 一般的な固有名詞（企業名・モデル名）の一致だけで同一話題にしない ----
+import datetime as _dt
+_today = _dt.date.today()
+_d = lambda n: (_today - _dt.timedelta(days=n)).isoformat()
+haiku = {"id": "hk", "title": "ロボットを操るClaude Haiku、幼児に包丁を渡す 100回中30回", "published": _d(2), "announced_on": _d(3),
+         "jp_title_anchor": ["Anthropic", "Claude"], "summary": ""}
+riemann = {"id": "rm", "title": "Anthropicの数学者、『Claude』と共同で『リーマン予想』を証明したと主張", "published": _d(62),
+           "announced_on": _d(62), "jp_title_anchor": ["リーマン予想", "Anthropic"], "summary": ""}
+haiku["jp_title_anchor"] = ["Claude Haiku", "Anthropic"]
+haiku["title"] = "Anthropic、ロボットを操るClaude Haikuが幼児に包丁を渡す 100回中30回"
+# 固有語が一般語だけの候補（旧ロジックでは Anthropic・Claude を含む見出しすべてとつながった）
+haiku_g = dict(haiku, id="hk_g", jp_title_anchor=["Anthropic", "Claude"])
+check("一般語だけの固有語は空（つながらない）", k._topic_anchors(haiku_g) == [])
+check("混在する固有語は元の語を全部要求する（緩めない）", len(k._topic_anchors(dict(haiku, jp_title_anchor=["Claude", "リーマン予想"]))) == 2)
+_mit = {"id": "mit1", "title": "「もう研究に意味はないのか」数学の若手研究者たちが抱く絶望", "published": _d(40), "announced_on": _d(40),
+        "jp_title_anchor": ["MIT", "数学"], "summary": ""}
+_mx = {"id": "mx1", "title": "OpenAI、行列乗算の理論的限界「2.25」を証明したと発表、数学の難問に決着か", "published": _d(13), "announced_on": _d(13),
+       "jp_title_anchor": ["行列乗算", "OpenAI"], "summary": ""}
+check("混在する固有語は MIT など組織名も含めて全部要求する", len(k._topic_anchors(_mit)) == 2)
+_gm = k.topic_groups([_mit, _mx])
+check("初出: ['MIT','数学'] の候補が「数学」だけ共通の別発表とつながらない", _gm["mit1"] != _gm["mx1"])
+_mx2 = copy.deepcopy(_mx)
+k.refresh_topic_ages([copy.deepcopy(_mit), _mx2], pool=[])
+check("初出: 行列乗算の初出は自分の発表日", k.topic_age_days(_mx2) <= 14)
+_gg = k.topic_groups([haiku_g, dict(riemann, id="rm_g", jp_title_anchor=["Anthropic", "Claude"])])
+check("初出: 一般語だけの固有語（実データの再現）で別の発表がつながらない", _gg["hk_g"] != _gg["rm_g"])
+check("初出: 別の発表（Anthropic・Claude だけ共通）は同じ話題にしない",
+      k.topic_groups([haiku, riemann])["hk"] != k.topic_groups([haiku, riemann])["rm"])
+# 旧ロジックの再現: 両方の見出しに Anthropic・Claude が入る（候補の固有語が「すべて」含まれる）と同じ話題にされていた
+haiku_en = dict(haiku, id="hk_en", title="Anthropic study: Claude Haiku hands a knife to a toddler in 30 of 100 robot trials")
+riemann_en = dict(riemann, id="rm_en", title="Anthropic mathematician claims Claude proved the Riemann hypothesis")
+g_en = k.topic_groups([haiku_en, riemann_en])
+check("初出: 英語見出しでも Anthropic・Claude の一致だけでは同じ話題にしない（旧ロジックの再現）", g_en["hk_en"] != g_en["rm_en"])
+hk2, rm2 =copy.deepcopy(haiku), copy.deepcopy(riemann)
+k.refresh_topic_ages([hk2, rm2], pool=[])
+check("初出: Haiku包丁の初出は自分の発表日（10/6相当の古い日付にならない）", k.topic_age_days(hk2) <= 3)
+hk3 = dict(copy.deepcopy(haiku), topic_pool_first={"date": _d(8), "title": "AIが『P対NP問題』を解決か", "id": "zz", "source": "x"})
+k.refresh_topic_ages([hk3], pool=[])
+check("初出: 保存済みの無関係な topic_pool_first（汚染）は引き継がない", k.topic_age_days(hk3) <= 3 and "topic_pool_first" not in hk3)
+check("初出: 根拠として同じ話題の候補一覧が残る", hk2.get("topic_first_group") == ["hk"] and bool(hk2.get("topic_first_source")))
+check("旬切れ(無料判定): Haiku包丁は 古い別発表と同一視されず落ちない", "hk" not in k.stale_by_known_topic([haiku], [riemann]))
+check("一般語フィルタ: anthropic/claude/openai は一般語", all(k._is_generic_topic_word(w) for w in ("Anthropic", "Claude", "OpenAI")))
+check("一般語フィルタ: 版まで含む語は一般語でない", not k._is_generic_topic_word("claude haiku 5.5"))
+# 正しく旬切れになるケース: 同じ発表の後追い記事
+orig = {"id": "o1", "title": "OpenAI GPT-6.1 launches with 2M context window and agent mode", "published": _d(40),
+        "announced_on": _d(40), "jp_title_anchor": ["OpenAI"], "summary": ""}
+follow = {"id": "f1", "title": "OpenAI GPT-6.1 launches with 2M context window and agent mode, report says", "published": _d(1),
+          "summary": ""}
+res = k.stale_by_known_topic([follow], [orig])
+check("旬切れ(無料判定): 同一発表の後追い記事は旬切れ", "f1" in res)
+check("旬切れの根拠が残る: 同一と判定した候補ID・初出日", "f1" in res and "o1" in res["f1"] and _d(40) in res["f1"])
+fl = [dict(orig), dict(follow, jp_title_anchor=["GPT-6.1"])]
+fl[0]["jp_title_anchor"] = ["GPT-6.1"]
+k.refresh_topic_ages(fl, pool=[])
+check("初出: 同一発表の後追い記事の初出は元の発表日", fl[1].get("topic_first_date") == _d(40) and sorted(fl[1].get("topic_first_group") or []) == ["f1", "o1"])
+
+# ---- 実データの再グループ化（メモリ上だけ。保存しない。報告用の出力） ----
+try:
+    _real = copy.deepcopy([c for c in k.load_candidates()["items"] if c.get("status") in ("available", "shelved", "used", "merged")])
+    _before = {c["id"]: (c.get("topic_first_date"), c.get("topic_series")) for c in _real}
+    k.refresh_topic_ages(_real, pool=k._load_pool_items())
+    _hk = [c for c in _real if c["id"] == "2611f28c8f"]
+    if _hk:
+        print("実データ: Haiku包丁 初出", _hk[0].get("topic_first_date"), "根拠", _hk[0].get("topic_first_source"), "group", _hk[0].get("topic_first_group"))
+        print("実データ: 保存済みの旧初出", _before["2611f28c8f"])
+        check("実データ: Haiku包丁の初出は12/4前後（11/29の汚染を引き継がない）", (_hk[0].get("topic_first_date") or "") >= "2026-12-01")
+    _sz = {}
+    for c in _real:
+        _sz.setdefault(c.get("topic_series"), []).append(c["id"])
+    print("実データ: 最大グループ件数", max(len(v) for v in _sz.values()), "／旧", max(
+        list({s: sum(1 for b in _before.values() if b[1] == s) for s in {b[1] for b in _before.values()}}.values())))
+    _old15 = [i for i, b in _before.items() if b[1] == "2611f28c8f"]
+    print("実データ: 旧15件グループの再分割", sorted({len([i for i in _old15 if next(c for c in _real if c['id'] == i).get('topic_series') == s]) for s in {next(c for c in _real if c['id'] == i).get('topic_series') for i in _old15}}, reverse=True))
+    for _i in ("5271b38e27", "5fcd3c3214"):
+        _c = [c for c in _real if c["id"] == _i]
+        if _c:
+            print("実データ:", _i, "保存済み初出", _before[_i][0], "→ 再計算", _c[0].get("topic_first_date"), "group", _c[0].get("topic_first_group"))
+    _big = max(_sz.values(), key=len)
+    for c in _real:
+        if c["id"] in _big:
+            print("  最大グループ:", c["id"], c.get("announced_on") or c.get("published"), c.get("jp_title_anchor"), c["title"][:50])
+except Exception as e:  # noqa: BLE001
+    print("実データの確認は省略:", type(e).__name__, e)
+
 raise SystemExit(0 if ok else 1)

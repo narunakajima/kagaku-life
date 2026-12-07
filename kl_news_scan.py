@@ -827,12 +827,13 @@ def stale_by_known_topic(todo: list, cands: list) -> dict:
         for c, d, ck, cids in old:
             same = bool(pids & cids)
             if not same and len(tk) >= 4 and len(ck) >= 4 and not _distinct_numbers(p.get("title", ""), c.get("title", "")):
-                same = len(tk & ck) / len(tk | ck) >= DEDUP_JACCARD
+                same = len(tk & ck) / len(tk | ck) >= DEDUP_JACCARD and _specific_overlap(tk, ck)
             if same and (best is None or d < best[1]):
                 best = (c, d)
         if best:
-            out[p["id"]] = (f"{TOPIC_STALE_REASON}（同じ話題の採点済み候補の初出 {best[1].isoformat()}、{_days_ago(best[1])}日前: "
-                            f"{best[0].get('title', '')[:30]}）")
+            out[p["id"]] = (f"{TOPIC_STALE_REASON}（同じ話題の採点済み候補 {best[0].get('id', '')} の初出 {best[1].isoformat()}、{_days_ago(best[1])}日前: "
+                            f"{best[0].get('title', '')[:30]}。初出の出典: "
+                            f"{best[0].get('topic_first_source') or '発表日 ' + str(best[0].get('announced_on') or best[0].get('published') or '')}）")
     return out
 
 
@@ -1962,9 +1963,37 @@ def primary_drop_text(c: dict) -> str:
 # プールは毎晩作り直され21日より前の記事が消えるので、プール由来の最古の記事は候補に残しておき、次回以降も使う。
 # ============================================================
 
+# 2026-12-07: 同一話題の判定に使わない一般的な固有名詞（企業名・モデルファミリー名）。これだけの一致では別の発表を同じ話題にしてしまう
+# （Haiku包丁の記事[12/4]が、見出しに Anthropic・Claude を含むだけで 10/6 の別発表と同じ話題にされ、旬切れで落ちた）。
+# 「claude haiku 5.5」のように版・製品まで含む語は一般語ではないので対象外（完全一致のときだけ一般語とみなす）。
+TOPIC_GENERIC_WORDS = {"anthropic", "claude", "haiku", "sonnet", "opus", "fable", "openai", "chatgpt", "gpt", "gemini",
+                       "deepmind", "google", "microsoft", "meta", "nvidia", "apple", "amazon", "tesla", "xai", "llama",
+                       "アンソロピック", "オープンai", "グーグル", "マイクロソフト", "エヌビディア"}
+
+
+def _is_generic_topic_word(x: str) -> bool:
+    x = _nfkc(x).strip().lower()
+    return x in TOPIC_GENERIC_WORDS or x in GENERIC_ANCHORS or x in FOREIGN_GENERIC
+
+
 def _topic_anchors(c: dict) -> list:
-    a = _verify_anchors(c)
+    raw = c.get("jp_title_anchor") or []
+    raw = [raw] if isinstance(raw, str) else raw
+    a = [x for x in (_nfkc(v) for v in raw if v and v.strip())]    # GENERIC_ANCHORS（MIT など）も外さず元の語を全部使う
+    if all(_is_generic_topic_word(x) for x in a):    # 一般語だけなら固有語なし。混在のときは元の語を全部要求する（緩めない）
+        return []
     return [x for x in a if not any(x != y and x in y for y in a)]   # 「gemini 4」と「gemini 4 argon」は長い方だけ
+
+
+def _specific_overlap(ta: set, tb: set) -> bool:
+    """見出しの語の共通部分に、一般的な固有名詞以外の語が含まれる（企業名・モデル名だけの一致を同じ話題としない。2026-12-07）。"""
+    for t in ta & tb:
+        if _is_generic_topic_word(t):
+            continue
+        if not t.isascii() and any(t != g and t in g for g in TOPIC_GENERIC_WORDS):    # 日本語2文字ずつの語がカナの企業名の一部のとき
+            continue
+        return True
+    return False
 
 
 def _valid_day(d: str):
@@ -2010,7 +2039,7 @@ def topic_groups(cands: list) -> dict:
             else:
                 same = (bool(a.get("series")) and a.get("series") == b.get("series")) \
                     or (aa and all(x in tb for x in aa)) or (ab and all(x in ta for x in ab)) \
-                    or (len(ka) >= 4 and len(kb) >= 4 and len(ka & kb) / len(ka | kb) >= DEDUP_JACCARD) \
+                    or (len(ka) >= 4 and len(kb) >= 4 and len(ka & kb) / len(ka | kb) >= DEDUP_JACCARD and _specific_overlap(ka, kb)) \
                     or b["id"] in (a.get("dup_ids") or []) or a["id"] in (b.get("dup_ids") or [])
             if same:
                 parent[find(a["id"])] = find(b["id"])
@@ -2043,7 +2072,7 @@ def refresh_topic_ages(cands: list, pool: list = None):
         def same_topic(title_n, toks):
             if any(all(a in title_n for a in aset) for aset in anchor_sets):
                 return True
-            return len(toks) >= 4 and any(len(toks & t) / len(toks | t) >= DEDUP_JACCARD for t in mtoks)
+            return len(toks) >= 4 and any(len(toks & t) / len(toks | t) >= DEDUP_JACCARD and _specific_overlap(toks, t) for t in mtoks)
 
         for m in members:
             for e in m.get("buzz_evidence") or []:
@@ -2051,8 +2080,12 @@ def refresh_topic_ages(cands: list, pool: list = None):
                 if d and same_topic(_nfkc(e.get("title", "")), _title_tokens(e.get("title", ""))):
                     ev.append((d, f"日本語記事（{e.get('outlet', '')}「{e.get('title', '')[:30]}」）"))
             kept = m.get("topic_pool_first")      # 以前のプールで見つけた最古の記事（プールから消えても使う）
-            if kept and _valid_day(kept.get("date")):
+            # 保存済みの値も同じ話題か検証して使う（過去の誤判定で無関係な記事が残っていても引き継がない。2026-12-07）
+            if kept and _valid_day(kept.get("date")) and (kept.get("id") in ids or same_topic(
+                    _nfkc(kept.get("title", "")), _title_tokens(kept.get("title", "")))):
                 ev.append((_valid_day(kept["date"]), f"プールの記事（{kept.get('title', '')[:40]}）"))
+            elif kept:
+                m.pop("topic_pool_first", None)     # 無関係と分かった保存値は捨てる
         pool_hits = []
         for p, tn, tk in pool_tok:
             d = _valid_day(p.get("published"))
@@ -2074,6 +2107,7 @@ def refresh_topic_ages(cands: list, pool: list = None):
             m["topic_first_date"] = first_d.isoformat()
             m["topic_first_source"] = first_src
             m["topic_series"] = key
+            m["topic_first_group"] = sorted(x["id"] for x in members)   # 同じ話題とみなした候補（初出の根拠の検証用。2026-12-07）
             m["freshness_basis"] = "topic_first_date"
             if pf and (not m.get("topic_pool_first") or pf["date"] < m["topic_pool_first"].get("date", "9999")):
                 m["topic_pool_first"] = pf
