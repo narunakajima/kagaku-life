@@ -103,7 +103,7 @@ jobs:
             git commit -m "data: 夜間ニュース採点を更新 [skip ci]"
             for attempt in 1 2 3; do
               if git push; then break; fi
-              git pull --rebase
+              git pull --rebase --autostash   # 実行中に main へ別の push があっても、コミットしない作業ファイルの変更で止まらないように（2026-12-07）
             done
           fi
 
@@ -144,6 +144,6 @@ jobs:
             git commit -m "data: 下書きの提示履歴を更新 [skip ci]"
             for attempt in 1 2 3; do
               if git push; then break; fi
-              git pull --rebase
+              git pull --rebase --autostash   # 実行中に main へ別の push があっても、コミットしない作業ファイルの変更で止まらないように（2026-12-07）
             done
           fi
