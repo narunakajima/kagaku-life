@@ -307,7 +307,7 @@
           "判定: 時期を言うラベル（もうすぐ来る／3年はかかる）なのに、verdict の台詞に、そのラベルが何を指すか（何が・いつまでに。例「この3年は、〜までの話」「〜のは、もう始まってる」）を言う手がかりがありません"
         ],
         "limit": 10,
-        "at": "2026-12-07 14:26:12",
+        "at": "2026-12-07 14:36:05",
         "status": "pass",
         "consecutive_fails": 0
       }
@@ -320,7 +320,7 @@
         "fails": [],
         "warns": [],
         "limit": 3,
-        "at": "2026-12-07 14:20:58",
+        "at": "2026-12-07 14:38:22",
         "status": "pass",
         "consecutive_fails": 0
       },
@@ -344,6 +344,40 @@
           "at": "2026-12-07 14:14:30"
         }
       ]
+    },
+    "image_qa": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "image_qa",
+        "case": "kl065",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-12-07 14:36:01",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "tts": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "tts",
+        "case": "kl065",
+        "fails": [],
+        "warns": [
+          "【数字】S05_L03.wav 読みの不一致が残った",
+          "【数字】S10_L05.wav 読みの不一致が残った",
+          "S07_L11.wav 読みの不一致が残った",
+          "S08_L04.wav 読みの不一致が残った",
+          "S08_L06.wav 読みの不一致が残った",
+          "S11_L02.wav 読みの不一致が残った",
+          "S11_L12.wav 読みの不一致が残った"
+        ],
+        "limit": 3,
+        "at": "2026-12-07 14:58:21",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
     }
   }
 }
