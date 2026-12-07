@@ -896,3 +896,9 @@
 {"ts": "2026-12-07T14:00:12+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl065", "step": "5.5", "result": "ok", "retries": 0, "note": "r1 致命的0・直す5"}
 {"ts": "2026-12-07T14:05:01+09:00", "kind": "applied", "agent": "kl-writer", "episode": "kl065", "ids": ["KL2611-02", "KL2611-07"], "skipped": [], "reason": ""}
 {"ts": "2026-12-07T14:05:42+09:00", "kind": "call", "agent": "kl-writer", "session": "84e353e5-5ef3-442b-a74d-102b702aa799"}
+{"ts": "2026-12-07T14:07:32+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl065", "step": "5.5", "result": "ok", "retries": 0, "note": "r1の直し: 直す5件反映"}
+{"ts": "2026-12-07T14:08:58+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "84e353e5-5ef3-442b-a74d-102b702aa799"}
+{"ts": "2026-12-07T14:09:02+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl065", "step": "5.5", "result": "ok", "retries": 0, "note": "r2(差分) 致命的0・直す2"}
+{"ts": "2026-12-07T14:09:02+09:00", "kind": "applied", "agent": "kl-first-viewer", "episode": "kl065", "ids": ["KL2611-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-07T14:09:54+09:00", "kind": "applied", "agent": "kl-writer", "episode": "kl065", "ids": ["KL2611-02", "KL2611-07"], "skipped": [], "reason": ""}
+{"ts": "2026-12-07T14:10:15+09:00", "kind": "call", "agent": "kl-writer", "session": "84e353e5-5ef3-442b-a74d-102b702aa799"}
