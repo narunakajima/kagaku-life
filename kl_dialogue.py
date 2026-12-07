@@ -2567,6 +2567,13 @@ def readability_warnings(ep: dict) -> list:
         if not any(m in txt for m in g.get("verdict_scope_markers", [])):
             warns.append("判定: 時期を言うラベル（もうすぐ来る／3年はかかる）なのに、verdict の台詞に、そのラベルが何を指すか"
                          "（何が・いつまでに。例「この3年は、〜までの話」「〜のは、もう始まってる」）を言う手がかりがありません")
+    # (g) Shorts の文末の母音1つの助詞（2026-12-07、kl065 で「幼児の横へ」が「横い」に聞こえた。
+    #     音素認識もAIの書き起こしも「え」と判定したが、人の耳では「い」。文末の1音は弱く短くなりやすい）
+    for i, c in enumerate((ep.get("shorts") or [{}])[0].get("scenes") or [], start=1):
+        n = _re.sub(r"[。、！？!?」』）)\s…]+$", "", c.get("narration", ""))
+        if n.endswith("へ"):
+            warns.append(f"Shorts: {i}カット目が「へ」で終わっています（{n[-12:]}）。文末の母音1つは聞き違えやすい"
+                         "（kl065「横へ」→「横い」）。「〜のそばに」「〜に置く」のように子音のある音で終える")
     return warns
 
 
