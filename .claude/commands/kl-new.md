@@ -335,11 +335,13 @@ WebSearchで補助的に探してよい。査読済み掲載であることを�
 ```bash
 /usr/bin/python3 kl_news_scan.py collect --days 21   # RSS（news_sources.json）＋Gemini検索で直近の発表を集める
 /usr/bin/python3 kl_news_scan.py score --top 15      # 一次資料を探させて採点（検索つき、1件ずつ課金）
+/usr/bin/python3 kl_news_scan.py links --max 40      # 元記事の中のリンク・公式フィードから一次資料を取る（無料。2026-12-02〜、AIが書いたURLは手がかりに下げる）
 /usr/bin/python3 kl_news_scan.py verify               # 一次資料URLの実在確認（HTTPだけ・無料。DOIはハンドルAPI。2026-10-15〜）
 /usr/bin/python3 kl_news_scan.py repair [--id ID ...] [--force]   # 404の一次資料の正しいURLを探す（HTTPだけ・無料。2026-10-15〜）
 /usr/bin/python3 kl_news_scan.py tag                  # ジャンル未付与の採点済み候補に5ジャンルを付ける（score は自動で付ける）
 /usr/bin/python3 kl_news_scan.py enrich               # ゲート通過分に検索語・見出しの語・発表の種類・系列を付ける（テキストのみ、数回の呼び出し）
 /usr/bin/python3 kl_news_scan.py buzz                 # Google ニュース RSS で注目度を実測（1候補1回、2.5秒間隔、1回50件まで）
+/usr/bin/python3 kl_news_scan.py metrics [--weekly]  # 週ごとの指標を data/news_weekly_metrics.jsonl に記録（週次回は Slack の 📈 行にも出る）
 /usr/bin/python3 kl_news_scan.py list --top 10 --check-urls   # ベスト3の下書き＋本命／ニッチ／速報の3枠（ベスト3・本命の一次資料URLも確認）
 /usr/bin/python3 kl_news_scan.py list --by-genre --top 3      # 5ジャンルごとに、同じゲート・同じ並びで上位3件
 /usr/bin/python3 kl_news_scan.py check-urls [--id ID ...]     # 一次資料のURLだけを確認（HTTPコードに加えソフト404も検出）
@@ -348,6 +350,10 @@ WebSearchで補助的に探してよい。査読済み掲載であることを�
 
 （注: 上のブロックは、夜間分が古い・無い日に最初から実行する場合の手順。夜間分が新鮮な日は実行せず、冒頭の決まりどおり朝の下書き表示（`slack --no-record`）から始める）
 
+- **2026-12-02の変更（編集長の提案 案1・案2、`team/proposals/2026-12-02_news_sourcing.md`）:** 週次回の本採点を30件に増やし、旬切れは予備採点で外し、
+  枠の約3分の1を公式・学術・プレス由来に取っておく。一次資料は `links` が記事の中のリンク・公式フィードから取り（`found_by`: `article-link`／`feed-url`、
+  `list`・Slack では「（記事内のリンク）」「（公式・学術誌のフィード）」）、採点のAIが書いたURLは `hint: true`（手がかり）。**手順4の選択後の再確認では、
+  `found_by` の資料を先に開く。** 記事内のリンクは拾い方がまだ緩く、github.com・大学の個人ページ・PDF が資料として入ることがあるので、発表元の資料かを目で確かめる
 - **2026-10-15の変更（`NEWS_REDESIGN_2026-10-15.md` §3.8 の1週目。きっかけ: Gemini 4 Argon を一次報道の型で組みかけた件）:**
   - **`verify`（一次資料の実在確認）:** `score` の直後に `primary_sources` のURLを開く（2秒間隔・同じホストは5秒、タイムアウト・429・5xxは1回だけ再試行）。
     DOI（`doi.org/10.…`、出版社の `/doi/10.…`）は doi.org のハンドルAPIで実在を確かめる。結果は `primary_verified`:
