@@ -878,3 +878,10 @@
 {"ts": "2026-12-02T11:15:28+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl065", "step": "ネタ探し改善", "result": "ok", "retries": 0, "note": "診断A〜F・改善案5・推奨順。提案ファイル team/proposals/2026-12-02_news_sourcing.md"}
 {"ts": "2026-12-07T08:59:15+09:00", "kind": "call", "agent": "kl-manager", "session": "84e353e5-5ef3-442b-a74d-102b702aa799"}
 {"ts": "2026-12-07T08:59:54+09:00", "kind": "work", "agent": "kl-manager", "episode": "case-2026-12-07-001", "step": "週次レポートの失敗時投稿の判断", "result": "ok", "retries": 0, "note": "失敗・鮮度切れ・後退検知の週も前回データで注記つき投稿に決定"}
+{"ts": "2026-12-07T12:26:25+09:00", "kind": "applied", "agent": "kl-planner", "episode": "kl065", "ids": ["KL2611-01"], "skipped": [], "reason": ""}
+{"ts": "2026-12-07T12:26:54+09:00", "kind": "call", "agent": "kl-planner", "session": "84e353e5-5ef3-442b-a74d-102b702aa799"}
+{"ts": "2026-12-07T12:26:59+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl065", "step": "1.5", "result": "ok", "retries": 0, "note": "3案（A home_arrival推奨・B reversal・C ai_capability）、落とした型: 6/4・8/7・煽り・9"}
+{"ts": "2026-12-07T12:27:53+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "84e353e5-5ef3-442b-a74d-102b702aa799"}
+{"ts": "2026-12-07T12:28:07+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl065", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案: A見たい(1位)・C見たい(2位)・B見たくない（番号はA=2,B=3,C=1で提示）"}
+{"ts": "2026-12-07T12:28:53+09:00", "kind": "call", "agent": "kl-manager", "session": "84e353e5-5ef3-442b-a74d-102b702aa799"}
+{"ts": "2026-12-07T12:28:57+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl065", "step": "1.5", "result": "ok", "retries": 0, "note": "推奨A（対比が一度で分かる・v4に素直）、次点C（包丁を論点に入れる条件・フック要作り直し）、BはエマのNOを採用。Aのフックを直した"}
