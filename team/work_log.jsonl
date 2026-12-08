@@ -1001,3 +1001,6 @@
 {"ts": "2026-12-08T09:56:34+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl066", "step": "10 BGM選定", "result": "retry", "retries": 0, "note": ""}
 {"ts": "2026-12-08T10:00:57+09:00", "kind": "call", "agent": "kl-manager", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
 {"ts": "2026-12-08T10:01:02+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl066", "step": "11", "result": "ok", "retries": 0, "note": "直してから進行: S09_L02 作り直し、S10 画像差し替え、カード2枚修正。読み照合の本物の誤り1件は誤検知21件に埋もれていた（音声生成の工程）"}
+{"ts": "2026-12-08T10:11:58+09:00", "kind": "call", "agent": "kl-art-director", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-08T10:12:04+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl066", "step": "11-S10差し替え", "result": "ok", "retries": 0, "note": "S10をイラストに差し替え（1回目QA OK）。参照の連鎖（S03 reuse・Shorts3）も写真に戻した。Shorts5は字幕位置との重なりを手作業で調整"}
+{"ts": "2026-12-08T10:12:56+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl066", "step": "11 編集長確認＋Drive格納", "result": "ok", "retries": 0, "note": ""}
