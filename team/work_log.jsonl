@@ -1010,3 +1010,7 @@
 {"ts": "2026-12-08T10:55:00+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl066", "step": "進行", "result": "retry", "retries": 0, "note": "報告漏れ 0／停止 0／承認の取り込みまで 約10分（完成動画）。手戻り: BGM main 新曲2連続不合格→ライブラリ、Shorts冒頭の聞き違い（コンビニ厨房→言い換え）、S09_L02 読み誤り作り直し。気づき: サムネ事前確認に『見出しの物が背景に描かれているか』を足す（レオ提案）"}
 {"ts": "2026-12-08T10:55:00+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl066", "step": "shared_context", "result": "ok", "retries": 0, "note": "読んだが使わなかった（該当項目なし）"}
 {"ts": "2026-12-09T06:55:20+09:00", "kind": "applied", "agent": "kl-planner", "episode": "kl067", "ids": ["KL2611-01"], "skipped": [], "reason": ""}
+{"ts": "2026-12-09T06:55:53+09:00", "kind": "call", "agent": "kl-planner", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-09T06:55:58+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl067", "step": "1", "result": "ok", "retries": 0, "note": "弱い週で2案（①AI書類の時短検証 ②NEURA技能ライセンス）"}
+{"ts": "2026-12-09T06:56:45+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-09T06:56:54+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl067", "step": "1", "result": "ok", "retries": 0, "note": "見たい2／見たくない0（一番は①AI書類）"}
