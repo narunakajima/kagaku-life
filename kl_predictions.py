@@ -51,6 +51,7 @@ TIERS = ("上", "中", "下")
 QUESTION_TYPES_KL = ("いつ来る", "本当か", "どこまで使える", "どう変わる")          # KL 用の4つ
 QUESTION_TYPES_EXT = ("なぜ〜なのか", "正体・誰が", "何年に実現", "問いなし")         # 外部用の4つ（案件 2026-12-09-005、札の定義の承認 2026-12-09）
 QUESTION_TYPES = QUESTION_TYPES_KL + QUESTION_TYPES_EXT
+# 札の定義の正本は docs/question_types.md（2026-12-09 に主問・「本当か」・「どこまで使える」の範囲を見直し。値の集合は変わらない）
 SOURCE_KINDS = ("企業発表", "報道", "論文", "テーマ持ち込み", "シリーズ回")
 GENRES = ("ai", "humanoid", "medical", "food_health", "life_tech")
 HIT_PAIRS_NOTE = "偶然は5割。24組なら17組（約7割）以上で偶然ではないと言える目安"
