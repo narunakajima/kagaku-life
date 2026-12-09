@@ -1015,3 +1015,9 @@
 {"ts": "2026-12-09T06:56:45+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
 {"ts": "2026-12-09T06:56:54+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl067", "step": "1", "result": "ok", "retries": 0, "note": "見たい2／見たくない0（一番は①AI書類）"}
 {"ts": "2026-12-09T09:20:28+09:00", "kind": "applied", "agent": "kl-planner", "episode": "kl067", "ids": ["KL2611-01"], "skipped": [], "reason": ""}
+{"ts": "2026-12-09T09:20:49+09:00", "kind": "call", "agent": "kl-planner", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-09T09:20:52+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl067", "step": "1.5", "result": "ok", "retries": 0, "note": "3案（体感と実測のずれ推奨／使い方／見分け）、落とした型5"}
+{"ts": "2026-12-09T09:21:49+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-09T09:22:02+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl067", "step": "1.5", "result": "ok", "retries": 0, "note": "ミア案1(体感と実測)=見たい1位、案3=ぎりぎり見たい、案2=見たくない"}
+{"ts": "2026-12-09T09:24:10+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl067", "step": "1.5", "result": "ok", "retries": 0, "note": "推奨: ミア案1×案2の合成（問い「AIで書類が『速くなった気がする』。本当に時間が浮く使い方は、どこまで分かってきた？」）。ミア・エマとも案1が1位で一致、エマ補足どおり案2の『どこに当てれば』を論点2に。次点はミア案3（査読前を明示）。P3原典の表2で『時間が減った』は使用者24人中7人（29%）、要旨の48%は表と食い違うので使わない（『3割が減ったと答え、平均4割減と感じた』）。フックの『約半分』も削除。6,084件は1年分の比べ直し（くじの実験は755件）と区別。冒頭に『日報も見積もAIに下書き』のつなぎ、他業種で同じとは言わない"}
+{"ts": "2026-12-09T09:24:40+09:00", "kind": "call", "agent": "kl-manager", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
