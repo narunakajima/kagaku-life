@@ -739,6 +739,80 @@
           "topic_date": "2026-12-03"
         }
       ]
+    },
+    {
+      "date": "2026-12-09T06:44:42",
+      "checked": 11,
+      "passed": 8,
+      "prio_passthrough": 4,
+      "scored": 7,
+      "dropped_n": 7,
+      "official_scored": 1,
+      "reasons": {
+        "旬切れ": 4,
+        "暮らし・仕事<3": 3
+      },
+      "dropped": [
+        {
+          "id": "44d7ef1f3f",
+          "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
+          "stake": null,
+          "reason": "旬切れ（同じ話題の採点済み候補 f80d5a1c98 の初出 2026-09-11、89日前: Diabetes study finds keeping b。初出の出典: 候補 f80d5a1c98 のannounced_on（Diabetes study finds keeping b））",
+          "note": "本採点の前に無料で判定"
+        },
+        {
+          "id": "4225883ece",
+          "title": "筋トレのたびに氷風呂に入る人ほど筋肉がつきにくい可能性",
+          "url": "https://nazology.kusuguru.co.jp/archives/215543",
+          "stake": null,
+          "reason": "旬切れ（本文の日付 2026-09-30、70日前:「ーワン大学らにより、2026年9月30日付で学術誌『sports medicin」）",
+          "note": "本採点の前に無料で判定"
+        },
+        {
+          "id": "9c40e47453",
+          "title": "ヒューマノイドロボットの荷役作業、初期検証を開始…三菱地所とTMIP",
+          "url": "",
+          "stake": null,
+          "reason": "旬切れ（同じ話題の採点済み候補 2e809fd3aa の初出 2026-05-13、210日前: ヒューマノイドロボットによる荷役作業の初期検証を開始。初出の出典: 候補 19c5b23c6b のannounced_on（1時間1200個、夜通し働く 中国のヒューマノイド、物流現場））",
+          "note": "本採点の前に無料で判定"
+        },
+        {
+          "id": "587523246f",
+          "title": "ヘルスケア分野向けソーシャルロボット「Home LEO」が介護施設で実証開始",
+          "url": "",
+          "stake": null,
+          "reason": "旬切れ（同じ話題の採点済み候補 52a88894aa の初出 2026-10-06、64日前: ヘルスケア分野向けソーシャルロボット「Home LEO」の試。初出の出典: 候補 52a88894aa のannounced_on（ヘルスケア分野向けソーシャルロボット「Home LEO」の試））",
+          "note": "本採点の前に無料で判定"
+        },
+        {
+          "id": "47c2c0cd7d",
+          "title": "中国の軍用人型ロボ、四足型と連携 遠隔操作も可能、爆薬設置や偵察を想定",
+          "url": "",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "軍用ロボットと四足歩行ロボの連携という技術動向だが、視聴者の暮らしやビジネスには直接結びつきにくい。",
+          "topic_date": ""
+        },
+        {
+          "id": "0ce44d5cf3",
+          "title": "中国がロボット兵士を初披露、ほふく前進実演 爆発物処理など想定",
+          "url": "",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "中国のロボット兵士によるほふく前進実演のニュースで、技術の進歩は見られるが軍事用途寄り。",
+          "topic_date": ""
+        },
+        {
+          "id": "796cfad3d8",
+          "title": "Strange new materials can crawl, walk, and dig like living creatures",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "自律的に動くソフトロボット新素材の基礎研究であり、実用化にはまだ距離がある。",
+          "topic_date": ""
+        }
+      ]
     }
   ],
   "ids": [
@@ -806,6 +880,13 @@
     "16dab2deb5",
     "57e783dedd",
     "10a1b3c764",
-    "16b402df92"
+    "16b402df92",
+    "44d7ef1f3f",
+    "4225883ece",
+    "9c40e47453",
+    "587523246f",
+    "47c2c0cd7d",
+    "0ce44d5cf3",
+    "796cfad3d8"
   ]
 }
