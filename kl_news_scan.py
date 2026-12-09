@@ -3396,6 +3396,8 @@ SERIES_MILESTONE_PATTERNS = {   # 節目イベント5種（series_watchlist.json
 # 2026-11-09 (handoff 2026-11-09-012): 優先対象は人型ロボに限らず、定点観測シリーズ全般。
 #   series_watchlist.json の series のうち、下の SERIES_RULES に照合の語があるものが対象。候補ジャンルは JSON の candidate_genres（無ければ genre）。
 #   series_fit（人型ロボ専用の物差し）で足切りするのは humanoid_watch だけ。語の一致による目安で、採点ではない。
+# 能動語（頼まれる前に動く）。観測のみの固有名と同時に出たときだけ使う／大手名側では節目語として使う
+PROACTIVE_WORDS = r"先回り|頼まれる前|プロアクティブ|\bproactive(?:ly)?\b|定期実行|スケジュール実行|バックグラウンドで実行"
 SERIES_RULES = {
     "humanoid_watch": {"series_fit_gate": True, "targets": SERIES_TARGET_PATTERNS, "milestones": SERIES_MILESTONE_PATTERNS},
     "ai_scientist_watch": {
@@ -3427,6 +3429,14 @@ SERIES_RULES = {
             "任せられる範囲の拡大": r"任せられ|任せる範囲|代行|できるように(?:なる|なった)|対応(?:範囲|機能).{0,6}(?:拡大|追加)",
             "日本の利用者の使用記録": r"使ってみ|試してみ|日本の(?:利用者|ユーザー).{0,10}(?:使|体験)",
             "無料開放・提供範囲の拡大": r"無料(?:開放|で使え|提供|化)|全ユーザー|誰でも使え|提供(?:範囲|地域).{0,6}拡大|\bfree (?:for all|to all)\b|\brolling out\b",
+            # 2026-12-09（案件 2026-12-09-013）: 物差しの2軸目（B: 頼まれる前に動く範囲）。大手名＋能動語の節目。こちらは優先枠に使える
+            "能動的に動く範囲の拡大": PROACTIVE_WORDS,
+            "常時稼働・24時間化": r"常時(?:稼働|動作|動い)|24時間(?:稼働|動作|体制)|\b24/7\b|always.on|バックグラウンドで(?:実行|動)",
+        },
+        # 観測のみ（承認A・B、2026-12-09）: 固有名（英数字の境界つき・大文字小文字を区別）＋能動語の同時出現でだけ拾う。
+        # 優先枠・札・スレート本数・並び順には一切効かせない（series_candidate_info には出ない。series_observe_info だけが返す）
+        "observe_only_targets": {
+            "能動型エージェント（観測のみ）": r"(?<![A-Za-z0-9])(?:Muse|Duet|Dots|Grok)(?![A-Za-z0-9])",
         },
     },
     "autonomy_logistics_watch": {
@@ -3468,6 +3478,20 @@ def _series_list() -> list:
 
 def _series_watch() -> dict:
     return next((s for s in _series_list() if s.get("series_id") == SERIES_WATCH_ID), {})
+
+
+def series_observe_info(c: dict):
+    """観測のみの一致（能動型の新興エージェント: 固有名＋能動語の同時出現）。優先枠・札・スレート本数・並び順には使わない。
+    {"series_id", "name", "target", "observe_only": True} か None。"""
+    text = c.get("title", "") + " " + (c.get("summary") or "")
+    for s in _series_list():
+        rule = SERIES_RULES[s["series_id"]]
+        if c.get("genre") not in (s.get("candidate_genres") or [s.get("genre")]):
+            continue
+        for n, pat in (rule.get("observe_only_targets") or {}).items():
+            if re.search(pat, text) and re.search(PROACTIVE_WORDS, text, re.I):
+                return {"series_id": s["series_id"], "name": s.get("name", s["series_id"]), "target": n, "observe_only": True}
+    return None
 
 
 def series_candidate_info(c: dict):

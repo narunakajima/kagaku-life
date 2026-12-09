@@ -112,6 +112,26 @@ try:
     check("パーソナルAI: 使い方記事（神ワザ）→ 非該当", info(genre="ai", title="Gemini 4 Neonが優秀すぎる 表の分析も任せる神ワザ4選") is None)
     check("パーソナルAI: Muse（AIエージェント）は一般語で当たらない", info(genre="ai", title="「Muse」日本で提供開始 MetaのAIエージェント") is None)
     check("パーソナルAI: ジャンル違い（life_tech）→ 非該当", info(genre="life_tech", title="Siriが日本語に対応") is None)
+    # 案件 2026-12-09-013: 能動型エージェントは観測のみ（固有名＋能動語）、大手名＋能動語は優先枠に使える
+    def obs(**kw):
+        return k.series_observe_info(dict(base, genre="ai", **kw))
+    check("観測: Muse 単独の記事 → 非該当", obs(title="Meta、Museを日本で提供開始") is None and info(genre="ai", title="Meta、Museを日本で提供開始") is None)
+    check("観測: Duet 単独の記事 → 非該当", obs(title="Duetが新機能を追加") is None)
+    o = obs(title="Muse、頼まれる前に先回りして動くエージェントに")
+    check("観測: 固有名＋能動語 → 該当（観測のみ）", bool(o) and o["observe_only"] is True)
+    check("観測: Duet × proactive → 該当（観測のみ）", bool(obs(title="Duet goes proactive with scheduled tasks")))
+    check("観測: 一般語の dots・duet（小文字）＋能動語 → 非該当", obs(title="connect the dots: proactive agents") is None and obs(title="a duet, 先回りして歌う") is None)
+    check("観測: 境界つき（Museum・Dotson）→ 非該当", obs(title="Museum proactive guide") is None and obs(title="Dotson proactive") is None)
+    check("観測のみは series_candidate_info に出ない（優先枠・札・スレート本数・並び順に効かない）",
+          info(genre="ai", title="Muse、頼まれる前に先回りして動く") is None)
+    rowsO = [row("o", "ai", 9, title="Muse、頼まれる前に先回りして動くエージェント"), row("m", "medical", 14, title="Med B"),
+             row("f", "food_health", 15, title="Food A")]
+    check("観測のみの一致は優先枠に入らない（ベスト3の並び・札に効かない）", not any(k.series_candidate_info(r["c"]) for r in rowsO))
+    check("大手名＋能動語（ChatGPT × プロアクティブ）→ 該当（優先枠に使える）",
+          bool(info(genre="ai", title="ChatGPTがプロアクティブに先回りして動く")) and "能動的に動く範囲の拡大" in info(genre="ai", title="ChatGPTがプロアクティブに先回りして動く")["milestones"])
+    check("大手名＋能動語（Gemini × proactive）→ 該当", bool(info(genre="ai", title="Gemini now proactive")))
+    check("大手名＋常時稼働 → 該当", bool(info(genre="ai", title="ChatGPTが常時稼働のエージェントに")))
+    check("大手名なし・能動語だけ → 非該当", info(genre="ai", title="先回りして動くAIが登場") is None)
     k._today = lambda: "2027-02-16"
     check("パーソナルAI: 試行終了後（2/16）は無効", info(genre="ai", title="Siriが日本語に対応") is None)
 finally:

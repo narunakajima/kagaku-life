@@ -20,4 +20,8 @@ for c in cands:
     if si:
         cnt[si["series_id"]] += 1
         print(si["series_id"], "|", c.get("genre"), "|", c.get("title", "")[:60], "|", "・".join(si["milestones"]))
+    ob = k.series_observe_info(c)
+    if ob:
+        cnt["observe:" + ob["series_id"]] += 1
+        print("OBSERVE", ob["series_id"], "|", c.get("genre"), "|", c.get("title", "")[:60], "|", ob["target"])
 print("候補総数", len(cands), dict(cnt))
