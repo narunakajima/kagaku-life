@@ -1,0 +1,2813 @@
+{
+  "episode_id": "kl067",
+  "format": "dialogue",
+  "structure": "rounds_v4",
+  "template": "myth_buster",
+  "source_type": "news",
+  "news_date": "2026-12-01",
+  "verdict_as_of": "2026-12-09",
+  "genre": "ai",
+  "health": false,
+  "topic_pattern": "reversal",
+  "episode_title": "AIで書類が「速くなった気がする」。本当に時間が浮く使い方は、どこまで分かってきた？",
+  "youtube_title": "AIで書類「速くなった気がする」。本当に時間が浮く使い方は？（12月時点）",
+  "entry_question": "AIで書類が「速くなった気がする」。本当に時間が浮く使い方は、どこまで分かってきた？",
+  "claim_verdict": {
+    "dreamer": "dubious",
+    "skeptic": "dubious"
+  },
+  "verdict": {
+    "dreamer": "soon",
+    "skeptic": "soon"
+  },
+  "hook_lines": [
+    "3割が「時間が減った」",
+    "でも時計の時間は同じ"
+  ],
+  "thumbnail_prompt": "A calm American office desk scene at dusk, continuous across the whole frame with no panels, boxes or borders. The top 40% of the frame is only the same room's plain softly lit wall, uncluttered, with nothing important there. Keep the left 27% and the right 27% of the frame quiet (softly blurred wall and shelf), with the background continuing unbroken behind them. Main subject, LARGE and clearly visible, centered left-to-right in the middle band: an open laptop whose screen shows a long digital form with many empty input boxes and one paragraph of grey placeholder lines being typed by a glowing cursor, and right beside the laptop a large round analog wall-style clock standing on the desk, its hands clearly visible. Warm lamp light, a little blue dusk through a window. No people, no hands, no readable text, no logos.",
+  "thumbnail_headline": "AIに書かせても\n時間は同じ？",
+  "thumbnail_exprs": {
+    "dreamer": "surprised",
+    "skeptic": "doubt"
+  },
+  "youtube_tags": [
+    "生成AI",
+    "AI 書類作成",
+    "AI 時短",
+    "AI 業務効率化",
+    "報告書",
+    "日報",
+    "Axon",
+    "Draft One",
+    "警察",
+    "AI 下書き",
+    "働き方",
+    "科学ニュース"
+  ],
+  "references": [
+    {
+      "title": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when officers review them",
+      "authors": [
+        "Henry F. Fradella",
+        "Michael D. White"
+      ],
+      "year": 2026,
+      "venue": "The Conversation（2026年12月1日）",
+      "url": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
+      "is_preprint": false,
+      "institution": "Arizona State University",
+      "source_kind": "official_blog"
+    },
+    {
+      "title": "No man's hand: artificial intelligence does not improve police report writing speed",
+      "authors": [
+        "Ian T. Adams",
+        "Matt Barter",
+        "Kyle McLean",
+        "Hunter M. Boehme",
+        "Irick A. Geary Jr."
+      ],
+      "year": 2024,
+      "venue": "Journal of Experimental Criminology",
+      "url": "https://link.springer.com/article/10.1007/s11292-024-09644-7",
+      "doi": "10.1007/s11292-024-09644-7",
+      "is_preprint": false,
+      "institution": "University of South Carolina",
+      "source_kind": "paper"
+    },
+    {
+      "title": "Writing at the speed of hype: officers' post-experimental perceptions of AI report writing",
+      "authors": [
+        "Hunter M. Boehme",
+        "Ian T. Adams",
+        "Matt Barter",
+        "Irick A. Geary Jr.",
+        "Kyle McLean"
+      ],
+      "year": 2025,
+      "venue": "Journal of Experimental Criminology",
+      "url": "https://link.springer.com/article/10.1007/s11292-025-09679-4",
+      "doi": "10.1007/s11292-025-09679-4",
+      "is_preprint": false,
+      "institution": "University of South Carolina",
+      "source_kind": "paper"
+    },
+    {
+      "title": "A Good College Essay but a Bad Police Report: A Triple-Blind Expert Evaluation of AI-Assisted Police Reporting",
+      "authors": [],
+      "year": 2026,
+      "venue": "CrimRxiv（査読前のプレプリント）",
+      "url": "https://doi.org/10.21428/cb6ab371.ee18b482",
+      "doi": "10.21428/cb6ab371.ee18b482",
+      "is_preprint": true,
+      "institution": "",
+      "source_kind": "paper",
+      "note": "台詞・カードでは、[0] の寄稿が紹介した範囲だけを使う（本文は脚本担当が未読）"
+    }
+  ],
+  "youtube_description": "2026年12月1日の発表（アリゾナ州立大学の研究者の寄稿「AI is writing police reports, but studies find it doesn't save time and can introduce errors even when officers review them」、The Conversation）と、そこで取り上げられた研究を、12月9日時点で確認した二人の見立てです。\n\nアメリカの警察では、警官の体につけるカメラの会社アクソン（Axon）の下書きAI「Draft One」が、カメラが録った音声から報告書の文章を下書きします。会社は「報告書を書く時間を50%減らせる」としています。では、AIで書類が「速くなった気がする」とき、本当に時間が浮く使い方は、どこまで分かってきたのか。期待担当の大輔と、確かめ担当の沙織が、(1)「速くなった」と、時計の時間は同じ？ (2) 時間は、どこに消えた？ (3) 上司の手間は減る？ 任せて大丈夫？ の3つで確かめます。\n\n■ 最初にお伝えしたいこと\n・調べたのは、アメリカの1つの警察署（ニューハンプシャー州マンチェスター市警）の報告書です。日報・見積など、ほかの書類で同じ結果になるかは測られていません。\n・くじで2組に分けた実験は、警官85人・報告書755件（2024年5〜6月）です。1年分・6,084件での比べ直しは、くじで分けたものではなく、導入の前後を比べた追加の分析です。\n・「時間が減った」と答えたのは、AIを使う組でこの質問に答えた24人のうち7人（約3割）です（変わらない16人、増えた1人）。\n・上司92人による評価の研究は、まだ専門家の審査（査読）を受ける前のプレプリントです（CrimRxiv）。動画では、研究者の寄稿が紹介した範囲だけを使っています。\n\n■ この回の判定（2026年12月9日時点の、二人の見立て）\n札は4つです。「もうすぐ来る」「3年はかかる」は、いつ来るかの札。「根拠待ち」は、否定する資料も支える資料もまだ無い、という札。「まだ眉唾」は、資料と食い違う、という札です。\n判定するのは：二人が論点で育てた使い方（文章の下書きはAIに任せ、単純な書類から始め、書類1件の全体の時間を測りながら使う。確かめは人がして、最初の下書きと直した跡を残す）\n大輔: もうすぐ来る（この使い方は、自分の職場でもう始められる。文章を書く部分が軽くなるのは確かで、使った警官の4人に3人が「仕事に組み込むのは簡単」と答えた。最初の予想「報告書の時間は半分近くまで減る」は外れた）\n沙織: もうすぐ来る（理由は別。時間が浮くかは、自分の職場で書類1件の時間を測れば分かり、その測り方は今日から使える。最初の予想「体感ほどは浮いていない」は当たったが、体感は文章を書く時間を感じていたらしい、と見方が変わった）\n会社の「半分になる」という言い方は、くじで分けた実験では1件の時間が変わらなかったため、この回では支えられていません。札は、宣伝ではなく、二人が育てた使い方に付けています。\n\n■ 補足\n・時間の測り方: 警察の記録システムに残る、報告書を書き始めた時刻（ひな形を開いた時刻）と、提出した時刻の差。もともとの平均は1件約55分でした（くじの実験の論文）。\n・研究者の見立て（くじの実験の論文の考察）: 報告書は文章だけでなく、話を聞いた人一人ずつの入力、押収品・証拠の入力が多く、文章をAIが手伝っても全体の時間は縮みにくい。もともと、よくある事件にはひな形（定型文）が使われていた。\n・アンケートの論文では、感じた時短は文章を書く時間を反映しているのかもしれない、と研究者が述べています。減ったと答えた人の自己推定は平均約44%減です。AIを使ったのは報告書の約36%で、警官はAIが役立つのは主に単純な報告書だと答えました。上司の60%が提出が速くなった、64%が質が上がったと感じましたが、測った結果ではありません。上司の差し戻しが減って組織全体で時間が浮く可能性は、研究者自身が未検証としています。\n・研究者の寄稿によると、実験をした警察署（とアンカレッジ市警）は、時短にならないとして使用をやめました。ミシガン州ウォーレンの試行では、警官が自分で書いた文章が少ないときで1割だった、とも紹介されています。カリフォルニア州は、AIを使ったことの開示、作成者と元の映像の記録、最初の下書きの保存を求めています。\n・利益相反の開示: くじの実験とアンケートの論文の共著者には、実験を受け入れた警察署の警部補（技術の購入判断を担当）が含まれます。寄稿の筆者の一人（White氏）は、競合製品Truleoの評価で財団（Arnold Ventures）の資金を受けています。\n・この動画は研究の紹介と二人の見立てで、特定の製品・企業の利用や投資をすすめるものではありません。株価・投資の話はしていません。\n\n■ 参考資料（一次資料）\n・Fradella, H. F., & White, M. D.（2026年12月1日）AI is writing police reports, but studies find it doesn't save time and can introduce errors even when officers review them. The Conversation. https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389\n・Adams, I. T., et al.（2024）No man's hand: artificial intelligence does not improve police report writing speed. Journal of Experimental Criminology. https://doi.org/10.1007/s11292-024-09644-7\n・Boehme, H. M., et al.（2025）Writing at the speed of hype: officers' post-experimental perceptions of AI report writing. Journal of Experimental Criminology. https://doi.org/10.1007/s11292-025-09679-4\n・（査読前）A Good College Essay but a Bad Police Report: A Triple-Blind Expert Evaluation of AI-Assisted Police Reporting. CrimRxiv. https://doi.org/10.21428/cb6ab371.ee18b482\n\n\n🎵 Music: Calm Electronic Vibes by Matio888 (freesound.org) — CC BY 4.0\n#生成AI #AI活用 #幸せな未来のサイエンス\n\n【写真クレジット】\nS06-b: 「Axon Body Camera on Laramie SRT Police Officer.jpg」 / Tony Webster / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:Axon_Body_Camera_on_Laramie_SRT_Police_Officer.jpg\nS02: 「Axon Body Camera on Laramie SRT Police Officer.jpg」 / Tony Webster / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:Axon_Body_Camera_on_Laramie_SRT_Police_Officer.jpg\nS07: 「Manchester, New Hampshire skyline.jpg」 / Quintin Soloviev / CC BY 4.0 / https://commons.wikimedia.org/wiki/File:Manchester,_New_Hampshire_skyline.jpg\nS14-b: 「Inbox trays.jpg」 / Khairil Yusof / CC BY 2.0 / https://commons.wikimedia.org/wiki/File:Inbox_trays.jpg\n",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 9,
+      "ken_burns": "zoom_out",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "日報も見積も、AIに下書きさせる時代。",
+          "expression": "excited",
+          "t0": 0.0,
+          "dur": 3.08,
+          "cards": [
+            {
+              "text": "日報も見積も、AIに下書きさせる時代。",
+              "start": 0.0,
+              "end": 3.08
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "大輔「日報も見積も、AIに下書きさせる時代。」",
+      "lines_hash": "d0dabd93b034"
+    },
+    {
+      "scene_id": 2,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "ken_burns": "gentle_zoom",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "AIを使ったアメリカの警官の3割が「時間が減った」と答えた。",
+          "expression": "excited",
+          "reference_index": 2,
+          "t0": 0.0,
+          "dur": 4.52,
+          "cards": [
+            {
+              "text": "AIを使ったアメリカの警官の3割が「時間が減った」",
+              "start": 0.0,
+              "end": 3.76
+            },
+            {
+              "text": "と答えた。",
+              "start": 3.91,
+              "end": 4.64
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "image_asset": "photos/kl067_S02",
+      "real_photo": true,
+      "narration": "大輔「AIを使ったアメリカの警官の3割が「時間が減った」と答えた。」",
+      "lines_hash": "af09331b19e4"
+    },
+    {
+      "scene_id": 3,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 7,
+      "ken_burns": "gentle_zoom",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "でも記録では、報告書を開いて出すまでの時間は縮んでなかった。",
+          "expression": "doubt",
+          "reference_index": 1,
+          "t0": 0.0,
+          "dur": 3.32,
+          "cards": [
+            {
+              "text": "でも記録では、報告書を開いて出すまでの",
+              "start": 0.0,
+              "end": 2.1
+            },
+            {
+              "text": "時間は縮んでなかった。",
+              "start": 2.25,
+              "end": 3.41
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "沙織「でも記録では、報告書を開いて出すまでの時間は縮んでなかった。」",
+      "lines_hash": "6730b141836b"
+    },
+    {
+      "scene_id": 4,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 9,
+      "ken_burns": "zoom_out",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "その食い違い、どこから来たの？",
+          "expression": "thinking",
+          "t0": 0.0,
+          "dur": 1.5,
+          "cards": [
+            {
+              "text": "その食い違い、どこから来たの？",
+              "start": 0.0,
+              "end": 1.5
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "沙織「その食い違い、どこから来たの？」",
+      "lines_hash": "147c49289cbd"
+    },
+    {
+      "scene_id": 5,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 11,
+      "ken_burns": "zoom_out",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "本当に時間が浮く使い方は、どこまで分かってきた？",
+          "expression": "thinking",
+          "tag": "question",
+          "t0": 0.0,
+          "dur": 3.0,
+          "cards": [
+            {
+              "text": "本当に時間が浮く使い方は、どこまで分かってきた？",
+              "start": 0.0,
+              "end": 3.0
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "大輔「本当に時間が浮く使い方は、どこまで分かってきた？」",
+      "lines_hash": "1499f70db881"
+    },
+    {
+      "scene_id": 6,
+      "type": "setup",
+      "bgm_role": "intro",
+      "image_asset": "base_cafe_b",
+      "ken_burns": "zoom_out",
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 2,
+          "image_asset": "photos/kl067_S06_b",
+          "real_photo": true
+        },
+        {
+          "from_line": 4,
+          "source_card": {
+            "kind": "column",
+            "source": "アリゾナ州立大学の研究者の解説記事（The Conversation、2026年12月1日）",
+            "quote": "Axon says Draft One can cut report-writing time by 50%.",
+            "quote_type": "原文",
+            "highlight": "by 50%",
+            "items": [
+              "アクソン: 警官の体につけるカメラの会社",
+              "下書きAI（Draft One）: 録った音声から文章を書く",
+              "会社の言い分: 書く時間が半分に"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 8,
+          "recap_card": {
+            "title": "今日の問い",
+            "badge": "今日の問い",
+            "items": [
+              "AIで書類が「速くなった気がする」",
+              "本当に時間が浮く使い方は",
+              "どこまで分かってきた？"
+            ]
+          }
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "今日の話は、AIに書類の下書きをさせると、本当に仕事が速くなるか。",
+          "expression": "neutral",
+          "t0": 0.0,
+          "dur": 5.02,
+          "cards": [
+            {
+              "text": "今日の話は、AIに書類の下書きをさせると、",
+              "start": 0.0,
+              "end": 3.16
+            },
+            {
+              "text": "本当に仕事が速くなるか。",
+              "start": 3.31,
+              "end": 5.08
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "材料は、アメリカの警察。事件や通報のあとに、警官が何があったかを書く、報告書という書類があるの。",
+          "expression": "neutral",
+          "reference_index": 0,
+          "t0": 5.3,
+          "dur": 6.66,
+          "cards": [
+            {
+              "text": "材料は、アメリカの警察。",
+              "start": 0.0,
+              "end": 1.7
+            },
+            {
+              "text": "事件や通報のあとに、",
+              "start": 1.7,
+              "end": 3.11
+            },
+            {
+              "text": "警官が何があったかを書く、報告書という",
+              "start": 3.26,
+              "end": 5.78
+            },
+            {
+              "text": "書類があるの。",
+              "start": 5.93,
+              "end": 6.86
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "その報告書の文章を、AIが下書きする。アクソンという、警官の体につけるカメラを作っている会社のAIで、カメラが録った音声から書く。",
+          "expression": "excited",
+          "reference_index": 0,
+          "t0": 12.24,
+          "dur": 9.69,
+          "cards": [
+            {
+              "text": "その報告書の文章を、AIが下書きする。",
+              "start": 0.0,
+              "end": 2.9
+            },
+            {
+              "text": "アクソンという、警官の体につけるカメラを",
+              "start": 3.05,
+              "end": 5.89
+            },
+            {
+              "text": "作っている会社のAIで、カメラが録った",
+              "start": 6.04,
+              "end": 8.74
+            },
+            {
+              "text": "音声から書く。",
+              "start": 8.89,
+              "end": 9.89
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "アクソンは、書く時間が半分になると言ってる。今月、アメリカのアリゾナ州立大学の研究者が、そこを確かめた研究をいくつかまとめて、ネットの解説記事に書いた。",
+          "expression": "neutral",
+          "reference_index": 0,
+          "t0": 22.21,
+          "dur": 9.45,
+          "cards": [
+            {
+              "text": "アクソンは、",
+              "start": 0.0,
+              "end": 0.75
+            },
+            {
+              "text": "書く時間が半分になると言ってる。今月、",
+              "start": 0.75,
+              "end": 3.11
+            },
+            {
+              "text": "アメリカのアリゾナ州立大学の研究者が、",
+              "start": 3.11,
+              "end": 5.47
+            },
+            {
+              "text": "そこを確かめた研究をいくつかまとめて、",
+              "start": 5.47,
+              "end": 7.83
+            },
+            {
+              "text": "ネットの解説記事に書いた。",
+              "start": 7.83,
+              "end": 9.45
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "その研究者が、自分で実験したの？",
+          "expression": "thinking",
+          "t0": 31.94,
+          "dur": 2.85,
+          "cards": [
+            {
+              "text": "その研究者が、自分で実験したの？",
+              "start": 0.0,
+              "end": 2.85
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ううん。実験をしたのは、別の研究者たち。今日は、その解説記事と、実験の中身を見ていく。",
+          "expression": "neutral",
+          "reference_index": 0,
+          "t0": 35.07,
+          "dur": 5.88,
+          "cards": [
+            {
+              "text": "ううん。実験をしたのは、別の研究者たち。",
+              "start": 0.2,
+              "end": 2.87
+            },
+            {
+              "text": "今日は、その解説記事と、",
+              "start": 3.02,
+              "end": 4.62
+            },
+            {
+              "text": "実験の中身を見ていく。",
+              "start": 4.62,
+              "end": 6.08
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "このあと出てくる実験の警察では、報告書1件に、平均で1時間近くかかってたんだって。それが縮んだら、大きいよね。",
+          "expression": "excited",
+          "reference_index": 0,
+          "t0": 41.23,
+          "dur": 8.39,
+          "cards": [
+            {
+              "text": "このあと出てくる実験の警察では、",
+              "start": 0.0,
+              "end": 2.35
+            },
+            {
+              "text": "報告書1件に、",
+              "start": 2.5,
+              "end": 3.53
+            },
+            {
+              "text": "平均で1時間近くかかってたんだって。",
+              "start": 3.53,
+              "end": 6.18
+            },
+            {
+              "text": "それが縮んだら、大きいよね。",
+              "start": 6.33,
+              "end": 8.55
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "今日の問いはこれ。AIで書類が「速くなった気がする」。本当に時間が浮く使い方は、どこまで分かってきた？",
+          "expression": "neutral",
+          "t0": 49.9,
+          "dur": 7.03,
+          "cards": [
+            {
+              "text": "今日の問いはこれ。AIで書類が「速くなった",
+              "start": 0.0,
+              "end": 2.97
+            },
+            {
+              "text": "気がする」。本当に時間が浮く使い方は、",
+              "start": 3.12,
+              "end": 5.63
+            },
+            {
+              "text": "どこまで分かってきた？",
+              "start": 5.78,
+              "end": 7.23
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "最後に、4つの札で見立てを出すね。もうすぐ来る、3年はかかる、根拠待ち、まだ眉唾。",
+          "expression": "neutral",
+          "t0": 57.21,
+          "dur": 8.28,
+          "cards": [
+            {
+              "text": "最後に、4つの札で見立てを出すね。",
+              "start": 0.0,
+              "end": 2.55
+            },
+            {
+              "text": "もうすぐ来る、3年はかかる、根拠待ち、",
+              "start": 2.7,
+              "end": 7.42
+            },
+            {
+              "text": "まだ眉唾。",
+              "start": 7.57,
+              "end": 8.48
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "根拠待ちは、ダメという意味じゃない。決めるには資料が足りない、という札。",
+          "expression": "neutral",
+          "t0": 65.77,
+          "dur": 5.02,
+          "cards": [
+            {
+              "text": "根拠待ちは、ダメという意味じゃない。",
+              "start": 0.0,
+              "end": 2.43
+            },
+            {
+              "text": "決めるには資料が足りない、という札。",
+              "start": 2.58,
+              "end": 5.22
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕の予想。AIが文章を書いてくれるんだから、報告書の時間は、宣伝どおり半分近くまで減ってる。日報や見積でも、同じことが起きると見てる。",
+          "expression": "excited",
+          "react": "doubt",
+          "tag": "prediction",
+          "t0": 71.07,
+          "dur": 9.52,
+          "cards": [
+            {
+              "text": "僕の予想。AIが文章を書いてくれるんだから、",
+              "start": 0.0,
+              "end": 3.03
+            },
+            {
+              "text": "報告書の時間は、",
+              "start": 3.18,
+              "end": 4.35
+            },
+            {
+              "text": "宣伝どおり半分近くまで減ってる。",
+              "start": 4.35,
+              "end": 6.68
+            },
+            {
+              "text": "日報や見積でも、同じことが起きると見てる。",
+              "start": 6.83,
+              "end": 9.72
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私の予想は、体感ほどは浮いてない。速くなった気がする、には、たぶん気のせいが混ざってる。本物なら私も使いたいから、確かめたいのは、実際に測った時間の方。",
+          "expression": "thinking",
+          "tag": "prediction",
+          "t0": 80.87,
+          "dur": 10.34,
+          "cards": [
+            {
+              "text": "私の予想は、体感ほどは浮いてない。",
+              "start": 0.0,
+              "end": 2.42
+            },
+            {
+              "text": "速くなった気がする、には、たぶん気のせいが",
+              "start": 2.57,
+              "end": 5.3
+            },
+            {
+              "text": "混ざってる。本物なら私も使いたいから、",
+              "start": 5.45,
+              "end": 7.92
+            },
+            {
+              "text": "確かめたいのは、実際に測った時間の方。",
+              "start": 8.07,
+              "end": 10.54
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "大輔「今日の話は、AIに書類の下書きをさせると、本当に仕事が速くなるか。」\n沙織「材料は、アメリカの警察。事件や通報のあとに、警官が何があったかを書く、報告書という書類があるの。」\n大輔「その報告書の文章を、AIが下書きする。アクソンという、警官の体につけるカメラを作っている会社のAIで、カメラが録った音声から書く。」\n沙織「アクソンは、書く時間が半分になると言ってる。今月、アメリカのアリゾナ州立大学の研究者が、そこを確かめた研究をいくつかまとめて、ネットの解説記事に書いた。」\n大輔「その研究者が、自分で実験したの？」\n沙織「ううん。実験をしたのは、別の研究者たち。今日は、その解説記事と、実験の中身を見ていく。」\n大輔「このあと出てくる実験の警察では、報告書1件に、平均で1時間近くかかってたんだって。それが縮んだら、大きいよね。」\n沙織「今日の問いはこれ。AIで書類が「速くなった気がする」。本当に時間が浮く使い方は、どこまで分かってきた？」\n大輔「最後に、4つの札で見立てを出すね。もうすぐ来る、3年はかかる、根拠待ち、まだ眉唾。」\n沙織「根拠待ちは、ダメという意味じゃない。決めるには資料が足りない、という札。」\n大輔「僕の予想。AIが文章を書いてくれるんだから、報告書の時間は、宣伝どおり半分近くまで減ってる。日報や見積でも、同じことが起きると見てる。」\n沙織「私の予想は、体感ほどは浮いてない。速くなった気がする、には、たぶん気のせいが混ざってる。本物なら私も使いたいから、確かめたいのは、実際に測った時間の方。」\n［画面の資料カード］アリゾナ州立大学の研究者の解説記事（The Conversation、2026年12月1日） 「Axon says Draft One can cut report-writing time by 50%.」（原文） ・アクソン: 警官の体につけるカメラの会社 ・下書きAI（Draft One）: 録った音声から文章を書く ・会社の言い分: 書く時間が半分に\n［画面のまとめカード（今日の問い）］今日の問い ・AIで書類が「速くなった気がする」 ・本当に時間が浮く使い方は ・どこまで分かってきた？",
+      "lines_hash": "9b2934884095"
+    },
+    {
+      "scene_id": 7,
+      "type": "paper",
+      "round": 1,
+      "round_title": "「速くなった」は、記録でも本当？",
+      "bgm_role": "main",
+      "image_asset": "photos/kl067_S07",
+      "real_photo": true,
+      "ken_burns": "gentle_zoom",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "警察がAIに期待してるのは、書類の時間を減らして、その分を見回りに回すこと。僕が見たいのは、その先。日報も、見積も、点検の記録も、下書きはAIに任せて、人は現場にいられる。",
+          "expression": "excited",
+          "tag": "use_case",
+          "reference_index": 1,
+          "t0": 0.0,
+          "dur": 13.55,
+          "cards": [
+            {
+              "text": "警察がAIに期待してるのは、",
+              "start": 0.0,
+              "end": 2.1
+            },
+            {
+              "text": "書類の時間を減らして、",
+              "start": 2.25,
+              "end": 3.9
+            },
+            {
+              "text": "その分を見回りに回すこと。",
+              "start": 3.9,
+              "end": 5.85
+            },
+            {
+              "text": "僕が見たいのは、その先。日報も、見積も、",
+              "start": 6.0,
+              "end": 9.25
+            },
+            {
+              "text": "点検の記録も、下書きはAIに任せて、",
+              "start": 9.4,
+              "end": 12.1
+            },
+            {
+              "text": "人は現場にいられる。",
+              "start": 12.25,
+              "end": 13.75
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そのためには、まず本当に時間が減るか。解説記事が最初に取り上げたのは、アメリカの、ある市の警察でやった実験。",
+          "expression": "neutral",
+          "reference_index": 0,
+          "t0": 13.83,
+          "dur": 7.24,
+          "cards": [
+            {
+              "text": "そのためには、まず本当に時間が減るか。",
+              "start": 0.0,
+              "end": 2.5
+            },
+            {
+              "text": "解説記事が最初に取り上げたのは、",
+              "start": 2.79,
+              "end": 4.85
+            },
+            {
+              "text": "アメリカの、ある市の警察でやった実験。",
+              "start": 5.0,
+              "end": 7.44
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "2024年に、警官85人を、くじで2組に分けた。片方だけがAIを使う。どちらに入るかを偶然で決めるから、AIありとなしで時間が違ったら、AIのおかげと言える。",
+          "expression": "neutral",
+          "reference_index": 1,
+          "t0": 21.29,
+          "dur": 11.61,
+          "cards": [
+            {
+              "text": "2024年に、警官85人を、",
+              "start": 0.0,
+              "end": 2.15
+            },
+            {
+              "text": "くじで2組に分けた。片方だけがAIを使う。",
+              "start": 2.3,
+              "end": 5.23
+            },
+            {
+              "text": "どちらに入るかを偶然で決めるから、",
+              "start": 5.38,
+              "end": 7.75
+            },
+            {
+              "text": "AIありとなしで時間が違ったら、",
+              "start": 7.9,
+              "end": 10.13
+            },
+            {
+              "text": "AIのおかげと言える。",
+              "start": 10.28,
+              "end": 11.81
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "時間は、どうやって測ったの？",
+          "expression": "thinking",
+          "t0": 33.18,
+          "dur": 2.27,
+          "cards": [
+            {
+              "text": "時間は、どうやって測ったの？",
+              "start": 0.0,
+              "end": 2.27
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "警察の記録システムに、新しい報告書を開いた時刻と、上司の確認に出した時刻が残る。開いてから出すまでの時間を、報告書755件で測った。",
+          "expression": "neutral",
+          "reference_index": 1,
+          "t0": 35.73,
+          "dur": 9.75,
+          "cards": [
+            {
+              "text": "警察の記録システムに、",
+              "start": 0.0,
+              "end": 1.55
+            },
+            {
+              "text": "新しい報告書を開いた時刻と、",
+              "start": 1.55,
+              "end": 3.52
+            },
+            {
+              "text": "上司の確認に出した時刻が残る。",
+              "start": 3.67,
+              "end": 5.79
+            },
+            {
+              "text": "開いてから出すまでの時間を、",
+              "start": 5.94,
+              "end": 7.94
+            },
+            {
+              "text": "報告書755件で測った。",
+              "start": 8.09,
+              "end": 9.95
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "大輔「警察がAIに期待してるのは、書類の時間を減らして、その分を見回りに回すこと。僕が見たいのは、その先。日報も、見積も、点検の記録も、下書きはAIに任せて、人は現場にいられる。」\n沙織「そのためには、まず本当に時間が減るか。解説記事が最初に取り上げたのは、アメリカの、ある市の警察でやった実験。」\n沙織「2024年に、警官85人を、くじで2組に分けた。片方だけがAIを使う。どちらに入るかを偶然で決めるから、AIありとなしで時間が違ったら、AIのおかげと言える。」\n大輔「時間は、どうやって測ったの？」\n沙織「警察の記録システムに、新しい報告書を開いた時刻と、上司の確認に出した時刻が残る。開いてから出すまでの時間を、報告書755件で測った。」",
+      "lines_hash": "2e59f98f15e9"
+    },
+    {
+      "scene_id": 8,
+      "type": "check",
+      "round": 1,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "paper",
+            "source": "くじの実験の論文（Journal of Experimental Criminology、2024年）",
+            "quote": "AI assistance did not significantly affect the duration of writing police reports.",
+            "quote_type": "原文",
+            "highlight": "did not significantly affect",
+            "items": [
+              "警官85人をくじで2組に（AIあり42人・なし43人）",
+              "報告書755件、開いてから確認に回すまでを測った",
+              "前後1年分・6,084件でも同じ（くじとは別）"
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 5,
+          "chart": {
+            "kind": "bar",
+            "title": "AIを使う組「時間はどうなった？」（答えた24人）",
+            "unit": "人",
+            "highlight": 0,
+            "source": "実験のあとのアンケートの論文（2025年）表2",
+            "reference_index": 2,
+            "items": [
+              {
+                "label": "減った",
+                "value": 7
+              },
+              {
+                "label": "変わらない",
+                "value": 16
+              },
+              {
+                "label": "増えた",
+                "value": 1
+              }
+            ]
+          },
+          "reference_index": 2
+        },
+        {
+          "from_line": 8,
+          "source_card": {
+            "kind": "paper",
+            "source": "実験のあとのアンケートの論文（2025年）",
+            "quote": "officers' subjective assessments primarily reflect the time spent drafting narratives",
+            "quote_type": "原文",
+            "highlight": "time spent drafting narratives",
+            "items": [
+              "研究者の見立て",
+              "感じていたのは、文章を書く時間かもしれない",
+              "開く・入力・直す・出すまでの全体ではなく"
+            ]
+          },
+          "reference_index": 2
+        },
+        {
+          "from_line": 9,
+          "source_card": {
+            "kind": "column",
+            "source": "アリゾナ州立大学の研究者の解説記事（2026年12月1日）",
+            "quote": "officers piloting it had to write as little as 10% of police report narratives themselves",
+            "quote_type": "原文",
+            "highlight": "as little as 10%",
+            "items": [
+              "ミシガン州の別の警察で試したとき",
+              "自分で書いた文章は、うまくいったときで1割"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 10,
+          "recap_card": {
+            "title": "体感と記録の食い違い",
+            "items": [
+              "体感：軽くなったのは文章の時間（見立て）",
+              "記録：報告書を開いてから出すまでの、1件の全体",
+              "分けて測れば、同じ物差しで比べられる"
+            ]
+          }
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "結果は、AIを使っても、報告書1件にかかる時間は変わらなかった。くじの実験とは別に、AIを入れる前と後の報告書、6千件ほどで比べ直しても、同じだった。",
+          "expression": "doubt",
+          "tag": "weakness",
+          "reference_index": 1,
+          "t0": 0.0,
+          "dur": 11.52,
+          "cards": [
+            {
+              "text": "結果は、AIを使っても、報告書1件にかかる",
+              "start": 0.0,
+              "end": 3.3
+            },
+            {
+              "text": "時間は変わらなかった。くじの実験とは別に、",
+              "start": 3.45,
+              "end": 6.55
+            },
+            {
+              "text": "AIを入れる前と後の報告書、",
+              "start": 6.7,
+              "end": 8.77
+            },
+            {
+              "text": "6千件ほどで比べ直しても、同じだった。",
+              "start": 8.92,
+              "end": 11.72
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "平均で見ても、縮まなかったってこと？",
+          "expression": "surprised",
+          "t0": 11.8,
+          "dur": 2.98,
+          "cards": [
+            {
+              "text": "平均で見ても、縮まなかったってこと？",
+              "start": 0.0,
+              "end": 2.98
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そう。少しの違いはあっても、偶然で説明できる大きさ。解説記事によると、この警察は、その後、時間が減らないとして、使うのをやめた。",
+          "expression": "neutral",
+          "reference_index": 0,
+          "t0": 15.06,
+          "dur": 9.04,
+          "cards": [
+            {
+              "text": "そう。少しの違いはあっても、",
+              "start": 0.0,
+              "end": 1.88
+            },
+            {
+              "text": "偶然で説明できる大きさ。解説記事によると、",
+              "start": 2.03,
+              "end": 5.05
+            },
+            {
+              "text": "この警察は、その後、時間が減らないとして、",
+              "start": 5.2,
+              "end": 8.02
+            },
+            {
+              "text": "使うのをやめた。",
+              "start": 8.17,
+              "end": 9.24
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "でも、待って。使った警官は、速くなったと感じてたんでしょ？",
+          "expression": "thinking",
+          "t0": 24.38,
+          "dur": 3.77,
+          "cards": [
+            {
+              "text": "でも、待って。使った警官は、",
+              "start": 0.0,
+              "end": 1.95
+            },
+            {
+              "text": "速くなったと感じてたんでしょ？",
+              "start": 2.1,
+              "end": 3.97
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "実験をした研究者たちは、そのあと、アンケートもとってる。AIを使う組で、この質問に答えた24人のうち、時間が減ったと答えたのは7人。3割ほど。",
+          "expression": "neutral",
+          "reference_index": 2,
+          "t0": 28.43,
+          "dur": 10.18,
+          "cards": [
+            {
+              "text": "実験をした研究者たちは、そのあと、",
+              "start": 0.0,
+              "end": 2.33
+            },
+            {
+              "text": "アンケートもとってる。AIを使う組で、",
+              "start": 2.48,
+              "end": 5.08
+            },
+            {
+              "text": "この質問に答えた24人のうち、",
+              "start": 5.23,
+              "end": 7.31
+            },
+            {
+              "text": "時間が減ったと答えたのは7人。3割ほど。",
+              "start": 7.46,
+              "end": 10.38
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "減ったと答えた7人は、どれくらい減ったと感じてたの？",
+          "expression": "thinking",
+          "t0": 38.89,
+          "dur": 3.29,
+          "cards": [
+            {
+              "text": "減ったと答えた7人は、どれくらい減ったと",
+              "start": 0.0,
+              "end": 2.62
+            },
+            {
+              "text": "感じてたの？",
+              "start": 2.77,
+              "end": 3.49
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "その7人の平均で、4割ほど減った、と答えてる。でも、記録に残った時刻で測ると、1件の時間は変わってない。これが、体感と記録の食い違い。",
+          "expression": "doubt",
+          "reference_index": 2,
+          "t0": 42.46,
+          "dur": 10.94,
+          "cards": [
+            {
+              "text": "その7人の平均で、4割ほど減った、",
+              "start": 0.0,
+              "end": 3.19
+            },
+            {
+              "text": "と答えてる。でも、",
+              "start": 3.34,
+              "end": 4.69
+            },
+            {
+              "text": "記録に残った時刻で測ると、",
+              "start": 4.69,
+              "end": 6.64
+            },
+            {
+              "text": "1件の時間は変わってない。これが、",
+              "start": 6.79,
+              "end": 9.34
+            },
+            {
+              "text": "体感と記録の食い違い。",
+              "start": 9.49,
+              "end": 11.14
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "その食い違いについて、実験をした研究者たちは、こう見てる。警官が速くなったと感じていたのは、文章を書く時間かもしれない。報告書を開いて、入力して、直して、出すまでの全体じゃなくて。",
+          "expression": "excited",
+          "reference_index": 2,
+          "t0": 53.68,
+          "dur": 13.17,
+          "cards": [
+            {
+              "text": "その食い違いについて、",
+              "start": 0.0,
+              "end": 1.54
+            },
+            {
+              "text": "実験をした研究者たちは、",
+              "start": 1.54,
+              "end": 3.21
+            },
+            {
+              "text": "こう見てる。",
+              "start": 3.36,
+              "end": 4.2
+            },
+            {
+              "text": "警官が速くなったと感じていたのは、",
+              "start": 4.2,
+              "end": 6.57
+            },
+            {
+              "text": "文章を書く時間かもしれない。",
+              "start": 6.72,
+              "end": 8.8
+            },
+            {
+              "text": "報告書を開いて、入力して、直して、",
+              "start": 8.95,
+              "end": 11.4
+            },
+            {
+              "text": "出すまでの全体じゃなくて。",
+              "start": 11.55,
+              "end": 13.37
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "解説記事は、ミシガン州の別の警察で、このAIを試したときの話も紹介してる。試した警官が自分で書いた文章は、うまくいったときで、全体の1割ほど。残りは、AIの下書きだった。",
+          "expression": "excited",
+          "reference_index": 0,
+          "t0": 67.07,
+          "dur": 13.05,
+          "cards": [
+            {
+              "text": "解説記事は、ミシガン州の別の警察で、",
+              "start": 0.0,
+              "end": 2.64
+            },
+            {
+              "text": "このAIを試したときの話も紹介してる。",
+              "start": 2.79,
+              "end": 5.57
+            },
+            {
+              "text": "試した警官が自分で書いた文章は、",
+              "start": 5.72,
+              "end": 8.08
+            },
+            {
+              "text": "うまくいったときで、全体の1割ほど。",
+              "start": 8.23,
+              "end": 10.87
+            },
+            {
+              "text": "残りは、AIの下書きだった。",
+              "start": 11.02,
+              "end": 13.07
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "……そうか。研究者たちの見立てどおりなら、速くなった気がする、は全部が気のせいじゃない。軽くなったのは文章の部分で、記録の時刻が測っていたのは、1件の全体。そこは、私の読みが粗かった。ただ、文章の部分だけの時間は、この実験の記録には出てこない。",
+          "expression": "convinced",
+          "pause": 0.4,
+          "tag": "turn",
+          "t0": 80.52,
+          "dur": 16.87,
+          "cards": [
+            {
+              "text": "……そうか。研究者たちの見立てどおりなら、",
+              "start": 0.0,
+              "end": 2.75
+            },
+            {
+              "text": "速くなった気がする、",
+              "start": 2.9,
+              "end": 4.21
+            },
+            {
+              "text": "は全部が気のせいじゃない。",
+              "start": 4.21,
+              "end": 5.91
+            },
+            {
+              "text": "軽くなったのは文章の部分で、",
+              "start": 6.06,
+              "end": 7.89
+            },
+            {
+              "text": "記録の時刻が測っていたのは、1件の全体。",
+              "start": 8.04,
+              "end": 10.68
+            },
+            {
+              "text": "そこは、私の読みが粗かった。ただ、",
+              "start": 10.83,
+              "end": 13.23
+            },
+            {
+              "text": "文章の部分だけの時間は、この実験の記録には",
+              "start": 13.38,
+              "end": 16.13
+            },
+            {
+              "text": "出てこない。",
+              "start": 16.28,
+              "end": 17.07
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、文章を書く時間と、書類1件の全体の時間を、分けて測ればいい。そうすれば、体感と記録を、同じ物差しで比べられる。",
+          "expression": "excited",
+          "tag": "workaround",
+          "t0": 97.67,
+          "dur": 9.45,
+          "cards": [
+            {
+              "text": "だったら、文章を書く時間と、",
+              "start": 0.0,
+              "end": 2.28
+            },
+            {
+              "text": "書類1件の全体の時間を、分けて測ればいい。",
+              "start": 2.43,
+              "end": 5.69
+            },
+            {
+              "text": "そうすれば、体感と記録を、",
+              "start": 5.84,
+              "end": 7.82
+            },
+            {
+              "text": "同じ物差しで比べられる。",
+              "start": 7.82,
+              "end": 9.65
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "AIの下書きで、文章を書く部分は軽くなる。使った人の体感も、ミシガン州の警察の例も、同じ向きを指してる。",
+          "expression": "convinced",
+          "tag": "hope",
+          "reference_index": 0,
+          "t0": 107.34,
+          "dur": 7.89,
+          "cards": [
+            {
+              "text": "AIの下書きで、文章を書く部分は軽くなる。",
+              "start": 0.0,
+              "end": 3.26
+            },
+            {
+              "text": "使った人の体感も、ミシガン州の警察の例も、",
+              "start": 3.41,
+              "end": 6.48
+            },
+            {
+              "text": "同じ向きを指してる。",
+              "start": 6.63,
+              "end": 8.09
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "沙織「結果は、AIを使っても、報告書1件にかかる時間は変わらなかった。くじの実験とは別に、AIを入れる前と後の報告書、6千件ほどで比べ直しても、同じだった。」\n大輔「平均で見ても、縮まなかったってこと？」\n沙織「そう。少しの違いはあっても、偶然で説明できる大きさ。解説記事によると、この警察は、その後、時間が減らないとして、使うのをやめた。」\n大輔「でも、待って。使った警官は、速くなったと感じてたんでしょ？」\n沙織「実験をした研究者たちは、そのあと、アンケートもとってる。AIを使う組で、この質問に答えた24人のうち、時間が減ったと答えたのは7人。3割ほど。」\n大輔「減ったと答えた7人は、どれくらい減ったと感じてたの？」\n沙織「その7人の平均で、4割ほど減った、と答えてる。でも、記録に残った時刻で測ると、1件の時間は変わってない。これが、体感と記録の食い違い。」\n大輔「その食い違いについて、実験をした研究者たちは、こう見てる。警官が速くなったと感じていたのは、文章を書く時間かもしれない。報告書を開いて、入力して、直して、出すまでの全体じゃなくて。」\n大輔「解説記事は、ミシガン州の別の警察で、このAIを試したときの話も紹介してる。試した警官が自分で書いた文章は、うまくいったときで、全体の1割ほど。残りは、AIの下書きだった。」\n沙織「……そうか。研究者たちの見立てどおりなら、速くなった気がする、は全部が気のせいじゃない。軽くなったのは文章の部分で、記録の時刻が測っていたのは、1件の全体。そこは、私の読みが粗かった。ただ、文章の部分だけの時間は、この実験の記録には出てこない。」\n大輔「だったら、文章を書く時間と、書類1件の全体の時間を、分けて測ればいい。そうすれば、体感と記録を、同じ物差しで比べられる。」\n大輔「AIの下書きで、文章を書く部分は軽くなる。使った人の体感も、ミシガン州の警察の例も、同じ向きを指してる。」\n［画面の資料カード］くじの実験の論文（Journal of Experimental Criminology、2024年） 「AI assistance did not significantly affect the duration of writing police reports.」（原文） ・警官85人をくじで2組に（AIあり42人・なし43人） ・報告書755件、開いてから確認に回すまでを測った ・前後1年分・6,084件でも同じ（くじとは別）\n［画面のグラフ］実験のあとのアンケートの論文（2025年）表2 AIを使う組「時間はどうなった？」（答えた24人） ・減った 7人 ・変わらない 16人 ・増えた 1人\n［画面の資料カード］実験のあとのアンケートの論文（2025年） 「officers' subjective assessments primarily reflect the time spent drafting narratives」（原文） ・研究者の見立て ・感じていたのは、文章を書く時間かもしれない ・開く・入力・直す・出すまでの全体ではなく\n［画面の資料カード］アリゾナ州立大学の研究者の解説記事（2026年12月1日） 「officers piloting it had to write as little as 10% of police report narratives themselves」（原文） ・ミシガン州の別の警察で試したとき ・自分で書いた文章は、うまくいったときで1割\n［画面のまとめカード（ふりかえり）］体感と記録の食い違い ・体感：軽くなったのは文章の時間（見立て） ・記録：報告書を開いてから出すまでの、1件の全体 ・分けて測れば、同じ物差しで比べられる",
+      "image_asset": "cards/kl067_S08_v1",
+      "lines_hash": "e5c675616f0c"
+    },
+    {
+      "scene_id": 9,
+      "type": "paper",
+      "round": 2,
+      "round_title": "時間は、どこに消えた？",
+      "bgm_role": "main",
+      "ken_burns": "zoom_out",
+      "image_prompt": "Inside an American police patrol car parked at dusk, seen from the back seat between the two front seats. A rugged laptop on a dashboard mount glows in the center of the frame, its screen filled with a long digital form: many small empty input boxes, rows of fields, drop-down menus and check boxes, and one larger blank text box at the bottom; all labels are abstract grey lines, no readable letters. Beside it on the console, a small black body-worn camera rests on a charging dock with a tiny green light. Through the windshield, a quiet American suburban street with streetlights coming on and a soft orange-blue sky. Calm, ordinary, slightly tired end-of-shift mood. Keep the laptop screen inside the central 60% of the frame, upper-middle. No people, no hands, no faces, no readable text, no logos, no police badges with letters.",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "文章の部分が軽くなるなら、次は、どこで使える？ 文章が中心の書類なら、1件の全体も速くなるはず。お客さんへの作業の報告や、点検で気づいたことを書く所見とか。",
+          "expression": "excited",
+          "tag": "use_case",
+          "t0": 0.0,
+          "dur": 13.19,
+          "cards": [
+            {
+              "text": "文章の部分が軽くなるなら、次は、",
+              "start": 0.0,
+              "end": 2.66
+            },
+            {
+              "text": "どこで使える？ 文章が中心の書類なら、",
+              "start": 2.81,
+              "end": 6.45
+            },
+            {
+              "text": "1件の全体も速くなるはず。お客さんへの",
+              "start": 6.6,
+              "end": 9.64
+            },
+            {
+              "text": "作業の報告や、",
+              "start": 9.79,
+              "end": 10.84
+            },
+            {
+              "text": "点検で気づいたことを書く所見とか。",
+              "start": 10.84,
+              "end": 13.39
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そこで、時間がどこに消えたか。実験をした研究者たちが、論文に見立てを書いてる。",
+          "expression": "neutral",
+          "reference_index": 1,
+          "t0": 13.47,
+          "dur": 5.05,
+          "cards": [
+            {
+              "text": "そこで、時間がどこに消えたか。",
+              "start": 0.0,
+              "end": 1.88
+            },
+            {
+              "text": "実験をした研究者たちが、",
+              "start": 2.03,
+              "end": 3.64
+            },
+            {
+              "text": "論文に見立てを書いてる。",
+              "start": 3.64,
+              "end": 5.25
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "報告書は、文章だけじゃないの。話を聞いた人を、一人ずつ入力する。被害にあった人、見ていた人、疑われている人。押収した物や証拠も、一つずつ入力する。",
+          "expression": "neutral",
+          "tag": "barrier",
+          "reference_index": 1,
+          "t0": 18.74,
+          "dur": 11.54,
+          "cards": [
+            {
+              "text": "報告書は、文章だけじゃないの。",
+              "start": 0.0,
+              "end": 2.25
+            },
+            {
+              "text": "話を聞いた人を、一人ずつ入力する。",
+              "start": 2.4,
+              "end": 4.95
+            },
+            {
+              "text": "被害にあった人、見ていた人、",
+              "start": 5.1,
+              "end": 7.22
+            },
+            {
+              "text": "疑われている人。押収した物や証拠も、",
+              "start": 7.42,
+              "end": 10.12
+            },
+            {
+              "text": "一つずつ入力する。",
+              "start": 10.27,
+              "end": 11.71
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "夕飯の支度で、野菜を切るのだけ速くなっても、買い物と片付けの時間は変わらない、みたいなことか。",
+          "expression": "thinking",
+          "t0": 30.56,
+          "dur": 6.93,
+          "cards": [
+            {
+              "text": "夕飯の支度で、",
+              "start": 0.0,
+              "end": 1.05
+            },
+            {
+              "text": "野菜を切るのだけ速くなっても、",
+              "start": 1.05,
+              "end": 3.3
+            },
+            {
+              "text": "買い物と片付けの時間は変わらない、",
+              "start": 3.45,
+              "end": 5.85
+            },
+            {
+              "text": "みたいなことか。",
+              "start": 6.0,
+              "end": 7.13
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そう。AIが速くするのは、文章の部分だけ。入力の作業は、そのまま残る。",
+          "expression": "neutral",
+          "reference_index": 1,
+          "t0": 37.77,
+          "dur": 5.24,
+          "cards": [
+            {
+              "text": "そう。AIが速くするのは、文章の部分だけ。",
+              "start": 0.0,
+              "end": 3.06
+            },
+            {
+              "text": "入力の作業は、そのまま残る。",
+              "start": 3.21,
+              "end": 5.37
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "大輔「文章の部分が軽くなるなら、次は、どこで使える？ 文章が中心の書類なら、1件の全体も速くなるはず。お客さんへの作業の報告や、点検で気づいたことを書く所見とか。」\n沙織「そこで、時間がどこに消えたか。実験をした研究者たちが、論文に見立てを書いてる。」\n沙織「報告書は、文章だけじゃないの。話を聞いた人を、一人ずつ入力する。被害にあった人、見ていた人、疑われている人。押収した物や証拠も、一つずつ入力する。」\n大輔「夕飯の支度で、野菜を切るのだけ速くなっても、買い物と片付けの時間は変わらない、みたいなことか。」\n沙織「そう。AIが速くするのは、文章の部分だけ。入力の作業は、そのまま残る。」",
+      "lines_hash": "adc19137f795"
+    },
+    {
+      "scene_id": 10,
+      "type": "check",
+      "round": 2,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "paper",
+            "source": "くじの実験の論文（2024年）考察",
+            "quote": "officers writing reports are typically required to complete a great deal of data entry",
+            "quote_type": "原文",
+            "highlight": "a great deal of data entry",
+            "items": [
+              "話を聞いた人を、一人ずつ入力",
+              "押収した物・証拠も、一つずつ入力",
+              "よくある事件には、もともとひな形の文"
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 3,
+          "source_card": {
+            "kind": "column",
+            "source": "アリゾナ州立大学の研究者の解説記事（2026年12月1日）",
+            "quote": "Instead, officers spent time correcting AI-generated drafts.",
+            "quote_type": "原文",
+            "highlight": "correcting AI-generated drafts",
+            "items": [
+              "AIの下書きを、警官が直す時間がかかった"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 6,
+          "source_card": {
+            "kind": "paper",
+            "source": "実験のあとのアンケートの論文（2025年）",
+            "quote": "Officers indicated AI was useful mainly for straightforward reports",
+            "quote_type": "原文",
+            "highlight": "mainly for straightforward reports",
+            "items": [
+              "困ったこと: 複雑な報告に弱い、細かいことが抜ける",
+              "AIを使ったのは、報告書の3件に1件ほど",
+              "4人に3人が、いつもの仕事に取り入れやすい"
+            ]
+          },
+          "reference_index": 2
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "文章の部分にも、事情があった。この警察では、よくある事件に、もともとひな形を使ってた。ひな形、つまり決まった言い回しの文ね。だから、AIの下書きに替えても、手間はあまり変わらなかったのかもしれない。",
+          "expression": "neutral",
+          "reference_index": 1,
+          "t0": 0.0,
+          "dur": 12.83,
+          "cards": [
+            {
+              "text": "文章の部分にも、事情があった。",
+              "start": 0.0,
+              "end": 1.83
+            },
+            {
+              "text": "この警察では、よくある事件に、",
+              "start": 1.98,
+              "end": 4.01
+            },
+            {
+              "text": "もともとひな形を使ってた。ひな形、",
+              "start": 4.16,
+              "end": 6.23
+            },
+            {
+              "text": "つまり決まった言い回しの文ね。だから、",
+              "start": 6.38,
+              "end": 8.7
+            },
+            {
+              "text": "AIの下書きに替えても、手間はあまり",
+              "start": 8.85,
+              "end": 11.05
+            },
+            {
+              "text": "変わらなかったのかもしれない。",
+              "start": 11.2,
+              "end": 13.03
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "文章のところも、もともと速く書けてたのか。",
+          "expression": "deflated",
+          "t0": 13.11,
+          "dur": 3.37,
+          "cards": [
+            {
+              "text": "文章のところも、もともと速く書けてたのか。",
+              "start": 0.0,
+              "end": 3.15
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それに、AIの下書きを直すのにも時間を使った、と解説記事にある。",
+          "expression": "neutral",
+          "reference_index": 0,
+          "t0": 16.76,
+          "dur": 3.91,
+          "cards": [
+            {
+              "text": "それに、",
+              "start": 0.0,
+              "end": 0.5
+            },
+            {
+              "text": "AIの下書きを直すのにも時間を使った、",
+              "start": 0.5,
+              "end": 2.9
+            },
+            {
+              "text": "と解説記事にある。",
+              "start": 3.05,
+              "end": 4.11
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ここで範囲を言っておくと、調べたのは、アメリカの1つの警察署の報告書だけ。日報や見積で同じかは、この研究では測っていない。",
+          "expression": "thinking",
+          "reference_index": 1,
+          "t0": 20.89,
+          "dur": 8.12,
+          "cards": [
+            {
+              "text": "ここで範囲を言っておくと、調べたのは、",
+              "start": 0.0,
+              "end": 2.44
+            },
+            {
+              "text": "アメリカの1つの警察署の報告書だけ。",
+              "start": 2.59,
+              "end": 4.9
+            },
+            {
+              "text": "日報や見積で同じかは、",
+              "start": 5.18,
+              "end": 6.59
+            },
+            {
+              "text": "この研究では測っていない。",
+              "start": 6.59,
+              "end": 8.26
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "じゃあ、どんな書類なら、AIが効くの？",
+          "expression": "thinking",
+          "t0": 29.29,
+          "dur": 2.79,
+          "cards": [
+            {
+              "text": "じゃあ、どんな書類なら、AIが効くの？",
+              "start": 0.0,
+              "end": 2.79
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "使った警官の答えが、ヒントになる。AIが役に立つのは、主に単純な報告書。複雑で長い事件には弱くて、細かいことが抜けたり、大きく直したりした。",
+          "expression": "neutral",
+          "reference_index": 2,
+          "t0": 32.36,
+          "dur": 9.51,
+          "cards": [
+            {
+              "text": "使った警官の答えが、ヒントになる。",
+              "start": 0.0,
+              "end": 2.2
+            },
+            {
+              "text": "AIが役に立つのは、主に単純な報告書。",
+              "start": 2.35,
+              "end": 4.85
+            },
+            {
+              "text": "複雑で長い事件には弱くて、",
+              "start": 5.1,
+              "end": 6.78
+            },
+            {
+              "text": "細かいことが抜けたり、",
+              "start": 6.78,
+              "end": 8.21
+            },
+            {
+              "text": "大きく直したりした。",
+              "start": 8.36,
+              "end": 9.65
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、単純な書類から使う。決まった流れの短い報告から始めて、1件の全体の時間が縮むかを測る。縮まない書類は、今までどおり人が書く。",
+          "expression": "excited",
+          "tag": "workaround",
+          "t0": 42.15,
+          "dur": 10.16,
+          "cards": [
+            {
+              "text": "だったら、単純な書類から使う。",
+              "start": 0.0,
+              "end": 2.26
+            },
+            {
+              "text": "決まった流れの短い報告から始めて、",
+              "start": 2.41,
+              "end": 4.87
+            },
+            {
+              "text": "1件の全体の時間が縮むかを測る。",
+              "start": 5.02,
+              "end": 7.46
+            },
+            {
+              "text": "縮まない書類は、今までどおり人が書く。",
+              "start": 7.61,
+              "end": 10.36
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "実際、AIを使ったのは、報告書の3件に1件ほど。警官も、使う書類を選んでたのね。",
+          "expression": "amused",
+          "reference_index": 2,
+          "t0": 52.59,
+          "dur": 5.81,
+          "cards": [
+            {
+              "text": "実際、AIを使ったのは、",
+              "start": 0.0,
+              "end": 1.7
+            },
+            {
+              "text": "報告書の3件に1件ほど。",
+              "start": 1.7,
+              "end": 3.4
+            },
+            {
+              "text": "警官も、使う書類を選んでたのね。",
+              "start": 3.55,
+              "end": 5.85
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "しかも、使った警官の4人に3人が、いつもの仕事に取り入れるのは簡単だった、と答えた。単純な書類なら役に立つ、と使った人自身が言ってる。",
+          "expression": "convinced",
+          "tag": "hope",
+          "reference_index": 2,
+          "t0": 58.68,
+          "dur": 9.92,
+          "cards": [
+            {
+              "text": "しかも、使った警官の4人に3人が、",
+              "start": 0.0,
+              "end": 2.6
+            },
+            {
+              "text": "いつもの仕事に取り入れるのは簡単だった、",
+              "start": 2.75,
+              "end": 5.58
+            },
+            {
+              "text": "と答えた。単純な書類なら役に立つ、",
+              "start": 5.73,
+              "end": 8.13
+            },
+            {
+              "text": "と使った人自身が言ってる。",
+              "start": 8.28,
+              "end": 10.12
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "沙織「文章の部分にも、事情があった。この警察では、よくある事件に、もともとひな形を使ってた。ひな形、つまり決まった言い回しの文ね。だから、AIの下書きに替えても、手間はあまり変わらなかったのかもしれない。」\n大輔「文章のところも、もともと速く書けてたのか。」\n沙織「それに、AIの下書きを直すのにも時間を使った、と解説記事にある。」\n沙織「ここで範囲を言っておくと、調べたのは、アメリカの1つの警察署の報告書だけ。日報や見積で同じかは、この研究では測っていない。」\n大輔「じゃあ、どんな書類なら、AIが効くの？」\n沙織「使った警官の答えが、ヒントになる。AIが役に立つのは、主に単純な報告書。複雑で長い事件には弱くて、細かいことが抜けたり、大きく直したりした。」\n大輔「だったら、単純な書類から使う。決まった流れの短い報告から始めて、1件の全体の時間が縮むかを測る。縮まない書類は、今までどおり人が書く。」\n沙織「実際、AIを使ったのは、報告書の3件に1件ほど。警官も、使う書類を選んでたのね。」\n大輔「しかも、使った警官の4人に3人が、いつもの仕事に取り入れるのは簡単だった、と答えた。単純な書類なら役に立つ、と使った人自身が言ってる。」\n［画面の資料カード］くじの実験の論文（2024年）考察 「officers writing reports are typically required to complete a great deal of data entry」（原文） ・話を聞いた人を、一人ずつ入力 ・押収した物・証拠も、一つずつ入力 ・よくある事件には、もともとひな形の文\n［画面の資料カード］アリゾナ州立大学の研究者の解説記事（2026年12月1日） 「Instead, officers spent time correcting AI-generated drafts.」（原文） ・AIの下書きを、警官が直す時間がかかった\n［画面の資料カード］実験のあとのアンケートの論文（2025年） 「Officers indicated AI was useful mainly for straightforward reports」（原文） ・困ったこと: 複雑な報告に弱い、細かいことが抜ける ・AIを使ったのは、報告書の3件に1件ほど ・4人に3人が、いつもの仕事に取り入れやすい",
+      "image_asset": "cards/kl067_S10_v1",
+      "lines_hash": "660fe44de2ef"
+    },
+    {
+      "scene_id": 11,
+      "type": "paper",
+      "round": 3,
+      "round_title": "上司の手間は減る？ 任せて大丈夫？",
+      "bgm_role": "main",
+      "ken_burns": "zoom_out",
+      "image_prompt": "A quiet American police station office at night where supervisors review reports: a long row of desks with three computer monitors glowing, each screen showing a generic document page with grey placeholder lines and a highlighted paragraph, no readable letters. Empty office chairs, a wall clock showing late evening, blinds on the windows with dark blue night outside, warm desk lamps, a coffee mug. Calm, focused, after-hours mood. Keep the monitors in the central 60% of the frame, upper-middle. No people, no hands, no faces, no readable text, no logos, no badges.",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "次は、警察署全体の時間。報告書を確かめる上司の側にも、いい知らせがある。同じ警察の上司へのアンケートで、提出が速くなった、質が上がった、と感じた人が、どちらも6割ほどいた。",
+          "expression": "excited",
+          "tag": "use_case",
+          "reference_index": 2,
+          "t0": 0.0,
+          "dur": 12.53,
+          "cards": [
+            {
+              "text": "次は、警察署全体の時間。報告書を確かめる",
+              "start": 0.0,
+              "end": 2.97
+            },
+            {
+              "text": "上司の側にも、いい知らせがある。",
+              "start": 3.12,
+              "end": 5.34
+            },
+            {
+              "text": "同じ警察の上司へのアンケートで、",
+              "start": 5.49,
+              "end": 7.71
+            },
+            {
+              "text": "提出が速くなった、質が上がった、",
+              "start": 7.86,
+              "end": 10.08
+            },
+            {
+              "text": "と感じた人が、どちらも6割ほどいた。",
+              "start": 10.23,
+              "end": 12.73
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "報告書のできがよくなって、上司の差し戻しが減れば、警官が書く1件の時間は同じでも、警察署全体では時間が浮く。実験をした研究者たちも、そう書いてる。",
+          "expression": "excited",
+          "reference_index": 1,
+          "t0": 12.75,
+          "dur": 9.91,
+          "cards": [
+            {
+              "text": "報告書のできがよくなって、",
+              "start": 0.0,
+              "end": 1.68
+            },
+            {
+              "text": "上司の差し戻しが減れば、",
+              "start": 1.68,
+              "end": 3.24
+            },
+            {
+              "text": "警官が書く1件の時間は同じでも、",
+              "start": 3.39,
+              "end": 5.66
+            },
+            {
+              "text": "警察署全体では時間が浮く。",
+              "start": 5.81,
+              "end": 7.49
+            },
+            {
+              "text": "実験をした研究者たちも、",
+              "start": 7.49,
+              "end": 9.05
+            },
+            {
+              "text": "そう書いてる。",
+              "start": 9.2,
+              "end": 10.11
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "書いてるけど、まだ確かめていない、とも書いてる。感じた、と、測った、は別。",
+          "expression": "doubt",
+          "reference_index": 2,
+          "t0": 22.94,
+          "dur": 4.82,
+          "cards": [
+            {
+              "text": "書いてるけど、まだ確かめていない、",
+              "start": 0.0,
+              "end": 2.15
+            },
+            {
+              "text": "とも書いてる。感じた、と、測った、は別。",
+              "start": 2.3,
+              "end": 5.02
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それに、確かめる側にも壁がある。同じ研究者たちの、まだ専門家の審査を受ける前の研究だけど、ベテランの上司90人ほどに、AIの下書きが混ざった報告書を読んでもらった。",
+          "expression": "neutral",
+          "reference_index": 0,
+          "t0": 27.98,
+          "dur": 10.19,
+          "cards": [
+            {
+              "text": "それに、確かめる側にも壁がある。",
+              "start": 0.0,
+              "end": 1.9
+            },
+            {
+              "text": "同じ研究者たちの、まだ専門家の審査を受ける",
+              "start": 2.05,
+              "end": 4.73
+            },
+            {
+              "text": "前の研究だけど、ベテランの上司90人ほどに、",
+              "start": 4.88,
+              "end": 7.51
+            },
+            {
+              "text": "AIの下書きが混ざった",
+              "start": 7.66,
+              "end": 8.97
+            },
+            {
+              "text": "報告書を読んでもらった。",
+              "start": 8.97,
+              "end": 10.39
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "大輔「次は、警察署全体の時間。報告書を確かめる上司の側にも、いい知らせがある。同じ警察の上司へのアンケートで、提出が速くなった、質が上がった、と感じた人が、どちらも6割ほどいた。」\n大輔「報告書のできがよくなって、上司の差し戻しが減れば、警官が書く1件の時間は同じでも、警察署全体では時間が浮く。実験をした研究者たちも、そう書いてる。」\n沙織「書いてるけど、まだ確かめていない、とも書いてる。感じた、と、測った、は別。」\n沙織「それに、確かめる側にも壁がある。同じ研究者たちの、まだ専門家の審査を受ける前の研究だけど、ベテランの上司90人ほどに、AIの下書きが混ざった報告書を読んでもらった。」",
+      "lines_hash": "fcc14aa5fbda"
+    },
+    {
+      "scene_id": 12,
+      "type": "check",
+      "round": 3,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "column",
+            "source": "アリゾナ州立大学の研究者の解説記事（2026年12月1日）",
+            "quote": "They could not tell which had been written with artificial intelligence",
+            "quote_type": "原文",
+            "highlight": "could not tell",
+            "items": [
+              "上司92人が報告書80件を採点（うち20件がAI）",
+              "正確さは、AIの方が低く採点された",
+              "元の研究は、専門家の審査を受ける前"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 3,
+          "source_card": {
+            "kind": "column",
+            "source": "アリゾナ州立大学の研究者の解説記事（2026年12月1日）",
+            "quote": "a spy ring “revealed to be a group of highly trained squirrels.”",
+            "quote_type": "原文",
+            "highlight": "highly trained squirrels",
+            "items": [
+              "アクソンは、下書きにわざと変な文を混ぜる",
+              "警官が消すことで、読んだかを確かめる"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 6,
+          "source_card": {
+            "kind": "column",
+            "source": "アリゾナ州立大学の研究者の解説記事（2026年12月1日）",
+            "quote": "retention of the original draft",
+            "quote_type": "原文",
+            "highlight": "original draft",
+            "items": [
+              "研究者の勧め: 最初の下書きと直した跡を残す",
+              "カリフォルニア州の決まり: AIを使ったと示す",
+              "同じ決まり: 誰が・どの映像から作ったか記録",
+              "同じ決まり: 最初の下書きを残す"
+            ]
+          },
+          "reference_index": 0
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "上司たちは、どれがAIか、見分けられなかった。そのうえ、正確さは、AIの方が低く採点された。",
+          "expression": "doubt",
+          "tag": "weakness",
+          "reference_index": 0,
+          "t0": 0.0,
+          "dur": 6.11,
+          "cards": [
+            {
+              "text": "上司たちは、どれがAIか、",
+              "start": 0.0,
+              "end": 1.68
+            },
+            {
+              "text": "見分けられなかった。",
+              "start": 1.68,
+              "end": 2.98
+            },
+            {
+              "text": "そのうえ、正確さは、",
+              "start": 3.13,
+              "end": 4.51
+            },
+            {
+              "text": "AIの方が低く採点された。",
+              "start": 4.51,
+              "end": 6.31
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "見抜けないほど、文章は自然なのか。でも、正確さは低い、と。",
+          "expression": "thinking",
+          "t0": 6.39,
+          "dur": 6.07,
+          "cards": [
+            {
+              "text": "見抜けないほど、文章は自然なのか。でも、",
+              "start": 0.0,
+              "end": 4.0
+            },
+            {
+              "text": "正確さは低い、と。",
+              "start": 4.15,
+              "end": 6.03
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "アクソンも、確かめの大事さは分かってる。下書きに、わざと変な文を混ぜて、警官に消させるの。たとえば、スパイ組織の正体は、よく訓練されたリスだった、みたいな文。",
+          "expression": "amused",
+          "reference_index": 0,
+          "t0": 12.74,
+          "dur": 10.5,
+          "cards": [
+            {
+              "text": "アクソンも、確かめの大事さは分かってる。",
+              "start": 0.0,
+              "end": 2.51
+            },
+            {
+              "text": "下書きに、わざと変な文を混ぜて、",
+              "start": 2.66,
+              "end": 4.87
+            },
+            {
+              "text": "警官に消させるの。たとえば、",
+              "start": 5.02,
+              "end": 6.77
+            },
+            {
+              "text": "スパイ組織の正体は、",
+              "start": 6.92,
+              "end": 8.17
+            },
+            {
+              "text": "よく訓練されたリスだった、",
+              "start": 8.17,
+              "end": 9.8
+            },
+            {
+              "text": "みたいな文。",
+              "start": 9.95,
+              "end": 10.7
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "読まずにサインしないように、か。",
+          "expression": "thinking",
+          "t0": 23.52,
+          "dur": 2.44,
+          "cards": [
+            {
+              "text": "読まずにサインしないように、か。",
+              "start": 0.0,
+              "end": 2.44
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "この下書きAIを、確かめながら使えるなら、私は、会議の記録の下書きに使いたい。だからこそ、AIが書いたところと、人が直したところが、後から分かる形で使いたい。",
+          "expression": "thinking",
+          "tag": "skeptic_wish",
+          "t0": 26.24,
+          "dur": 11.19,
+          "cards": [
+            {
+              "text": "この下書きAIを、確かめながら使えるなら、",
+              "start": 0.0,
+              "end": 2.85
+            },
+            {
+              "text": "私は、会議の記録の下書きに使いたい。",
+              "start": 3.0,
+              "end": 5.65
+            },
+            {
+              "text": "だからこそ、AIが書いたところと、",
+              "start": 5.8,
+              "end": 8.11
+            },
+            {
+              "text": "人が直したところが、",
+              "start": 8.26,
+              "end": 9.62
+            },
+            {
+              "text": "後から分かる形で使いたい。",
+              "start": 9.62,
+              "end": 11.39
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、確かめるのは人、と決めて、最初の下書きと、直した跡を残す。解説記事も、それを勧めてる。誰が何を書いたか、後から確かめられる。",
+          "expression": "excited",
+          "tag": "workaround",
+          "reference_index": 0,
+          "t0": 37.71,
+          "dur": 9.88,
+          "cards": [
+            {
+              "text": "だったら、確かめるのは人、と決めて、",
+              "start": 0.0,
+              "end": 2.53
+            },
+            {
+              "text": "最初の下書きと、直した跡を残す。",
+              "start": 2.68,
+              "end": 5.14
+            },
+            {
+              "text": "解説記事も、それを勧めてる。",
+              "start": 5.29,
+              "end": 7.26
+            },
+            {
+              "text": "誰が何を書いたか、後から確かめられる。",
+              "start": 7.41,
+              "end": 10.08
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "下書きを残すことは、もう決まりになり始めてる。アメリカのカリフォルニア州は、AIを使ったことを示して、最初の下書きを残すことを決まりにした。",
+          "expression": "convinced",
+          "reference_index": 0,
+          "t0": 47.87,
+          "dur": 8.23,
+          "cards": [
+            {
+              "text": "下書きを残すことは、",
+              "start": 0.0,
+              "end": 1.15
+            },
+            {
+              "text": "もう決まりになり始めてる。",
+              "start": 1.15,
+              "end": 2.64
+            },
+            {
+              "text": "アメリカのカリフォルニア州は、",
+              "start": 2.82,
+              "end": 4.49
+            },
+            {
+              "text": "AIを使ったことを示して、最初の下書きを",
+              "start": 4.64,
+              "end": 6.95
+            },
+            {
+              "text": "残すことを決まりにした。",
+              "start": 7.1,
+              "end": 8.43
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "確かめながらAIの文章を使う道は、州の決まりとしても、できてきてる。",
+          "expression": "convinced",
+          "tag": "hope",
+          "reference_index": 0,
+          "t0": 56.38,
+          "dur": 4.7,
+          "cards": [
+            {
+              "text": "確かめながらAIの文章を使う道は、",
+              "start": 0.0,
+              "end": 2.48
+            },
+            {
+              "text": "州の決まりとしても、できてきてる。",
+              "start": 2.63,
+              "end": 4.9
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "沙織「上司たちは、どれがAIか、見分けられなかった。そのうえ、正確さは、AIの方が低く採点された。」\n大輔「見抜けないほど、文章は自然なのか。でも、正確さは低い、と。」\n沙織「アクソンも、確かめの大事さは分かってる。下書きに、わざと変な文を混ぜて、警官に消させるの。たとえば、スパイ組織の正体は、よく訓練されたリスだった、みたいな文。」\n大輔「読まずにサインしないように、か。」\n沙織「この下書きAIを、確かめながら使えるなら、私は、会議の記録の下書きに使いたい。だからこそ、AIが書いたところと、人が直したところが、後から分かる形で使いたい。」\n大輔「だったら、確かめるのは人、と決めて、最初の下書きと、直した跡を残す。解説記事も、それを勧めてる。誰が何を書いたか、後から確かめられる。」\n沙織「下書きを残すことは、もう決まりになり始めてる。アメリカのカリフォルニア州は、AIを使ったことを示して、最初の下書きを残すことを決まりにした。」\n大輔「確かめながらAIの文章を使う道は、州の決まりとしても、できてきてる。」\n［画面の資料カード］アリゾナ州立大学の研究者の解説記事（2026年12月1日） 「They could not tell which had been written with artificial intelligence」（原文） ・上司92人が報告書80件を採点（うち20件がAI） ・正確さは、AIの方が低く採点された ・元の研究は、専門家の審査を受ける前\n［画面の資料カード］アリゾナ州立大学の研究者の解説記事（2026年12月1日） 「a spy ring “revealed to be a group of highly trained squirrels.”」（原文） ・アクソンは、下書きにわざと変な文を混ぜる ・警官が消すことで、読んだかを確かめる\n［画面の資料カード］アリゾナ州立大学の研究者の解説記事（2026年12月1日） 「retention of the original draft」（原文） ・研究者の勧め: 最初の下書きと直した跡を残す ・カリフォルニア州の決まり: AIを使ったと示す ・同じ決まり: 誰が・どの映像から作ったか記録 ・同じ決まり: 最初の下書きを残す",
+      "image_asset": "cards/kl067_S12_v1",
+      "lines_hash": "bfe3017dd7d1"
+    },
+    {
+      "scene_id": 13,
+      "type": "verdict",
+      "bgm_role": "outro",
+      "image_asset": "base_cafe",
+      "ken_burns": "zoom_out",
+      "verdict_from_line": 8,
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 3,
+          "recap_card": {
+            "title": "3つの論点で分かったこと",
+            "items": [
+              "1 文章は軽くなる。1件の時間は同じだった",
+              "2 入力と直しが残る。単純な書類から",
+              "3 確かめは人。最初の下書きと直した跡を残す"
+            ]
+          }
+        },
+        {
+          "from_line": 5,
+          "recap_card": {
+            "title": "札を付ける使い方",
+            "badge": "札の対象",
+            "items": [
+              "文章の下書きは、AIに任せる",
+              "単純な書類から始める",
+              "1件の全体の時間を、測りながら使う",
+              "確かめは人。下書きと直した跡を残す"
+            ]
+          }
+        },
+        {
+          "from_line": 7,
+          "recap_card": {
+            "title": "沙織の理由：始める道具はそろっている",
+            "items": [
+              "下書きのAIは、もう警察で試されている",
+              "下書きを残す決まりが、カリフォルニア州でできた",
+              "時間を測るのは、自分でできる"
+            ]
+          }
+        },
+        {
+          "from_line": 8,
+          "image_asset": "photos/kl067_S06_b",
+          "real_photo": true
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "予想から変わったこと。僕は、報告書の時間は半分近くまで減る、と言った。そこは外れた。くじの実験では、1件の時間は変わらなかった。でも、文章を書く部分は軽くなる、という手がかりはあった。",
+          "expression": "deflated",
+          "tag": "vs_prediction",
+          "t0": 0.0,
+          "dur": 13.05,
+          "cards": [
+            {
+              "text": "予想から変わったこと。僕は、",
+              "start": 0.0,
+              "end": 2.04
+            },
+            {
+              "text": "報告書の時間は半分近くまで減る、と言った。",
+              "start": 2.19,
+              "end": 5.03
+            },
+            {
+              "text": "そこは外れた。くじの実験では、",
+              "start": 5.18,
+              "end": 7.27
+            },
+            {
+              "text": "1件の時間は変わらなかった。でも、",
+              "start": 7.42,
+              "end": 9.72
+            },
+            {
+              "text": "文章を書く部分は軽くなる、",
+              "start": 9.87,
+              "end": 11.63
+            },
+            {
+              "text": "という手がかりはあった。",
+              "start": 11.63,
+              "end": 13.25
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私の予想は、体感ほどは浮いてない。そこは当たり。でも、速くなった気がする、は全部が気のせいとは言えなかった。体感は、文章を書く時間を映していたのかもしれない、と実験をした研究者たちは見てる。変わったのは、そこ。",
+          "expression": "amused",
+          "tag": "vs_prediction",
+          "t0": 13.33,
+          "dur": 13.99,
+          "cards": [
+            {
+              "text": "私の予想は、体感ほどは浮いてない。",
+              "start": 0.0,
+              "end": 2.18
+            },
+            {
+              "text": "そこは当たり。でも、速くなった気がする、",
+              "start": 2.33,
+              "end": 5.01
+            },
+            {
+              "text": "は全部が気のせいとは言えなかった。体感は、",
+              "start": 5.16,
+              "end": 7.81
+            },
+            {
+              "text": "文章を書く時間を映していたのかもしれない、",
+              "start": 7.96,
+              "end": 10.61
+            },
+            {
+              "text": "と実験をした研究者たちは見てる。",
+              "start": 10.76,
+              "end": 12.78
+            },
+            {
+              "text": "変わったのは、そこ。",
+              "start": 12.93,
+              "end": 14.19
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ちなみに、アクソンの、時間が半分になるという言い方は、くじの実験の結果とは合わなかった。判定するのは、その宣伝じゃなくて、使い方の方。",
+          "expression": "neutral",
+          "reference_index": 1,
+          "t0": 27.54,
+          "dur": 10.07,
+          "cards": [
+            {
+              "text": "ちなみに、アクソンの、",
+              "start": 0.0,
+              "end": 1.68
+            },
+            {
+              "text": "時間が半分になるという",
+              "start": 1.68,
+              "end": 3.36
+            },
+            {
+              "text": "言い方は、",
+              "start": 3.51,
+              "end": 4.23
+            },
+            {
+              "text": "くじの実験の結果とは合わなかった。",
+              "start": 4.23,
+              "end": 6.67
+            },
+            {
+              "text": "判定するのは、その宣伝じゃなくて、",
+              "start": 6.82,
+              "end": 9.26
+            },
+            {
+              "text": "使い方の方。",
+              "start": 9.41,
+              "end": 10.27
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "今日の問いに、札を付けるね。本当に時間が浮く使い方は、どこまで分かってきたか。",
+          "expression": "neutral",
+          "t0": 37.89,
+          "dur": 5.61,
+          "cards": [
+            {
+              "text": "今日の問いに、札を付けるね。",
+              "start": 0.0,
+              "end": 1.96
+            },
+            {
+              "text": "本当に時間が浮く使い方は、",
+              "start": 2.22,
+              "end": 4.04
+            },
+            {
+              "text": "どこまで分かってきたか。",
+              "start": 4.04,
+              "end": 5.72
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "札を付けるのは、時間が浮くという約束じゃなくて、二人で育てたこの使い方。文章の下書きはAIに任せて、単純な書類から始める。1件の全体の時間を、測りながら使う。確かめは人がして、下書きと直した跡を残す。",
+          "expression": "neutral",
+          "t0": 43.78,
+          "dur": 15.76,
+          "cards": [
+            {
+              "text": "札を付けるのは、",
+              "start": 0.15,
+              "end": 1.35
+            },
+            {
+              "text": "時間が浮くという約束じゃなくて、",
+              "start": 1.35,
+              "end": 3.75
+            },
+            {
+              "text": "二人で育てたこの使い方。文章の下書きは",
+              "start": 3.9,
+              "end": 6.96
+            },
+            {
+              "text": "AIに任せて、単純な書類から始める。",
+              "start": 7.11,
+              "end": 9.81
+            },
+            {
+              "text": "1件の全体の時間を、測りながら使う。",
+              "start": 9.96,
+              "end": 12.66
+            },
+            {
+              "text": "確かめは人がして、下書きと直した跡を残す。",
+              "start": 12.81,
+              "end": 15.96
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕は、もうすぐ来る。僕の、もうすぐ来る、は、文章の下書きをAIに任せる使い方が、ふつうの職場の書類に広がるのが近い、という意味。使った警官の多くが、いつもの仕事に取り入れるのは簡単だった、と答えてたからね。",
+          "expression": "convinced",
+          "t0": 59.82,
+          "dur": 15.05,
+          "cards": [
+            {
+              "text": "僕は、もうすぐ来る。僕の、もうすぐ来る、",
+              "start": 0.0,
+              "end": 2.78
+            },
+            {
+              "text": "は、文章の下書きをAIに任せる使い方が、",
+              "start": 2.93,
+              "end": 5.9
+            },
+            {
+              "text": "ふつうの職場の書類に広がるのが近い、",
+              "start": 6.05,
+              "end": 8.55
+            },
+            {
+              "text": "という意味。使った警官の多くが、",
+              "start": 8.7,
+              "end": 10.92
+            },
+            {
+              "text": "いつもの仕事に取り入れるのは簡単だった、",
+              "start": 11.07,
+              "end": 13.85
+            },
+            {
+              "text": "と答えてたからね。",
+              "start": 14.0,
+              "end": 15.25
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私も、もうすぐ来る。理由は別。この札は、もう使える形で出ているものにも付ける。下書きのAIは、もう警察で試されてる。下書きを残す決まりも、州でできた。時間を測るのは、自分でできる。私の、もうすぐ来る、は、この使い方を始める道具が、もうそろってる、という意味。時間が浮くかは、書類しだいだけどね。",
+          "expression": "convinced",
+          "t0": 75.15,
+          "dur": 20.22,
+          "cards": [
+            {
+              "text": "私も、もうすぐ来る。理由は別。この札は、",
+              "start": 0.0,
+              "end": 2.79
+            },
+            {
+              "text": "もう使える形で出ているものにも付ける。",
+              "start": 2.94,
+              "end": 5.42
+            },
+            {
+              "text": "下書きのAIは、もう警察で試されてる。",
+              "start": 5.57,
+              "end": 8.05
+            },
+            {
+              "text": "下書きを残す決まりも、州でできた。",
+              "start": 8.2,
+              "end": 10.42
+            },
+            {
+              "text": "時間を測るのは、自分でできる。私の、",
+              "start": 10.57,
+              "end": 12.92
+            },
+            {
+              "text": "もうすぐ来る、は、",
+              "start": 13.07,
+              "end": 14.24
+            },
+            {
+              "text": "この使い方を始める道具が、",
+              "start": 14.24,
+              "end": 15.94
+            },
+            {
+              "text": "もうそろってる、という意味。",
+              "start": 16.09,
+              "end": 17.92
+            },
+            {
+              "text": "時間が浮くかは、書類しだいだけどね。",
+              "start": 18.07,
+              "end": 20.42
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "同じ札で、理由は違うね。僕は広がる見込みで、そっちは、始める道具がもうそろってるから。",
+          "expression": "neutral",
+          "t0": 95.65,
+          "dur": 6.93,
+          "cards": [
+            {
+              "text": "同じ札で、理由は違うね。",
+              "start": 0.0,
+              "end": 1.88
+            },
+            {
+              "text": "僕は広がる見込みで、",
+              "start": 1.88,
+              "end": 3.44
+            },
+            {
+              "text": "そっちは、始める道具がもうそろってるから。",
+              "start": 3.84,
+              "end": 6.99
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "今日の答え。AIでまず浮くのは、文章を書く時間。書類1件の時間まで浮くかは、その書類しだいで、測れば分かる。だから、自分の職場の単純な書類から、測りながら、直した跡を残して試すのが、今いちばん確かな使い方。",
+          "expression": "convinced",
+          "tag": "takeaway",
+          "t0": 102.86,
+          "dur": 16.52,
+          "cards": [
+            {
+              "text": "今日の答え。AIでまず浮くのは、",
+              "start": 0.0,
+              "end": 2.56
+            },
+            {
+              "text": "文章を書く時間。",
+              "start": 2.71,
+              "end": 4.08
+            },
+            {
+              "text": "書類1件の時間まで浮くかは、",
+              "start": 4.08,
+              "end": 6.49
+            },
+            {
+              "text": "その書類しだいで、測れば分かる。だから、",
+              "start": 6.64,
+              "end": 9.67
+            },
+            {
+              "text": "自分の職場の単純な書類から、測りながら、",
+              "start": 9.82,
+              "end": 12.82
+            },
+            {
+              "text": "直した跡を残して試すのが、",
+              "start": 12.97,
+              "end": 14.92
+            },
+            {
+              "text": "今いちばん確かな使い方。",
+              "start": 14.92,
+              "end": 16.72
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "今日の話は、アリゾナ州立大学の研究者の解説記事と、そこで紹介された実験。12月9日時点の、二人の見立てだね。",
+          "expression": "convinced",
+          "t0": 119.66,
+          "dur": 8.05,
+          "cards": [
+            {
+              "text": "今日の話は、",
+              "start": 0.0,
+              "end": 0.86
+            },
+            {
+              "text": "アリゾナ州立大学の研究者の解説記事と、",
+              "start": 0.86,
+              "end": 3.59
+            },
+            {
+              "text": "そこで紹介された実験。12月9日時点の、",
+              "start": 3.74,
+              "end": 6.81
+            },
+            {
+              "text": "二人の見立てだね。",
+              "start": 6.96,
+              "end": 8.25
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "大輔「予想から変わったこと。僕は、報告書の時間は半分近くまで減る、と言った。そこは外れた。くじの実験では、1件の時間は変わらなかった。でも、文章を書く部分は軽くなる、という手がかりはあった。」\n沙織「私の予想は、体感ほどは浮いてない。そこは当たり。でも、速くなった気がする、は全部が気のせいとは言えなかった。体感は、文章を書く時間を映していたのかもしれない、と実験をした研究者たちは見てる。変わったのは、そこ。」\n沙織「ちなみに、アクソンの、時間が半分になるという言い方は、くじの実験の結果とは合わなかった。判定するのは、その宣伝じゃなくて、使い方の方。」\n大輔「今日の問いに、札を付けるね。本当に時間が浮く使い方は、どこまで分かってきたか。」\n沙織「札を付けるのは、時間が浮くという約束じゃなくて、二人で育てたこの使い方。文章の下書きはAIに任せて、単純な書類から始める。1件の全体の時間を、測りながら使う。確かめは人がして、下書きと直した跡を残す。」\n大輔「僕は、もうすぐ来る。僕の、もうすぐ来る、は、文章の下書きをAIに任せる使い方が、ふつうの職場の書類に広がるのが近い、という意味。使った警官の多くが、いつもの仕事に取り入れるのは簡単だった、と答えてたからね。」\n沙織「私も、もうすぐ来る。理由は別。この札は、もう使える形で出ているものにも付ける。下書きのAIは、もう警察で試されてる。下書きを残す決まりも、州でできた。時間を測るのは、自分でできる。私の、もうすぐ来る、は、この使い方を始める道具が、もうそろってる、という意味。時間が浮くかは、書類しだいだけどね。」\n大輔「同じ札で、理由は違うね。僕は広がる見込みで、そっちは、始める道具がもうそろってるから。」\n沙織「今日の答え。AIでまず浮くのは、文章を書く時間。書類1件の時間まで浮くかは、その書類しだいで、測れば分かる。だから、自分の職場の単純な書類から、測りながら、直した跡を残して試すのが、今いちばん確かな使い方。」\n大輔「今日の話は、アリゾナ州立大学の研究者の解説記事と、そこで紹介された実験。12月9日時点の、二人の見立てだね。」\n［画面のまとめカード（ふりかえり）］3つの論点で分かったこと ・1 文章は軽くなる。1件の時間は同じだった ・2 入力と直しが残る。単純な書類から ・3 確かめは人。最初の下書きと直した跡を残す\n［画面のまとめカード（札の対象）］札を付ける使い方 ・文章の下書きは、AIに任せる ・単純な書類から始める ・1件の全体の時間を、測りながら使う ・確かめは人。下書きと直した跡を残す\n［画面のまとめカード（ふりかえり）］沙織の理由：始める道具はそろっている ・下書きのAIは、もう警察で試されている ・下書きを残す決まりが、カリフォルニア州でできた ・時間を測るのは、自分でできる",
+      "lines_hash": "032f31283434"
+    },
+    {
+      "scene_id": 14,
+      "type": "closing",
+      "bgm_role": "outro",
+      "image_asset": "base_cafe_b",
+      "ken_burns": "zoom_out",
+      "visuals": [
+        {
+          "from_line": 1,
+          "step_card": {
+            "title": "今日の一歩",
+            "badge": "次の一歩",
+            "items": [
+              "自分の書類を1つ選ぶ",
+              "1件にかかる時間を、一度測る",
+              "文章を書く時間と、入力・確かめの時間を分けて"
+            ]
+          },
+          "bg_asset": "photos/kl067_S14_b"
+        },
+        {
+          "from_line": 3,
+          "image_asset": "base_cafe_b"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "今日の一歩。自分の書類を1つ選んで、1件にかかる時間を一度測ってみる。文章を書く時間と、入力や確かめの時間を、分けて。",
+          "expression": "excited",
+          "tag": "next_step",
+          "t0": 0.0,
+          "dur": 8.28,
+          "cards": [
+            {
+              "text": "今日の一歩。自分の書類を1つ選んで、",
+              "start": 0.0,
+              "end": 2.42
+            },
+            {
+              "text": "1件にかかる時間を一度測ってみる。",
+              "start": 2.57,
+              "end": 4.99
+            },
+            {
+              "text": "文章を書く時間と、入力や確かめの時間を、",
+              "start": 5.14,
+              "end": 7.8
+            },
+            {
+              "text": "分けて。",
+              "start": 7.95,
+              "end": 8.48
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "AIを入れるかは、その後でいい。文章の時間が大きい書類なら、試す値打ちがある。入力が大半なら、AIの下書きでは縮みにくい。今日の警察の報告書が、そうだった。",
+          "expression": "amused",
+          "t0": 8.56,
+          "dur": 10.6,
+          "cards": [
+            {
+              "text": "AIを入れるかは、その後でいい。",
+              "start": 0.0,
+              "end": 2.05
+            },
+            {
+              "text": "文章の時間が大きい書類なら、",
+              "start": 2.2,
+              "end": 3.99
+            },
+            {
+              "text": "試す値打ちがある。入力が大半なら、",
+              "start": 4.14,
+              "end": 6.53
+            },
+            {
+              "text": "AIの下書きでは縮みにくい。",
+              "start": 6.68,
+              "end": 8.47
+            },
+            {
+              "text": "今日の警察の報告書が、そうだった。",
+              "start": 8.62,
+              "end": 10.8
+            }
+          ]
+        },
+        {
+          "speaker": "dreamer",
+          "text": "次はどんな研究が、誰かの幸せな未来を運んでくるのか。",
+          "expression": "convinced",
+          "t0": 19.44,
+          "dur": 4.25,
+          "cards": [
+            {
+              "text": "次はどんな研究が、誰かの幸せな未来を",
+              "start": 0.0,
+              "end": 3.1
+            },
+            {
+              "text": "運んでくるのか。",
+              "start": 3.25,
+              "end": 4.45
+            }
+          ]
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それが本物かどうか、また一緒に確かめましょう。元の発表は概要欄に載せています。チャンネル登録して、待っていてください。",
+          "expression": "amused",
+          "t0": 23.97,
+          "dur": 6.09,
+          "cards": [
+            {
+              "text": "それが本物かどうか、",
+              "start": 0.0,
+              "end": 0.98
+            },
+            {
+              "text": "また一緒に確かめましょう。",
+              "start": 0.98,
+              "end": 2.26
+            },
+            {
+              "text": "元の発表は概要欄に載せています。",
+              "start": 2.41,
+              "end": 4.18
+            },
+            {
+              "text": "チャンネル登録して、待っていてください。",
+              "start": 4.33,
+              "end": 6.29
+            }
+          ]
+        }
+      ],
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "narration": "大輔「今日の一歩。自分の書類を1つ選んで、1件にかかる時間を一度測ってみる。文章を書く時間と、入力や確かめの時間を、分けて。」\n沙織「AIを入れるかは、その後でいい。文章の時間が大きい書類なら、試す値打ちがある。入力が大半なら、AIの下書きでは縮みにくい。今日の警察の報告書が、そうだった。」\n大輔「次はどんな研究が、誰かの幸せな未来を運んでくるのか。」\n沙織「それが本物かどうか、また一緒に確かめましょう。元の発表は概要欄に載せています。チャンネル登録して、待っていてください。」\n［画面のまとめカード（次の一歩）］今日の一歩 ・自分の書類を1つ選ぶ ・1件にかかる時間を、一度測る ・文章を書く時間と、入力・確かめの時間を分けて",
+      "lines_hash": "5333c7501e60"
+    }
+  ],
+  "shorts": [
+    {
+      "shorts_id": 1,
+      "scenes": [
+        {
+          "narrator": "dreamer",
+          "narration": "3割が「時間が減った」と答えた",
+          "expression": "excited",
+          "scene_id": 9
+        },
+        {
+          "narrator": "dreamer",
+          "narration": "アメリカの警察で、AIに報告書の下書きをさせた。使った警官の3割が、時間が減ったと答えた。",
+          "expression": "excited",
+          "scene_id": 9
+        },
+        {
+          "narrator": "skeptic",
+          "narration": "でも記録の時計で測ると、1件の時間は変わらなかった。警官85人を、くじで分けた実験。",
+          "expression": "doubt",
+          "scene_id": 7
+        },
+        {
+          "narrator": "dreamer",
+          "narration": "じゃあ、どんな書類なら、本当に時間が浮くんだ？",
+          "expression": "thinking",
+          "scene_id": 11
+        },
+        {
+          "narrator": "skeptic",
+          "narration": "本当に時間が浮く使い方は、どこまで分かった？ 判定は本編で。",
+          "expression": "thinking",
+          "scene_id": 9
+        }
+      ]
+    }
+  ],
+  "beginner_review": {
+    "passed_at": "2026-12-09",
+    "rounds": 5,
+    "report": "/private/tmp/claude-503/s/348447414077/scratchpad/kl067_beginner_review_r5.md",
+    "lines_digest": "2cef215ec98a"
+  },
+  "bgm_sources": {
+    "intro": "BGM/kl043-BGM-intro.mp3",
+    "main": "BGM/kl038-BGM-main.mp3",
+    "outro": "BGM/kl042-BGM-outro.mp3"
+  },
+  "thumbnail_verdict_header": "使い方の判定"
+}

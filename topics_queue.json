@@ -3910,8 +3910,54 @@
         "emma": "見たい（案2が1位、組み合わせならさらに見たい）",
         "question_gate_approved": "2026-12-08 案①合成案（なるさん、Muse経由）"
       }
+    },
+    {
+      "episode_id": "kl067",
+      "status": "produced",
+      "slot_type": "news",
+      "genre": "ai",
+      "health": false,
+      "domain": "daily",
+      "concern_id": "work_ai",
+      "entry_question": "AIで書類が「速くなった気がする」。本当に時間が浮く使い方は、どこまで分かってきた？",
+      "title": "AIに書類を任せたら、仕事は本当に速くなる？ 実地の検証結果は（12月時点）",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-12-01",
+      "references": [
+        {
+          "title": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when officers review them",
+          "year": 2026,
+          "venue": "The Conversation",
+          "url": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
+          "source_kind": "official_blog",
+          "institution": "Arizona State University"
+        },
+        {
+          "title": "(査読論文) Journal of Experimental Criminology",
+          "doi": "10.1007/s11292-024-09644-7",
+          "venue": "Journal of Experimental Criminology",
+          "source_kind": "paper"
+        }
+      ],
+      "news_candidate_ids": [
+        "631145307c"
+      ],
+      "notes": "12/7週スレート尽き→その場で追加収集（なるさん③、Muse経由）→ミアの2案からなるさん①採用（2026-12-09、Muse経由）。問いは STEP 1.5 で確定。",
+      "topic_pattern": "reversal",
+      "pitch": {
+        "question": "AIで書類が「速くなった気がする」。本当に時間が浮く使い方は、どこまで分かってきた？",
+        "surprise_line": "仕事でAIを使う人が、書類作成AIを導入しても作業時間が減らなかったことに驚く",
+        "emma": "見たい（①を推す）",
+        "hook": [
+          "大輔「日報も見積も、AIに下書きさせる時代。アメリカの警察では、使った警官の3割が『時間が減った』と答えた」",
+          "沙織「でも記録の時計で測ると、1件の時間は変わってなかった。その差、どこに消えたの？」"
+        ],
+        "question_gate_approved": "2026-12-09 案①合成案（なるさん、Muse経由）"
+      }
     }
   ],
-  "total_topics": 66,
-  "last_updated": "2026-12-08"
+  "total_topics": 67,
+  "last_updated": "2026-12-09"
 }

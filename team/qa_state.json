@@ -378,5 +378,147 @@
         "consecutive_fails": 0
       }
     }
+  },
+  "kl066": {
+    "script_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "script_check",
+        "case": "kl066",
+        "fails": [],
+        "warns": [
+          "指示語（情報）: 行頭の指示語 11件。何を指すか、前の行だけで分かるか確認: S06行2「そのためには、まず、人が何を…」、S06行4「そこから先が、ロボ。鍋を回し…」、S07行2「その5分から10分、人は鍋の…」、S07行3「そこは、資料に無いの。人がど…」、S07行7「それは、資料どおり。職人の鍋…」、S08行2「そこは、数字を持ってきた。ま…」、S08行7「それは、その通り。海老名の店…」、S09行4「これも、厨房の料理全部を含む…」、S10行5「それも、資料に無い。1台いく…」、S12行7「それなら、もっと先にならない…」、S13行4「それが本物かどうか、また一緒…」",
+          "数字: S05 に数字が14つ（1シーンに多い。大きさの感覚を添えるか、カードに任せる）"
+        ],
+        "limit": 10,
+        "at": "2026-12-08 10:29:06",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "fact_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "fact_check",
+        "case": "kl066",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-12-08 09:16:30",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "image_qa": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "image_qa",
+        "case": "kl066",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-12-08 10:10:44",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "tts": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "tts",
+        "case": "kl066",
+        "fails": [],
+        "warns": [
+          "S08_L02.wav 読みの不一致が残った",
+          "S08_L05.wav 読みの不一致が残った",
+          "S08_L06.wav 読みの不一致が残った",
+          "S08_L07.wav 読みの不一致が残った",
+          "S09_L01.wav 読みの不一致が残った",
+          "S09_L02.wav 読みの不一致が残った",
+          "S09_L03.wav 読みの不一致が残った",
+          "S09_L07.wav 読みの不一致が残った",
+          "S09_L08.wav 読みの不一致が残った",
+          "S10_L01.wav 読みの不一致が残った",
+          "S10_L02.wav 読みの不一致が残った",
+          "S10_L03.wav 読みの不一致が残った",
+          "S10_L04.wav 読みの不一致が残った",
+          "S10_L05.wav 読みの不一致が残った",
+          "S10_L06.wav 読みの不一致が残った",
+          "S11_L01.wav 読みの不一致が残った",
+          "S11_L03.wav 読みの不一致が残った",
+          "S11_L04.wav 読みの不一致が残った",
+          "S11_L05.wav 読みの不一致が残った",
+          "S11_L06.wav 読みの不一致が残った",
+          "S12_L01.wav 読みの不一致が残った",
+          "S12_L03.wav 読みの不一致が残った",
+          "S12_L06.wav 読みの不一致が残った"
+        ],
+        "limit": 3,
+        "at": "2026-12-08 10:27:53",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    }
+  },
+  "kl067": {
+    "script_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "script_check",
+        "case": "kl067",
+        "fails": [],
+        "warns": [
+          "指示語（情報）: 行頭の指示語 6件。何を指すか、前の行だけで分かるか確認: S06行3「その報告書の文章を、AIが下…」、S06行5「その研究者が、自分で実験した…」、S07行2「そのためには、まず本当に時間…」、S08行7「その7人の平均で、4割ほど減…」、S08行8「その食い違いについて、実験を…」、S14行4「それが本物かどうか、また一緒…」",
+          "数字: S08 に数字が12つ（1シーンに多い。大きさの感覚を添えるか、カードに任せる）"
+        ],
+        "limit": 10,
+        "at": "2026-12-09 11:32:33",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "fact_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "fact_check",
+        "case": "kl067",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-12-09 11:15:05",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "image_qa": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "image_qa",
+        "case": "kl067",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-12-09 10:57:34",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "tts": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "tts",
+        "case": "kl067",
+        "fails": [],
+        "warns": [
+          "【数字】S07_L03.wav 読みの不一致が残った",
+          "S08_L03.wav 読みの不一致が残った",
+          "S12_L04.wav 読みの不一致が残った"
+        ],
+        "limit": 3,
+        "at": "2026-12-09 11:13:29",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    }
   }
 }
