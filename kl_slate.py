@@ -224,6 +224,19 @@ def cmd_predict_link(pid, ep):
     print(f"{pid} を {ep} に対応づけました")
 
 
+def cmd_predict_unselect(pid, reason):
+    """--ep なしで記録した候補のうち、選ばれなかったものを selected=false にする（2026-12-10、kl068 で編集長が指摘した不具合の修正）。"""
+    import kl_predictions as kp
+    rows = kp.load_rows()
+    if not any(r.get("type") == "prediction" and r["id"] == pid for r in rows):
+        sys.exit(f"{pid} という予測がありません")
+    if any(r.get("type") == "link" and r.get("id") == pid for r in rows):
+        sys.exit(f"{pid} は回に対応づけ済みです（選ばれた回は unselect できません）")
+    kp.append_row({"type": "select", "id": pid, "selected": False, "reason": reason,
+                   "recorded_at": datetime.now().replace(microsecond=0).isoformat()})
+    print(f"{pid} を『選ばなかった候補』にしました")
+
+
 def cmd_predict_show(as_json):
     import kl_predictions as kp
     rows = kp.load_rows()
@@ -269,6 +282,9 @@ def main():
     pl = sub.add_parser("predict-link", help="予測を制作した回に対応づける")
     pl.add_argument("--id", required=True)
     pl.add_argument("--ep", required=True)
+    pu = sub.add_parser("predict-unselect", help="選ばれなかった候補を selected=false にする")
+    pu.add_argument("--id", required=True)
+    pu.add_argument("--reason", required=True)
     ps = sub.add_parser("predict-show", help="予測の一覧と検証の集計")
     ps.add_argument("--json", action="store_true")
     sub.add_parser("predict-selftest", help="予測の集計ロジックのテスト")
@@ -290,6 +306,8 @@ def main():
         cmd_predict(args)
     elif args.cmd == "predict-link":
         cmd_predict_link(args.id, args.ep)
+    elif args.cmd == "predict-unselect":
+        cmd_predict_unselect(args.id, args.reason)
     elif args.cmd == "predict-show":
         cmd_predict_show(args.json)
     elif args.cmd == "predict-selftest":

@@ -3956,8 +3956,65 @@
         ],
         "question_gate_approved": "2026-12-09 案①合成案（なるさん、Muse経由）"
       }
+    },
+    {
+      "episode_id": "kl068",
+      "status": "confirmed",
+      "slot_type": "news",
+      "genre": "humanoid",
+      "health": false,
+      "domain": "life",
+      "concern_id": null,
+      "entry_question": "重い荷物の積み下ろしを人型ロボが引き受けて、人手不足でも物が届く日はいつ来る？ まずオフィスで何ができる？",
+      "title": "三菱地所の人型ロボ、片腕で持てるのは1kg。荷物を運ぶ日は来る？（12月時点・定点観測 第3回）",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-12-02",
+      "series": "humanoid_watch",
+      "series_no": 3,
+      "references": [
+        {
+          "title": "ヒューマノイドロボットによる荷役作業の初期検証を開始",
+          "year": 2026,
+          "venue": "三菱地所 ニュースリリース",
+          "url": "https://www.mec.co.jp/news/detail/2026/12/02_mec261202_humanoidrobot",
+          "source_kind": "press_release",
+          "institution": "三菱地所・TMIP"
+        },
+        {
+          "title": "同リリース PDF",
+          "year": 2026,
+          "venue": "三菱地所",
+          "url": "https://www.mec.co.jp/news/mec261202_humanoidrobot/mec261202_humanoidrobot.pdf",
+          "source_kind": "press_release"
+        },
+        {
+          "title": "三菱地所・TMIPが実施するヒューマノイドロボットによる荷役作業の社会実装に向けた初期検証にJ-HRTIおよび芙蓉総合リースが参画",
+          "year": 2026,
+          "venue": "PR TIMES（INSOL-HIGH）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000022.000139883.html",
+          "source_kind": "press_release",
+          "institution": "INSOL-HIGH"
+        }
+      ],
+      "news_candidate_ids": [
+        "2e809fd3aa"
+      ],
+      "notes": "12/7週は本命0本の弱い週。ミアが週次下書き漏れの候補を発見（採点AIのURL誤り）→エマ『見たい（一番）』→編集長予測『上』→なるさんがA採用（2026-12-10、Muse経由。D-2612-08の確認済み）。『2030年代前半』『日本初』は使わない（一次資料に無い／山善の先行例）。問いは STEP 1.5 で確定。",
+      "topic_pattern": "shop_change",
+      "pitch": {
+        "question": "重い荷物の積み下ろしを人型ロボが引き受けて、人手不足でも物が届く日はいつ来る？ まずオフィスで何ができる？",
+        "surprise_line": "ニュースで人型ロボを見た人が、片腕で持てるのがペットボトル2本分の1kgだと知って驚く",
+        "emma": "見たい（3案中一番）",
+        "hook": [
+          "大輔「大手町のオフィスで、人型ロボが台車を押して、書類を配り始めたんだ。」",
+          "沙織「でもその子、片腕で持てるのは1キロ。ペットボトル2本分よ。」"
+        ],
+        "kevin_prediction": "上（P-20261210-01）"
+      }
     }
   ],
-  "total_topics": 67,
-  "last_updated": "2026-12-09"
+  "total_topics": 68,
+  "last_updated": "2026-12-10"
 }

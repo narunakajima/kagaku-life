@@ -84,6 +84,8 @@ def merged(rows: list) -> list:
     for r in rows:
         if r.get("type") == "link" and r.get("id") in preds:
             preds[r["id"]]["ep"] = r["ep"]
+        elif r.get("type") == "select" and r.get("id") in preds:   # 選ばれなかった候補を後から selected=false にする（predict-unselect）
+            preds[r["id"]]["selected"] = bool(r.get("selected"))
         elif r.get("type") == "note" and r.get("id") in preds:
             preds[r["id"]]["notes"].append(r.get("text", ""))
     return list(preds.values())
