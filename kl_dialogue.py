@@ -616,8 +616,8 @@ def episode_warnings(ep: dict) -> list:
         _num = 0
     if _num >= 55:
         _qp = BASE_DIR / "script_prep" / f"{ep.get('episode_id')}_question.md"
-        if not _qp.exists() or "承認:" not in _qp.read_text(encoding="utf-8"):
-            warns.append(f"問いゲート: script_prep/{ep.get('episode_id')}_question.md が無いか、承認の記録（「承認:」の行）がありません。"
+        if not _qp.exists() or not question_approved(_qp.read_text(encoding="utf-8")):
+            warns.append(f"問いゲート: script_prep/{ep.get('episode_id')}_question.md が無いか、承認の記録（「承認:」または「編集長決定:」の行）がありません。"
                          "kl-new.md「STEP 1.5 — 問いゲート」を先に済ませてください")
     return warns
 
@@ -2662,11 +2662,33 @@ def sync_derived(ep: dict, cast: dict = None) -> None:
             s["narrator"] = "dialogue"
 
 
+QUESTION_APPROVAL_MARKERS = ("承認:", "編集長決定:")   # 2026-12-09（案件 2026-12-09-004）: 編集長が問いを決める運用（2026-12-29〜）でも受理する
+
+
+def question_approved(text: str) -> bool:
+    """question.md に承認の記録（「承認:」または「編集長決定:」で始まる行）があるか。行頭の空白・箇条書き記号・太字記号・全角コロンは許容。"""
+    for line in text.splitlines():
+        t = line.strip().lstrip("-*>・ ").replace("**", "").replace("：", ":").strip()
+        if t.startswith(QUESTION_APPROVAL_MARKERS):
+            return True
+    return False
+
+
+def _selftest_question_gate() -> int:
+    cases = [("承認: なるさん 2026-11-10", True), ("編集長決定: ケビン 2026-12-29", True), ("- **編集長決定**：ケビン", True),
+             ("- 承認：なるさん", True), ("問い: これは？\n", False), ("", False), ("編集長決定は後で", False)]
+    bad = [(t, e) for t, e in cases if question_approved(t) != e]
+    for t, e in bad:
+        print(f"NG: {t!r} 期待={e}")
+    print("question_approved selftest:", "FAIL" if bad else f"OK（{len(cases)}件）")
+    return 1 if bad else 0
+
+
 def main():
     import argparse
     import sys
     ap = argparse.ArgumentParser(description="掛け合い形式の台本チェック／資料カードの描画")
-    ap.add_argument("command", choices=["check", "cards", "plain", "review-pass"],
+    ap.add_argument("command", choices=["check", "cards", "plain", "review-pass", "selftest-gate"],
                     help="check: 構造チェック（narration を同期）／cards: 資料カード（source_card）を描いて image_asset を書き込む／"
                          "plain: 初見レビュー用に、視聴者が見聞きするもの（台詞・画面の文字・判定ラベル）だけのテキストを出す")
     ap.add_argument("--out", help="plain の出力先（省略時は標準出力）")
@@ -2674,11 +2696,15 @@ def main():
                                      "合格後に変えたシーンだけを再チェックして記録し直したときの、そのシーン")
     ap.add_argument("--rounds", type=int, help="review-pass: 初見レビューを何周して合格したか")
     ap.add_argument("--report", help="review-pass: 合格した回の初見レビュー結果のパス")
-    ap.add_argument("--episode", required=True)
+    ap.add_argument("--episode")   # selftest-gate 以外は必須（下で確認）
     ap.add_argument("--no-gate", action="store_true",
                     help="check: 直しの回数の上限（kl_qa_gate、案件D）に数えない。過去回の回帰確認・試し実行用")
     ap.add_argument("--path", help="episodes/ 以外のJSONを確認するとき（試し書き・テスト用）。指定したファイルに narration を同期する")
     args = ap.parse_args()
+    if args.command == "selftest-gate":   # 問いゲートの承認行の判定テスト（python3 kl_dialogue.py selftest-gate）
+        sys.exit(_selftest_question_gate())
+    if not args.episode:
+        ap.error("--episode が必要です")
     path = Path(args.path) if args.path else BASE_DIR / "episodes" / f"{args.episode}.json"
     ep = json.loads(path.read_text(encoding="utf-8"))
     cast = load_cast()

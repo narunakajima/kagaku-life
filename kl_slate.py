@@ -174,9 +174,100 @@ def cmd_drop(cid, reason):
     sys.exit(f"{cid} はスレートにありません")
 
 
+def _tf(v):
+    return None if v is None else str(v).lower() in ("1", "true", "yes", "y", "あり", "はい")
+
+
+def cmd_predict(a):
+    """選定の予測を data/selection_predictions.jsonl に追記（kl_predictions.py に形式。編集長の総合予測）。"""
+    import kl_predictions as kp
+    rows = kp.load_rows()
+    now = datetime.now().replace(microsecond=0)
+    sim = []
+    for x in a.similar or []:                       # ep:views:impressions:ctr
+        p = x.split(":")
+        sim.append({"ep": p[0], "views": int(p[1]) if len(p) > 1 and p[1] else None,
+                    "impressions": int(p[2]) if len(p) > 2 and p[2] else None, "ctr_pct": float(p[3]) if len(p) > 3 and p[3] else None})
+    ex = []
+    for x in a.ext or []:                           # チャンネル|タイトル|倍率|取得日
+        p = x.split("|")
+        ex.append({"channel": p[0], "title": p[1] if len(p) > 1 else "", "ratio": float(p[2]) if len(p) > 2 and p[2] else None,
+                   "fetched": p[3] if len(p) > 3 else ""})
+    strong = len({e["channel"] for e in ex if (e["ratio"] or 0) >= 2}) >= 2 if ex else False
+    ext = {"strong": strong, "examples": ex, "note": a.ext_note or ("" if ex else "外部の例なし")}
+    rec = {"type": "prediction", "id": kp.next_id(rows), "recorded_at": now.isoformat(),
+           "week_of": a.week or _monday(date.today()).isoformat(), "candidate_id": a.cand or "",
+           "selected": not a.unselected, "ep": a.ep or "", "genre": a.genre, "topic_type": a.topic_type, "source_kind": a.source_kind,
+           "question_type": a.question_type, "question_text": a.question_text, "has_real_object": _tf(a.real_object),
+           "jp_available": _tf(a.jp_available), "title_known_name": _tf(a.known_name), "tangible": a.tangible,
+           "emma_click": a.emma_click, "similar_eps": sim, "predicted_tier": a.tier,
+           "week_rank": a.rank, "reason": a.reason, "if_wrong": a.if_wrong, "external_ref": ext,
+           "no_borrow_ok": bool(a.no_borrow_ok), "backfilled": bool(a.backfilled), "decider": a.decider}
+    errs = kp.validate_prediction(rec)
+    if errs:
+        sys.exit("記録できません: " + " / ".join(errs))
+    kp.append_row(rec)
+    print(f"予測を記録: {rec['id']} week_of={rec['week_of']} {'選んだ' if rec['selected'] else '選ばなかった'} "
+          f"段={rec['predicted_tier']} 順位={rec['week_rank']} 外部で強い={ext['strong']}")
+
+
+def cmd_predict_link(pid, ep):
+    import kl_predictions as kp
+    rows = kp.load_rows()
+    if not any(r.get("type") == "prediction" and r["id"] == pid for r in rows):
+        sys.exit(f"{pid} という予測がありません")
+    kp.append_row({"type": "link", "id": pid, "ep": ep, "recorded_at": datetime.now().replace(microsecond=0).isoformat()})
+    print(f"{pid} を {ep} に対応づけました")
+
+
+def cmd_predict_show(as_json):
+    import kl_predictions as kp
+    rows = kp.load_rows()
+    early = json.loads(kp.EARLY.read_text(encoding="utf-8")) if kp.EARLY.exists() else {"rows": []}
+    if as_json:
+        print(json.dumps(kp.summarize(rows, early), ensure_ascii=False, indent=2, default=str))
+        return
+    for p in kp.merged(rows):
+        print(f"{p['id']} {p['week_of']} {'選' if p.get('selected') else '外'} {p.get('ep') or '-'} 段={p['predicted_tier']} "
+              f"順位={p.get('week_rank')} 外部強={bool((p.get('external_ref') or {}).get('strong'))}"
+              f"{' 後付' if p.get('backfilled') else ''} {p.get('reason', '')[:40]}")
+    print("\n".join(kp.report_lines(rows, early)))
+
+
 def main():
-    ap = argparse.ArgumentParser(description="週次スレート（制作3本＋次点2本）")
+    ap = argparse.ArgumentParser(description="週次スレート（制作3本＋次点2本）／選定の予測の記録")
     sub = ap.add_subparsers(dest="cmd", required=True)
+    pr = sub.add_parser("predict", help="選定の予測を1件記録（編集長の総合予測。8項目）")
+    pr.add_argument("--cand", help="news_candidates.json の ID")
+    pr.add_argument("--ep", help="制作した回（klNNN。後から predict-link でもよい）")
+    pr.add_argument("--week", help="その週の月曜（省略時は今週）")
+    pr.add_argument("--unselected", action="store_true", help="選ばなかった候補（項目7）")
+    pr.add_argument("--genre")
+    pr.add_argument("--topic-type")
+    pr.add_argument("--source-kind")
+    pr.add_argument("--question-type")
+    pr.add_argument("--question-text")
+    pr.add_argument("--real-object", help="あり/なし（もう動いている実物）")
+    pr.add_argument("--jp-available", help="あり/なし（日本で使える・来る）")
+    pr.add_argument("--known-name", help="あり/なし（タイトル先頭の既知の名前）")
+    pr.add_argument("--tangible", type=int)
+    pr.add_argument("--emma-click", type=int)
+    pr.add_argument("--similar", nargs="*", help="似た過去回 ep:7日再生:imp:ctr（例 kl053:109:1800:1.9）")
+    pr.add_argument("--tier", required=True, help="予測の段（上=7日再生70以上／中=15〜69／下=15未満）")
+    pr.add_argument("--rank", type=int, help="同じ週の選んだ回の中の順位（1が最上位）")
+    pr.add_argument("--reason", required=True)
+    pr.add_argument("--if-wrong", required=True, dest="if_wrong")
+    pr.add_argument("--ext", nargs="*", help="外部の参照 チャンネル|タイトル|倍率|取得日（2チャンネル以上で倍率2以上なら『外部で強い』）")
+    pr.add_argument("--ext-note", help="外部の参照の補足。該当なしなら省略（『外部の例なし』）")
+    pr.add_argument("--no-borrow-ok", action="store_true", help="借りない型に当たらないことを確認した")
+    pr.add_argument("--backfilled", action="store_true", help="後付け（集計に数えない）")
+    pr.add_argument("--decider", default="user", choices=["user", "editor"], help="決定者（2026-12-29〜は editor）")
+    pl = sub.add_parser("predict-link", help="予測を制作した回に対応づける")
+    pl.add_argument("--id", required=True)
+    pl.add_argument("--ep", required=True)
+    ps = sub.add_parser("predict-show", help="予測の一覧と検証の集計")
+    ps.add_argument("--json", action="store_true")
+    sub.add_parser("predict-selftest", help="予測の集計ロジックのテスト")
     a = sub.add_parser("add")
     a.add_argument("--main", nargs="*", default=[])
     a.add_argument("--backup", nargs="*", default=[])
@@ -191,7 +282,16 @@ def main():
     r.add_argument("--id", required=True)
     r.add_argument("--reason", required=True)
     args = ap.parse_args()
-    if args.cmd == "add":
+    if args.cmd == "predict":
+        cmd_predict(args)
+    elif args.cmd == "predict-link":
+        cmd_predict_link(args.id, args.ep)
+    elif args.cmd == "predict-show":
+        cmd_predict_show(args.json)
+    elif args.cmd == "predict-selftest":
+        import kl_predictions as kp
+        sys.exit(kp.selftest())
+    elif args.cmd == "add":
         cmd_add(args.main, args.backup, args.week)
     elif args.cmd == "show":
         cmd_show(args.json)

@@ -1,0 +1,23 @@
+{
+ "_comment": "外部リサーチの対象チャンネルと KL 自身のチャンネルID（案件 2026-12-09-004）。セッション側で追加・変更してよい。kl_yt_external.py が読む。id（UC…）か handle（@…）のどちらかがあればよい（handle は取得時に id に解決。1ユニット）。layer: A=日本語・小〜中規模／B=日本語・中〜大規模／C=英語圏／D=止まった・転向した。status: active／stopped／converted。kl_closeness: 近い／中／遠い（編集長が付ける）。四半期ごとに入れ替える。",
+ "kl_channel_id": "",
+ "kl_channel_handle": "",
+ "channels": [
+  {"id": "UCym-TSDSbF1FNWh15znRtiA", "name": "ロボテック", "layer": "A", "status": "active", "kl_closeness": "", "note": "11/4調査。恋人ロボが最上位（借りない型）"},
+  {"id": "UCijDxxY7AUUfS8_UugEIA9A", "name": "わたしたちのみらい", "layer": "D", "status": "stopped", "kl_closeness": "", "note": "最後の投稿 9/14（12/9時点）。止まったものとして残す"},
+  {"id": "UC2Fkq_GruVWcuJqL1f6ycOQ", "name": "AI未来予測【ゆっくり解説】", "layer": "A", "status": "active", "kl_closeness": "", "note": "「何年に実現」型（借りない型）。ニュースまとめとの対比に使う"},
+  {"id": "UCFX9CCb6cuqqqUgHSROj5kg", "name": "サルでもわかるAIにゅーす速報", "layer": "D", "status": "stopped", "kl_closeness": "", "note": "10/21が最後（12/9時点）。1日2本の末に停止"},
+  {"id": "UC35PysrEodWPPA6ZlydKmqA", "name": "AIリベレーションメディア", "layer": "D", "status": "converted", "kl_closeness": "", "note": "健康・生活の雑学Shortsへ転向（借りない型）"},
+  {"id": "UC4dQ0pCpJx_zhwx5nqSxQ7w", "name": "未来医療ラボ Dr.田邊のiPS講座", "layer": "A", "status": "active", "kl_closeness": "", "note": "医療。コラボ流入の疑い"},
+  {"id": "UCOXxfCRhJfwB5sMC1aCRJ3Q", "name": "2030年の未来予測 友村晋", "layer": "B", "status": "active", "kl_closeness": "", "note": "連番シリーズの安定の参照。最上位は性的なロボット（借りない型）"},
+  {"id": "UCgwKtTt1S5nDrJmvAxK-r7w", "name": "佐藤誠一 中小企業のAI活用", "layer": "A", "status": "active", "kl_closeness": "", "note": ""},
+  {"id": "UCH-ji0wfvCy5zbeA0-DGypg", "name": "中小企業のAI顧問チャンネル", "layer": "A", "status": "active", "kl_closeness": "", "note": ""},
+  {"id": "UCPCWramiVZXiBxVuBWo0SgQ", "name": "社長のAI実践チャンネル", "layer": "A", "status": "active", "kl_closeness": "", "note": ""},
+  {"id": "UCd1gfVJjQAC-EHn9zyQU2Og", "name": "ナゾロジー 科学動画チャンネル", "layer": "D", "status": "stopped", "kl_closeness": "", "note": "2024年3月以降ほぼ休止（12/9時点）"},
+  {"id": "UCj-3KJweAO1ZUmNdNL-X0nQ", "name": "フィジカルAI時代の産業論 小宮昌人", "layer": "A", "status": "active", "kl_closeness": "", "note": "高評価率が極端に低い回あり（広告配信の疑い。比較から外す候補）"},
+  {"id": "UCRUjsV6tSVj-KZj1gp9Q3rg", "name": "donut AI アカデミア", "layer": "B", "status": "active", "kl_closeness": "", "note": "広告配信の疑い（推定）。比較からは外す前提で記録だけ"},
+  {"id": "UCL7cBBXUpDimfImam-JoWlQ", "name": "驚きの事実ショート", "layer": "B", "status": "active", "kl_closeness": "", "note": "雑学Shorts（量の比較対象。借りない型）"},
+  {"handle": "@aiexplained-official", "name": "AI Explained", "layer": "C", "status": "active", "kl_closeness": "近い", "note": "ハンドルは要確認。解決できなければ id を入れる"}
+ ],
+ "_todo": "海外（Two Minute Papers など）と、新規の日本語チャンネル（A層の残り）は、セッションで id か handle を追加する。"
+}

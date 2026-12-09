@@ -108,6 +108,12 @@ def build_report(early: dict, config: dict, today: date = None) -> str:
     L += ["", "*旗（いつもと違う動き）*"]
     L += [f"• 🚩 {f}" for f in flags] if flags else ["• なし"]
 
+    try:   # 選定の予測と実績（案件 2026-12-09-004）。失敗しても週次レポート本体は出す
+        import kl_predictions as kp
+        L += kp.report_lines(kp.load_rows(), early)
+    except Exception as e:  # noqa: BLE001
+        L += ["", "*選定の予測と実績*", f"• 集計できませんでした（{type(e).__name__}: {e}）"]
+
     L += ["", "*施策*"]
     stage = config.get("stage", 1)
     if stage <= 1:
