@@ -25,6 +25,8 @@ episodes/kl{NNN}.jsonに記録すること。
   台本の期待する読み（Gemini Pro がテキストから決めたカタカナ）と行内の局所的な差で照合する。
   不一致の行だけ作り直し（最大 READING_QA_MAX_REGEN 回）、残ったら一番ましな音声で続行して
   narration/reading_qa.json に記録し、最後にまとめて表示する。
+  2026-12-10〜: 音素認識で差が出た行は Whisper でも書き起こし、両方が外れた行だけを不一致（作り直しの対象）にする。
+  片方だけ外れた行は参考の⚠として記録・表示する（kl_reading_qa.py の冒頭）。
 
 生成済みならスキップ（2026-09-04〜、sc_tts_gen.pyと同じ考え方）:
   --scenes未指定のフル実行では、既に音声が存在するシーンは再生成しない。
@@ -285,6 +287,10 @@ def gate_tts(episode: str, failed: list, reading_log: dict) -> None:
     bad.sort(key=lambda x: not any(d.get("number") for d in x[1].get("mismatches", [])))   # 【数字】を先頭に（安定ソート）
     warns = [("【数字】" if any(d.get("number") for d in r.get("mismatches", [])) else "") + f"{n} 読みの不一致が残った"
              for n, r in bad]
+    # 2026-12-10〜: 音素認識の差はしきい値未満だが Whisper も台本と違う語を聞いた行は、参考として注意に残す（耳で確かめる候補）。
+    # 音素認識だけが外れた行（Whisper は台本どおり）は期待する読みの誤りがほとんどなので、注意に入れない（reading_qa.json に残る）
+    warns += [f"参考: {n} 音素の小さな差＋Whisper も台本と違う（耳で確認）"
+              for n, r in sorted((reading_log or {}).items()) if r.get("ok", True) and r.get("weak_with_whisper")]
     kl_qa_gate.gate("tts", episode, fails=fails, warns=warns)
 
 

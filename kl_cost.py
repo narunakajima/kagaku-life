@@ -132,9 +132,16 @@ def read_rows(month: str = None) -> list:
     return rows
 
 
+def log_span():
+    """ログ全体の (最初の日, 最後の日, 行数)。ログが無ければ (None, None, 0)。"""
+    days = sorted((r.get("ts") or "")[:10] for r in read_rows() if r.get("ts"))
+    return (days[0], days[-1], len(days)) if days else (None, None, 0)
+
+
 def summarize(month: str, rates: dict = None) -> dict:
     rates = rates or load_rates()
     rows = read_rows(month)
+    first, last, total = log_span()
     by_model = defaultdict(lambda: {"calls": 0, "usd": 0.0, "unpriced_calls": 0})
     by_script = defaultdict(float)
     queries = 0
@@ -153,6 +160,7 @@ def summarize(month: str, rates: dict = None) -> dict:
     search_usd = billable_q / 1000 * float(sg.get("usd_per_1000_queries_after_free", 0))
     token_usd = sum(b["usd"] for b in by_model.values())
     return {"month": month, "calls": len(rows), "token_usd": token_usd, "search_queries": queries,
+            "log_first": first, "log_last": last, "log_total": total,
             "search_usd": search_usd, "total_usd": token_usd + search_usd,
             "no_usage_calls": sum(1 for r in rows if r.get("no_usage")),
             "by_model": dict(by_model), "by_script": dict(by_script)}
@@ -167,6 +175,19 @@ def print_summary(s: dict) -> None:
         print(f"  {m:<28} {b['calls']:>5} 回  ${b['usd']:.2f} {extra}")
     for sc, usd in sorted(s["by_script"].items(), key=lambda kv: -kv[1])[:10]:
         print(f"  [script] {sc:<30} ${usd:.2f}")
+    # 2026-12-10: 11月の評価で「ログ1,136行あるのに11月は1回」と読まれた。記録の開始は 2026-11-30（H1）で、
+    # 1,136行のほとんどは12月分だった。集計が拾えていないのではなく、記録の開始前で記録が無い。誤読を防ぐため、
+    # 対象月の初日より後に記録が始まっていれば、その旨と、ログ全体の行数・期間を必ず出す。
+    first = s.get("log_first")
+    if first is None:
+        print(f"  注意: 費用ログ（{log_path()}）がまだありません")
+    else:
+        print(f"  ログ全体: {s['log_total']} 行（{first}〜{s['log_last']}）。このうち {s['month']} は {s['calls']} 行")
+        if first > f"{s['month']}-01" and first[:7] <= s["month"]:
+            print(f"  注意: 費用の記録は {first} に始まった（kl_cost.py の導入日）。{s['month']} のそれより前の呼び出しは"
+                  "記録されていないので、この月の金額は実際より少ない（請求額は Google の画面で見る）")
+        elif first[:7] > s["month"]:
+            print(f"  注意: 費用の記録は {first} に始まった。{s['month']} は記録の開始前なので、ここからは出せない")
     if s["no_usage_calls"]:
         print(f"  注意: usage_metadata が取れなかった呼び出し {s['no_usage_calls']} 回（金額に入っていない）")
 

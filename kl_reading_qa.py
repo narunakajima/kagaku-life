@@ -27,6 +27,19 @@ Gemini TTS がたまに起こす読み間違い（「同じ」→「おのじ」
     認識した音素が期待の75%未満なら、音声を0.8倍速に伸ばして認識し直す。
   ・期待する読みは LLM が決めるので、LLM の読み自体が誤っていると誤検知になる
     （例: 推測→スイスク）。Gemini Flash（2026-11-09 にコスト理由で Pro から統一）を使い、別の読みも許容する（alt）ことで減らしている。
+
+Whisper との二重確認（2026-12-10〜、11月の月次評価 提案4）:
+  音素認識だけで判定していた間、「期待する読み」側の誤りによる不一致が kl060 5行・kl061 6行・kl066 21件と続き、
+  本物の誤り1件が埋もれた（kl066）。kl066 の21件は、LLM が単独の「店」をテンと読んだもの（音声はミセで正しい）。
+  そこで、音素認識で差が出た行だけ、Whisper（ローカル、課金なし）でも書き起こし、台本と Whisper の書き起こしを
+  同じ読みの辞書（janome）でカナにして比べる。漢字の読みの辞書の誤りは両方に同じように入るので打ち消し合い、
+  「Whisper が台本と違う語を聞いたか」だけが残る。判定:
+  ・音素認識がしきい値を超え、Whisper も台本と違う → 不一致（ok=False。作り直しの対象）
+  ・音素認識だけがしきい値を超え、Whisper は台本どおり → 参考の⚠（ok=True、reference に理由。期待する読みの誤りの可能性が高い）
+  ・音素認識の差はしきい値未満（WEAK_DELTA_THRESHOLD 超）だが、Whisper が台本と違う → 参考の⚠（kl065 Shorts の
+    「横へ→横い」のような語末1母音の差は、音素認識のしきい値を超えにくいため。耳で確かめる候補として残す）
+  Whisper を使えないとき（未導入・読み込み失敗）は従来どおり音素認識だけで判定する。KL_READING_QA_WHISPER=0 で止められる。
+  Whisper も文脈で正しい語に直して書き起こすので、両方そろって外れない読み誤りは見逃しうる（限界は従来と同じ）。
 """
 
 import difflib
@@ -56,7 +69,15 @@ DELTA_THRESHOLD = 4.5                 # ポケットの不一致判定（nat）�
 NUMBER_DELTA_THRESHOLD = 2.0          # 数字の範囲に重なるポケット
 SLOW_RETRY_RATIO = 0.75               # 認識音素数/期待音素数 がこれ未満なら 0.8 倍速で再認識
 POCKET_MERGE_GAP = 3                  # 間の一致がこの数以下の差はまとめる（45→54 の入れ替わり対策）
-PROMPT_VERSION = "2026-11-24-v2"   # v2: 撥音「ン」を落とさない規則を追加（配達員→ハイタツイ の誤り。kl060・kl061）
+WEAK_DELTA_THRESHOLD = 2.0            # これを超える差（しきい値未満）は、Whisper も台本と違えば参考の⚠にする
+WHISPER_ENABLED = os.environ.get("KL_READING_QA_WHISPER", "1") != "0"
+# 既定は large-v3-turbo（small より日本語の書き起こしが正確。手元に無ければ small）。KL_READING_QA_WHISPER_MODEL で変えられる
+WHISPER_MODEL = os.environ.get("KL_READING_QA_WHISPER_MODEL") or (
+    "large-v3-turbo" if (Path.home() / ".cache" / "whisper" / "large-v3-turbo.pt").exists() else "small")
+# v2: 撥音「ン」を落とさない規則を追加（配達員→ハイタツイ の誤り。kl060・kl061）
+# v3（2026-12-10）: v2 の例「店員→テンイン」が、単独の「店」までテンと読ませていた（kl066 で21件の誤検知）。
+#   例から「店」を外し、単独の「店」はミセと明記した
+PROMPT_VERSION = "2026-12-10-v3"
 
 # ── カナ → 音素（OpenJTalk 風。認識モデルの語彙と同じ）──────────────
 _V = {"ア": "a", "イ": "i", "ウ": "u", "エ": "e", "オ": "o"}
@@ -178,7 +199,8 @@ _PROMPT = """以下は日本語の台詞です。各台詞を、標準的なア�
 - 数字・記号・英字・単位もすべて読みに直す（例: 45歳→ヨンジューゴサイ、44.6%→ヨンジューヨンテンロクパーセント、WHO→ダブリューエイチオー、330ミリリットル→サンビャクサンジューミリリットル）。
 - 漢字の読みは文脈で決める（例: 「脚」が人の足の意味ならアシ、「人気のない夜道」ならヒトケ）。
 - 台詞の文字を飛ばさない。助詞も1文字ずつ必ず書く。句読点・記号・空白は書かない。
-- 語の終わりの「ん」（撥音）を落とさない。「員」は必ず「イン」と書く（例: 配達員→ハイタツイン、店員→テンイン、全員が→ゼンインガ）。
+- 語の終わりの「ん」（撥音）を落とさない。「員」は必ず「イン」と書く（例: 配達員→ハイタツイン、会社員→カイシャイン、全員が→ゼンインガ）。
+- 一字の漢字が単独で語になっているときは、訓読みが普通（例: 「海老名の店」「近所の店に」→ミセ、「炒め物」→イタメモノ、「札を付ける」→フダ、「その後」→ソノアト）。音読みは熟語・数を数えるとき（店員→テンイン、4店→ヨンテン、開店→カイテン）。
 - 読み方が2通り以上ありうる語（例: 1日→イチニチ／ツイタチ、博士→ハカセ／ハクシ、人数→ニンズー／ニンスー、寝てる間→アイダ／マ、1.1→イッテンイチ／イチテンイチ）は、もっとも自然な読みを "kana" に、他にも正しいと言える読みがあれば、その読みにした台詞全体を "alt" に配列で入れる（最大3つ）。なければ "alt" は空配列。
 - 台詞に算用数字・漢数字の数量（年齢・人数・割合・日付・金額など）があれば、"numbers" に [{"text": 台詞中の表記, "kana": その部分の読み, "alt": [別の正しい読み]}] を入れる。なければ空配列。
 出力はJSON配列のみ: [{"id": "...", "kana": "...", "alt": [], "numbers": []}, ...]
@@ -215,6 +237,75 @@ def _text_key(text: str) -> str:
     return hashlib.sha1(f"{PROMPT_VERSION}|{READING_MODEL}|{text}".encode("utf-8")).hexdigest()
 
 
+# ── Whisper との二重確認（2026-12-10〜）────────────────────────
+_JANOME = None
+
+
+def _janome():
+    global _JANOME
+    if _JANOME is None:
+        from janome.tokenizer import Tokenizer
+        _JANOME = Tokenizer()
+    return _JANOME
+
+
+def text_phonemes(text: str) -> list:
+    """文字列 → 音素列（janome の発音）。台本と Whisper の書き起こしを同じ辞書で読むためのもの。
+    辞書に読みの無い語は、カナならそのまま、数字・英字は1字ずつの記号（#3 など）にして、そのまま比べる。"""
+    import unicodedata
+    out = []
+    for tok in _janome().tokenize(unicodedata.normalize("NFKC", text or "")):
+        surf = tok.surface
+        if not re.search(r"\w", surf):
+            continue        # 句読点・記号
+        ph = tok.phonetic if tok.phonetic and tok.phonetic != "*" else None
+        if ph is None and re.fullmatch(r"[ぁ-ゖァ-ヴー]+", surf):
+            ph = to_katakana(surf)
+        if ph is not None:
+            out += kana_to_phonemes(ph)
+        else:
+            out += [f"#{c}" for c in surf.lower() if c.isalnum()]
+    return out
+
+
+def whisper_vs_script(text: str, heard_text: str) -> dict:
+    """台本と Whisper の書き起こしを同じ辞書でカナにして比べる。ok=True なら Whisper は台本どおりに聞いた。
+    diffs[].pos は台本側（janome の読み、tolerant 後）の音素の位置。"""
+    a, _ = tolerant(text_phonemes(text))
+    b, _ = tolerant(text_phonemes(heard_text))
+    diffs = [{"script": "".join(_kana_of(a[a0:a1])), "whisper": "".join(_kana_of(b[b0:b1])), "pos": [a0, a1]}
+             for a0, a1, b0, b1 in find_pockets(a, b)]
+    return {"text": heard_text, "ok": not diffs and bool(b), "diffs": diffs, "script_phonemes": " ".join(a)}
+
+
+WHISPER_NEAR = 2     # 音素認識の差と Whisper の差が、この音素数以内で重なれば「同じ所で外れた」とみなす
+
+
+def _map_pos(src: list, dst: list, x: int) -> int:
+    """src の位置 x を、src と dst の対応（一致する区間）から dst の位置に移す（一致しない所は前後から補う）。"""
+    best = 0
+    for i, j, n in difflib.SequenceMatcher(None, src, dst, autojunk=False).get_matching_blocks():
+        if i <= x < i + n:
+            return j + (x - i)
+        if i + n <= x:
+            best = j + n + (x - i - n)
+    return max(0, min(best, len(dst)))
+
+
+def whisper_off_near(d: dict, expected_phonemes: str, w: dict) -> bool:
+    """音素認識の差 d（期待する読みの位置 pos）の近くで、Whisper も台本と違う語を聞いたか。
+    期待する読み（LLM）と台本の辞書読み（janome）は位置の数え方が違うので、両者の対応で位置を移して比べる。
+    書き起こしが空なら、どこでも外れたとみなす（安全側）。"""
+    if not w.get("text"):
+        return True
+    if not w.get("diffs"):
+        return False
+    et, js = expected_phonemes.split(), (w.get("script_phonemes") or "").split()
+    a0, a1 = d.get("pos") or (0, len(et))
+    m0, m1 = _map_pos(et, js, a0), _map_pos(et, js, max(a1, a0 + 1) - 1) + 1
+    return any(wd["pos"][0] <= m1 + WHISPER_NEAR and m0 - WHISPER_NEAR <= wd["pos"][1] for wd in w["diffs"])
+
+
 class ReadingQA:
     """使い方:
         qa = ReadingQA(genai_client)
@@ -232,6 +323,26 @@ class ReadingQA:
         except Exception:
             self.cache = {}
         self._model = None
+        self._whisper = None
+        self.whisper_error = None if WHISPER_ENABLED else "KL_READING_QA_WHISPER=0"
+
+    # Whisper ------------------------------------------------------
+    def whisper_text(self, wav_bytes: bytes):
+        """行の音声を Whisper で書き起こす。使えなければ None（理由は whisper_error）。"""
+        if self.whisper_error:
+            return None
+        try:
+            if self._whisper is None:
+                import whisper
+                self.log(f"  🎧 二重確認用の Whisper（{WHISPER_MODEL}）を読み込み中")
+                self._whisper = whisper.load_model(WHISPER_MODEL)
+            r = self._whisper.transcribe(self._decode_audio(wav_bytes), language="ja", fp16=False, temperature=0.0,
+                                         condition_on_previous_text=False)
+            return (r.get("text") or "").strip()
+        except Exception as e:  # noqa: BLE001  （Whisper が使えなければ従来どおり音素認識だけで判定する）
+            self.whisper_error = f"{type(e).__name__}: {e}"[:200]
+            self.log(f"  ⚠️ Whisper を使えないため、読み照合は音素認識だけで判定します（{self.whisper_error}）")
+            return None
 
     # 読み ---------------------------------------------------------
     def _save_cache(self):
@@ -389,7 +500,7 @@ class ReadingQA:
                 "expected_phonemes": " ".join(et[a0:a1]), "heard_phonemes": " ".join(rt[b0:b1]),
                 "context": " ".join(et[max(0, a0 - 4):a1 + 4]),
                 "expected_around": _window_kana(et, a0, a1), "heard_around": _window_kana(rt, b0, b1),
-                "delta": round(delta, 2), "number": hit_nums, "mismatch": delta > th,
+                "delta": round(delta, 2), "number": hit_nums, "mismatch": delta > th, "pos": [a0, a1],
             })
         return {
             "kana": kana, "expected_phonemes": " ".join(et), "heard_phonemes": " ".join(rt),
@@ -424,12 +535,35 @@ class ReadingQA:
                 d["mismatch"] = False
                 d["uncertain"] = "速い発話で認識が音を落とした可能性（読み飛ばしは Gemini QA で確認）"
         mism = [d for d in best["diffs"] if d["mismatch"]]
-        return {
+        weak = [d for d in best["diffs"] if not d["mismatch"] and not d.get("uncertain")
+                and d["delta"] > WEAK_DELTA_THRESHOLD]
+        res = {
             "ok": not mism, "text": text, "expected_kana": best["kana"],
             "expected_phonemes": best["expected_phonemes"], "heard_phonemes": best["heard_phonemes"],
             "tempo": best["tempo"], "mismatches": mism, "diffs": best["diffs"],
             "number_mismatch": any(d["number"] for d in mism),
         }
+        if not (mism or weak):
+            return res
+        # Whisper との二重確認（2026-12-10〜）: 両方が外れた行だけを不一致にし、片方だけなら参考の⚠にする
+        heard = self.whisper_text(wav_bytes)
+        if heard is None:
+            res["whisper"] = {"skipped": self.whisper_error}
+            return res
+        w = whisper_vs_script(text, heard)
+        res["whisper"] = w
+        both = [d for d in mism if whisper_off_near(d, best["expected_phonemes"], w)]
+        only = [d for d in mism if d not in both]
+        weak_hit = [d for d in weak if whisper_off_near(d, best["expected_phonemes"], w)]
+        if mism and not both:
+            res.update(ok=True, mismatches=[], number_mismatch=False, phoneme_only=only,
+                       reference="音素認識だけが外れた（Whisper はその箇所を台本どおりに聞いた）。期待する読みの誤りの可能性が高い")
+        elif both:
+            res.update(mismatches=both, number_mismatch=any(d["number"] for d in both), phoneme_only=only)
+        elif weak_hit:
+            res.update(weak_with_whisper=weak_hit,
+                       reference="音素認識の差はしきい値未満だが、Whisper も同じ箇所で台本と違う語を聞いた。耳で確かめる候補")
+        return res
 
 
 _MORA_END = VOWELS | {"N", "cl"}
@@ -519,10 +653,29 @@ def main():
     print_summary(results)
     if args.out:
         Path(args.out).write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"\n{len(results)}行を照合、不一致の疑い {len(bad)}行（LLM呼び出し {qa.llm_calls}回）")
+    n_ref = sum(1 for r in results.values() if r.get("ok", True) and r.get("reference"))
+    print(f"\n{len(results)}行を照合、不一致の疑い {len(bad)}行・参考の⚠ {n_ref}行（LLM呼び出し {qa.llm_calls}回"
+          + (f"、Whisper なし: {qa.whisper_error}" if qa.whisper_error else f"、Whisper {WHISPER_MODEL}") + "）")
+
+
+def print_reference(results: dict) -> int:
+    """参考の⚠（音素認識と Whisper の片方だけが外れた行）を表示する。合否には使わない。"""
+    ref = {k: v for k, v in results.items() if v.get("ok", True) and v.get("reference")}
+    if not ref:
+        return 0
+    print(f"\n参考（⚠ 音素認識と Whisper の片方だけが外れた行。{len(ref)}行。不一致には数えない）:")
+    for name, r in ref.items():
+        w = r.get("whisper") or {}
+        ds = r.get("phoneme_only") or r.get("weak_with_whisper") or []
+        part = "、".join(f"{d['expected'] or '－'}→{d['heard'] or '（なし）'}({d['delta']})" for d in ds)
+        wd = "、".join(f"{d['script'] or '－'}→{d['whisper'] or '（なし）'}" for d in w.get("diffs", []))
+        print(f"  {name}: {r.get('reference')}\n      音素: {part}\n      Whisper: 「{w.get('text', '')}」"
+              + (f"（台本との差: {wd}）" if wd else ""))
+    return len(ref)
 
 
 def print_summary(results: dict, header: str = "読みの不一致の疑いがある行") -> int:
+    print_reference(results)
     bad = {k: v for k, v in results.items() if not v.get("ok", True)}
     if not bad:
         return 0
@@ -533,6 +686,10 @@ def print_summary(results: dict, header: str = "読みの不一致の疑いが�
             tag = "【数字】" if d.get("number") else ""
             print(f"      {tag}台本「…{d.get('expected_around', d['expected'])}…」→ 聞こえた音「…{d.get('heard_around', d['heard'])}…」"
                   f"（差の部分: {d['expected'] or '－'}→{d['heard'] or '（なし）'}、大きさ {d['delta']}）")
+        w = r.get("whisper") or {}
+        if w.get("text") is not None and "skipped" not in w:
+            wd = "、".join(f"{d['script'] or '－'}→{d['whisper'] or '（なし）'}" for d in w.get("diffs", []))
+            print(f"      Whisper も台本と違う: 「{w['text']}」" + (f"（差: {wd}）" if wd else ""))
     return len(bad)
 
 

@@ -10,6 +10,11 @@ YouTube Data API（videos.list の statistics）で補う。認証はコメン�
   /usr/bin/python3 team_stats.py --json
 
 数値は取得した時点の累計。公開からの日数（age_days）が違う動画どうしは、そのまま比べない。
+
+コメント数（2026-12-10〜、11月評価の提案6）: statistics.commentCount はチャンネル自身の固定コメント・返信も数えるため、
+11月は20件の大半が自分のコメントだった。commentThreads を全件読み、チャンネル自身（OWN_CHANNEL_ID）の投稿を除いた
+視聴者のコメント数（返信を含む）を「コメント」に出す。自分の分は comments_own、statistics の値は comments_total に残す。
+commentThreads が読めなかったときは、視聴者の数を出さず statistics の値を「(総数)」として出す。
 """
 import argparse
 import json
@@ -41,10 +46,49 @@ def kl_episode_map() -> dict:
     return out
 
 
-# (表示名, 認証, 動画ID→エピソードの対応)
+OWN_CHANNEL_ID = "UCj5pDosl_4FiaZ_NdNg7IcA"
+
+# (表示名, 認証, 動画ID→エピソードの対応, チャンネルID)
 CHANNELS = [
-    ("幸せな未来のサイエンス", kl_service, kl_episode_map),
+    ("幸せな未来のサイエンス", kl_service, kl_episode_map, OWN_CHANNEL_ID),
 ]
+
+
+def comment_counts(yt, channel_id: str) -> dict:
+    """動画ID → {"viewer": 視聴者のコメント数（返信を含む）, "own": チャンネル自身の数}。
+    allThreadsRelatedToChannelId で全スレッドを読む。返信が切れているスレッドは comments.list で読み足す。"""
+    out = {}
+
+    def add(vid, sn):
+        c = out.setdefault(vid, {"viewer": 0, "own": 0})
+        own = (sn.get("authorChannelId") or {}).get("value") == channel_id
+        c["own" if own else "viewer"] += 1
+
+    token = None
+    while True:
+        r = yt.commentThreads().list(part="snippet,replies", allThreadsRelatedToChannelId=channel_id,
+                                     maxResults=100, textFormat="plainText", pageToken=token).execute()
+        for th in r.get("items", []):
+            top = th["snippet"]["topLevelComment"]["snippet"]
+            vid = th["snippet"].get("videoId") or top.get("videoId")
+            if not vid:
+                continue  # チャンネルへのコメント（動画に付いていない）
+            add(vid, top)
+            replies = th.get("replies", {}).get("comments", [])
+            if th["snippet"].get("totalReplyCount", 0) > len(replies):
+                replies, rt = [], None
+                while True:
+                    rr = yt.comments().list(part="snippet", parentId=th["id"], maxResults=100,
+                                            textFormat="plainText", pageToken=rt).execute()
+                    replies += rr.get("items", [])
+                    rt = rr.get("nextPageToken")
+                    if not rt:
+                        break
+            for x in replies:
+                add(vid, x["snippet"])
+        token = r.get("nextPageToken")
+        if not token:
+            return out
 
 
 def uploads(yt) -> list:
@@ -71,13 +115,19 @@ def stats(yt, ids: list) -> list:
 def collect(since: str) -> list:
     now = datetime.now(timezone.utc)
     out = []
-    for label, service, mapper in CHANNELS:
+    for label, service, mapper, channel_id in CHANNELS:
         try:
             yt = service()
         except Exception as e:  # 認証できないチャンネルは飛ばし、理由を残す
             print(f"警告: {label} の認証に失敗したため飛ばします: {e}", file=sys.stderr)
             continue
         epmap = mapper()
+        try:
+            ccount = comment_counts(yt, channel_id)
+        except Exception as e:  # noqa: BLE001  コメントが読めなくても再生・高評価は出す
+            print(f"警告: {label} のコメントを読めなかったため、コメントは総数（自分の分を含む）で出します: {e}",
+                  file=sys.stderr)
+            ccount = None
         for v in stats(yt, uploads(yt)):
             sn, st = v["snippet"], v.get("statistics", {})
             published = v.get("status", {}).get("publishAt") or sn.get("publishedAt", "")
@@ -95,7 +145,10 @@ def collect(since: str) -> list:
                 "published_at": published,  # 2026-11-16: 時刻まで（UTC, RFC3339）。公開日時の裏取り用
                 "age_days": (now - pub_dt).days, "views": views, "likes": likes,
                 "like_rate": round(likes / views, 4) if views else None,
-                "comments": int(st.get("commentCount", 0)),
+                # comments = 視聴者のコメント（チャンネル自身を除く）。読めなかったときは None
+                "comments": ccount.get(v["id"], {}).get("viewer", 0) if ccount is not None else None,
+                "comments_own": ccount.get(v["id"], {}).get("own", 0) if ccount is not None else None,
+                "comments_total": int(st.get("commentCount", 0)),
             })
     return sorted(out, key=lambda r: r["published"], reverse=True)
 
@@ -109,12 +162,17 @@ def main() -> None:
     if args.json:
         print(json.dumps(rows, ensure_ascii=False, indent=2))
         return
-    print("| チャンネル | 回 | 種類 | 公開日 | 日数 | 再生 | 高評価 | 高評価率 | コメント | タイトル |")
-    print("|---|---|---|---|---|---|---|---|---|---|")
+    print("| チャンネル | 回 | 種類 | 公開日 | 日数 | 再生 | 高評価 | 高評価率 | コメント（視聴者） | 自分 | タイトル |")
+    print("|---|---|---|---|---|---|---|---|---|---|---|")
     for r in rows:
         rate = "-" if r["like_rate"] is None else f"{r['like_rate']:.1%}"
+        cm = f"{r['comments_total']}(総数)" if r["comments"] is None else r["comments"]
+        own = "-" if r["comments_own"] is None else r["comments_own"]
         print(f"| {r['channel']} | {r['episode'] or '-'} | {r['kind'] or '-'} | {r['published']} | {r['age_days']} | "
-              f"{r['views']} | {r['likes']} | {rate} | {r['comments']} | {r['title'][:40]} |")
+              f"{r['views']} | {r['likes']} | {rate} | {cm} | {own} | {r['title'][:40]} |")
+    if rows and rows[0]["comments"] is not None:
+        print(f"\nコメント: 視聴者 {sum(r['comments'] for r in rows)} 件（チャンネル自身の {sum(r['comments_own'] for r in rows)} 件を除く。"
+              f"statistics の総数 {sum(r['comments_total'] for r in rows)} 件）")
 
 
 if __name__ == "__main__":

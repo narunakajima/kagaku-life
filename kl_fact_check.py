@@ -27,6 +27,15 @@ YouTubeは2026年7月、AIの語り手が専門家を装って健康・医療の
 
 Opusは使わない。Geminiのみで完結する（STAGE2/STAGE3と同方針）。
 
+2026-12-10追加: 一次資料の本文をスクリプトが取得して照合の入力に入れる（11月の月次評価 提案3）。それまでは
+Gemini の検索だけに任せていたため、①検索で見つかる版が古い（kl062: 資料の更新前の版と照合して誤検知5回）、
+②本文に無い表・グラフのデータを読めない（kl065: ページに埋め込まれたグラフのデータの列 sim_stated を読み落とし、
+条件も取り違えて high_risk 2件）という誤検知が続き、免除4件になった。今は references[].url（無ければ doi）を
+取得し、HTML は表を「|」区切りの行に、図の説明・画像の代替テキスト・SVG のラベルを残し、ページの <script> に
+埋め込まれたグラフのデータ（JSON）を台詞・カードの数字と重なる順に抜き出して渡す。PDF は pypdf で本文を取る。
+取得できなかった資料は従来どおり検索だけで照合する（--no-fetch で全資料を従来どおりにできる）。
+取り出し結果は --source-preview N で API を呼ばずに確かめられる。
+
 使い方:
   python3 kl_fact_check.py --episode kl001
 
@@ -61,6 +70,14 @@ REQUEST_TIMEOUT_MS = int(os.environ.get("KL_FACT_CHECK_TIMEOUT_MS", "60000"))
 
 JARGON_WORDS = ["査読", "プレプリント"]
 
+# 一次資料の取得（2026-12-10〜）。上限は1資料あたりの文字数（Flash の入力単価で1資料 約$0.03 以内）
+SOURCE_TEXT_MAX = 80_000        # 本文（表・図の説明を含む）
+SOURCE_DATA_MAX = 120_000       # ページに埋め込まれたグラフ・表のデータ（JSON。長い文字列は60字に縮める）
+SOURCE_FETCH_TIMEOUT = 30
+SOURCE_UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                           "(KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+             "Accept-Language": "en,ja;q=0.8"}
+
 PROMPT_TEMPLATE = """あなたは懐疑的なファクトチェック担当者です。以下の論文について実際に検索・
 確認し、番組のナレーション原稿がその論文の内容と食い違っていないかを検証してください。
 
@@ -74,7 +91,7 @@ DOI/URL: {doi_url}
 
 【この論文について書かれたナレーション原稿（複数シーンをまとめて表示）】
 {narration_block}
-{card_block}
+{card_block}{source_block}
 確認すること:
 - ナレーション内の具体的な数値（成功率・人数・統計的有意差の有無等）が、論文本文の
   実際の記載と一致しているか
@@ -82,7 +99,7 @@ DOI/URL: {doi_url}
 - 論文側のヘッジ表現（「予備的な結果」「限定的な条件下」等）や研究段階であることが、
   ナレーションで断定的な表現に変わっていないか
 - ナレーションが、論文が実際には扱っていない範囲にまで話を広げていないか（誇張）
-{card_instructions}
+{card_instructions}{source_instructions}
 出力は次のJSON形式のみで、他のテキスト・Markdown装飾は一切含めないこと:
 {{"numbers_match": true|false, "institution_match": true|false, "hedging_preserved": true|false,
 "scope_exaggerated": true|false, {card_json}"issues": ["具体的な問題点", ...], "overall": "ok|caution|high_risk",
@@ -130,6 +147,209 @@ CARD_INSTRUCTIONS = """- 資料カードの「原文の引用」（quote_type: �
 """
 
 
+SOURCE_BLOCK_TEMPLATE = """
+【この資料の現在の本文（番組のスクリプトが {fetched_at} に {url} から取得したもの。表は1行ずつ「|」区切り、
+図の説明・画像の代替テキストは［図］、ページに埋め込まれたグラフ・表のデータは【グラフ・表のデータ】の下に JSON で示す）】
+{text}
+"""
+
+SOURCE_INSTRUCTIONS = """- 数値・引用の照合は、まず上の「現在の本文」（表・図の説明・グラフのデータを含む）で行うこと。検索で見つかる版は
+  更新前の古い版のことがある。現在の本文と検索結果が食い違うときは現在の本文を正とし、検索結果だけにある数字を
+  根拠に「誤り」としない
+- 本文の文章に無い数字でも、表・図の説明・グラフのデータのどこかにあれば「資料に無い」としない。グラフのデータは
+  条件（系列名・列名・キー）ごとに値が分かれているので、台詞が言っている条件と同じ系列・列の値と比べ、
+  別の条件の値と取り違えないこと。問題として挙げるときは、根拠にした本文の箇所（表・データのキー名を含む）を issues に書く
+"""
+
+
+def _html_to_text(html: str) -> tuple:
+    """HTML → (本文, 埋め込みデータのブロックのリスト)。表は行ごとに「|」区切り、図の説明・alt・SVG のラベルを残す。"""
+    import html as htmllib
+    datas = []
+    for m in re.finditer(r"<script\b([^>]*)>(.*?)</script>", html, re.I | re.S):
+        attrs, body = m.group(1), m.group(2).strip()
+        if not body or re.search(r"\bsrc\s*=", attrs) or "self.__next_f" in body \
+                or "__reactRouterContext" in body:
+            continue    # 外部スクリプト・Next.js の描画データ（表示済みの本文の重複と SVG のパスで、照合に使える数字はほぼ無い）
+        # グラフ・表のデータらしいもの: JSON の型、または「"キー": 数字」が多い（ライブラリのコードは落とす）
+        is_json = re.search(r"application/(ld\+)?json", attrs, re.I) is not None
+        if is_json or len(re.findall(r"\"[^\"\n]{1,80}\"\s*:\s*-?\d", body)) >= 5:
+            datas.append(re.sub(r"\s+", " ", body))
+    h = re.sub(r"<(script|style|noscript|template)\b.*?</\1>", " ", html, flags=re.I | re.S)
+    h = re.sub(r"<!--.*?-->", " ", h, flags=re.S)
+
+    def _row(m):    # 表の1行を「| セル | セル |」の1行にする（セルの中の改行・div で行が割れないように）
+        cells = re.findall(r"<t[dh]\b[^>]*>(.*?)(?=<t[dh]\b|$)", m.group(1), flags=re.I | re.S)
+        cells = [re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", c))).strip() for c in cells]
+        return "\n| " + " | ".join(cells) + " |\n" if any(cells) else "\n"
+    h = re.sub(r"<tr\b[^>]*>(.*?)</tr\s*>", _row, h, flags=re.I | re.S)
+    h = re.sub(r"<img\b[^>]*?\balt\s*=\s*[\"']([^\"']+)[\"'][^>]*>", lambda m: f"\n［図］{m.group(1)}\n", h, flags=re.I)
+    h = re.sub(r"<figcaption\b[^>]*>", "\n［図］", h, flags=re.I)
+    h = re.sub(r"<caption\b[^>]*>", "\n［表］", h, flags=re.I)
+    h = re.sub(r"<(br|/p|/div|/li|/h[1-6]|/tr|/table|/figure|/figcaption|/caption|/section|/article|/blockquote|/pre|/text|/tspan)\b[^>]*>",
+               "\n", h, flags=re.I)
+    h = re.sub(r"<li\b[^>]*>", "\n・", h, flags=re.I)
+    h = re.sub(r"<[^>]+>", " ", h)
+    h = htmllib.unescape(h)
+    lines = [re.sub(r"[ \t\u00a0]+", " ", ln).strip() for ln in h.splitlines()]
+    out, prev = [], None
+    for ln in lines:
+        if not ln or ln in ("|", "| |") or ln == prev:
+            continue
+        out.append(ln)
+        prev = ln
+    return "\n".join(out), datas
+
+
+def _pdf_to_text(raw: bytes) -> str:
+    try:
+        import io
+        from pypdf import PdfReader
+        reader = PdfReader(io.BytesIO(raw))
+        return "\n".join((pg.extract_text() or "") for pg in reader.pages[:60])
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def _numbers(text: str) -> set:
+    return {n.replace(",", "") for n in re.findall(r"\d[\d,]*(?:\.\d+)?", text or "")}
+
+
+COMMON_NUMBERS = {str(i) for i in range(11)} | {"100"}
+
+
+def _js_literals(js: str) -> list:
+    """スクリプト中の「= {…}」「= […]」のうち、JSON として読めるものを取り出す（JS のコードは落ちる）。"""
+    out = []
+    for m in re.finditer(r"=\s*([\[{])", js):
+        i, depth, instr, esc = m.start(1), 0, None, False
+        for j in range(i, len(js)):
+            c = js[j]
+            if instr:
+                if esc:
+                    esc = False
+                elif c == "\\":
+                    esc = True
+                elif c == instr:
+                    instr = None
+                continue
+            if c in "\"'`":
+                instr = c
+            elif c in "[{":
+                depth += 1
+            elif c in "]}":
+                depth -= 1
+                if depth == 0:
+                    try:
+                        out.append(json.loads(js[i:j + 1]))
+                    except ValueError:
+                        pass
+                    break
+    return out
+
+
+def _shrink(o, n: int = 60):
+    """長い文字列（本文の重複・HTML の説明）を縮めて、数字とキーを残す。"""
+    if isinstance(o, str):
+        return o if len(o) <= n else o[:n] + "…"
+    if isinstance(o, list):
+        return [_shrink(x, n) for x in o]
+    if isinstance(o, dict):
+        return {k: _shrink(v, n) for k, v in o.items()}
+    return o
+
+
+def _data_pieces(datas: list) -> list:
+    """埋め込みスクリプト → 照合に渡すデータの文字列のリスト。JSON として読めた値だけを縮めて使い、
+    読めなければ（JSON 型のスクリプトなど）空白を詰めた原文を2万字まで使う。"""
+    pieces = []
+    for d in datas:
+        lits = [json.dumps(_shrink(x), ensure_ascii=False, separators=(",", ":")) for x in _js_literals(d)]
+        lits = [x for x in lits if len(x) > 40]
+        if lits:
+            pieces += lits
+        else:
+            try:
+                pieces.append(json.dumps(_shrink(json.loads(d)), ensure_ascii=False, separators=(",", ":")))
+            except ValueError:
+                pieces.append(d[:20_000])
+    return pieces
+
+
+def _pick_data(datas: list, claim_text: str, limit: int) -> str:
+    """埋め込みデータを、台詞・カードの数字（0〜10・100 のようなありふれた数は除く）と重なる数が多い順に、上限まで並べる。"""
+    want = _numbers(claim_text) - COMMON_NUMBERS
+    ranked = sorted(_data_pieces(datas), key=lambda d: -len(want & _numbers(d)))
+    out, used = [], 0
+    for d in ranked:
+        if used >= limit:
+            break
+        piece = d[: limit - used]
+        out.append(piece)
+        used += len(piece)
+    return "\n".join(out)
+
+
+def fetch_source_text(ref: dict, claim_text: str = "") -> dict:
+    """一次資料を取得して照合用の本文にする。{"url", "fetched_at", "text", "chars", "data_blocks", "error"}。
+    取得・解析の失敗は例外にせず error に入れる（検索だけの照合に戻す）。"""
+    import urllib.request
+    url = ref.get("url") or (f"https://doi.org/{ref['doi']}" if ref.get("doi") else "")
+    res = {"url": url, "fetched_at": time.strftime("%Y-%m-%d %H:%M"), "text": "", "chars": 0, "data_blocks": 0, "error": None}
+    if not url:
+        res["error"] = "URL・DOI が無い"
+        return res
+    import urllib.error
+    import urllib.parse
+
+    def _get(u):
+        with urllib.request.urlopen(urllib.request.Request(u, headers=SOURCE_UA), timeout=SOURCE_FETCH_TIMEOUT) as r:
+            return r.read(20_000_000), r.headers.get("Content-Type", ""), r.headers.get_content_charset()
+    try:
+        try:
+            raw, ctype, charset = _get(url)
+        except urllib.error.HTTPError as e:   # Python 3.9 の urllib は 308 をたどらない（kl062 の figure.ai）
+            loc = e.headers.get("Location") if e.code in (307, 308) else None
+            if not loc:
+                raise
+            raw, ctype, charset = _get(urllib.parse.urljoin(url, loc))
+        if not charset:
+            m = re.search(rb"<meta[^>]+charset=[\"']?([\w-]+)", raw[:5000], re.I)
+            charset = m.group(1).decode("ascii", "ignore") if m else "utf-8"
+    except Exception as e:  # noqa: BLE001
+        res["error"] = f"取得失敗: {type(e).__name__}: {e}"[:200]
+        return res
+    if raw[:5] == b"%PDF-" or "pdf" in ctype.lower():
+        text, datas = _pdf_to_text(raw), []
+    else:
+        try:
+            decoded = raw.decode(charset, "replace")
+        except LookupError:
+            decoded = raw.decode("utf-8", "replace")
+        text, datas = _html_to_text(decoded)
+    if len(text.strip()) < 200 and not datas:
+        res["error"] = f"本文をほとんど取り出せなかった（{len(text.strip())}字。PDF の画像だけ・ログインが要るページなど）"
+        return res
+    body = text[:SOURCE_TEXT_MAX]
+    if len(text) > SOURCE_TEXT_MAX:
+        # 長い資料（PDF の論文など）は先頭の 3/4 と、残りのうち台詞・カードの数字（ありふれた数を除く）を含む行を渡す。
+        # 表・図の説明は論文の後半にあることが多く、先頭だけで切ると数字の照合ができないため
+        head_max = SOURCE_TEXT_MAX * 3 // 4
+        want = _numbers(claim_text) - COMMON_NUMBERS
+        rest, used = [], 0
+        for ln in text[head_max:].splitlines():
+            if want & _numbers(ln) and used + len(ln) <= SOURCE_TEXT_MAX - head_max:
+                rest.append(ln)
+                used += len(ln) + 1
+        body = (text[:head_max] + f"\n…（本文が長いので先頭 {head_max} 字で切り、以下は残りのうち台詞・カードの数字を含む行だけ）\n"
+                + "\n".join(rest))
+    data = _pick_data(datas, claim_text, SOURCE_DATA_MAX) if datas else ""
+    if data:
+        body += "\n\n【グラフ・表のデータ（ページに埋め込まれていたもの）】\n" + data
+    res.update(text=body, chars=len(body), data_blocks=len(datas))
+    return res
+
+
 def card_entries(scene: dict) -> list:
     """シーンの source_card を、照合用の文字列にする（reference_index, 文字列）のリスト。
     scene.visuals（画像の列、2026-11-08）の資料カード・グラフも、それぞれの資料に照合する。"""
@@ -174,12 +394,16 @@ def strip_code_fence(text: str) -> str:
 
 
 def check_reference(client: genai.Client, ref: dict, narrations: list, retries: int = 3,
-                    cards: "list | None" = None) -> dict:
+                    cards: "list | None" = None, source: "dict | None" = None) -> dict:
     narration_block = "\n\n".join(f"- {n}" for n in narrations) or "（台詞なし。資料カードのみ）"
     cards = cards or []
+    has_src = bool(source and source.get("text"))
     prompt = PROMPT_TEMPLATE.format(
         card_block=CARD_BLOCK_TEMPLATE.format(cards="\n".join(cards)) if cards else "",
         card_instructions=CARD_INSTRUCTIONS if cards else "",
+        source_block=SOURCE_BLOCK_TEMPLATE.format(fetched_at=source["fetched_at"], url=source["url"], text=source["text"])
+        if has_src else "",
+        source_instructions=SOURCE_INSTRUCTIONS if has_src else "",
         card_json='"card_quote_exact": true|false|null, ' if cards else "",
         title=ref.get("title") or "(不明)",
         authors=", ".join(ref.get("authors", [])) or "(不明)",
@@ -342,8 +566,29 @@ def print_dry_run(ep: dict) -> None:
             print(f"    - {n[:50]}")
 
 
+def print_source_preview(ep: dict, idx: int, chars: int = 3000) -> None:
+    """--source-preview: API を呼ばずに、資料 idx の取得結果（本文・埋め込みデータ）の大きさと先頭・データ部分を出す。"""
+    references, by_ref, cards_by_ref = build_reference_jobs(ep)
+    if idx >= len(references):
+        sys.exit(f"資料 [{idx}] は references に無い")
+    claim = "\n".join(by_ref.get(idx, []) + cards_by_ref.get(idx, []))
+    src = fetch_source_text(references[idx], claim)
+    print(f"[{idx}] {references[idx].get('title', '')[:60]}\n  URL: {src['url']}\n  取得: {src['fetched_at']} / "
+          f"{src['chars']}字 / 埋め込みデータ {src['data_blocks']} ブロック / エラー: {src['error']}")
+    text = src["text"]
+    head, _, data = text.partition("【グラフ・表のデータ")
+    print("---- 本文の先頭 ----\n" + head[:chars])
+    if data:
+        print("---- 埋め込みデータの先頭 ----\n【グラフ・表のデータ" + data[:chars])
+
+
 def run(episode_id: str, only_refs: "list | None" = None, timeout_ms: "int | None" = None,
-        dry_run: bool = False, ep_path: "Path | None" = None):
+        dry_run: bool = False, ep_path: "Path | None" = None, fetch: bool = True,
+        source_preview: "int | None" = None):
+    if source_preview is not None:
+        ep_path = ep_path or BASE_DIR / "episodes" / f"{episode_id}.json"
+        print_source_preview(json.loads(Path(ep_path).read_text()), source_preview)
+        return
     if dry_run:
         ep_path = ep_path or BASE_DIR / "episodes" / f"{episode_id}.json"
         print_dry_run(json.loads(Path(ep_path).read_text()))
@@ -374,8 +619,15 @@ def run(episode_id: str, only_refs: "list | None" = None, timeout_ms: "int | Non
             continue
         ref = references[idx]
         print(f"検証中: [{idx}] {ref.get('title', '')[:50]}... ", end="", flush=True)
+        src = None
+        if fetch:
+            src = fetch_source_text(ref, "\n".join(narrations + (cards_by_ref.get(idx) or [])))
+            print(f"(本文 {src['chars']}字・データ {src['data_blocks']}) " if not src["error"]
+                  else f"(本文を取得できず検索だけで照合: {src['error'][:60]}) ", end="", flush=True)
         time.sleep(CALL_DELAY_SEC)
-        verdict = check_reference(client, ref, narrations, cards=cards_by_ref.get(idx))
+        verdict = check_reference(client, ref, narrations, cards=cards_by_ref.get(idx), source=src)
+        if src is not None:
+            verdict["source_fetch"] = {k: src[k] for k in ("url", "fetched_at", "chars", "data_blocks", "error")}
         if cards_by_ref.get(idx) and verdict.get("card_quote_exact") is False and verdict.get("overall") == "ok":
             verdict["overall"] = "caution"
             verdict.setdefault("issues", []).append("資料カードの原文の引用が一次資料と一字一句一致していない")
@@ -452,9 +704,14 @@ def main():
     parser.add_argument("--dry-run", action="store_true",
                         help="API を呼ばずに、資料ごとの照合の組み立て（台詞・資料カードの件数）だけを出す")
     parser.add_argument("--episode-json", help="--dry-run で読むエピソードJSONのパス（既定 episodes/{episode}.json）")
+    parser.add_argument("--no-fetch", action="store_true",
+                        help="一次資料の本文を取得せず、検索だけで照合する（2026-12-09 までの動作）")
+    parser.add_argument("--source-preview", type=int, metavar="N",
+                        help="API を呼ばずに、資料 N の本文の取り出し結果（表・図・埋め込みデータ）を表示する")
     args = parser.parse_args()
     run(args.episode, only_refs=args.ref, timeout_ms=args.timeout_sec * 1000 if args.timeout_sec else None,
-        dry_run=args.dry_run, ep_path=Path(args.episode_json) if args.episode_json else None)
+        dry_run=args.dry_run, ep_path=Path(args.episode_json) if args.episode_json else None,
+        fetch=not args.no_fetch, source_preview=args.source_preview)
 
 
 if __name__ == "__main__":

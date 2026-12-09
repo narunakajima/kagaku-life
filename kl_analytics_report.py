@@ -284,6 +284,9 @@ def aggregate(vid_info, ep_filter=None, age_window_days=None):
         avg_dur = s["avg_dur_sum"] / views if views else 0.0
         avg_dur_pct = s["avg_dur_pct_sum"] / views if views else 0.0
         engaged_rate = s["engaged_views"] / views * 100 if views else 0.0
+        # engaged 1回あたりの視聴秒（2026-12-10、11月評価の提案6）。API の平均視聴秒数は短い自動再生を含んで
+        # Studio より大幅に短く出るため、総視聴秒を engaged_views で割った値も出す（見始めた人がどれだけ見たか）。
+        per_engaged = s["watch_time_minutes"] * 60 / s["engaged_views"] if s["engaged_views"] else 0.0
         r = reach_stats.get(vid, {"impressions": 0, "ctr_sum": 0})
         ctr = (r["ctr_sum"] / r["impressions"] * 100) if r["impressions"] else 0
         rows.append({
@@ -300,6 +303,8 @@ def aggregate(vid_info, ep_filter=None, age_window_days=None):
             "avg_dur_sec": round(avg_dur, 1),
             "avg_dur_pct": round(avg_dur_pct, 1),
             "engaged_rate": round(engaged_rate, 1),
+            "engaged_views": s["engaged_views"],
+            "sec_per_engaged": round(per_engaged, 1),
             "impressions": r["impressions"],
             "ctr_pct": round(ctr, 2),
             "publish_date": info.get("publish_date"),
@@ -344,13 +349,14 @@ def print_monthly_channel_summary():
 def print_main_rollup(rows: list, adj_rows: list, key: str, title: str) -> None:
     totals = defaultdict(lambda: {
         "views": 0, "watch_time_min": 0.0, "retention_sum": 0.0, "n": 0,
-        "impressions": 0, "ctr_sum": 0.0, "episodes": [],
+        "impressions": 0, "ctr_sum": 0.0, "episodes": [], "engaged": 0,
     })
     for r in adj_rows:
         if r["is_shorts"] or not r.get(key):
             continue
         c = totals[r[key]]
         c["views"] += r["views"]
+        c["engaged"] += r.get("engaged_views", 0)
         c["watch_time_min"] += r["watch_time_min"]
         c["retention_sum"] += r["avg_dur_pct"]
         c["n"] += 1
@@ -370,12 +376,14 @@ def print_main_rollup(rows: list, adj_rows: list, key: str, title: str) -> None:
     if not totals:
         print("（測定窓が完了した話が無いため、まだ算出できません）")
         return
-    print(f"{'分類':<22}{'話数':>5}{'再生数':>9}{'視聴分':>9}{'平均維持率%':>12}{'平均CTR%':>10}")
+    # engaged率% = engaged_views合計 ÷ views合計（再生数で重み付け。2026-12-10、11月評価の提案6）
+    print(f"{'分類':<22}{'話数':>5}{'再生数':>9}{'視聴分':>9}{'平均維持率%':>12}{'平均CTR%':>10}{'engaged率%':>11}")
     for label, c in sorted(totals.items(), key=lambda x: -x[1]["views"]):
         avg_ret = c["retention_sum"] / c["n"] if c["n"] else 0
         avg_ctr = (c["ctr_sum"] / c["impressions"]) if c["impressions"] else 0
+        eng = c["engaged"] / c["views"] * 100 if c["views"] else 0
         n_note = "  ※n不足のため参考程度" if c["n"] < MIN_GROUP_N else ""
-        print(f"{label:<22}{c['n']:>5}{c['views']:>9}{c['watch_time_min']:>9.1f}{avg_ret:>12.1f}{avg_ctr:>10.2f}{n_note}")
+        print(f"{label:<22}{c['n']:>5}{c['views']:>9}{c['watch_time_min']:>9.1f}{avg_ret:>12.1f}{avg_ctr:>10.2f}{eng:>11.1f}{n_note}")
         # 内訳を併記する（2026-09-28追加）。合計が実質1本の外れ値で決まっているケースを
         # その場で見分けられるように（samurai-chroniclesの監査で指摘された対応）。
         breakdown = ", ".join(f"{ep}:{v}" for ep, v in sorted(c["episodes"], key=lambda x: -x[1]))
@@ -456,21 +464,29 @@ def print_engagement_table(adj_rows: list) -> None:
         return
     first = _basic_first_date()
     print(f"\n--- 動画ごとの登録の増減・高評価（公開後{AGE_WINDOW_DAYS}日間・窓が完了した動画のみ） ---")
-    print(f"{'EP':<8}{'登録+':>6}{'登録-':>6}{'純増':>6}{'高評価':>7}{'Views':>7}{'高評価率%':>10}  備考")
+    print(f"{'EP':<8}{'登録+':>6}{'登録-':>6}{'純増':>6}{'高評価':>7}{'Views':>7}{'高評価率%':>10}{'engaged率%':>11}  備考")
     tot = {"g": 0, "l": 0, "likes": 0, "views": 0}
+    eng_tot = {False: [0, 0], True: [0, 0]}     # is_shorts → [engaged, views]（engaged は basic_a3 と別のレポートなので全話で足す）
     for r in sorted(adj_rows, key=lambda x: (x["ep"], x["is_shorts"])):
         ep_label = r["ep"] + ("*" if r["is_shorts"] else "")
         short_data = first is not None and r.get("publish_date") is not None and r["publish_date"] < first
         rate = f"{r['likes'] / r['views'] * 100:.2f}" if r["views"] else "-"
         note = "データ不足（basic_a3は10/4〜）" if short_data else ""
+        eng = f"{r.get('engaged_views', 0) / r['views'] * 100:.1f}" if r["views"] else "-"
+        eng_tot[bool(r["is_shorts"])][0] += r.get("engaged_views", 0)
+        eng_tot[bool(r["is_shorts"])][1] += r["views"]
         print(f"{ep_label:<8}{r['subs_gained']:>6}{r['subs_lost']:>6}{r['subs_gained'] - r['subs_lost']:>6}"
-              f"{r['likes']:>7}{r['views']:>7}{rate:>10}  {note}")
+              f"{r['likes']:>7}{r['views']:>7}{rate:>10}{eng:>11}  {note}")
         if not short_data:
             tot["g"] += r["subs_gained"]; tot["l"] += r["subs_lost"]
             tot["likes"] += r["likes"]; tot["views"] += r["views"]
     rate = f"{tot['likes'] / tot['views'] * 100:.2f}" if tot["views"] else "-"
     print(f"合計（データ不足を除く）: 登録+{tot['g']} / 登録-{tot['l']} / 純増{tot['g'] - tot['l']} / 高評価{tot['likes']} / 高評価率{rate}%")
-    print("（* = Shorts。高評価率は高評価÷再生数。1本あたりの数が小さいので、回どうしの比較は参考程度）")
+    for is_sh, name in ((False, "本編"), (True, "Shorts")):
+        e, v = eng_tot[is_sh]
+        if v:
+            print(f"engaged率（{name}・合算）: {e / v * 100:.1f}%（engaged {e} ÷ 再生 {v}）")
+    print("（* = Shorts。高評価率は高評価÷再生数、engaged率は engaged_views÷再生数。1本あたりの数が小さいので、回どうしの比較は参考程度）")
 
 
 def print_report(rows, traffic_stats, label, rows_age_adjusted=None, rows_shorts=None):
@@ -478,12 +494,14 @@ def print_report(rows, traffic_stats, label, rows_age_adjusted=None, rows_shorts
     # 「完了率%」は実際には engaged_views/views（エンゲージ率、Shorts的には
     # 「スワイプで飛ばされずに見られた率」）であり、視聴完了率ではなかった
     # （2026-09-28、Opusサブエージェントの監査で発覚。ラベルのみ修正）。
-    print(f"{'EP':<8}{'Views':>7}{'視聴分':>9}{'平均秒':>8}{'維持率%':>9}{'エンゲージ率%':>12}{'imp':>7}{'CTR%':>7}  Title")
+    # 「秒/engaged」= 総視聴秒 ÷ engaged_views（2026-12-10、11月評価の提案6）。「平均秒」は API の値で短い自動再生を含む
+    print(f"{'EP':<8}{'Views':>7}{'視聴分':>9}{'平均秒':>8}{'維持率%':>9}{'エンゲージ率%':>12}{'秒/engaged':>11}{'imp':>7}{'CTR%':>7}  Title")
     for r in rows:
         ep_label = r["ep"] + ("*" if r["is_shorts"] else "")
         print(f"{ep_label:<8}{r['views']:>7}{r['watch_time_min']:>9}{r['avg_dur_sec']:>8}"
-              f"{r['avg_dur_pct']:>9}{r['engaged_rate']:>12}{r['impressions']:>7}{r['ctr_pct']:>7}  {r['title'][:40]}")
-    print("（* = Shorts）")
+              f"{r['avg_dur_pct']:>9}{r['engaged_rate']:>12}{r['sec_per_engaged']:>11}{r['impressions']:>7}{r['ctr_pct']:>7}  {r['title'][:40]}")
+    print("（* = Shorts。エンゲージ率% = engaged_views÷再生数。平均秒は API の値で短い自動再生を含むため、"
+          "見始めた人の視聴の長さは「秒/engaged」（総視聴秒÷engaged_views）で見る）")
 
     n = len(rows)
     total_views = sum(r["views"] for r in rows)
