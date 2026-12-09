@@ -113,6 +113,8 @@ SHORTS_HOOK_CONFIGS = [(114, "h*0.07"), (89, "h*0.16")]
 # 「Shortsの最後の5秒で、言葉と画面の両方で関連動画（本編）へ誘導する」に対応。
 # ナレーション側の誘導はSTEP2の生成ルール（最後のカットで「本編」に触れる）が担う。
 SHORTS_END_CTA_TEXT = "↓ 続きは本編で"
+# 本編と別の題材の Shorts（shorts[0].standalone: true、2026-12-10〜）は本編に誘導せず、チャンネル登録を促す
+SHORTS_STANDALONE_CTA_TEXT = OUTRO_LINE2
 SHORTS_END_CTA_FONTSIZE = 64
 SHORTS_END_CTA_Y = "h*0.80"
 
@@ -1049,6 +1051,8 @@ def gen_shorts_video(episode_id: str, out_dir: Path = None, static_cast: bool = 
             # （2026-08-25追加。本編側の修正時にShortsが対象外だったことに気づいた）。
             effect = "static" if scene.get("style") == "chart" else "zoom_in"
             ref = next((s for s in ep["scenes"] if s["scene_id"] == scene.get("scene_id")), None) if scene.get("scene_id") else None
+            if ref is None and scene.get("real_photo"):
+                ref = scene   # 本編と別の題材の Shorts（standalone）は、カット自身が写真（image_asset）を持つ
             if effect == "zoom_in" and ref and ref.get("real_photo") and (ref.get("image_asset") or "").startswith("photos/"):
                 # 実物の写真から作ったカット（kl_image_gen が kl_photo_commons.vertical_from_asset で作る、2026-11-08）は、
                 # 焼き込んだクレジットが切れないよう、本編の写真と同じゆっくりした寄り（最大1.06倍）にする
@@ -1183,7 +1187,8 @@ def gen_shorts_video(episode_id: str, out_dir: Path = None, static_cast: bool = 
 
         # 最後のカットに本編への誘導を重ねる（2026-09-29追加。掛け合い形式は重ね合わせ動画に含めた）
         cta_tf = tmp / "end_cta.txt"
-        cta_tf.write_text(SHORTS_END_CTA_TEXT, encoding="utf-8")
+        standalone = bool(((ep.get("shorts") or [{}])[0] or {}).get("standalone"))
+        cta_tf.write_text(SHORTS_STANDALONE_CTA_TEXT if standalone else SHORTS_END_CTA_TEXT, encoding="utf-8")
         cta_start = offsets[-1]
         if ep.get("format") != "dialogue":
             filter_parts.append(

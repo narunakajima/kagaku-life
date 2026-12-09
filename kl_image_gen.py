@@ -826,6 +826,8 @@ def main():
         shutil.copyfile(bg, out_dir / "thumbnail.png")
         kl_dialogue.composite_thumbnail_dialogue(out_dir / "thumbnail.png", ep)
         print(f"✅ サムネイルを合成し直しました: {out_dir / 'thumbnail.png'}")
+        if kl_dialogue.composite_thumbnail_b_dialogue(bg, out_dir / "thumbnail_b.png", ep):
+            print(f"✅ B案のサムネイルを合成し直しました: {out_dir / 'thumbnail_b.png'}（「{ep['thumbnail_headline_b']}」）")
         return
 
     client = gm.wrap_client(genai.Client(api_key=API_KEY, http_options=types.HttpOptions(timeout=REQUEST_TIMEOUT_MS)))
@@ -992,6 +994,10 @@ def main():
                 shutil.copyfile(thumb_path, out_dir / "thumbnail_bg.png")
                 kl_dialogue.composite_thumbnail_dialogue(thumb_path, ep)
                 print(f"   → 掛け合い形式のサムネイルを合成: 「{headline}」")
+                # B案（2026-12-10〜、「テストと比較」）: 同じ背景に thumbnail_headline_b の見出しで合成
+                if kl_dialogue.composite_thumbnail_b_dialogue(out_dir / "thumbnail_bg.png",
+                                                             out_dir / "thumbnail_b.png", ep):
+                    print(f"   → B案: 「{ep['thumbnail_headline_b']}」（thumbnail_b.png）")
             elif headline and thumb_ready:
                 composite_thumbnail_text(thumb_path, headline, ep.get("thumbnail_subcopy", ""))
                 print(f"   → テキスト合成: 「{headline}」")
@@ -1025,6 +1031,10 @@ def main():
             for i, s in enumerate(shorts["scenes"], start=1):
                 ref_main = scenes_by_id.get(s.get("scene_id")) if s.get("scene_id") else None
                 photo_asset = (ref_main.get("image_asset") or "") if (ref_main and ref_main.get("real_photo")) else ""
+                if not ref_main and s.get("real_photo"):
+                    # 本編と別の題材の Shorts（standalone、2026-12-10〜）: 本編の scene_id を持たず、カット自身が
+                    # 実物の写真（image_asset: "photos/…"、real_photo）を持つ
+                    photo_asset = s.get("image_asset") or ""
                 photo_use_index = photo_uses.get(photo_asset, 0) if photo_asset.startswith("photos/") else 0
                 if photo_asset.startswith("photos/"):
                     photo_uses[photo_asset] = photo_use_index + 1
@@ -1098,6 +1108,12 @@ def main():
                     is_chart = s.get("style") == "chart" or (main_scene and main_scene["type"] in CHART_TYPES)
                     style = CHART_CONTEXT if is_chart else BASE_CONTEXT
                     prompt = f"{style}\n\nScene: {image_prompt}"
+                    if shorts.get("standalone") and ep.get("format") == "dialogue" and not is_chart:
+                        # 別題材の Shorts は本編の絵を縦に描き直す経路を通らないので、字幕（画面の56%）と立ち絵を避ける構図をここで足す
+                        prompt += ("\n\nCOMPOSITION: vertical 9:16 frame; keep the main subject in the upper half; "
+                                   "in the bottom 30%, continue the same scene's floor or wall naturally with no important "
+                                   "objects (never blank). One single continuous image: no borders, no inset pictures, "
+                                   "no bars, no captions.")
                     r = generate_with_qa(client, prompt, image_prompt, out_path,
                                           aspect_ratio="9:16", skip_qa=args.no_qa, allow_text=is_chart)
                 r["name"] = out_path.name

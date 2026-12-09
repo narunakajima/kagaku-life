@@ -283,20 +283,13 @@ def gate_fact_check(episode_id: str, results: list, health_tone: dict, jargon_hi
     kl_qa_gate.gate("fact_check", episode_id, fails=fails, warns=warns)
 
 
-def run(episode_id: str, only_refs: "list | None" = None, timeout_ms: "int | None" = None):
-    import kl_qa_gate
-    kl_qa_gate.preflight("fact_check", episode_id)   # 停止中なら課金のある照合を始めずに終了コード11（案件D）
-    if not API_KEY:
-        print("❌ GEMINI_API_KEY が設定されていません", file=sys.stderr)
-        sys.exit(1)
-
-    ep_path = BASE_DIR / "episodes" / f"{episode_id}.json"
-    if not ep_path.exists():
-        print(f"❌ {ep_path} がありません", file=sys.stderr)
-        sys.exit(1)
-    ep = json.loads(ep_path.read_text())
-
-    references = ep.get("references", [])
+def build_reference_jobs(ep: dict) -> tuple:
+    """照合の単位を組み立てる（API を呼ばない）。(references, by_ref, cards_by_ref) を返す。
+    by_ref: reference_index → その資料と照合する台詞のリスト。cards_by_ref: reference_index → 資料カードの文字列。
+    本編と別の題材の Shorts（shorts[0].standalone: true、2026-12-10〜）は、shorts[0].sources を references の後ろに
+    つないで（index = len(references) + j）、Shorts のナレーションをその資料と照合する。カットに source_index
+    （shorts[0].sources の番号）があればその資料だけ、無ければ全ての資料と照合する。"""
+    references = list(ep.get("references", []))
     scenes = ep["scenes"]
 
     # reference_index ごとにナレーションをまとめる
@@ -323,6 +316,52 @@ def run(episode_id: str, only_refs: "list | None" = None, timeout_ms: "int | Non
         for ci, text in card_entries(s):
             cards_by_ref.setdefault(ci, []).append(text)
             by_ref.setdefault(ci, [])
+
+    sh = (ep.get("shorts") or [{}])[0] or {}
+    if sh.get("standalone"):
+        base = len(references)
+        sources = list(sh.get("sources") or [])
+        references += [{**src, "title": f"[Shorts] {src.get('title') or ''}"} for src in sources]
+        for c in sh.get("scenes") or []:
+            n = c.get("narration", "")
+            if not n:
+                continue
+            targets = [c["source_index"]] if c.get("source_index") is not None else range(len(sources))
+            for j in targets:
+                by_ref.setdefault(base + j, []).append(n)
+    return references, by_ref, cards_by_ref
+
+
+def print_dry_run(ep: dict) -> None:
+    """--dry-run: API を呼ばずに、資料ごとに照合する台詞・資料カードの件数と先頭を出す。"""
+    references, by_ref, cards_by_ref = build_reference_jobs(ep)
+    for idx, narrations in sorted(by_ref.items()):
+        title = references[idx].get("title", "") if idx < len(references) else "（references に無い番号。照合しない）"
+        print(f"[{idx}] {title[:60]}: 台詞{len(narrations)}件・資料カード{len(cards_by_ref.get(idx, []))}枚")
+        for n in narrations[:3]:
+            print(f"    - {n[:50]}")
+
+
+def run(episode_id: str, only_refs: "list | None" = None, timeout_ms: "int | None" = None,
+        dry_run: bool = False, ep_path: "Path | None" = None):
+    if dry_run:
+        ep_path = ep_path or BASE_DIR / "episodes" / f"{episode_id}.json"
+        print_dry_run(json.loads(Path(ep_path).read_text()))
+        return
+    import kl_qa_gate
+    kl_qa_gate.preflight("fact_check", episode_id)   # 停止中なら課金のある照合を始めずに終了コード11（案件D）
+    if not API_KEY:
+        print("❌ GEMINI_API_KEY が設定されていません", file=sys.stderr)
+        sys.exit(1)
+
+    ep_path = BASE_DIR / "episodes" / f"{episode_id}.json"
+    if not ep_path.exists():
+        print(f"❌ {ep_path} がありません", file=sys.stderr)
+        sys.exit(1)
+    ep = json.loads(ep_path.read_text())
+
+    references, by_ref, cards_by_ref = build_reference_jobs(ep)
+    scenes = ep["scenes"]
 
     client = gm.wrap_client(genai.Client(api_key=API_KEY, http_options=types.HttpOptions(timeout=timeout_ms or REQUEST_TIMEOUT_MS)))
 
@@ -372,6 +411,10 @@ def run(episode_id: str, only_refs: "list | None" = None, timeout_ms: "int | Non
         return
 
     jargon_hits = check_jargon(scenes)
+    sh0 = (ep.get("shorts") or [{}])[0] or {}
+    if sh0.get("standalone"):
+        jargon_hits += [h.replace("S", "Shorts S", 1) for h in check_jargon(
+            [{"scene_id": i, "narration": c.get("narration", "")} for i, c in enumerate(sh0.get("scenes") or [], start=1)])]
     if jargon_hits:
         print(f"\n⚠️ 専門用語混入チェック: {len(jargon_hits)}件")
         for h in jargon_hits:
@@ -406,8 +449,12 @@ def main():
     parser.add_argument("--ref", type=int, action="append",
                         help="この reference_index の資料だけを照合し直す（複数回指定可。結果ファイルの該当分だけ置き換える）")
     parser.add_argument("--timeout-sec", type=int, help="Gemini 1回の呼び出しの締め切り（秒。既定60）")
+    parser.add_argument("--dry-run", action="store_true",
+                        help="API を呼ばずに、資料ごとの照合の組み立て（台詞・資料カードの件数）だけを出す")
+    parser.add_argument("--episode-json", help="--dry-run で読むエピソードJSONのパス（既定 episodes/{episode}.json）")
     args = parser.parse_args()
-    run(args.episode, only_refs=args.ref, timeout_ms=args.timeout_sec * 1000 if args.timeout_sec else None)
+    run(args.episode, only_refs=args.ref, timeout_ms=args.timeout_sec * 1000 if args.timeout_sec else None,
+        dry_run=args.dry_run, ep_path=Path(args.episode_json) if args.episode_json else None)
 
 
 if __name__ == "__main__":

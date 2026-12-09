@@ -118,8 +118,9 @@ def main():
         if copy_if_exists(desktop_images / "thumbnail_bg.png", drive_ep_dir / "images" / "thumbnail_bg.png"):
             copied += 1
 
-    # サムネイルB案（2026-09-29追加。YouTube Studioの「テストと比較」でA案と比べる用）
-    if assets_safe and (ep.get("thumbnail_b") or {}).get("keyword"):
+    # サムネイルB案（YouTube Studioの「テストと比較」でA案と比べる用。2026-09-29の thumbnail_b.keyword と、
+    # 2026-12-10〜の掛け合い形式の thumbnail_headline_b。無ければ警告だけで止めない）
+    if assets_safe and ((ep.get("thumbnail_b") or {}).get("keyword") or ep.get("thumbnail_headline_b")):
         if copy_if_exists(desktop_images / "thumbnail_b.png", drive_ep_dir / "images" / "thumbnail_b.png"):
             copied += 1
         else:

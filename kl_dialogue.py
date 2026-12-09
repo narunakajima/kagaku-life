@@ -441,7 +441,13 @@ def validate_episode(ep: dict, cast: dict = None) -> list:
     else:
         if len(shorts[0].get("narration", "")) > 15:
             errs.append(f"Shortsの1カット目は15字以内にしてください（{len(shorts[0].get('narration', ''))}字）")
-        if "本編" not in shorts[-1].get("narration", ""):
+        if shorts_is_standalone(ep):
+            # 本編と別の題材の Shorts（2026-12-10〜）: 本編に誘導しない。資料（shorts[0].sources）が要る
+            if "本編" in shorts[-1].get("narration", ""):
+                errs.append("standalone の Shorts の最後のカットに「本編」を入れないでください（本編と別の題材のため）")
+            if not (ep["shorts"][0].get("sources") or []):
+                errs.append("standalone の Shorts に shorts[0].sources（一次資料）がありません")
+        elif "本編" not in shorts[-1].get("narration", ""):
             errs.append("Shortsの最後のカットのナレーションに「本編」を入れてください")
         for i, c in enumerate(shorts, start=1):
             if c.get("narrator") not in ROLES:
@@ -1213,8 +1219,13 @@ def render_layer(state: dict, layout: dict, cast: dict, bank: SpriteBank,
 
     # Shortsの最後の誘導など
     if state.get("cta"):
-        fc = _font(FONT_BOLD, 56)
+        csize = 56
+        fc = _font(FONT_BOLD, csize)
         cw = _text_w(dr, state["cta"], fc, 7)
+        while cw > W - 48 and csize > 32:   # 長い誘導（standalone の「チャンネル登録お願いします」）は幅に収める
+            csize -= 2
+            fc = _font(FONT_BOLD, csize)
+            cw = _text_w(dr, state["cta"], fc, 7)
         dr.text(((W - cw) // 2, int(H * 0.66)), state["cta"], font=fc, fill=(240, 168, 104),
                 stroke_width=7, stroke_fill=(0, 0, 0))
     return im
@@ -1426,14 +1437,31 @@ def split_for_one_row(text: str, layout: dict) -> list:
     return split_to_width(text, layout)
 
 
+SHORTS_MAIN_CTA = "↓ 続きは本編で"
+# 本編と別の題材の Shorts（shorts[0].standalone: true、2026-12-10〜）の最後の表示。ロゴアウトロの2行目と同じ文言
+SHORTS_STANDALONE_CTA = "チャンネル登録お願いします"
+
+
+def shorts_is_standalone(ep: dict) -> bool:
+    """Shorts を本編と別の題材で作る回か（shorts[0].standalone: true）"""
+    return bool(((ep.get("shorts") or [{}])[0] or {}).get("standalone"))
+
+
+def shorts_end_cta(ep: dict) -> str:
+    """Shorts の最後のカットに重ねる誘導。standalone の回は本編に誘導せず、チャンネル登録を促す"""
+    return SHORTS_STANDALONE_CTA if shorts_is_standalone(ep) else SHORTS_MAIN_CTA
+
+
 def shorts_timeline(ep: dict, cuts: list, offsets: list, durs: list, narr_delay: float,
                     cast: dict, narr_durs: list = None) -> list:
     """narr_durs: 各カットの台詞の長さ（秒）。渡すと、口パク用に話し終える時刻（talk_end）を付ける"""
     events = []
+    standalone = shorts_is_standalone(ep)
+    end_cta = shorts_end_cta(ep)
     for i, (cut, off, dur) in enumerate(zip(cuts, offsets, durs)):
         last = i == len(cuts) - 1
         st = None
-        if last:
+        if last and not standalone:   # 別題材の Shorts（standalone）は本編に判定が無いので「判定は本編で」を出さない
             st = [draw_stamp("本編で", (110, 118, 130), 1.0, header="判定は")]
         sp = cut.get("narrator")
         other = "skeptic" if sp == "dreamer" else "dreamer"
@@ -1454,7 +1482,7 @@ def shorts_timeline(ep: dict, cuts: list, offsets: list, durs: list, narr_delay:
             events.append((round(t0 + span * pos / total_chars, 3),
                            {"mode": "normal", "speaker": sp, "exprs": exprs, "text": chunk,
                             "chart": cut.get("style") == "chart",
-                            "stamps": st, "cta": "↓ 続きは本編で" if last else None,
+                            "stamps": st, "cta": end_cta if last else None,
                             "badge": cut.get("badge_text"), "talk_end": talk_end}))
             pos += len(chunk)
     events.sort(key=lambda e: e[0])
@@ -1969,6 +1997,20 @@ def composite_thumbnail_dialogue(image_path: Path, ep: dict, cast: dict = None) 
             img.alpha_composite(s, (x, h - s.height - int(h * 0.03)))
             x += s.width + 16
     img.convert("RGB").save(image_path, "PNG")
+
+
+def composite_thumbnail_b_dialogue(bg_path: Path, out_path: Path, ep: dict, cast: dict = None) -> bool:
+    """サムネイルB案（YouTube Studio の「テストと比較」用、2026-12-10〜）: thumbnail_headline_b があれば、
+    A案と同じ背景（thumbnail_bg.png）に B案の見出しで合成して out_path（thumbnail_b.png）に保存する。
+    見出し以外（立ち絵・判定・定点観測の帯・thumbnail_verdict_header・thumbnail_badge など）は A案と同じ。
+    thumbnail_headline_b が無ければ何もせず False を返す。"""
+    headline_b = ep.get("thumbnail_headline_b")
+    if not headline_b:
+        return False
+    import shutil
+    shutil.copyfile(bg_path, out_path)
+    composite_thumbnail_dialogue(out_path, {**ep, "thumbnail_headline": headline_b}, cast)
+    return True
 
 
 # ── 資料カード（構成 v2） ────────────────────────────────────────────

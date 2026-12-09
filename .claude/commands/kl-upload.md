@@ -100,14 +100,8 @@ python3 $HOME/kagaku-life/kl_sns_up.py --episode kl{NNN} --publish-at "2026-08-2
 
 **Shortsの「関連動画」（本編）の設定は、公開後に Muse（クラウド）が公開10分後に自動で行う（STEP 3.5参照。セッションでは設定しない）。**
 
-**サムネイルの「テストと比較」（A案 vs B案）は2026-10-01から一時中止中。依頼しない。**
-構成を大きく変えた（ロゴイントロ廃止・タイトルの付け方・Shortsの冒頭）直後で、サムネイルの差か
-構成の差かを切り分けられないため。`kl_sns_up.py` はA案（`thumbnail.png`）のみアップロードする。
-`thumbnail_b.png` がDriveにある回もあるが、使わなくてよい。再開の目安は、新構成のエピソードが
-数話積み上がって構成が安定してから（CLAUDE.md「サムネイルのA/Bテストの一時中止」参照）。
-再開する場合の手順（旧）: YouTube Studio の本編の編集画面で「テストと比較」を開き、A案と
-Drive `Kagaku-Life/KL{NNN}/images/thumbnail_b.png`（B案）を登録してもらう。判定は総再生時間で
-行われ、Shortsは対象外。結果は `/kl-analytics` で記録する。
+**サムネイルの「テストと比較」:** 公開日が 2027-01-26 以降の本編は、アップロードの後に YouTube Studio の本編の編集画面で「テストと比較」を開き、A案（アップロード済み）と Drive `Kagaku-Life/KL{NNN}/images/thumbnail_b.png` を登録する。制作専用 Chrome で行い、登録の前に、どの回に何を登録するかを #cc-reports に書いて、なるさんの承認（upload の承認と同じ扱い）を受ける。登録したら、エピソードJSONに `thumbnail_test: {"started_at": …}` を残す。結果（勝った案・割合）は月次評価のときに控える
+（`kl_sns_up.py` は今までどおり A案（`thumbnail.png`）だけをアップロードする。「テストと比較」は API に無いので Studio で登録する）
 
 
 **【締め（必須。2026-11-19、kl059 の作業漏れの再発防止）】** この STEP が終わったら、同じ応答の中で続けて行う: (1) `python3 kl_report.py step --case kl{NNN} --step "upload 3 完了報告" --by <担当者名> --next "STEP 3.5 関連動画（Muse が自動設定。セッションは記録のみ）→STEP 3.6"` で報告文を作り、#cc-reports の案件スレッドに投稿して #cc-inbox を読む。(2) 次の工程（STEP 3.5 関連動画（Muse が自動設定。セッションは記録のみ）→STEP 3.6）をその場で実行する。「次は〇〇」と書いて応答を終えない（待ってよいのは、完了通知が来る作業か呼び出し中の担当者があるときだけ。`--waiting bg|agent`）。(3) 待機から戻ったら、最初に #cc-inbox と結果ファイルを確かめる。
