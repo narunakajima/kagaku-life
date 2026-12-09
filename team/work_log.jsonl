@@ -1058,3 +1058,7 @@
 {"ts": "2026-12-09T10:49:03+09:00", "kind": "call", "agent": "kl-manager", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
 {"ts": "2026-12-09T10:49:26+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl067", "step": "5.6", "result": "ok", "retries": 0, "note": "ケビン推奨のS02変更は見送り: 推奨文は44字でteaser30字上限を超え、30字に収めると呼び方（アメリカ）や問いゲートで承認したフックの3割から外れる。差分レビューも上限3周に達しており、約束は崩れないとケビンも判断"}
 {"ts": "2026-12-09T10:54:00+09:00", "kind": "applied", "agent": "kl-coordinator", "episode": "kl067", "ids": ["KL2611-05"], "skipped": [], "reason": ""}
+{"ts": "2026-12-09T10:58:11+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl067", "step": "6.5", "result": "ok", "retries": 0, "note": "資料カード6枚の種類を『製品ページ』→新設『解説記事』に、S10_v3の要約の「」を外し、S12_v3のカリフォルニア州の決まりを1行ずつ明示。CRITICAL 0件"}
+{"ts": "2026-12-09T10:58:11+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl067", "step": "6.7", "result": "ok", "retries": 0, "note": "CRITICAL 0件。AI挿絵に人物なし、パトカー・署の挿絵は本編とShortsで一貫、写真クレジット・判定札・字幕の重なりなし"}
+{"ts": "2026-12-09T10:58:37+09:00", "kind": "call", "agent": "kl-art-director", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-09T10:58:46+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl067", "step": "6.6", "result": "ok", "retries": 0, "note": "目視全数、CRITICAL0、カード3点修正（出典種類column追加・括弧・S12_v3）"}
