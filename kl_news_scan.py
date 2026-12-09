@@ -3413,6 +3413,22 @@ SERIES_RULES = {
             "研究者の役割の変化": r"研究者の(?:役割|仕事)|人間の研究者|AIとの?共同研究|AIが共著|AIを共著者|co-scientist|科学者の(?:役割|仕事)|researchers?'? role",
         },
     },
+    # 2026-12-09（案件 2026-12-09-010）: 試行（2026-12-29〜2027-02-15）。主役は50〜60代が知っている名前に限る（条件①）。語の一致による目安で、条件②③は編集長が見る
+    "personal_ai_watch": {
+        "series_fit_gate": False,
+        "targets": {
+            # 固有名（条件①）だけ。「AIアシスタント」「秘書AI」「AIエージェント」などの一般語は入れない
+            "Siri・音声アシスタントの日本語対応": r"Siri|アレクサ|Alexa|Googleアシスタント|Google Assistant",
+            "ChatGPT・Gemini に任せられる暮らしの用事": r"ChatGPT|チャットGPT|Gemini|ジェミニ",
+            "AIへの支払い・代行の範囲": r"(?is)(?=.*(?:支払い|決済|買い物|予約|手続き|代行|payment|checkout|shopping|booking))(?=.*(?:ChatGPT|Gemini|Siri|Alexa|アレクサ))",
+        },
+        "milestones": {
+            "日本語対応・日本での提供開始": r"日本語(?:に|へ|も)?(?:対応|版)|日本語で|日本(?:で|向け|国内).{0,8}(?:提供開始|利用可能|解禁|対応)|日本でも(?:使え|利用)|Japanese (?:language|support)",
+            "任せられる範囲の拡大": r"任せられ|任せる範囲|代行|できるように(?:なる|なった)|対応(?:範囲|機能).{0,6}(?:拡大|追加)",
+            "日本の利用者の使用記録": r"使ってみ|試してみ|日本の(?:利用者|ユーザー).{0,10}(?:使|体験)",
+            "無料開放・提供範囲の拡大": r"無料(?:開放|で使え|提供|化)|全ユーザー|誰でも使え|提供(?:範囲|地域).{0,6}拡大|\bfree (?:for all|to all)\b|\brolling out\b",
+        },
+    },
     "autonomy_logistics_watch": {
         "series_fit_gate": False,
         "targets": {
@@ -3434,10 +3450,20 @@ SERIES_RULES = {
 
 def _series_list() -> list:
     try:
-        return [s for s in json.loads(SERIES_WATCHLIST_JSON.read_text(encoding="utf-8")).get("series", [])
-                if s.get("series_id") in SERIES_RULES]
+        series = json.loads(SERIES_WATCHLIST_JSON.read_text(encoding="utf-8")).get("series", [])
     except (OSError, ValueError):
         return []
+    today = _today()
+    out = []
+    for s in series:
+        if s.get("series_id") not in SERIES_RULES:
+            continue
+        tp = s.get("trial_period") or {}
+        # 試行期間のある系列は、期間内だけ有効（D-2612-02: 2026-12-28 までは現行基準のまま。期間後は判定待ちで外す）
+        if (tp.get("start") and today < tp["start"]) or (tp.get("end") and today > tp["end"]):
+            continue
+        out.append(s)
+    return out
 
 
 def _series_watch() -> dict:

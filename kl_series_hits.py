@@ -3,8 +3,12 @@
   python3 kl_series_hits.py
 """
 import json
+import sys
 from collections import Counter
 import kl_news_scan as k
+
+if len(sys.argv) > 1:      # 試行期間の系列を確かめる用: python3 kl_series_hits.py 2026-12-29
+    k._today = lambda: sys.argv[1]
 
 d = json.load(open(k.BASE_DIR / "news_candidates.json", encoding="utf-8"))
 cands = d if isinstance(d, list) else d.get("items", [])

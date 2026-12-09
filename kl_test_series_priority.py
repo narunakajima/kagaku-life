@@ -99,6 +99,23 @@ check("自動運転: Waymo × エリア拡大 → 該当", bool(si) and si["seri
 check("自動運転: ドローン配送 × 規制 → 該当", bool(info(genre="life_tech", title="ドローン配送のレベル4飛行で法改正")))
 check("自動運転: 事故（逆向きの節目）→ 該当", bool(info(genre="life_tech", title="ロボタクシーの事故でサービス停止")))
 check("自動運転: 無関係なライフテック → 非該当", info(genre="life_tech", title="新型スマート家電が発売") is None)
+_orig_today = k._today
+check("パーソナルAI: 試行開始前（12/28）は無効", info(genre="ai", title="Siriが日本語に対応") is None)
+k._today = lambda: "2026-12-29"
+try:
+    si = info(genre="ai", title="Siriが日本語に対応")
+    check("パーソナルAI: Siri × 日本語に対応 → 該当（開始日から）", bool(si) and si["series_id"] == "personal_ai_watch")
+    si = info(genre="ai", title="日本のユーザーがChatGPTを使ってみた")
+    check("パーソナルAI: ChatGPT × 日本の利用記録 → 該当", bool(si) and si["series_id"] == "personal_ai_watch")
+    check("パーソナルAI: 知られていない製品（新興のAIアシスタント）→ 非該当", info(genre="ai", title="新興企業のAIアシスタントが日本語に対応") is None)
+    check("パーソナルAI: 「シリーズ」は Siri でない", info(genre="ai", title="GPT-5シリーズに日本語対応の新機能") is None)
+    check("パーソナルAI: 使い方記事（神ワザ）→ 非該当", info(genre="ai", title="Gemini 4 Neonが優秀すぎる 表の分析も任せる神ワザ4選") is None)
+    check("パーソナルAI: Muse（AIエージェント）は一般語で当たらない", info(genre="ai", title="「Muse」日本で提供開始 MetaのAIエージェント") is None)
+    check("パーソナルAI: ジャンル違い（life_tech）→ 非該当", info(genre="life_tech", title="Siriが日本語に対応") is None)
+    k._today = lambda: "2027-02-16"
+    check("パーソナルAI: 試行終了後（2/16）は無効", info(genre="ai", title="Siriが日本語に対応") is None)
+finally:
+    k._today = _orig_today
 for ttl, g in [("OpenAI、自律的に作業するエージェントを研究プレビューで公開", "ai"),
                ("自動運転レベル2の新型車、全国で発売開始", "life_tech"),
                ("米国でロボット実証実験を開始、規制当局が承認", "life_tech"),
