@@ -234,7 +234,7 @@ def cmd_predict_show(as_json):
     for p in kp.merged(rows):
         print(f"{p['id']} {p['week_of']} {'選' if p.get('selected') else '外'} {p.get('ep') or '-'} 段={p['predicted_tier']} "
               f"順位={p.get('week_rank')} 外部強={bool((p.get('external_ref') or {}).get('strong'))}"
-              f"{' 後付' if p.get('backfilled') else ''} {p.get('reason', '')[:40]}")
+              f"{' 後付' if p.get('backfilled') else ''} {(p.get('reason') or '')[:40]}")
     print("\n".join(kp.report_lines(rows, early)))
 
 
@@ -257,10 +257,10 @@ def main():
     pr.add_argument("--tangible", type=int)
     pr.add_argument("--emma-click", type=int)
     pr.add_argument("--similar", nargs="*", help="似た過去回 ep:7日再生:imp:ctr（例 kl053:109:1800:1.9）")
-    pr.add_argument("--tier", required=True, help="予測の段（上=7日再生70以上／中=15〜69／下=15未満）")
+    pr.add_argument("--tier", help="予測の段（上=7日再生70以上／中=15〜69／下=15未満）")
     pr.add_argument("--rank", type=int, help="同じ週の選んだ回の中の順位（1が最上位）")
-    pr.add_argument("--reason", required=True)
-    pr.add_argument("--if-wrong", required=True, dest="if_wrong")
+    pr.add_argument("--reason", help="理由1行（後付け以外は必須）")
+    pr.add_argument("--if-wrong", dest="if_wrong", help="外れたら何が違っていたか1行（後付け以外は必須）")
     pr.add_argument("--ext", nargs="*", help="外部の参照 チャンネル|タイトル|倍率|取得日（2チャンネル以上で倍率2以上なら『外部で強い』）")
     pr.add_argument("--ext-note", help="外部の参照の補足。該当なしなら省略（『外部の例なし』）")
     pr.add_argument("--no-borrow-ok", action="store_true", help="借りない型に当たらないことを確認した")

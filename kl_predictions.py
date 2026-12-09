@@ -14,7 +14,8 @@
     selected      true=制作に選んだ／false=選ばなかった候補（結果は出ないが判断の傾向が残る）
     ep            制作した回（klNNN）。制作に入ったら predict-link で足す
     ── 項目1 genre（ai/humanoid/medical/food_health/life_tech）, topic_type（題材の型）, source_kind（企業発表/報道/論文/テーマ持ち込み/シリーズ回）
-    ── 項目2 question_type（いつ来る/本当か/どこまで使える/どう変わる）, question_text（問いの全文）
+    ── 項目2 question_type（KL 用: いつ来る/本当か/どこまで使える/どう変わる、外部用: なぜ〜なのか/正体・誰が/何年に実現/問いなし）, question_text（問いの全文）
+            後付け（backfilled=true）は札だけで記録でき、段・理由・外部の参照は不要（集計に数えない）
     ── 項目3 has_real_object（もう動いている実物があるか）, jp_available（日本で使える・来る話か）
     ── 項目4 title_known_name（タイトル先頭の既知の名前）, tangible, emma_click（エマのクリック度 1〜5）
     ── 項目5 similar_eps（似ている過去回 [{ep, views, impressions, ctr_pct}]）
@@ -47,7 +48,9 @@ EARLY = ROOT / "data" / "early_metrics.json"
 
 TIER_HIGH, TIER_MID = 70, 15           # 7日再生: 上 >=70 / 中 15〜69 / 下 <15
 TIERS = ("上", "中", "下")
-QUESTION_TYPES = ("いつ来る", "本当か", "どこまで使える", "どう変わる")
+QUESTION_TYPES_KL = ("いつ来る", "本当か", "どこまで使える", "どう変わる")          # KL 用の4つ
+QUESTION_TYPES_EXT = ("なぜ〜なのか", "正体・誰が", "何年に実現", "問いなし")         # 外部用の4つ（案件 2026-12-09-005、札の定義の承認 2026-12-09）
+QUESTION_TYPES = QUESTION_TYPES_KL + QUESTION_TYPES_EXT
 SOURCE_KINDS = ("企業発表", "報道", "論文", "テーマ持ち込み", "シリーズ回")
 GENRES = ("ai", "humanoid", "medical", "food_health", "life_tech")
 HIT_PAIRS_NOTE = "偶然は5割。24組なら17組（約7割）以上で偶然ではないと言える目安"
@@ -94,10 +97,15 @@ def next_id(rows: list, today: date = None) -> str:
 
 def validate_prediction(p: dict) -> list:
     errs = []
-    if p.get("predicted_tier") not in TIERS:
-        errs.append(f"predicted_tier は {TIERS} のどれか")
+    back = bool(p.get("backfilled"))            # 後付けは札の記録が目的。予測（段・順位・理由）は不要（集計に数えない）
     if p.get("question_type") and p["question_type"] not in QUESTION_TYPES:
         errs.append(f"question_type は {QUESTION_TYPES} のどれか（定義の承認後に増減）")
+    if back:
+        if not p.get("question_type"):
+            errs.append("後付けには question_type（札）が必要")
+        return errs
+    if p.get("predicted_tier") not in TIERS:
+        errs.append(f"predicted_tier は {TIERS} のどれか")
     if p.get("selected") and not isinstance(p.get("week_rank"), int):
         errs.append("選んだ回には week_rank（同じ週の順位、1が最上位）が必要")
     if not p.get("reason") or not p.get("if_wrong"):
@@ -229,5 +237,16 @@ def selftest() -> int:
            ("記録なし" in "\n".join(report_lines([], early)), True)]
     bad = [x for x in ok if x[0] != x[1]]
     ok_val = not validate_prediction(P("z", "kl070", 1, "上")) and validate_prediction({"predicted_tier": "X"}) != []
+    for qt in QUESTION_TYPES:                                    # 札の8つ（KL 4＋外部 4）がすべて受理される
+        ok_val = ok_val and not validate_prediction(dict(P("z", "kl070", 1, "上"), question_type=qt))
+    ok_val = ok_val and validate_prediction(dict(P("z", "kl070", 1, "上"), question_type="判定不能")) != []
+    bfrow = {"type": "prediction", "id": "bf", "recorded_at": "2026-12-14T10:00:00", "week_of": "2026-12-14", "selected": True,
+             "ep": "kl070", "predicted_tier": None, "reason": None, "if_wrong": None, "external_ref": None,
+             "question_type": "問いなし", "backfilled": True}     # CLI が実際に書く形（段・理由が None）を集計・表示まで通す
+    sbf = summarize(rows + [bfrow], early)
+    ok_val = ok_val and sbf["backfilled"] == 2 and sbf["tier_n"] == 3 and "".join(report_lines(rows + [bfrow], early)) != ""
+    ok_val = ok_val and (merged([bfrow])[0].get("reason") or "")[:40] == ""
+    bf = {"backfilled": True, "question_type": "問いなし"}       # 後付けは段・理由なしで通り、札が無ければ拒否
+    ok_val = ok_val and not validate_prediction(bf) and validate_prediction({"backfilled": True}) != []
     print("kl_predictions selftest:", "FAIL" if bad or not ok_val else f"OK（{len(ok) + 1}件）")
     return 1 if bad or not ok_val else 0
