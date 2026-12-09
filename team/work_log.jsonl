@@ -1025,3 +1025,8 @@
 {"ts": "2026-12-09T10:11:41+09:00", "kind": "applied", "agent": "kl-writer", "episode": "kl067", "ids": ["KL2611-02", "KL2611-07"], "skipped": [], "reason": ""}
 {"ts": "2026-12-09T10:12:26+09:00", "kind": "call", "agent": "kl-writer", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
 {"ts": "2026-12-09T10:12:30+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl067", "step": "2", "result": "ok", "retries": 0, "note": "rounds_v4 myth_buster、check ❌0、verdict soon/soon、推定12分"}
+{"ts": "2026-12-09T10:17:24+09:00", "kind": "call", "agent": "kl-script-reviewer", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-09T10:17:29+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl067", "step": "5", "result": "ok", "retries": 0, "note": "GO。7か所修正（事実の言い方2か所、数値変更なし）"}
+{"ts": "2026-12-09T10:19:06+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl067", "step": "4.5", "result": "ok", "retries": 0, "note": "check❌0、ファクト再実行ok、自己チェック18項目の報告あり"}
+{"ts": "2026-12-09T10:21:07+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-09T10:21:23+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl067", "step": "5.5", "result": "ok", "retries": 0, "note": "r1 致命的0・直す3・できれば9"}
