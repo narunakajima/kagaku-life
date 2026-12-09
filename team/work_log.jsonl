@@ -1040,3 +1040,8 @@
 {"ts": "2026-12-09T10:32:39+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl067", "step": "5.5", "result": "ok", "retries": 0, "note": "r2直し: 直す2・できれば4反映、直したシーン S03,S06-S09,S13"}
 {"ts": "2026-12-09T10:34:02+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
 {"ts": "2026-12-09T10:34:15+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl067", "step": "5.5", "result": "ok", "retries": 0, "note": "r3差分 致命的0・直す3（S09たとえ、S07-08の差、S13の4人に3人）・できれば4"}
+{"ts": "2026-12-09T10:39:15+09:00", "kind": "call", "agent": "kl-writer", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-09T10:39:23+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl067", "step": "5.5", "result": "ok", "retries": 0, "note": "r3直し: 直す3・できれば4、同型を全体から（S04,S10も）"}
+{"ts": "2026-12-09T10:41:16+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "e2f62cf6-3bb0-4d97-b2b3-45e0d7f5836f"}
+{"ts": "2026-12-09T10:41:32+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl067", "step": "5.5", "result": "ok", "retries": 0, "note": "r4全文 致命的0・直す1（S13沙織の判定理由、3周続けて同じ箇所）・できれば6"}
+{"ts": "2026-12-09T10:41:52+09:00", "kind": "feedback", "agent": "kl-writer", "episode": "kl067", "source": "qa", "severity": "minor", "text": "初見レビューでS13判定の『何がもうすぐか』の言い方が r1〜r4 の4周続けて指摘（直すたびに別の形で残る）。編集長にエスカレーション"}
