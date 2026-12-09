@@ -125,7 +125,12 @@ def summarize(rows: list, early: dict) -> dict:
     preds = merged(rows)
     idx = _early_index(early)
     live = [p for p in preds if not p.get("backfilled")]
-    selected = [p for p in live if p.get("selected")]
+    selected, seen_ep = [], set()
+    for p in sorted((q for q in live if q.get("selected")), key=lambda q: q["recorded_at"]):
+        if p.get("ep") and p["ep"] in seen_ep:      # 同じ回の予測の出し直しは最初の1件だけ数える（二重計上を避ける）
+            continue
+        seen_ep.add(p.get("ep"))
+        selected.append(p)
     s = {"total": len(preds), "backfilled": len(preds) - len(live), "unselected": sum(1 for p in live if not p.get("selected")),
          "selected": len(selected), "pending": [], "late": [], "scored": [], "pairs": 0, "pair_hits": 0,
          "tier_n": 0, "tier_hits": 0, "ext_pairs": 0, "ext_hits": 0, "ext_labeled": 0, "by_week": {}}

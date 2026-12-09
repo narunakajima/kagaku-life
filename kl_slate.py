@@ -204,6 +204,10 @@ def cmd_predict(a):
            "week_rank": a.rank, "reason": a.reason, "if_wrong": a.if_wrong, "external_ref": ext,
            "no_borrow_ok": bool(a.no_borrow_ok), "backfilled": bool(a.backfilled), "decider": a.decider}
     errs = kp.validate_prediction(rec)
+    if rec["candidate_id"] and any(p.get("candidate_id") == rec["candidate_id"] and p["week_of"] == rec["week_of"]
+                                   for p in kp.merged(rows)):
+        errs.append(f"同じ週（{rec['week_of']}）に同じ候補 {rec['candidate_id']} の予測が既にあります（出し直しは検証を歪めるため、"
+                    "必要なら predict-link 後に note で補足する）")
     if errs:
         sys.exit("記録できません: " + " / ".join(errs))
     kp.append_row(rec)

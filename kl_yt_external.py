@@ -121,8 +121,8 @@ def fetch_channel(cl: Client, t: dict, n: int) -> dict:
                     "duration_sec": dur, "is_short": 0 < dur <= SHORT_MAX_SEC,
                     "age_days": (today - datetime.fromisoformat(pub.replace("Z", "+00:00"))).days})
         res["videos"].sort(key=lambda v: v["published"], reverse=True)
-    except ApiError as e:
-        res["error"] = str(e)
+    except (ApiError, KeyError, ValueError, TypeError) as e:   # 応答の欠損でも他チャンネルの取得を続ける
+        res["error"] = f"{type(e).__name__}: {e}"
     return res
 
 
