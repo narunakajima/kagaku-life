@@ -265,6 +265,8 @@ Drive同期前（`kl_finalize.py`未実行、または一部ファイルが見�
 
 **案件を閉じる（2026-11-19）:** STEP 7 まで終わったら、`python3 kl_report.py done --case kl{NNN}` を実行し、出力の1行（`event=done`、本文に本編・Shortsの URL・予約日時・コメント返信件数を書く）を #cc-reports の案件スレッドに投稿する。これで Stop フック（`kl_stop_check.py`）の監視が外れる。
 
+**閉じた後の最終コミット（2026-12-10〜、必須）:** `kl_report.py done` 自身が `team/session_state.json` を最後に書き換えるため、STEP 4 のクリーン確認より後に必ず差分が残る（`kl_sns_up.py` の自動コミットは個別パス指定で session_state.json を含まない）。done の投稿まで終わったら、残っている変更をすべて `git add -A` → `commit` → `push` し、`git status --short` が空（作業ツリーがクリーン）であることを確認してから案件を終える。未コミットの変更が残っていると無人実行のポーラーが着手を見送る（2026-12-10、LW117 の session_state.json の残りが発端。3プロジェクト共通の対策）。
+
 ---
 
 ## 実装済みの記録（旧: 今後の拡張予定）
