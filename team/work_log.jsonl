@@ -1113,3 +1113,5 @@
 {"ts": "2026-12-10T09:28:37+09:00", "kind": "call", "agent": "kl-manager", "session": "df04a70a-5b9f-439f-b48e-0cab99415ed8"}
 {"ts": "2026-12-10T09:29:15+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl068", "step": "6前", "result": "ok", "retries": 0, "note": "KL2612-01適用: STEP6前に check の⚠を全部確認。⚠は指示語7・数字2件のみ、カフェ長時間・40秒超の⚠は無し（消す対象なし）"}
 {"ts": "2026-12-10T09:29:21+09:00", "kind": "applied", "agent": "kl-coordinator", "episode": "kl068", "ids": ["KL2612-01"], "skipped": [], "reason": ""}
+{"ts": "2026-12-10T09:37:10+09:00", "kind": "call", "agent": "kl-art-director", "session": "df04a70a-5b9f-439f-b48e-0cab99415ed8"}
+{"ts": "2026-12-10T09:37:20+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl068", "step": "6.5-6.7", "result": "ok", "retries": 0, "note": "写真のクレジット欄に作業メモが焼き込まれていた重大1件＋グラフはみ出し・札とカードの重なり・Shorts S04の写真不一致を修正"}
