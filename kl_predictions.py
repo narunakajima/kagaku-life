@@ -24,7 +24,7 @@
     ── 項目7 選ばなかった候補にも同じ項目を付ける（selected=false）
     ── 項目8 external_ref: {"strong": true/false/null, "examples": [{"channel","title","ratio","fetched"}], "note": ""}
             strong は「2チャンネル以上で、チャンネル内倍率2以上」のとき true。該当なしは strong=false・note="外部の例なし"。
-            no_borrow_ok: 借りない型（恋人ロボ・性的／兵器・暴力・恐怖の未来／3年超の予言／投資の助言／健康の助言／【衝撃】）に当たらないことを確認したか
+            no_borrow_ok: 借りない型（CLAUDE.md「避ける型（借りない型）」。恋人ロボ・性的／兵器・暴力・恐怖の未来／3年超の予言／投資の助言／健康・生活の助言／【衝撃】）に当たらないことを確認したか
     backfilled    true=後付け（kl050〜067 への札の後付けなど）。集計に数えない
     decider       "user"（〜2026-12-28）／"editor"（2026-12-29〜）。決定者の記録
   type="link": {"type":"link","id":<prediction id>,"ep":"klNNN","recorded_at":...}  制作した回との対応
