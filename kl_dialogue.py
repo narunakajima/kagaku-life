@@ -415,6 +415,10 @@ def validate_episode(ep: dict, cast: dict = None) -> list:
                         f"`python3 kl_photo_commons.py fetch --episode {ep.get('episode_id', 'klNNN')} --scene {sid} --file ... --apply` で取り込んでください")
             continue
         rec = json.loads(rec_path.read_text(encoding="utf-8"))
+        if rec.get("origin") == "import":
+            # 公式・プレス素材（kl_photo_commons.py import）は、visuals と同じ確かめ方（条件の記録・確認の印・クレジット）にする
+            errs.extend(photo_record_errors(ep, f"S{sid}", s["image_asset"]))
+            continue
         lic = rec.get("license", "")
         if not _re.match(r"^(cc0|public domain|pd\b|cc[ -]by(-sa)?[ -][0-9.]+)", lic, _re.I) or _re.search(r"(\bnc\b|-nc|\bnd\b|-nd|gfdl|fair use|non-free)", lic, _re.I):
             errs.append(f"S{sid}: 使えないライセンスの写真です: {lic or '不明'}")

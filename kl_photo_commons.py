@@ -495,7 +495,7 @@ def cmd_audit(a):
             errs.append(f"S{sid}: 写真または出所の記録が無い（{png.name} / {js.name}）")
             continue
         rec = json.loads(js.read_text(encoding="utf-8"))
-        if not license_ok(rec.get("license", "")):
+        if rec.get("origin") != "import" and not license_ok(rec.get("license", "")):
             errs.append(f"S{sid}: 使えないライセンス: {rec.get('license')}")
         if _credit_line(rec) not in desc:
             errs.append(f"S{sid}: 概要欄に写真クレジットが無い")
