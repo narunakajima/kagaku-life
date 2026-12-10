@@ -1093,3 +1093,6 @@
 {"ts": "2026-12-10T09:03:57+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl068", "step": "4", "result": "ok", "retries": 0, "note": "fact_check ok=2 caution0 high0、カード原文一致。資料[0]HTMLは台詞の振り分け無し（同内容のPDF[1]で照合）"}
 {"ts": "2026-12-10T09:07:25+09:00", "kind": "call", "agent": "kl-script-reviewer", "session": "df04a70a-5b9f-439f-b48e-0cab99415ed8"}
 {"ts": "2026-12-10T09:07:30+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl068", "step": "5", "result": "ok", "retries": 0, "note": "GO・9行修正（2台→2種類 ほか言い過ぎの抑制）"}
+{"ts": "2026-12-10T09:08:16+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl068", "step": "4.5", "result": "ok", "retries": 0, "note": "check ❌0⚠3、fact ok再実行済み、自己チェック18項目報告あり"}
+{"ts": "2026-12-10T09:10:21+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "df04a70a-5b9f-439f-b48e-0cab99415ed8"}
+{"ts": "2026-12-10T09:10:39+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl068", "step": "5.5", "result": "ok", "retries": 0, "note": "r1 致命的0・直す6・できれば9（冒頭60秒: 見続ける）"}
