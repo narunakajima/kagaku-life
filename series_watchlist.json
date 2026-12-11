@@ -264,7 +264,37 @@
         "rule": "一般の報道（テレビ・全国紙・NHK等）で広く報じられた新興名は看板になれる。判断は編集長、記録は台帳",
         "usable_from": "2027-02-15 の判定後"
       },
-      "condition2_ledger": "Grok・dots・Duet などの日本での利用可否（条件②）は『条件②未確認』。回の主役にする前に一次資料で確認する",
+      "condition2_ledger": {
+        "rule": "Grok・dots・Duet などの日本での利用可否（条件②）は『条件②未確認』。回の主役にする前に一次資料で確認する",
+        "entries": [
+          {
+            "name": "Claude Duet（Anthropic）",
+            "status": "日本で利用可能",
+            "basis": "2026-12-10 公式発表で研究プレビュー終了・待機リスト撤廃。提供は150以上の国・地域、除外は EEA・英国・スイスのみ（日本の国名の列挙は無いが除外にも入っていない）。対象は Pro／Max／Ultra／Team。ITmedia NEWS（2026-12-11）が日本での利用可能を報道",
+            "source_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+            "press_url": "https://news.yahoo.co.jp/articles/988a71ed57e22649adf6d75c6271fa90cf83dbfd",
+            "checked": "2026-12-11",
+            "checked_by": "編集長ケビン",
+            "note": "回の主役にするなら、制作時に提供地域ページか日本のアカウントの画面で最終確認する"
+          },
+          {
+            "name": "Muse（Meta）",
+            "status": "日本で提供中",
+            "basis": "2026-10-23 の Meta 日本向け公式発表で、10月23日（日本時間）から日本で提供開始（iOS・Android・muse.ai）",
+            "source_url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/",
+            "checked": "2026-12-11",
+            "checked_by": "編集長ケビン"
+          },
+          {
+            "name": "dots",
+            "status": "条件②未確認",
+            "basis": "2026-12-02 に Plus の提供拡大の報道。日本の扱いは一次資料で未確認",
+            "checked": "2026-12-11",
+            "checked_by": "編集長ケビン"
+          }
+        ],
+        "decided": "2026-12-11 なるさん（Muse経由、案件 2026-12-11-duet の⑤a）。個人の使用記録はこの台帳に書かない"
+      },
       "supply_estimate": "月1本前後、月によっては0本（見積もり。ケビン 008）",
       "production_rule": "制作に入る場合は通常どおり問いゲートを通す。この登録は制作の決定ではない。制作・フロー文書の変更は別指示。試行はタイトル試行（判定 2027-01-25）とは active_change で切り分ける"
     }
