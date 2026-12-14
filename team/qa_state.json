@@ -520,5 +520,68 @@
         "consecutive_fails": 0
       }
     }
+  },
+  "kl068": {
+    "script_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "script_check",
+        "case": "kl068",
+        "fails": [],
+        "warns": [
+          "指示語（情報）: 行頭の指示語 7件。何を指すか、前の行だけで分かるか確認: S07行1「これは発表に無い、私の感覚だ…」、S08行3「そこが僕の夢。建物を作り替え…」、S09行3「……そこは認める。人のすぐそ…」、S10行4「そのリース会社は、何を目指し…」、S12行20「これは、12月10日時点の、…」、S13行4「そのときは、かかった時間と、…」、S13行6「それが本物かどうか、また一緒…」",
+          "数字: S05 に数字が12つ（1シーンに多い。大きさの感覚を添えるか、カードに任せる）",
+          "数字: S12 に数字が17つ（1シーンに多い。大きさの感覚を添えるか、カードに任せる）"
+        ],
+        "limit": 10,
+        "at": "2026-12-10 10:47:56",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "fact_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "fact_check",
+        "case": "kl068",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-12-10 09:21:50",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "image_qa": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "image_qa",
+        "case": "kl068",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-12-10 09:36:18",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "tts": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "tts",
+        "case": "kl068",
+        "fails": [],
+        "warns": [
+          "参考: S07_L03.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）",
+          "参考: S09_L04.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）",
+          "参考: S09_L05.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）",
+          "参考: S12_L06.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）"
+        ],
+        "limit": 3,
+        "at": "2026-12-10 10:31:48",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    }
   }
 }
