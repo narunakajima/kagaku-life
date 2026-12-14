@@ -1155,3 +1155,6 @@
 {"ts": "2026-12-14T12:35:36+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "見たい1（前立腺がん・4）／見たくない1（暗号・2、何の話か分からない）"}
 {"ts": "2026-12-14T12:36:54+09:00", "kind": "call", "agent": "kl-planner", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
 {"ts": "2026-12-14T12:38:53+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "暗号案の作り直しを検証。証明書の99%超が期限前に自動で切り替わる見込みで、あおりになるため不採用を推薦"}
+{"ts": "2026-12-14T12:40:14+09:00", "kind": "call", "agent": "kl-manager", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-14T12:41:19+09:00", "kind": "feedback", "agent": "kl-planner", "episode": "kl069", "source": "user", "severity": "minor", "text": "参考元の指定: エクサウィザーズ『AI新聞』トレンド欄と YouTube『The WAVE TV』を徹底的に分析し、ネタ選びの参考にする（取り込み方は編集長の判断。Muse経由 2026-12-14）"}
+{"ts": "2026-12-14T12:41:19+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "今週の新作の推奨（22日は休み、GPT-6.3の検証回を26日に条件つき）。新しい参考元を入れて作り直しを依頼"}
