@@ -75450,7 +75450,7 @@
       "presented_on": [],
       "topic_first_date": "2026-11-17",
       "topic_first_source": "候補 26f34c3e63 のannounced_on（ソフト更新でも問題再発、Waymoが全米で高速道路の無人運行）",
-      "topic_series": "017b7ab619",
+      "topic_series": "3065cc347e",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-11-17",
@@ -75462,7 +75462,8 @@
       "merged_reason": "同一ストーリーの重複",
       "topic_first_group": [
         "017b7ab619",
-        "26f34c3e63"
+        "26f34c3e63",
+        "3065cc347e"
       ]
     },
     {
@@ -80566,7 +80567,7 @@
       ],
       "topic_first_date": "2026-11-17",
       "topic_first_source": "候補 26f34c3e63 のannounced_on（ソフト更新でも問題再発、Waymoが全米で高速道路の無人運行）",
-      "topic_series": "017b7ab619",
+      "topic_series": "3065cc347e",
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
         "date": "2026-11-27",
@@ -80760,7 +80761,8 @@
       "used_in": "kl064",
       "topic_first_group": [
         "017b7ab619",
-        "26f34c3e63"
+        "26f34c3e63",
+        "3065cc347e"
       ]
     },
     {
@@ -80925,7 +80927,7 @@
       "url_status": "city.yonago.lg.jp: HTTP 404（再確認5回とも404・開けず）",
       "url_checked_at": "2026-11-29T15:47:09",
       "repair_tried": true,
-      "repair_tried_at": "2026-12-07T11:44:52",
+      "repair_tried_at": "2026-12-14T16:20:40",
       "repair_log": [
         "site-crawl: 3ページを見たが、語の合うリンクなし",
         "pool-official: 同じ話題の公式・学術誌の記事（発表日±3日）がプールにない",
@@ -83007,7 +83009,7 @@
       "url_status": "nuro.ai: HTTP 404（再確認5回とも404・開けず）",
       "url_checked_at": "2026-11-30T08:18:25",
       "repair_tried": true,
-      "repair_tried_at": "2026-12-07T11:45:10",
+      "repair_tried_at": "2026-12-14T16:20:57",
       "repair_log": [
         "site-crawl: https://www.nuro.ai/news/ を開けない",
         "site-crawl: 8ページを見たが、語の合うリンクなし",
@@ -84176,16 +84178,16 @@
           "ok": true,
           "status": "HTTP 200「Sina Visitor System」",
           "page_title": "Sina Visitor System",
-          "final_url": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Fubtech&domain=weibo.com&ua=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F126.0.0.0%20Safari%2F537.36&_rand=1797211755250&sudaref=",
+          "final_url": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Fubtech&domain=weibo.com&ua=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F126.0.0.0%20Safari%2F537.36&_rand=1797233055679&sudaref=",
           "redirects": [
-            "302 https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Fubtech&domain=weibo.com&ua=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F126.0.0.0%20Safari%2F537.36&_rand=1797211755250&sudaref="
+            "302 https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Fubtech&domain=weibo.com&ua=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F126.0.0.0%20Safari%2F537.36&_rand=1797233055679&sudaref="
           ],
           "anchor_hit": false,
           "method": "http",
           "kind": "press_release"
         }
       ],
-      "primary_verified_at": "2026-12-14T10:29:15",
+      "primary_verified_at": "2026-12-14T16:24:16",
       "primary_history": [
         {
           "at": "2026-12-02T10:22:10",
@@ -84210,6 +84212,18 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-12-14T16:24:16",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://weibo.com/ubtech",
+              "status": "HTTP 200「Sina Visitor System」",
+              "final_url": "https://passport.weibo.com/visitor/visitor?entry=miniblog&a=enter&url=https%3A%2F%2Fweibo.com%2Fubtech&domain=weibo.com&ua=Mozilla%2F5.0%20%28Macintosh%3B%20Intel%20Mac%20OS%20X%2010_15_7%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F126.0.0.0%20Safari%2F537.36&_rand=1797233055679&sudaref=",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -84221,7 +84235,7 @@
       ],
       "url_ok": true,
       "url_status": "weibo.com: HTTP 200「Sina Visitor System」",
-      "url_checked_at": "2026-12-14T10:29:15",
+      "url_checked_at": "2026-12-14T16:24:16",
       "topic_first_group": [
         "89d1125cda",
         "a3deed868a",
@@ -86611,7 +86625,7 @@
           "kind": "official_page"
         }
       ],
-      "primary_verified_at": "2026-12-14T10:28:23",
+      "primary_verified_at": "2026-12-14T16:23:21",
       "primary_history": [
         {
           "at": "2026-12-07T11:41:20",
@@ -86648,6 +86662,24 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-12-14T16:23:21",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://global.nissannews.com/page-MVGhb/attachment/b0852045c06398aae49ddc75deeb86ddb933a7fb",
+              "status": "HTTP 200",
+              "final_url": "https://wieck-nissanao-production.s3.us-west-1.amazonaws.com/page-MVGhb/attachment/b0852045c06398aae49ddc75deeb86ddb933a7fb",
+              "ok": true
+            },
+            {
+              "url": "https://www.nissan-global.com/JP/INNOVATION/TECHNOLOGY/ARCHIVE/MOBILITY_SERVICES/",
+              "status": "HTTP 200「モビリティサービス技術概要 | イノベーション | 日産自動」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -86664,7 +86696,7 @@
       ],
       "url_ok": true,
       "url_status": "global.nissannews.com: HTTP 200 ／ nissan-global.com: HTTP 200「モビリティサービス技術概要 | イノベーション | 日産自動」",
-      "url_checked_at": "2026-12-14T10:28:23",
+      "url_checked_at": "2026-12-14T16:23:21",
       "topic_first_group": [
         "c9ec6eaacb"
       ],
@@ -89324,7 +89356,7 @@
           "kind": "tech_report"
         }
       ],
-      "primary_verified_at": "2026-12-14T10:28:19",
+      "primary_verified_at": "2026-12-14T16:23:18",
       "primary_history": [
         {
           "at": "2026-12-07T11:43:07",
@@ -89379,6 +89411,24 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-12-14T16:23:18",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://www.yaskawa.co.jp/wp-content/uploads/2026/11/NHC10DE_max.png",
+              "status": "HTTP 200",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://www.yaskawa.co.jp/ir/news",
+              "status": "HTTP 200「IRニュース | 株主・投資家情報 | 安川電機」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -89395,7 +89445,7 @@
       ],
       "url_ok": true,
       "url_status": "yaskawa.co.jp: HTTP 200 ／ yaskawa.co.jp: HTTP 200「IRニュース | 株主・投資家情報 | 安川電機」",
-      "url_checked_at": "2026-12-14T10:28:19",
+      "url_checked_at": "2026-12-14T16:23:18",
       "buzz_history": [
         {
           "at": "2026-12-07T11:46:24",
@@ -91786,16 +91836,18 @@
       "presented_on": [],
       "topic_first_date": "2026-12-12",
       "topic_first_source": "候補 fdef492323 のannounced_on（OpenAI、未解決の数学問題約12件の証明を公開）",
-      "topic_series": "fdef492323",
+      "topic_series": "124c2c0bff",
       "topic_first_group": [
+        "124c2c0bff",
+        "5ea1f20fcb",
         "fdef492323"
       ],
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
-        "date": "2026-12-13",
-        "title": "OpenAIが一夜で数学手稿12本を公開、拡張リーマン予想とabc予想の証明を主張",
-        "id": "34c6d8eb19",
-        "source": "Googleニュース（OpenAI 発表）／BigGo ファイナンス"
+        "date": "2026-12-12",
+        "title": "OpenAI、拡張リーマン予想とabc予想の証明を発表、検証はこれから",
+        "id": "a44a5998fc",
+        "source": "Googleニュース（OpenAI 発表）／Pasquale Pillitteri"
       },
       "primary_links_checked_at": "2026-12-14T10:20:44",
       "primary_links_log": [
@@ -92158,7 +92210,7 @@
           "kind": "official_page"
         }
       ],
-      "primary_verified_at": "2026-12-14T10:29:24",
+      "primary_verified_at": "2026-12-14T16:24:26",
       "primary_history": [
         {
           "at": "2026-12-14T10:22:01",
@@ -92183,6 +92235,18 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-12-14T16:24:26",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.cas.go.jp/",
+              "status": "HTTP 200「内閣官房ホームページ」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -92194,7 +92258,7 @@
       ],
       "url_ok": true,
       "url_status": "cas.go.jp: HTTP 200「内閣官房ホームページ」",
-      "url_checked_at": "2026-12-14T10:29:24",
+      "url_checked_at": "2026-12-14T16:24:26",
       "surprise_retry": [
         {
           "at": "2026-12-14T10:26:12",
@@ -92348,10 +92412,15 @@
       "presented_on": [],
       "topic_first_date": "2026-12-11",
       "topic_first_source": "候補 a0beaac744 のannounced_on（Introducing GPT‑6.3 Astra）",
-      "topic_series": "3f6a3d737d",
+      "topic_series": "c1a535f342",
       "topic_first_group": [
         "3f6a3d737d",
-        "a0beaac744"
+        "4cc20786c8",
+        "71f17feb93",
+        "a0beaac744",
+        "c1a535f342",
+        "cfd05c9ccf",
+        "e2afa2888c"
       ],
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
@@ -92659,7 +92728,7 @@
           "kind": "official_blog"
         }
       ],
-      "primary_verified_at": "2026-12-14T10:29:23",
+      "primary_verified_at": "2026-12-14T16:24:23",
       "primary_history": [
         {
           "at": "2026-12-14T10:22:53",
@@ -92696,6 +92765,24 @@
               "ok": true
             }
           ]
+        },
+        {
+          "at": "2026-12-14T16:24:23",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://cloud.google.com/blog/products/workspace/new-gemini-agent-integrated-google-workspace",
+              "status": "HTTP 200「Google Cloud Blog」",
+              "final_url": "https://cloud.google.com/blog/products/workspace/new-gemini-agent-integrated-google-workspace?hl=en",
+              "ok": true
+            },
+            {
+              "url": "https://cloud.google.com/blog/ja/products/application-development/gemini-agent-ga",
+              "status": "HTTP 200「Google Cloud 公式ブログ」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
         }
       ],
       "url_check": [
@@ -92712,7 +92799,7 @@
       ],
       "url_ok": true,
       "url_status": "cloud.google.com: HTTP 200「Google Cloud Blog」 ／ cloud.google.com: HTTP 200「Google Cloud 公式ブログ」",
-      "url_checked_at": "2026-12-14T10:29:23",
+      "url_checked_at": "2026-12-14T16:24:23",
       "buzz_history": [
         {
           "at": "2026-12-14T10:26:47",
@@ -93277,17 +93364,22 @@
       "overall_score": 3.15,
       "scan_version": "2026-11-07-interest",
       "interest_version": "2026-11-07",
-      "status": "available",
+      "status": "merged",
       "excluded_reason": "",
       "scored_at": "2026-12-14",
       "first_seen_at": "2026-12-14T10:17:43",
       "presented_on": [],
       "topic_first_date": "2026-12-11",
       "topic_first_source": "候補 a0beaac744 のannounced_on（Introducing GPT‑6.3 Astra）",
-      "topic_series": "3f6a3d737d",
+      "topic_series": "c1a535f342",
       "topic_first_group": [
         "3f6a3d737d",
-        "a0beaac744"
+        "4cc20786c8",
+        "71f17feb93",
+        "a0beaac744",
+        "c1a535f342",
+        "cfd05c9ccf",
+        "e2afa2888c"
       ],
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
@@ -93546,7 +93638,9 @@
         "new_point": "日常タスクは推論設定lowやmediumで費用対効果が最適化されているとプロダクト責任者が推奨した点",
         "novelty_line": "",
         "novelty_line_primary": false
-      }
+      },
+      "merged_into": "4cc20786c8",
+      "merged_reason": "同一ストーリーの重複"
     },
     {
       "title": "アトムは200台学習、川崎重工は遠隔操作 ヒューマノイド2.0の新局面",
@@ -93881,9 +93975,10 @@
       "presented_on": [],
       "topic_first_date": "2026-12-09",
       "topic_first_source": "候補 64e5211462 のannounced_on（ティアフォー、鈴与グループと港湾・内陸拠点を結ぶ幹線輸送の自）",
-      "topic_series": "64e5211462",
+      "topic_series": "b63aaa1992",
       "topic_first_group": [
-        "64e5211462"
+        "64e5211462",
+        "b63aaa1992"
       ],
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
@@ -93895,6 +93990,9 @@
       "primary_links_checked_at": "2026-12-14T10:21:13",
       "primary_links_log": [
         "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ],
+      "dup_ids": [
+        "b63aaa1992"
       ]
     },
     {
@@ -95403,10 +95501,22 @@
           "kind": "press_release"
         }
       ],
-      "primary_verified_at": "2026-12-14T10:39:42",
+      "primary_verified_at": "2026-12-14T16:24:24",
       "primary_history": [
         {
           "at": "2026-12-14T10:39:42",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.jreast.co.jp/",
+              "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+              "final_url": "",
+              "ok": null
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T16:24:24",
           "verdict": null,
           "urls": [
             {
@@ -95427,7 +95537,7 @@
       ],
       "url_ok": null,
       "url_status": "jreast.co.jp: HTTP 403（ボット拒否の可能性。ブラウザで確認）",
-      "url_checked_at": "2026-12-14T10:39:42",
+      "url_checked_at": "2026-12-14T16:24:24",
       "buzz_history": [
         {
           "at": "2026-12-14T10:40:01",
@@ -96015,7 +96125,11 @@
       ],
       "url_ok": true,
       "url_status": "anthropic.com: HTTP 200「Joint statement from Anthropic」 ／ openai.com: HTTP 200「Joint statement from OpenAI an」",
-      "url_checked_at": "2026-12-14T12:37:24"
+      "url_checked_at": "2026-12-14T12:37:24",
+      "primary_links_checked_at": "2026-12-14T16:13:04",
+      "primary_links_log": [
+        "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ]
     },
     {
       "title": "Google翻訳アプリの同時通訳が高速化 Gemini 4 Live Translate 手持ちのイヤホンで70以上の言語",
@@ -96033,7 +96147,10 @@
         {
           "kind": "official_blog",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-          "what_it_states": "Gemini 4 Live Translateは70以上の言語に対応し、翻訳音声が流れ始める初期待ち時間を従来の3秒超から2秒未満（ベンチマーク値で3.20秒から1.83秒）へ半減させた。自動エコー低減機能を備え、Android/iOSのGoogle翻訳アプリ、Google Meet、APIで展開される。"
+          "what_it_states": "Gemini 4 Live Translateは70以上の言語に対応し、翻訳音声が流れ始める初期待ち時間を従来の3秒超から2秒未満（ベンチマーク値で3.20秒から1.83秒）へ半減させた。自動エコー低減機能を備え、Android/iOSのGoogle翻訳アプリ、Google Meet、APIで展開される。",
+          "found_by": "feed-url",
+          "found_from": "Google",
+          "found_at": "2026-12-14T16:13:04"
         }
       ],
       "announced_on": "2026-12-02",
@@ -96095,13 +96212,38 @@
           "page_title": "Gemini 4 Live &amp; Gemini 4 Live Translate: Real-time AI",
           "anchor_hit": true,
           "method": "http",
-          "kind": "official_blog"
+          "kind": "official_blog",
+          "found_by": "feed-url"
         }
       ],
-      "primary_verified_at": "2026-12-14T12:44:44",
+      "primary_verified_at": "2026-12-14T16:24:12",
       "primary_history": [
         {
           "at": "2026-12-14T12:44:44",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+              "status": "HTTP 200「Gemini 4 Live &amp; Gemini 4 L」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T16:13:05",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+              "status": "HTTP 200「Gemini 4 Live &amp; Gemini 4 L」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T16:24:12",
           "verdict": true,
           "urls": [
             {
@@ -96122,7 +96264,7 @@
       ],
       "url_ok": true,
       "url_status": "blog.google: HTTP 200「Gemini 4 Live &amp; Gemini 4 L」",
-      "url_checked_at": "2026-12-14T12:44:44",
+      "url_checked_at": "2026-12-14T16:24:12",
       "buzz_history": [
         {
           "at": "2026-12-14T12:44:54",
@@ -96209,7 +96351,3854 @@
         "new_point": "Gemini 4採用により最初の翻訳音声が出るまでの待ち時間を3.20秒から1.83秒へ約43%短縮した点。",
         "novelty_line": "",
         "novelty_line_primary": false
+      },
+      "primary_links_checked_at": "2026-12-14T16:13:04",
+      "primary_links_log": [
+        "公式・学術誌のフィードの記事: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4"
+      ]
+    },
+    {
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "published": "2026-12-14",
+      "source": "ITmedia AI+",
+      "source_kind": "media",
+      "summary": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている。",
+      "id": "5ea1f20fcb",
+      "sources": [
+        "ITmedia AI+",
+        "Yahoo!ニュース",
+        "Infoseek",
+        "ITmedia",
+        "ビジネス+IT"
+      ],
+      "dup_ids": [
+        "3ec136e4f1",
+        "03648603fa",
+        "f65e9b0275",
+        "aa0b58c0c5",
+        "124c2c0bff",
+        "571c7d6fd6"
+      ],
+      "genre_hint": "ai",
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.kurims.kyoto-u.ac.jp/~motizuki/",
+          "what_it_states": "",
+          "found_by": "article-link",
+          "found_from": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
+          "link_text": "望月新一",
+          "link_why": "大学・公的機関・固有の語「abc予想」・発表・論文の語",
+          "found_at": "2026-12-14T16:13:05"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://math.mit.edu/~drew/abc/",
+          "what_it_states": "",
+          "found_by": "article-link",
+          "found_from": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
+          "link_text": "https://math.mit.edu/~drew/abc/",
+          "link_why": "大学・公的機関・固有の語「abc予想」・発表・論文の語",
+          "found_at": "2026-12-14T16:13:05"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://github.com/openai/math",
+          "what_it_states": "未公開の社内AIモデルを用いて生成された12本の論文草稿（Family 382: 超越論・シャヌエル予想など8本、Family 383: abc予想・ヴォイタ予想など3本、Family 384: デデキントゼータ関数の拡張リーマン予想145ページ1本）およびLean形式化コードを追加。完成された学術論文ではなく生の研究データと位置づけ、Leanで形式化されていない箇所には誤りが含まれる可能性があると明記している。",
+          "hint": true
+        }
+      ],
+      "announced_on": "2026-12-12",
+      "headline_claim": "OpenAIが「リーマン予想」や「abc予想」など数学史上の難問を証明したとするAI生成論文12本を公開した。",
+      "actual_content": "GitHubリポジトリ「openai/math」に未公開の社内AIモデルが生成した12本の論文草稿（約145ページの拡張リーマン予想証明など）とLeanコードが追加された。MITの数学者らによるLeanカーネルの自動検査で拡張リーマン予想の形式化コード自体の論理的整合性はパスしたと報告されているが、Leanの定義が本来の数学的命題と完全に一致しているかや、論文自体の査読・人間による数学的理解は完了しておらず、OpenAI自身も「未検証の生データ」と注記している。",
+      "verifiability": 4,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 4,
+      "wonder": 4,
+      "life_relevance": 1,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "AIがリーマン予想やabc予想を解いたって本当？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "OpenAI自身が「完成論文ではなく生の研究データ」「形式化されていない部分は問題を含む可能性がある」と断っており、査読はおろか人間数学者による内容の十全な検証はこれからです。さらに数式検証ソフト（Lean）を通ったとしても、入力された前提や定義が問題の本来の意味とズレていないかの確認が必要です。",
+      "hope_material": "MITの数学者による独立検証で、拡張リーマン予想に関する約20万行のLean形式化コードが標準公理のみに依存してエラーなくコンパイルを通ったことが確認されており、形式証明におけるAIの支援能力の高さは実証されています。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "OpenAI リーマン予想",
+      "jp_title_anchor": [
+        "リーマン予想",
+        "abc予想",
+        "OpenAI"
+      ],
+      "announcement_type": "research",
+      "freshness": 5,
+      "overall_score": 3.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:07:42",
+      "presented_on": [],
+      "topic_first_date": "2026-12-12",
+      "topic_first_source": "候補 fdef492323 のannounced_on（OpenAI、未解決の数学問題約12件の証明を公開）",
+      "topic_series": "124c2c0bff",
+      "topic_first_group": [
+        "124c2c0bff",
+        "5ea1f20fcb",
+        "fdef492323"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-12",
+        "title": "OpenAI、拡張リーマン予想とabc予想の証明を発表、検証はこれから",
+        "id": "a44a5998fc",
+        "source": "Googleニュース（OpenAI 発表）／Pasquale Pillitteri"
+      },
+      "primary_links_checked_at": "2026-12-14T16:13:05",
+      "primary_links_log": [
+        "itmedia.co.jp の記事: 発表元らしいリンク 0本",
+        "gigazine.net の記事: 発表元らしいリンク 6本",
+        "採用: https://www.kurims.kyoto-u.ac.jp/~motizuki/（大学・公的機関・固有の語「abc予想」・発表・論文の語、HTTP 200「望月新一＠数理研」）",
+        "採用: https://math.mit.edu/~drew/abc/（大学・公的機関・固有の語「abc予想」・発表・論文の語、HTTP 200「The abc conjecture: verificati」）"
+      ]
+    },
+    {
+      "title": "OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか",
+      "url": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
+      "published": "2026-12-14",
+      "source": "GIGAZINE",
+      "source_kind": "media",
+      "summary": "OpenAIが2026年12月12日、社内のAIモデルを使って数学の難問として知られる「ABC予想」や「拡張リーマン予想」などを証明したとする論文を公開しました。今回の研究には、OpenAIが2026年11月に行列乗算の計算量に関する難問を解決したと発表した際に用いられた数学的理論が応用されています。 続きを読む...",
+      "id": "124c2c0bff",
+      "sources": [
+        "GIGAZINE"
+      ],
+      "dup_ids": [
+        "571c7d6fd6"
+      ],
+      "genre_hint": "ai",
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.kurims.kyoto-u.ac.jp/~motizuki/",
+          "what_it_states": "",
+          "found_by": "article-link",
+          "found_from": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
+          "link_text": "望月新一",
+          "link_why": "大学・公的機関・固有の語「abc予想」・発表・論文の語",
+          "found_at": "2026-12-14T16:13:22"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://math.mit.edu/~drew/abc/",
+          "what_it_states": "",
+          "found_by": "article-link",
+          "found_from": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
+          "link_text": "https://math.mit.edu/~drew/abc/",
+          "link_why": "大学・公的機関・固有の語「abc予想」・発表・論文の語",
+          "found_at": "2026-12-14T16:13:22"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://github.com/openai/math",
+          "what_it_states": "未公開の社内フロンティアモデルが生成した12本の論文原稿（計1,249ページ）とLean 4形式化コードを追加（ファミリー382〜384）。ABC予想（有効な定数つき）、シャヌエル予想、デデキントゼータ関数に関する拡張リーマン予想（ERH）の証明を主張。「完成された学術論文ではなく生のデータ」と明記",
+          "hint": true
+        },
+        {
+          "kind": "official_page",
+          "url": "https://math.mit.edu/~drew/",
+          "what_it_states": "MITのアンドリュー・サザーランド氏によるLean検証。192コアのAWS環境でサンドボックス検証を実施し、ERHの5定理、シャヌエル予想の9命題、abc予想の4命題中3つのLean構文チェックをパス。ただしLeanコードと論文テキスト内容の一致は人間による査読が必要と言及",
+          "hint": true
+        }
+      ],
+      "announced_on": "2026-12-12",
+      "headline_claim": "OpenAIが社内AIを用いて「ABC予想」「シャヌエル予想」「拡張リーマン予想」などの数学の難問を証明したとする論文を公開した。",
+      "actual_content": "OpenAIは未公開の社内モデルを用い、算術的テンソル幾何（ATG）という枠組みで書かれた12本の論文草稿（1249ページ）をGitHubで公開しました。定理証明支援系「Lean 4」によるコードが添付され、MITの数学者による機械的構文検証（カーネルチェック）は通過したものの、OpenAI自身が「完成された論文ではなく生の研究データ」「一部に問題が含まれる可能性」と認めています。コードが本当に元の難問の前提・結論を正しく定式化しているか、論文の推論に飛躍がないかは、人間の数学コミュニティによる査読を待つ段階です。",
+      "verifiability": 5,
+      "hype_gap": 4,
+      "promise": 3,
+      "debate": 4,
+      "wonder": 4,
+      "life_relevance": 1,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "OpenAIがABC予想やリーマン予想を解いたって本当？私たちの暮らしやAIの使い道はどう変わる？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "OpenAI自身が『完成論文ではなく生の実験データ』『完全な自己検証は走らせておらず不備があり得る』と断っており、数学界の正式な査読や人間の理解はこれからです。さらに数論の純粋数学の証明であり、実生活や一般ビジネスの業務に今すぐ使える成果ではありません。",
+      "hope_material": "数論の最難関命題に対し、AIが数十〜百ページ規模の推論を構成し、その形式化コードの大部分がMITによる機械検証（Lean 4）をノーエラーで通過したという技術的到達度は本物です。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "OpenAI ABC予想",
+      "jp_title_anchor": [
+        "ABC予想",
+        "OpenAI",
+        "リーマン予想"
+      ],
+      "announcement_type": "research",
+      "freshness": 5,
+      "overall_score": 3.5,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "merged",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:07:53",
+      "presented_on": [],
+      "topic_first_date": "2026-12-12",
+      "topic_first_source": "候補 fdef492323 のannounced_on（OpenAI、未解決の数学問題約12件の証明を公開）",
+      "topic_series": "124c2c0bff",
+      "topic_first_group": [
+        "124c2c0bff",
+        "5ea1f20fcb",
+        "fdef492323"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-12",
+        "title": "OpenAI、拡張リーマン予想とabc予想の証明を発表、検証はこれから",
+        "id": "a44a5998fc",
+        "source": "Googleニュース（OpenAI 発表）／Pasquale Pillitteri"
+      },
+      "primary_links_checked_at": "2026-12-14T16:13:22",
+      "primary_links_log": [
+        "gigazine.net の記事: 発表元らしいリンク 6本",
+        "itmedia.co.jp の記事: 発表元らしいリンク 0本",
+        "採用: https://www.kurims.kyoto-u.ac.jp/~motizuki/（大学・公的機関・固有の語「abc予想」・発表・論文の語、HTTP 200「望月新一＠数理研」）",
+        "採用: https://math.mit.edu/~drew/abc/（大学・公的機関・固有の語「abc予想」・発表・論文の語、HTTP 200「The abc conjecture: verificati」）"
+      ],
+      "merged_into": "5ea1f20fcb",
+      "merged_reason": "同一ストーリーの重複"
+    },
+    {
+      "title": "全国初の自動運転「レベル4」バスが運休 「住民タクシーで交通インフラ維持」の実情（日経ビジネス）",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqYVQ4QnhraUZJeW8tN2ZST19Wa1Q3Y205UnV6OGNIU3ZpOUZ1RTlxTFF6bUJwdkRjTXBHWXg2cnc1cS15aFlXTWFiY0FDU3FqeDRod2NPRmJfWWEydHA3bUY4TFpFN3E4SE1IYVJCZ24ycTY3dVFrTnluOThFcmM?oc=5",
+      "published": "2026-12-13",
+      "source": "Googleニュース（自動運転 レベル4 開始）／Yahoo!ニュース",
+      "source_kind": "media",
+      "outlet": "Yahoo!ニュース",
+      "outlet_host": "news.yahoo.co.jp",
+      "genre_hint": "life_tech",
+      "summary": "全国初の自動運転「レベル4」バスが運休 「住民タクシーで交通インフラ維持」の実情（日経ビジネス）（Yahoo!ニュース）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "2286236dad",
+      "sources": [
+        "Yahoo!ニュース"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.town.eiheiji.lg.jp/200/300/304/p011402.html",
+          "what_it_states": "福井県永平寺町の町道「永平寺参ろーど」（荒谷〜志比間約2km）において、ヤマハ発動機の電動カートを用いた遠隔型・無人運転（遠隔監視1名で最大3台管理、時速12km以下）のレベル4運行サービス「ZEN drive」の運用。2026年3月末で車両およびシステム等の保証・保守期間が満了したことに伴い、4月1日以降当面運休となった経緯"
+        },
+        {
+          "kind": "tech_report",
+          "url": "https://www.mlit.go.jp/hakusyo/mlit/r06/hakusho/r07/html/n1222000.html",
+          "what_it_states": "国土交通省による永平寺町のレベル4自動運転移動サービスの事例紹介。2023年5月のサービス開始から2024年3月までの利用者は1,229名。遠隔監視者1名で運行管理を行う体制、電磁誘導線による走行仕様、および住民タクシー等の地域交通連携の経緯が記載"
+        }
+      ],
+      "announced_on": "2026-03-31",
+      "headline_claim": "全国初のレベル4自動運転バスが運休に追い込まれ、結局は住民タクシーで交通インフラを維持している実態が明らかになった。",
+      "actual_content": "福井県永平寺町で2023年5月から運行されていた国内初認可のレベル4自動運転「ZEN drive」が、2026年3月末をもって車両・システムの保守契約期間満了により当面運休となった。国の実証プロジェクト終了に伴う継続コストや機器のサポート切れが主因であり、技術的な事故による強制停止ではない。日常の住民移動としては並行して整備された自家用有償運送（住民タクシーやデマンド交通）が地域の足の受け皿となっている。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 2,
+      "debate": 4,
+      "wonder": 2,
+      "life_relevance": 4,
+      "work_relevance": 3,
+      "audience_fit": 4,
+      "tangible": 3,
+      "decision_number": 3,
+      "series_fit": 3,
+      "concern_id": "mobility",
+      "entry_question": "自動運転バスは本当に地域の足になる？なぜ全国初の路線が運休したの？",
+      "surprise_line": "地域の足に悩む人が、自動運転の停止理由が事故でなく保守切れだと知って驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "事故ではなく『国の補助とメーカー保守期間の終了』で止まっており、技術が完成しても地域の採算と保守体制がなければ継続できない実態を突きつけられています。",
+      "hope_material": "遠隔1人で最大3台を無人運行する技術自体は2km区間で成立しており、実証を機に住民デマンド交通への理解が進むなど地域モビリティ全体の仕組みづくりには前進がありました。",
+      "investment_related": false,
+      "deja_vu_note": "kl064（無人タクシー定点観測）と移動テーマで重なるが、過疎地交通・国内バス路線の事業採算という切り口。",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "永平寺町 自動運転 レベル4 運休",
+      "jp_title_anchor": [
+        "永平寺町",
+        "レベル4",
+        "自動運転"
+      ],
+      "announcement_type": "policy",
+      "freshness": 1,
+      "overall_score": 2.4,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:08:04",
+      "presented_on": [],
+      "topic_first_date": "2026-03-31",
+      "topic_first_source": "候補 2286236dad のannounced_on（全国初の自動運転「レベル4」バスが運休 「住民タクシーで交通）",
+      "topic_series": "2286236dad",
+      "topic_first_group": [
+        "2286236dad"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-13",
+        "title": "全国初の自動運転「レベル4」バスが運休 「住民タクシーで交通インフラ維持」の実情（日経ビジネス）",
+        "id": "2286236dad",
+        "source": "Googleニュース（自動運転 レベル4 開始）／Yahoo!ニュース"
       }
+    },
+    {
+      "title": "Waymoのロボタクシー、工事区域への侵入で高速道路の運行停止…安全性論争が再燃",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dmY1YkdIMkdWaldscTlibHVkRDVDSXdEQTl6VXRsaHdDMTRMSVVNc1Z5NG14QURyclYtNDI1aHV4MFdHMEhPalN0YTNGUHRYelROemFyVHhfaV80YTEzRUpmRkpaZmNuazJXLU9kVXdVbmM2?oc=5",
+      "published": "2026-12-10",
+      "source": "Googleニュース（Waymo 拡大 運行）／BigGo ファイナンス",
+      "source_kind": "media",
+      "outlet": "BigGo ファイナンス",
+      "outlet_host": "finance.biggo.jp",
+      "genre_hint": "life_tech",
+      "summary": "Waymoのロボタクシー、工事区域への侵入で高速道路の運行停止…安全性論争が再燃（BigGo ファイナンス）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "3065cc347e",
+      "sources": [
+        "BigGo ファイナンス"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.nhtsa.gov/",
+          "what_it_states": "カリフォルニア州DMVの命令（2026年11月11日発効）と米運輸省道路交通安全局（NHTSA）への自主リコール届出（2026年11月20日）。10月1日以降、封鎖された高速道路レーンや工事区域へWaymo車両が進入した事案が計11件発生（11月9日には1日3台発生）。これを受け、約4,500台を対象にソフトウェア自主リコールを届け出、全米の高速道路運行を一時停止した"
+        }
+      ],
+      "announced_on": "2026-11-20",
+      "headline_claim": "Waymoの自動運転タクシーが工事区域へ誤進入し、カリフォルニア州当局の命令と自主リコールで全米の高速道路運行が停止された",
+      "actual_content": "Waymoは2026年10月1日以降に高速道路の規制レーンや工事区域へ進入する事案が11件（11月9日にはカラーコーンで仕切られた工事区間へ3台が進入）発生したことを受け、約4,500台の第5世代自動運転システム（ADS）搭載車両についてNHTSAへ自主リコールを届け出た。カリフォルニア州DMVは「公衆安全への差し迫った危険」として11月11日付で州内高速道路での無人運行を制限し、Waymoは全米の高速道路運行を一時停止した。なお、一般道での運行（週50万回超の乗車）は継続中で、これら進入トラブルによる衝突や負傷者は報告されていない。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 3,
+      "debate": 4,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 3,
+      "audience_fit": 4,
+      "tangible": 5,
+      "decision_number": 4,
+      "series_fit": 3,
+      "concern_id": "mobility",
+      "entry_question": "高速道路を走れるようになったはずの自動運転タクシー、工事現場に入り込んで運行停止って本当？",
+      "surprise_line": "車をよく運転する人が、コーンで塞いだ工事レーンに無人車が迷い込んだことに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "5月にも同様の工事区間誤進入でリコールと運行停止を行い、ソフトウェア修正を施したと公表していたにもかかわらず、11月9日に再び1日3台がコーンの間を抜けて工事現場へ入り込んでおり、動的な道路規制の認識という根本課題が未解決のまま。",
+      "hope_material": "一般道での商用運行は週50万回以上無事故で継続しており、今回の工事区間進入トラブルでも衝突や怪我人はゼロで、手動信号や臨時規制への認識ソフトウェア改修が進められている。",
+      "investment_related": false,
+      "deja_vu_note": "kl064（無人タクシー、中国は30都市、米国は高速道路で足踏み。日本の街にはいつ？）で取り上げた「高速道路での足踏み」の具体的な原因事例にあたる",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "Waymo 高速道路 工事",
+      "jp_title_anchor": [
+        "Waymo",
+        "高速道路"
+      ],
+      "announcement_type": "policy",
+      "freshness": 2,
+      "overall_score": 2.85,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "merged",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:08:16",
+      "presented_on": [],
+      "topic_first_date": "2026-11-17",
+      "topic_first_source": "候補 26f34c3e63 のannounced_on（ソフト更新でも問題再発、Waymoが全米で高速道路の無人運行）",
+      "topic_series": "3065cc347e",
+      "topic_first_group": [
+        "017b7ab619",
+        "26f34c3e63",
+        "3065cc347e"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-10",
+        "title": "Waymoのロボタクシー、工事区域への侵入で高速道路の運行停止…安全性論争が再燃",
+        "id": "3065cc347e",
+        "source": "Googleニュース（Waymo 拡大 運行）／BigGo ファイナンス"
+      },
+      "merged_into": "017b7ab619",
+      "merged_reason": "同一ストーリーが使用済み"
+    },
+    {
+      "title": "OpenAI、「GPT-6.3 Astra」を発表 ～テキスト・画像だけでなく音声・動画も直接理解（窓の杜）",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TY2JGWmtCR1FNSVBMVjc0SUZLT28zWjdtdkd2SlF4NXdaM0htZUpldkhxd3Nweld4MnJjd0k4NV96QnVaWmZXUXhFRGY3TVJjZHhRM2J1RzlFSU1leUVrakx3d0RYeVljanAzUGo5RF9iT2ViWG5vb3BjYzFQVGM?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（OpenAI 発表）／Yahoo!ニュース",
+      "source_kind": "media",
+      "outlet": "Yahoo!ニュース",
+      "outlet_host": "news.yahoo.co.jp",
+      "genre_hint": "ai",
+      "summary": "OpenAI、「GPT-6.3 Astra」を発表 ～テキスト・画像だけでなく音声・動画も直接理解（窓の杜）（Yahoo!ニュース）",
+      "id": "e2afa2888c",
+      "sources": [
+        "Yahoo!ニュース",
+        "窓の杜",
+        "千葉テレビ放送株式会社"
+      ],
+      "dup_ids": [
+        "ad8c29dc30",
+        "b775045001"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "what_it_states": "",
+          "found_by": "article-link",
+          "found_from": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "link_text": "GPT-6.3 Astra",
+          "link_why": "発表元の名前（openai）・固有の語「gpt-6.3 astra」",
+          "found_at": "2026-12-14T16:13:40"
+        },
+        {
+          "kind": "official_blog",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "what_it_states": "新フラッグシップモデル『GPT-6.3 Astra』を発表。静止画切り出しや文字起こしを経由せず、音声・動画（動きと音）を直接トークンとしてネイティブに処理・理解可能。ChatGPT Plus/Pro/Businessユーザー向け利用枠をGPT-6.2比で3倍に拡大。Terminal-Bench 4.1で67.3%を記録しClaude Fable 5.2（65.8%）の10分の1のタスク単価で達成。API提供速度を標準・高速モード共に25%向上",
+          "found_by": "article-link",
+          "found_from": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "link_text": "rolling out GPT-6.3 Astra",
+          "link_why": "発表元の名前（openai）・固有の語「gpt-6.3 astra」",
+          "found_at": "2026-12-14T16:13:40"
+        },
+        {
+          "kind": "tech_report",
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "what_it_states": "105万トークンのコンテキスト長、最大12万8000出力トークンに対応。長時間の自律実行（Persistent mode）やサイバーセキュリティ評価の安全基準を策定",
+          "hint": true
+        }
+      ],
+      "announced_on": "2026-12-11",
+      "headline_claim": "OpenAIが音声や動画の動きを文字起こしなしで直接理解する最上位モデル「GPT-6.3 Astra」を発表した。",
+      "actual_content": "米OpenAIが2026年12月11日に公開した『GPT-6.3 Astra』は、静止画抽出や文字起こしツールを挟まず、映像の動きと音声を直接トークンとして処理するマルチモーダル能力を備えています。有料プラン（Plus、Pro、Business）の利用枠が前モデル比で3倍に増枠され、API速度も25%向上しました。コーディングベンチマーク（Terminal-Bench 4.1）で67.3%を記録し競合より低コストで動作する一方、一般のチャット欄ではなくChatGPT WorkやCodex、APIを中心とした業務・開発向け展開となっています。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 2,
+      "work_relevance": 4,
+      "audience_fit": 3,
+      "tangible": 2,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "GPT-6.3 Astraは、動画や音声をそのまま見せて仕事を任せられる？",
+      "surprise_line": "デスクワークをする人が、動画をそのまま渡して指示が通ることに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "動画や音声を直接読み取れるようになったものの、一般の気軽な日常チャット画面ではなくChatGPT Workや開発環境（Codex）、APIが主な提供先であり、普段使いでどこまで恩恵を感じられるかは用途が限られます。",
+      "hope_material": "文字起こしや画像切り出しの外部ツールを挟む手間とコストが省け、Plus等の有料枠が従来の3倍に増えたため、現場の実務作業や長尺動画の分析を回しやすくなっています。",
+      "investment_related": false,
+      "deja_vu_note": "kl063（秘書AI選び）、kl067（AIに書類を任せたら仕事は本当に速くなる？）などの仕事AI系と文脈は近いが、モデル単体のメジャーアップデートとしては別物。",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "GPT-6.3 Astra",
+      "jp_title_anchor": [
+        "GPT-6.3 Astra",
+        "GPT-6.3"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 5,
+      "overall_score": 3.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "merged",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:08:26",
+      "presented_on": [],
+      "topic_first_date": "2026-12-11",
+      "topic_first_source": "候補 a0beaac744 のannounced_on（Introducing GPT‑6.3 Astra）",
+      "topic_series": "c1a535f342",
+      "topic_first_group": [
+        "3f6a3d737d",
+        "4cc20786c8",
+        "71f17feb93",
+        "a0beaac744",
+        "c1a535f342",
+        "cfd05c9ccf",
+        "e2afa2888c"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-11",
+        "title": "Introducing GPT‑6.3 Astra",
+        "id": "a0beaac744",
+        "source": "OpenAI"
+      },
+      "primary_links_checked_at": "2026-12-14T16:13:40",
+      "primary_links_log": [
+        "itmedia.co.jp の記事: 発表元らしいリンク 2本",
+        "gigazine.net の記事: 発表元らしいリンク 0本",
+        "theverge.com の記事: 発表元らしいリンク 2本",
+        "採用: https://openai.com/index/introducing-gpt-6-3-astra/（発表元の名前（openai）・固有の語「gpt-6.3 astra」、HTTP 200「Introducing GPT‑6.3 Astra | Op」）",
+        "採用: https://deploymentsafety.openai.com/gpt-6-3-astra（発表元の名前（openai）・固有の語「gpt-6.3 astra」、HTTP 200「GPT-6.3 Astra System Card - Op」）"
+      ],
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+          "page_title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_page",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+          "page_title": "Introducing GPT‑6.3 Astra | OpenAI",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_blog",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）",
+          "method": "http",
+          "attempts": [
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "初回",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:16:37"
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "英語のAccept-Languageで再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:16:41"
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "20秒おいて再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:17:02"
+            },
+            {
+              "url": "https://openai.com/us/en/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/index/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "302 https://openai.com/en-US/en/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en-US/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/index/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:17:08"
+            },
+            {
+              "url": "https://openai.com/en-us/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:17:13"
+            },
+            {
+              "url": "https://openai.com/en/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/index/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "302 https://openai.com/en-US/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/index/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:17:17"
+            }
+          ],
+          "kind": "tech_report",
+          "hint": true
+        }
+      ],
+      "primary_verified_at": "2026-12-14T16:17:17",
+      "primary_history": [
+        {
+          "at": "2026-12-14T16:17:17",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+              "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）"
+        }
+      ],
+      "url_ok": false,
+      "url_status": "deploymentsafety.openai.com: HTTP 200「GPT-6.3 Astra System Card - Op」 ／ openai.com: HTTP 200「Introducing GPT‑6.3 Astra | Op」 ／ openai.com: HTTP 404（再確認5回とも404・開けず）",
+      "url_checked_at": "2026-12-14T16:17:17",
+      "buzz_history": [
+        {
+          "at": "2026-12-14T16:22:00",
+          "query": "GPT-6.3 Astra",
+          "measured": 5,
+          "outlets": 29,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+              "outlet": "ITmedia",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+              "outlet": "OrcaRouter",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+              "outlet": "ケータイ Watch",
+              "date": "2026-12-14"
+            }
+          ],
+          "trend": 0.99,
+          "articles_14d": 72,
+          "raw_items": 100,
+          "jp_measured": 5,
+          "outlets_foreign": 58,
+          "foreign_boost": false,
+          "query_en": "GPT-6.3 Astra"
+        }
+      ],
+      "buzz_measured_at": "2026-12-14T16:22:00",
+      "buzz_measured": 5,
+      "buzz_outlets": 29,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+          "outlet": "ITmedia",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+          "outlet": "OrcaRouter",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+          "outlet": "ケータイ Watch",
+          "date": "2026-12-14"
+        }
+      ],
+      "buzz_trend": 0.99,
+      "buzz_articles_14d": 72,
+      "buzz_raw_items": 100,
+      "buzz_query": "GPT-6.3 Astra",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 58,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "GPT-6.3 Astra",
+      "buzz_adopted_at": "2026-12-14T16:22:00",
+      "buzz_adopted_n": 1,
+      "merged_into": "4cc20786c8",
+      "merged_reason": "同一ストーリーの重複"
+    },
+    {
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "published": "2026-12-14",
+      "source": "ITmedia AI+",
+      "source_kind": "media",
+      "summary": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。",
+      "id": "1fa8b18e56",
+      "sources": [
+        "ITmedia AI+"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "paper",
+          "url": "https://ssrn.com/abstract=5842084",
+          "what_it_states": "ナバーラ大学のJosé Azar氏らによるワーキングペーパー。米国のOEWSおよびRevelioの雇用・求人データを分析した結果、生成AI曝露度が10パーセンタイルから90パーセンタイルに高くなると、OEWSデータで賃金が4.9%低下、Revelioデータでは提示賃金が8.71%低下、初任給（starting wages）が10.76%低下していた。雇用者数自体に有意な変化はないものの、転職率（job-to-job transition）が低下し、特にジュニア層（若手・初任層）で賃金低下が顕著だった"
+        }
+      ],
+      "announced_on": "2025-08-20",
+      "headline_claim": "生成AIの影響を受けやすい職種は初任給が約11%減少し、転職も減って企業の賃金交渉力が強まっている",
+      "actual_content": "米国の公的雇用統計（OEWS）と民間求人データ（Revelio）を突き合わせ、ChatGPT登場後の生成AI曝露度と賃金変化を検証した実証研究。曝露度が高い職種では初任給が約10.8%低下し、求人票の提示賃金も約8.7%低下した一方、雇用総数そのものには統計的に有意な減少は見られなかった。また、労働者の同業・他社への転職頻度が下がり、企業の賃金設定における市場支配力（買い手独占力）が高まっていることが示されている。",
+      "verifiability": 5,
+      "hype_gap": 1,
+      "promise": 3,
+      "debate": 4,
+      "wonder": 4,
+      "life_relevance": 4,
+      "work_relevance": 5,
+      "audience_fit": 4,
+      "tangible": 1,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "AIが広がると給料は本当に下がる？",
+      "surprise_line": "働く人や経営者が、クビ切りではなく「初任給1割減と転職減」という形でAIの影響が出ていることに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "米国のデータ分析であり日本企業の一括採用・年功序列賃金にそのまま当てはまるわけではない点や、マクロ経済のテックバブル調整など他の要因を完全に切り分けられているかには議論の余地がある。",
+      "hope_material": "解雇や失業の急増ではなく雇用数自体は維持されており、経験を積んだシニア層よりも定型作業の多い若手・参入層の業務代替から先に進んでいるという市場の現実的な変化が可視化された点。",
+      "investment_related": false,
+      "deja_vu_note": "kl067で「AIに書類を任せたら仕事は速くなるか」という業務効率の検証を扱ったが、今回は市場全体の賃金・採用への影響を追うマクロ経済分析。",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "ナバーラ大学 生成AI 初任給",
+      "jp_title_anchor": [
+        "初任給",
+        "生成AI"
+      ],
+      "announcement_type": "research",
+      "freshness": 1,
+      "overall_score": 2.65,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:08:36",
+      "presented_on": [],
+      "topic_first_date": "2025-08-20",
+      "topic_first_source": "候補 1fa8b18e56 のannounced_on（生成AIの影響が大きい職種、初任給が11%減……中途も　転職）",
+      "topic_series": "1fa8b18e56",
+      "topic_first_group": [
+        "1fa8b18e56"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-14",
+        "title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
+        "id": "1fa8b18e56",
+        "source": "ITmedia AI+"
+      }
+    },
+    {
+      "title": "OpenAI、新モデル「GPT-6.3 Astra」を公開 ChatGPTの法人プランでも利用でき、動画・音声を直接理解",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lMkF6UWMxc3dnLW55Q3B4ZHU3ZmhvS1N1dm4xODhWejFCc0V0Z3E2Mld6NUpKb3FyZ2lray05MnU0Zw?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（生成AI 新モデル）／BOXIL（ボクシル）",
+      "source_kind": "media",
+      "outlet": "BOXIL（ボクシル）",
+      "outlet_host": "boxil.jp",
+      "genre_hint": "ai",
+      "summary": "OpenAI、新モデル「GPT-6.3 Astra」を公開 ChatGPTの法人プランでも利用でき、動画・音声を直接理解（BOXIL（ボクシル））",
+      "id": "cfd05c9ccf",
+      "sources": [
+        "BOXIL（ボクシル）"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "what_it_states": "",
+          "found_by": "article-link",
+          "found_from": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+          "link_text": "システムカード",
+          "link_why": "発表元の名前（openai）・固有の語「astra」・発表・論文の語",
+          "found_at": "2026-12-14T16:14:06"
+        },
+        {
+          "kind": "official_blog",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "what_it_states": "GPT-6.3 Astraをリリース。音声と動画を切り出しや文字起こしなしで直接ネイティブ理解可能。コーディング評価Terminal-Bench 4.1で67.3%（タスク単価4.40ドル）、AA Intelligence Index（中程度推論）で57.2点を記録しタスクコストを従来より抑制。ChatGPT Plus/Pro/Businessで利用可能上限を前版（6.2 Astra）の3倍に拡大、最長24時間継続タスクを行うPersistentモードを導入",
+          "found_by": "article-link",
+          "found_from": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+          "link_text": "公式ブログ",
+          "link_why": "発表元の名前（openai）・固有の語「astra」・発表・論文の語",
+          "found_at": "2026-12-14T16:14:06"
+        },
+        {
+          "kind": "tech_report",
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "what_it_states": "GPT-6.3 Astraのシステムカード。サイバーセキュリティ能力でCritical、生物化学リスクでHigh閾値に到達。自律的自己改善・制御喪失リスクはTier 1判定で未達。長時間の自律的エージェント実行における安全ガードレールの適用条件を記載",
+          "hint": true
+        }
+      ],
+      "announced_on": "2026-12-11",
+      "headline_claim": "OpenAIが動画や音声を直接理解し、最大24時間タスクを継続できる新モデル「GPT-6.3 Astra」を公開した。",
+      "actual_content": "OpenAIが公開した「GPT-6.3 Astra」は、文字起こしや静止画フレーム抽出を介さず動画や音声を直接解析するネイティブマルチモーダル機能を備えた推論モデルである。コーディングや業務タスクで前世代（GPT-6.2 Astra）より正答率向上とコスト削減をうたい、有料プラン向けには利用枠を3倍に拡大した。ただし通常チャットではなくWorkやCodex環境、API中心の展開であり、最大24時間作業を継続するPersistentモードも自律性・安全性管理（System Card上のTier 1評価等）が伴う専門業務向け機能である。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 2,
+      "work_relevance": 4,
+      "audience_fit": 3,
+      "tangible": 2,
+      "decision_number": 4,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "GPT-6.3 Astraで動画や音声を直接扱えると、会社の日常業務はどう変わる？",
+      "surprise_line": "デスクワークをする人が、動画をそのまま渡すだけで丸一日作業を任せられることに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "一般的なチャット画面の変更というより、コーディングや専門業務（Work/Codex）向けのアップデートであり、中小企業や店舗の日常業務で丸投げするにはAPI連携や具体的なワークフロー設計が依然として必要である点。",
+      "hope_material": "PlusやBusinessプランの利用枠が3倍になり、長尺動画の解析コストも従来手法より大幅に安価になっているため、社内マニュアル動画の点検や議事録作成などの実務検証が即座に低コストで試せる点。",
+      "investment_related": false,
+      "deja_vu_note": "kl063（秘書AI選び）、kl067（AIに書類を任せたら仕事は本当に速くなる？）",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "GPT-6.3 Astra OpenAI",
+      "jp_title_anchor": [
+        "GPT-6.3",
+        "Astra"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 5,
+      "overall_score": 3.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "merged",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:08:48",
+      "presented_on": [],
+      "topic_first_date": "2026-12-11",
+      "topic_first_source": "候補 a0beaac744 のannounced_on（Introducing GPT‑6.3 Astra）",
+      "topic_series": "c1a535f342",
+      "topic_first_group": [
+        "3f6a3d737d",
+        "4cc20786c8",
+        "71f17feb93",
+        "a0beaac744",
+        "c1a535f342",
+        "cfd05c9ccf",
+        "e2afa2888c"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-11",
+        "title": "Introducing GPT‑6.3 Astra",
+        "id": "a0beaac744",
+        "source": "OpenAI"
+      },
+      "primary_links_checked_at": "2026-12-14T16:14:06",
+      "primary_links_log": [
+        "itmedia.co.jp の記事: 発表元らしいリンク 2本",
+        "gigazine.net の記事: 発表元らしいリンク 1本",
+        "theverge.com の記事: 発表元らしいリンク 3本",
+        "採用: https://openai.com/index/introducing-gpt-6-3-astra/（発表元の名前（openai）・固有の語「astra」・発表・論文の語、HTTP 200「Introducing GPT‑6.3 Astra | Op」）",
+        "採用: https://deploymentsafety.openai.com/gpt-6-3-astra（発表元の名前（openai）・固有の語「astra」・発表・論文の語、HTTP 200「GPT-6.3 Astra System Card - Op」）"
+      ],
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+          "page_title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_page",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+          "page_title": "Introducing GPT‑6.3 Astra | OpenAI",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_blog",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）",
+          "method": "http",
+          "attempts": [
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "初回",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:17:26"
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "英語のAccept-Languageで再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:17:31"
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "20秒おいて再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:17:52"
+            },
+            {
+              "url": "https://openai.com/us/en/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/index/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "302 https://openai.com/en-US/en/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en-US/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/index/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:17:57"
+            },
+            {
+              "url": "https://openai.com/en-us/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:18:02"
+            },
+            {
+              "url": "https://openai.com/en/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/index/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "302 https://openai.com/en-US/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/index/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:18:07"
+            }
+          ],
+          "kind": "tech_report",
+          "hint": true
+        }
+      ],
+      "primary_verified_at": "2026-12-14T16:18:07",
+      "primary_history": [
+        {
+          "at": "2026-12-14T16:18:07",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+              "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）"
+        }
+      ],
+      "url_ok": false,
+      "url_status": "deploymentsafety.openai.com: HTTP 200「GPT-6.3 Astra System Card - Op」 ／ openai.com: HTTP 200「Introducing GPT‑6.3 Astra | Op」 ／ openai.com: HTTP 404（再確認5回とも404・開けず）",
+      "url_checked_at": "2026-12-14T16:18:07",
+      "buzz_history": [
+        {
+          "at": "2026-12-14T16:22:05",
+          "query": "GPT-6.3 Astra",
+          "measured": 5,
+          "outlets": 29,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+              "outlet": "ITmedia",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+              "outlet": "OrcaRouter",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+              "outlet": "ケータイ Watch",
+              "date": "2026-12-14"
+            }
+          ],
+          "trend": 0.99,
+          "articles_14d": 72,
+          "raw_items": 100,
+          "jp_measured": 5,
+          "outlets_foreign": 58,
+          "foreign_boost": false,
+          "query_en": "GPT-6.3 Astra"
+        }
+      ],
+      "buzz_measured_at": "2026-12-14T16:22:05",
+      "buzz_measured": 5,
+      "buzz_outlets": 29,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+          "outlet": "ITmedia",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+          "outlet": "OrcaRouter",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+          "outlet": "ケータイ Watch",
+          "date": "2026-12-14"
+        }
+      ],
+      "buzz_trend": 0.99,
+      "buzz_articles_14d": 72,
+      "buzz_raw_items": 100,
+      "buzz_query": "GPT-6.3 Astra",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 58,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "GPT-6.3 Astra",
+      "buzz_adopted_at": "2026-12-14T16:22:05",
+      "buzz_adopted_n": 1,
+      "merged_into": "4cc20786c8",
+      "merged_reason": "同一ストーリーの重複"
+    },
+    {
+      "title": "OpenAI、音声と動画を直接認識する新モデル「GPT-6.3 Astra」 API速度も25%向上、長時間自律作業の「持続モード」搭載",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wN3h5VTBSNTM5T1BOWkpoZVNTMHpSMjdxUXBRZ2xmWEdLZ3kwU2cxSGdPUjBYRkgwblVVd3RwcTltVTREX0VIcVc5Umg3UVhjYkNtM1JKLTFObU9mc1hUMmYyYw?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（生成AI 新モデル）／株式会社インプレス",
+      "source_kind": "media",
+      "outlet": "株式会社インプレス",
+      "outlet_host": "ai.watch.impress.co.jp",
+      "genre_hint": "ai",
+      "summary": "OpenAI、音声と動画を直接認識する新モデル「GPT-6.3 Astra」 API速度も25%向上、長時間自律作業の「持続モード」搭載（株式会社インプレス）",
+      "id": "4cc20786c8",
+      "sources": [
+        "株式会社インプレス"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "what_it_states": "",
+          "found_by": "article-link",
+          "found_from": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "link_text": "GPT-6.3 Astra",
+          "link_why": "発表元の名前（openai）・固有の語「gpt-6.3 astra」",
+          "found_at": "2026-12-14T16:14:31"
+        },
+        {
+          "kind": "official_blog",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "what_it_states": "音声・動画のネイティブ理解に対応。Terminal-Bench 4.1で67.3%（Claude Fable 5.2の1/10のタスクコスト）。API提供速度を標準・高速モード共に25%高速化。最長24時間1つのタスクを自律遂行する持続モード（Persistent mode）搭載。ChatGPT Plus/Pro/Businessでの利用枠を前世代（6.2 Astra）比3倍に拡大。API料金は入力$8/1Mトークン、出力$40/1Mトークンで据え置き。",
+          "found_by": "article-link",
+          "found_from": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "link_text": "rolling out GPT-6.3 Astra",
+          "link_why": "発表元の名前（openai）・固有の語「gpt-6.3 astra」",
+          "found_at": "2026-12-14T16:14:31"
+        },
+        {
+          "kind": "tech_report",
+          "url": "https://openai.com/safety/gpt-6-3-astra-system-card",
+          "what_it_states": "フロンティア安全フレームワーク（FGF）に基づく評価で、サイバーセキュリティはCritical、生物・化学はHigh閾値に到達。自律的自己改善・制御喪失リスクはTier 1にとどまる。",
+          "hint": true
+        }
+      ],
+      "announced_on": "2026-12-11",
+      "headline_claim": "OpenAIが音声や動画を直接認識し、最長24時間自律作業できる新フラッグシップモデル「GPT-6.3 Astra」を発表した。",
+      "actual_content": "文字起こしや静止画への分解を介さず、動画・音声を直接処理できるマルチモーダル推論モデル。最大24時間ひとつの作業を継続して試行錯誤する「持続モード（Persistent mode）」を備え、API応答速度も25%高速化した。有料プラン（Plus/Pro/Business）での利用枠は前世代比3倍に引き上げられたが、一般チャットではなく「Work」や開発者向け「Codex」中心の提供設計となっている。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 2,
+      "decision_number": 4,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "丸一日AIに任せきりにできる仕事は、本当にもうある？",
+      "surprise_line": "デスクワークを抱える事業主が、AIが24時間止まらず自律作業することに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "動画や音声の理解自体は他社（Gemini等）で既に日常機能化しており、24時間の自律作業もプログラミングや専門調査（Codex/Work環境）に限られ、普通の事務作業を丸投げできるわけではない点。",
+      "hope_material": "API価格は据え置き（入力100万語8ドル）のまま応答が25%速くなり、有料プランの利用回数が前世代の3倍に増えたため、実務で検証するコストと待ち時間が大幅に下がった点。",
+      "investment_related": false,
+      "deja_vu_note": "kl063（秘書AI選び）、kl067（AIに書類を任せたら仕事は速くなるか）と仕事AIの文脈で重なるが、モデル単体の世代交代と自律作業（持続モード）の進展。",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "GPT-6.3 Astra",
+      "jp_title_anchor": [
+        "GPT-6.3 Astra"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 5,
+      "overall_score": 3.45,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T10:17:43",
+      "presented_on": [],
+      "topic_first_date": "2026-12-11",
+      "topic_first_source": "候補 a0beaac744 のannounced_on（Introducing GPT‑6.3 Astra）",
+      "topic_series": "c1a535f342",
+      "topic_first_group": [
+        "3f6a3d737d",
+        "4cc20786c8",
+        "71f17feb93",
+        "a0beaac744",
+        "c1a535f342",
+        "cfd05c9ccf",
+        "e2afa2888c"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-11",
+        "title": "Introducing GPT‑6.3 Astra",
+        "id": "a0beaac744",
+        "source": "OpenAI"
+      },
+      "primary_links_checked_at": "2026-12-14T16:14:31",
+      "primary_links_log": [
+        "itmedia.co.jp の記事: 発表元らしいリンク 2本",
+        "gigazine.net の記事: 発表元らしいリンク 0本",
+        "theverge.com の記事: 発表元らしいリンク 2本",
+        "採用: https://openai.com/index/introducing-gpt-6-3-astra/（発表元の名前（openai）・固有の語「gpt-6.3 astra」、HTTP 200「Introducing GPT‑6.3 Astra | Op」）",
+        "採用: https://deploymentsafety.openai.com/gpt-6-3-astra（発表元の名前（openai）・固有の語「gpt-6.3 astra」、HTTP 200「GPT-6.3 Astra System Card - Op」）"
+      ],
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+          "page_title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_page",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+          "page_title": "Introducing GPT‑6.3 Astra | OpenAI",
+          "final_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "redirects": [
+            "308 https://openai.com/index/introducing-gpt-6-3-astra/"
+          ],
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_blog",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/safety/gpt-6-3-astra-system-card",
+          "ok": false,
+          "status": "HTTP 404（転送先 https://openai.com/safety/gpt-6-3-astra-system-card/ が404）（再確認5回とも404・開けず）",
+          "final_url": "https://openai.com/safety/gpt-6-3-astra-system-card/",
+          "redirects": [
+            "308 https://openai.com/safety/gpt-6-3-astra-system-card/"
+          ],
+          "method": "http",
+          "attempts": [
+            {
+              "url": "https://openai.com/safety/gpt-6-3-astra-system-card",
+              "via": "初回",
+              "status": "HTTP 404（転送先 https://openai.com/safety/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/safety/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "308 https://openai.com/safety/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:18:17"
+            },
+            {
+              "url": "https://openai.com/safety/gpt-6-3-astra-system-card",
+              "via": "英語のAccept-Languageで再試行",
+              "status": "HTTP 404（転送先 https://openai.com/safety/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/safety/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "308 https://openai.com/safety/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:18:22"
+            },
+            {
+              "url": "https://openai.com/safety/gpt-6-3-astra-system-card",
+              "via": "20秒おいて再試行",
+              "status": "HTTP 404（転送先 https://openai.com/safety/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/safety/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "308 https://openai.com/safety/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:18:42"
+            },
+            {
+              "url": "https://openai.com/us/en/safety/gpt-6-3-astra-system-card",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/safety/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/safety/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "308 https://openai.com/us/en/safety/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en-US/en/safety/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en/safety/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en-US/safety/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/safety/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:18:48"
+            },
+            {
+              "url": "https://openai.com/en-us/safety/gpt-6-3-astra-system-card",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/en-us/safety/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/en-us/safety/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "308 https://openai.com/en-us/safety/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:18:52"
+            },
+            {
+              "url": "https://openai.com/en/safety/gpt-6-3-astra-system-card",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/safety/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/safety/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "308 https://openai.com/en/safety/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en-US/safety/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/safety/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:18:57"
+            }
+          ],
+          "kind": "tech_report",
+          "hint": true
+        }
+      ],
+      "primary_verified_at": "2026-12-14T16:18:57",
+      "primary_history": [
+        {
+          "at": "2026-12-14T16:18:57",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+              "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+              "final_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/safety/gpt-6-3-astra-system-card",
+              "status": "HTTP 404（転送先 https://openai.com/safety/gpt-6-3-astra-system-card/ が404）（再確認5回とも404・開けず）",
+              "final_url": "https://openai.com/safety/gpt-6-3-astra-system-card/",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」"
+        },
+        {
+          "url": "https://openai.com/safety/gpt-6-3-astra-system-card",
+          "ok": false,
+          "status": "HTTP 404（転送先 https://openai.com/safety/gpt-6-3-astra-system-card/ が404）（再確認5回とも404・開けず）"
+        }
+      ],
+      "url_ok": false,
+      "url_status": "deploymentsafety.openai.com: HTTP 200「GPT-6.3 Astra System Card - Op」 ／ openai.com: HTTP 200「Introducing GPT‑6.3 Astra | Op」 ／ openai.com: HTTP 404（転送先 https://openai.com/safety/gpt-6-3-astra-system-card/ が404）（再確認5回とも404・開けず）",
+      "url_checked_at": "2026-12-14T16:18:57",
+      "buzz_history": [
+        {
+          "at": "2026-12-14T16:22:10",
+          "query": "GPT-6.3 Astra",
+          "measured": 5,
+          "outlets": 29,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+              "outlet": "ITmedia",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+              "outlet": "OrcaRouter",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+              "outlet": "ケータイ Watch",
+              "date": "2026-12-14"
+            }
+          ],
+          "trend": 0.99,
+          "articles_14d": 72,
+          "raw_items": 100,
+          "jp_measured": 5,
+          "outlets_foreign": 58,
+          "foreign_boost": false,
+          "query_en": "GPT-6.3 Astra"
+        }
+      ],
+      "buzz_measured_at": "2026-12-14T16:22:10",
+      "buzz_measured": 5,
+      "buzz_outlets": 29,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+          "outlet": "ITmedia",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+          "outlet": "OrcaRouter",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+          "outlet": "ケータイ Watch",
+          "date": "2026-12-14"
+        }
+      ],
+      "buzz_trend": 0.99,
+      "buzz_articles_14d": 72,
+      "buzz_raw_items": 100,
+      "buzz_query": "GPT-6.3 Astra",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 58,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "GPT-6.3 Astra",
+      "buzz_adopted_at": "2026-12-14T16:22:10",
+      "buzz_adopted_n": 1,
+      "dup_ids": [
+        "e2afa2888c",
+        "ad8c29dc30",
+        "b775045001",
+        "cfd05c9ccf",
+        "3f6a3d737d"
+      ],
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-14T12:38:44",
+        "status": "not_realized",
+        "evidence": [],
+        "reason": "新モデル「GPT-6.3 Astra」の推論設定（Effort）に関する幹部の利用推奨発言およびベンチマーク評価であり、特定モデル固有のニュースのため先例はない。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "日常タスクは推論設定lowやmediumで費用対効果が最適化されているとプロダクト責任者が推奨した点",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
+    },
+    {
+      "title": "OpenAI、GPT-6.3 Astra発表 1日を超える自律作業と音声・動画の直接認識に対応",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wVThhdWpFNV95MUNiSFJCeEwtVng5NEs3cXNsZTRFTVNxQjZjQVJ2SmM3ZlBMLVE5OFpKcEV0YktXVXVxYnp4eE1YdTNzckwteHpIa080MjVvX1Y5VmZQdWc4NA?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（OpenAI 発表）／NOVAIST",
+      "source_kind": "media",
+      "outlet": "NOVAIST",
+      "outlet_host": "novaist.jp",
+      "genre_hint": "ai",
+      "summary": "OpenAI、GPT-6.3 Astra発表 1日を超える自律作業と音声・動画の直接認識に対応（NOVAIST）",
+      "id": "71f17feb93",
+      "sources": [
+        "NOVAIST"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "what_it_states": "",
+          "found_by": "article-link",
+          "found_from": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "link_text": "GPT-6.3 Astra",
+          "link_why": "発表元の名前（openai）・固有の語「gpt-6.3 astra」",
+          "found_at": "2026-12-14T16:14:56"
+        },
+        {
+          "kind": "official_blog",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "what_it_states": "プログラミング、視覚デザイン、専門業務向けの新型フラッグシップモデル。音声・動画をテキスト書き起こしなしで直接知覚可能。持続モード（persistent mode）により長時間・1日超の自律作業に対応。コーディングベンチマークTerminal-Bench 4.1で67.3%を記録し、Claude Fable 5.2やGemini 4 Neonを上回りタスクあたりコストを低減。",
+          "found_by": "article-link",
+          "found_from": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "link_text": "rolling out GPT-6.3 Astra",
+          "link_why": "発表元の名前（openai）・固有の語「gpt-6.3 astra」",
+          "found_at": "2026-12-14T16:14:56"
+        },
+        {
+          "kind": "tech_report",
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "what_it_states": "モデルが長期間にわたり自律的にタスクを遂行する能力（サイバーセキュリティや内部業務の自律実行）に対応するため、Preparedness Frameworkに基づきセーフガードを適用。",
+          "hint": true
+        }
+      ],
+      "announced_on": "2026-12-11",
+      "headline_claim": "OpenAIが1日を超える自律作業と音声・動画の直接認識に対応した新モデル「GPT-6.3 Astra」を発表した。",
+      "actual_content": "OpenAIはフラッグシップAIモデル「GPT-6.3 Astra」を発表し、APIおよびChatGPT Work/Codexで提供を開始した。動画や音声を事前文字起こしなしで直接認識して文脈を捉える機能が加わったほか、新機能の「持続モード」により1件の指示に対して数時間から1日以上自律的に試行錯誤を繰り返しながらタスクを完遂できるとしている。業務ベンチマーク（Terminal-Bench 4.1で67.3%など）で競合のClaude Fable 5.2やGemini 4 Neonと同等以上の水準を達成しつつ、中程度の推論設定でコスト効率を高めたと報告されている。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 5,
+      "audience_fit": 4,
+      "tangible": 2,
+      "decision_number": 4,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "丸一日AIに任せきりにして仕事は本当に終わる？",
+      "surprise_line": "会社の経営者が、AIに指示を出せば丸一日勝手に試行錯誤して仕上げる点に驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "「1日を超える自律作業」といっても途中で方針がズレたまま暴走するリスクやAPIコストの急増があり、通常のチャット画面ではなくWorkやCodex、API開発環境に用途が限られている点に注意が必要。",
+      "hope_material": "音声や動画を直接見て文脈を把握できるため、画面操作の手順動画や現場の音声をそのまま渡してエラー修正や集計を任せられる環境が整いつつある。",
+      "investment_related": false,
+      "deja_vu_note": "kl067（AIに書類を任せたら仕事は本当に速くなるか）の論点の延長にあるが、モデル自体の自律時間と直接動画・音声認識の進化という最新アップデート。",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "GPT-6.3 Astra",
+      "jp_title_anchor": [
+        "GPT-6.3 Astra",
+        "GPT-6.3"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 5,
+      "overall_score": 3.45,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:09:09",
+      "presented_on": [],
+      "topic_first_date": "2026-12-11",
+      "topic_first_source": "候補 a0beaac744 のannounced_on（Introducing GPT‑6.3 Astra）",
+      "topic_series": "c1a535f342",
+      "topic_first_group": [
+        "3f6a3d737d",
+        "4cc20786c8",
+        "71f17feb93",
+        "a0beaac744",
+        "c1a535f342",
+        "cfd05c9ccf",
+        "e2afa2888c"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-11",
+        "title": "Introducing GPT‑6.3 Astra",
+        "id": "a0beaac744",
+        "source": "OpenAI"
+      },
+      "primary_links_checked_at": "2026-12-14T16:14:56",
+      "primary_links_log": [
+        "itmedia.co.jp の記事: 発表元らしいリンク 2本",
+        "gigazine.net の記事: 発表元らしいリンク 0本",
+        "theverge.com の記事: 発表元らしいリンク 2本",
+        "採用: https://openai.com/index/introducing-gpt-6-3-astra/（発表元の名前（openai）・固有の語「gpt-6.3 astra」、HTTP 200「Introducing GPT‑6.3 Astra | Op」）",
+        "採用: https://deploymentsafety.openai.com/gpt-6-3-astra（発表元の名前（openai）・固有の語「gpt-6.3 astra」、HTTP 200「GPT-6.3 Astra System Card - Op」）"
+      ],
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+          "page_title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_page",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+          "page_title": "Introducing GPT‑6.3 Astra | OpenAI",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_blog",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）",
+          "method": "http",
+          "attempts": [
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "初回",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:19:07"
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "英語のAccept-Languageで再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:19:12"
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "20秒おいて再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:19:32"
+            },
+            {
+              "url": "https://openai.com/us/en/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/index/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "302 https://openai.com/en-US/en/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en-US/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/index/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:19:38"
+            },
+            {
+              "url": "https://openai.com/en-us/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:19:43"
+            },
+            {
+              "url": "https://openai.com/en/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/index/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "302 https://openai.com/en-US/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/index/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:19:48"
+            }
+          ],
+          "kind": "tech_report",
+          "hint": true
+        }
+      ],
+      "primary_verified_at": "2026-12-14T16:19:48",
+      "primary_history": [
+        {
+          "at": "2026-12-14T16:19:48",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+              "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）"
+        }
+      ],
+      "url_ok": false,
+      "url_status": "deploymentsafety.openai.com: HTTP 200「GPT-6.3 Astra System Card - Op」 ／ openai.com: HTTP 200「Introducing GPT‑6.3 Astra | Op」 ／ openai.com: HTTP 404（再確認5回とも404・開けず）",
+      "url_checked_at": "2026-12-14T16:19:48",
+      "buzz_history": [
+        {
+          "at": "2026-12-14T16:22:15",
+          "query": "GPT-6.3 Astra",
+          "measured": 5,
+          "outlets": 29,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+              "outlet": "ITmedia",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+              "outlet": "OrcaRouter",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+              "outlet": "ケータイ Watch",
+              "date": "2026-12-14"
+            }
+          ],
+          "trend": 0.99,
+          "articles_14d": 72,
+          "raw_items": 100,
+          "jp_measured": 5,
+          "outlets_foreign": 58,
+          "foreign_boost": false,
+          "query_en": "GPT-6.3 Astra"
+        }
+      ],
+      "buzz_measured_at": "2026-12-14T16:22:15",
+      "buzz_measured": 5,
+      "buzz_outlets": 29,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+          "outlet": "ITmedia",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+          "outlet": "OrcaRouter",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+          "outlet": "ケータイ Watch",
+          "date": "2026-12-14"
+        }
+      ],
+      "buzz_trend": 0.99,
+      "buzz_articles_14d": 72,
+      "buzz_raw_items": 100,
+      "buzz_query": "GPT-6.3 Astra",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 58,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "GPT-6.3 Astra",
+      "buzz_adopted_at": "2026-12-14T16:22:15",
+      "buzz_adopted_n": 1
+    },
+    {
+      "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fNVpKQVRlRUZzdjRKN1AydU01QXF4OW0tVE5qS0NqOEtkNnplM2VlYzd1RjBsYmVsaDdtV2o0T0dTTEZCNUE4ajV1QUMzam0yclp5WDlJQXBfUkdGSXplcVFOSk5RZE0?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（OpenAI 発表）／ケータイ Watch",
+      "source_kind": "media",
+      "outlet": "ケータイ Watch",
+      "outlet_host": "k-tai.watch.impress.co.jp",
+      "genre_hint": "ai",
+      "summary": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に（ケータイ Watch）",
+      "id": "c1a535f342",
+      "sources": [
+        "ケータイ Watch"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "what_it_states": "",
+          "found_by": "article-link",
+          "found_from": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+          "link_text": "システムカード",
+          "link_why": "発表元の名前（openai）・固有の語「astra」・発表・論文の語",
+          "found_at": "2026-12-14T16:15:21"
+        },
+        {
+          "kind": "official_blog",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "what_it_states": "映像のコマ送りと音声を直接トークン化して理解可能に。動画ベンチマークLVBenchで正解率90.6%（回答あたり推定0.26ドル、前モデルの5.11ドルから大幅低減）。ChatGPT Plus/Pro/Businessで利用枠を3倍に拡大、API価格は前モデル据え置き（入力8ドル/キャッシュ0.40ドル/出力40ドル/100万トークン）で速度25%向上。最長24時間自律試行するPersistent mode（持続モード）を導入",
+          "found_by": "article-link",
+          "found_from": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+          "link_text": "公式ブログ",
+          "link_why": "発表元の名前（openai）・固有の語「astra」・発表・論文の語",
+          "found_at": "2026-12-14T16:15:21"
+        },
+        {
+          "kind": "tech_report",
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "what_it_states": "音声・動画のマルチモーダル入力に伴う安全性評価。複数ターンの攻撃評価で耐性88.4%、Preparedness Frameworkにおける生物・化学・サイバーリスク基準の評価結果",
+          "hint": true
+        }
+      ],
+      "announced_on": "2026-12-11",
+      "headline_claim": "OpenAIが映像と音声を直接認識する新旗艦AI「GPT-6.3 Astra」を発表し、有料プランの利用枠を従来の3倍に拡大した。",
+      "actual_content": "文字起こしや静止画切り出しを介さずに音声と動画の動きを直接トークンとして処理するマルチモーダル推論モデル。1時間程度の動画理解ベンチマーク（LVBench）で正解率90.6%を達成し、タスクあたりコストは従来の5.11ドルから0.26ドルへと圧縮された。加えて最大24時間自律的に試行錯誤を繰り返す「Persistent mode」が導入され、有料契約者向け枠が3倍に増枠された一方、デモで使われたテニスの動画などは実写ではなくAI生成映像であるなどの検証条件にとどまる。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 5,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 5,
+      "audience_fit": 4,
+      "tangible": 2,
+      "decision_number": 5,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "動画や音声をそのまま見せられる新AI、仕事で本当に使える？",
+      "surprise_line": "会社の経営者が、長尺動画の分析コストが20分の1に下がったことに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "公式デモで示された「テニスの打球音と動きからボール軌道を3D復元した検証」は、実際の試合映像ではなくAI生成された人工的な映像を使ったテストにとどまり、実世界のノイズや複雑な環境下で同じ精度が出るかはまだ検証が必要な点。",
+      "hope_material": "ChatGPT PlusやProの契約者は即日追加料金なしで利用枠が3倍になり、動画分析にかかる処理コスト（LVBench）も5.11ドルから0.26ドルへと大幅に下がったため、現場の業務検証がすぐ始められる点。",
+      "investment_related": false,
+      "deja_vu_note": "kl063（秘書AI選び、決め手は契約？）やkl067（AIに書類を任せたら仕事は本当に速くなる？）とデスクワークAI活用の文脈で近い",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "GPT-6.3 Astra",
+      "jp_title_anchor": [
+        "GPT-6.3",
+        "Astra"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 5,
+      "overall_score": 3.5,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:09:19",
+      "presented_on": [],
+      "topic_first_date": "2026-12-11",
+      "topic_first_source": "候補 a0beaac744 のannounced_on（Introducing GPT‑6.3 Astra）",
+      "topic_series": "c1a535f342",
+      "topic_first_group": [
+        "3f6a3d737d",
+        "4cc20786c8",
+        "71f17feb93",
+        "a0beaac744",
+        "c1a535f342",
+        "cfd05c9ccf",
+        "e2afa2888c"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-11",
+        "title": "Introducing GPT‑6.3 Astra",
+        "id": "a0beaac744",
+        "source": "OpenAI"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:21",
+      "primary_links_log": [
+        "itmedia.co.jp の記事: 発表元らしいリンク 2本",
+        "gigazine.net の記事: 発表元らしいリンク 1本",
+        "theverge.com の記事: 発表元らしいリンク 3本",
+        "採用: https://openai.com/index/introducing-gpt-6-3-astra/（発表元の名前（openai）・固有の語「astra」・発表・論文の語、HTTP 200「Introducing GPT‑6.3 Astra | Op」）",
+        "採用: https://deploymentsafety.openai.com/gpt-6-3-astra（発表元の名前（openai）・固有の語「astra」・発表・論文の語、HTTP 200「GPT-6.3 Astra System Card - Op」）"
+      ],
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+          "page_title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_page",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+          "page_title": "Introducing GPT‑6.3 Astra | OpenAI",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_blog",
+          "found_by": "article-link"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）",
+          "method": "http",
+          "attempts": [
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "初回",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:23:30"
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "英語のAccept-Languageで再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:23:35"
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "via": "20秒おいて再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:23:55"
+            },
+            {
+              "url": "https://openai.com/us/en/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/index/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "302 https://openai.com/en-US/en/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/en-US/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/index/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:24:01"
+            },
+            {
+              "url": "https://openai.com/en-us/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-14T16:24:06"
+            },
+            {
+              "url": "https://openai.com/en/index/gpt-6-3-astra-system-card/",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404（転送先 https://openai.com/index/gpt-6-3-astra-system-card/ が404）",
+              "final_url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "redirects": [
+                "302 https://openai.com/en-US/index/gpt-6-3-astra-system-card/",
+                "302 https://openai.com/index/gpt-6-3-astra-system-card/"
+              ],
+              "at": "2026-12-14T16:24:11"
+            }
+          ],
+          "kind": "tech_report",
+          "hint": true
+        }
+      ],
+      "primary_verified_at": "2026-12-14T16:24:11",
+      "primary_history": [
+        {
+          "at": "2026-12-14T16:20:38",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+              "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        },
+        {
+          "at": "2026-12-14T16:24:11",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+              "status": "HTTP 200「GPT-6.3 Astra System Card - Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "ok": true,
+          "status": "HTTP 200「GPT-6.3 Astra System Card - Op」"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "ok": true,
+          "status": "HTTP 200「Introducing GPT‑6.3 Astra | Op」"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-3-astra-system-card/",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）"
+        }
+      ],
+      "url_ok": false,
+      "url_status": "deploymentsafety.openai.com: HTTP 200「GPT-6.3 Astra System Card - Op」 ／ openai.com: HTTP 200「Introducing GPT‑6.3 Astra | Op」 ／ openai.com: HTTP 404（再確認5回とも404・開けず）",
+      "url_checked_at": "2026-12-14T16:24:11",
+      "buzz_history": [
+        {
+          "at": "2026-12-14T16:22:20",
+          "query": "GPT-6.3 Astra",
+          "measured": 5,
+          "outlets": 29,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+              "outlet": "ITmedia",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+              "outlet": "OrcaRouter",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+              "outlet": "ケータイ Watch",
+              "date": "2026-12-14"
+            }
+          ],
+          "trend": 0.99,
+          "articles_14d": 72,
+          "raw_items": 100,
+          "jp_measured": 5,
+          "outlets_foreign": 58,
+          "foreign_boost": false,
+          "query_en": "GPT-6.3 Astra"
+        }
+      ],
+      "buzz_measured_at": "2026-12-14T16:22:20",
+      "buzz_measured": 5,
+      "buzz_outlets": 29,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は（1/2 ページ）",
+          "outlet": "ITmedia",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "GPT-6.3 Astraの3倍の使用量：恒久的だが、努力不要ではない",
+          "outlet": "OrcaRouter",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI、音と動きを直接理解する新モデル「GPT-6.3 Astra」発表 利用枠は3倍に",
+          "outlet": "ケータイ Watch",
+          "date": "2026-12-14"
+        }
+      ],
+      "buzz_trend": 0.99,
+      "buzz_articles_14d": 72,
+      "buzz_raw_items": 100,
+      "buzz_query": "GPT-6.3 Astra",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 58,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "GPT-6.3 Astra",
+      "buzz_adopted_at": "2026-12-14T16:22:20",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-14T16:22:59",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "Google（Gemini 2.5 Flash / Gemini API）",
+            "feature": "文字起こしや静止画切り出しを介さず、映像フレームと音声をネイティブに直接入力・解析するマルチモーダル動画・音声理解機能を",
+            "url": "https://blog.google/technology/ai/gemini-2-5-audio-dialog-generation/"
+          }
+        ],
+        "reason": "動画・音声を文字起こしや静止画切り出しを経ずに直接トークンとして同時理解する機能は、GoogleのGeminiなどで既に実装・提供されているため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "最大24時間自律的に試行錯誤を繰り返すPersistent modeの導入と利用枠3倍への拡大",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
+    },
+    {
+      "title": "国産ヒューマノイドロボットの開発・製造・社会実装に向けた基本合意書を締結",
+      "url": "https://www.dnp.co.jp/",
+      "published": "2026-12-14",
+      "source": "Gemini検索（大日本印刷株式会社 / 株式会社アトム）",
+      "source_kind": "search",
+      "summary": "双腕二足型ヒューマノイドとフィジカルAI基盤モデルを独自開発するアトムとDNPが提携し、製造・物流・施設管理などの現場における人手不足解消や作業自動化に向けた国産ロボットの実証・社会実装を推進します。",
+      "id": "908cbab784",
+      "sources": [
+        "ロボスタ",
+        "株式会社インプレス",
+        "PR TIMES",
+        "Yahoo!ファイナンス",
+        "ニコニコニュース",
+        "Gemini検索（大日本印刷株式会社 / 株式会社アトム）"
+      ],
+      "dup_ids": [
+        "a725df57bd",
+        "56c078b387",
+        "da47082ae6",
+        "37b2f9ef57",
+        "11d7df5557",
+        "fb48f11637"
+      ],
+      "genre_hint": "humanoid",
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.dnp.co.jp/news/detail/20116049_1587.html",
+          "what_it_states": "アトムと大日本印刷（DNP）が国産ヒューマノイドロボットの開発・製造・社会実装に向け基本合意書（MOU）を締結。Brain（フィジカルAIの高度化：搬送、ピッキング、投入・取り出し、検査等の実機検証）、Body（機能性フィルム・成形精密加工による外装耐摩耗性・防汚性向上、触覚・接触検知部材の開発等）、Trust（認証・セキュリティ・通信保護）の3テーマで共同開発し、DNPの事業拠点等で実証・事業化を検討する。"
+        },
+        {
+          "kind": "press_release",
+          "url": "https://prtimes.jp/main/html/rd/p/000000010.000172692.html",
+          "what_it_states": "アトム側リリース。双腕二足型ヒューマノイドとフィジカルAI基盤モデルを自社開発するアトムとDNPが2026年12月14日にMOU締結。具体的な販売価格や発売時期の確定事項は記載なし。"
+        }
+      ],
+      "announced_on": "2026-12-14",
+      "headline_claim": "DNPとアトムが提携し、人手不足の現場を救う国産ヒューマノイドロボットの実証と社会実装を本格推進する。",
+      "actual_content": "発表された内容はパートナーシップに関する基本合意書（MOU）の締結であり、共同検討を開始する段階にとどまります。実務検証（Brain）、部材開発（Body）、セキュリティ（Trust）の3テーマを掲げていますが、現時点で完成した新機体のスペックや稼働実績データ、販売価格、商用導入の具体的時期などの確定値は示されていません。",
+      "verifiability": 4,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 3,
+      "audience_fit": 3,
+      "tangible": 3,
+      "decision_number": 1,
+      "series_fit": 2,
+      "concern_id": "work_ai",
+      "entry_question": "日本の人型ロボットは現場の人手不足を本当にすぐ救える？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "今回はあくまで『一緒に検討を始めます』という基本合意書（MOU）の段階で、何台がいくらでいつ買えるのか、現場で実際に何％作業をこなせたかの検証データはまだ何も出ていません。",
+      "hope_material": "印刷大手DNPの持つ機能性フィルムや精密加工技術をロボットの外装や触覚センサー・セキュリティに生かすという、日本の製造業ならではの具体的な協業軸が定まっています。",
+      "investment_related": false,
+      "deja_vu_note": "kl068（三菱地所の人型ロボ台車押し実証実験）やkl060（メルセデス工場の成功率96%）などのヒューマノイド実証系だが、今回はそれ以前の提携合意発表。",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "DNP アトム ヒューマノイド",
+      "jp_title_anchor": [
+        "アトム",
+        "DNP",
+        "国産ヒューマノイド"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 3.15,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:09:29",
+      "presented_on": [],
+      "topic_first_date": "2026-12-14",
+      "topic_first_source": "候補 908cbab784 のannounced_on（国産ヒューマノイドロボットの開発・製造・社会実装に向けた基本）",
+      "topic_series": "fb48f11637",
+      "topic_first_group": [
+        "908cbab784",
+        "fb48f11637"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-14",
+        "title": "国産ヒューマノイドロボットの開発・製造・社会実装に向けた基本合意書を締結",
+        "id": "908cbab784",
+        "source": "Gemini検索（大日本印刷株式会社 / 株式会社アトム）"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:47",
+      "primary_links_log": [
+        "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ]
+    },
+    {
+      "title": "習慣的な玄米食で高齢者の認知機能が改善…食べやすく、玄米と同等の栄養価がある“脱ロウ玄米”に注目",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tTUZyN1MzUTdEVHN4bWRycjVFRlRkY0l3MGlVMmZRdmJPZ2N2a0J5MnNtaFk4cTJYS1dPLTdBYXlHZW13eFNTdU0xM2p6OXFQUjJ0TWZ30gFbQVVfeXFMTmFzMFUxU0dQeVJDV2V5X2pLUlFuc2lzRlMza3hrYXlfMFRleUI1VjBHc3lfaG1QeFM1RDZQZ0s0ME5TdHV6SC1nYk8wRW5iVm52djV0d05yZmNQZw?oc=5",
+      "published": "2026-12-09",
+      "source": "Googleニュース（研究 食事 健康 効果）／ウォーカープラス",
+      "source_kind": "media",
+      "outlet": "ウォーカープラス",
+      "outlet_host": "walkerplus.com",
+      "genre_hint": "food_health",
+      "summary": "習慣的な玄米食で高齢者の認知機能が改善…食べやすく、玄米と同等の栄養価がある“脱ロウ玄米”に注目（ウォーカープラス）",
+      "id": "bd7f2228b6",
+      "sources": [
+        "ウォーカープラス"
+      ],
+      "prelim_topic_date": "2026-12-09",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.tohoku.ac.jp/japanese/2026/02/press20260224-03-rice.html",
+          "what_it_states": "認知症のない60歳以上の高齢者56名（平均年齢約79歳：玄米群30名、白米群26名）を対象に施設主食として週4食・6か月間摂取させた。前頭葉の遂行機能を評価するFAB合計得点は玄米群で12.67点から13.57点へ有意に上昇したが、全般認知機能を測るMMSEには有意差がなかった。参加者は事前に試食したうえで自身が希望する群を選択したオープンラベル・非ランダム化試験である"
+        },
+        {
+          "kind": "paper",
+          "url": "https://doi.org/10.1080/09581596.2025.2598713",
+          "what_it_states": "論文名『Consumption of dewaxed brown rice for a 6-month period improves cognitive function in older adults: An open-label trial』。Critical Public Health誌掲載。脱ロウ玄米摂取により前頭葉の遂行機能（FAB）に中程度の効果量で有意な改善が見られた一方、全般的なスクリーニング検査（MMSE）では介入群・対照群ともに有意差なし"
+        }
+      ],
+      "announced_on": "2026-02-24",
+      "headline_claim": "週4回の玄米食を6か月続けると高齢者の認知機能が改善する",
+      "actual_content": "東北大学と東洋ライスの共同研究で、施設利用中の60歳以上の高齢者56名を対象に脱ロウ玄米を週4食・6か月間食べてもらう試験を実施しました。前頭葉の遂行機能を測るテスト（FAB、18点満点）は玄米群で12.67点から13.57点へ約0.9点上昇しましたが、認知症スクリーニングに使われる全般的な認知テスト（MMSE）では差がありませんでした。さらに、ランダム割り付けではなく参加者が試食して好きな方を選んだオープンラベル試験（非盲検）であり、認知症の発症予防を直接検証したものではありません。56名という小規模な検証にとどまる限界があります。",
+      "verifiability": 5,
+      "hype_gap": 4,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 3,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 3,
+      "decision_number": 2,
+      "series_fit": 1,
+      "concern_id": "dementia",
+      "entry_question": "玄米を週4回食べるだけで、認知症は防げる？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "認知症が治る・防げるわけではなく、動いたのは前頭葉の段取りテスト（FAB）の0.9点分だけで、全般テスト（MMSE）には差がありません。しかもクジ引きでのランダム割り付けではなく、本人が食べたい方を選んだオープン試験なので、健康意識のバイアスが入りやすい条件です。",
+      "hope_material": "毎日毎食ではなく「週に4食・半年間」という無理のない頻度でも、高齢者の前頭葉の実行機能（段取り力）に測定可能な差が出た点は、生活に取り入れやすい手軽なアプローチです。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "food_health",
+      "health": true,
+      "jp_news_query": "脱ロウ玄米 東北大学",
+      "jp_title_anchor": [
+        "脱ロウ玄米",
+        "ロウカット玄米"
+      ],
+      "announcement_type": "research",
+      "freshness": 1,
+      "overall_score": 2.4,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:09:40",
+      "presented_on": [],
+      "topic_first_date": "2026-02-24",
+      "topic_first_source": "候補 bd7f2228b6 のannounced_on（習慣的な玄米食で高齢者の認知機能が改善…食べやすく、玄米と同）",
+      "topic_series": "bd7f2228b6",
+      "topic_first_group": [
+        "bd7f2228b6"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-09",
+        "title": "習慣的な玄米食で高齢者の認知機能が改善…食べやすく、玄米と同等の栄養価がある“脱ロウ玄米”に注目",
+        "id": "bd7f2228b6",
+        "source": "Googleニュース（研究 食事 健康 効果）／ウォーカープラス"
+      }
+    },
+    {
+      "title": "Superagers: The remarkable brains of people who stay mentally sharp into old age",
+      "url": "https://medicalxpress.com/news/2026-12-superagers-remarkable-brains-people-stay.html",
+      "published": "2026-12-13",
+      "source": "Medical Xpress",
+      "source_kind": "press",
+      "summary": "When Hendrikje van Andel-Schipper was born in the Netherlands in 1890, Queen Victoria was still on the British throne. By the time she died in 2005 at age 115, she had lived through two world wars and witnessed extraordinary changes in medicine and technology.",
+      "id": "cc839e575f",
+      "sources": [
+        "Medical Xpress"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_blog",
+          "url": "https://theconversation.com/superagers-the-remarkable-brains-of-people-who-stay-mentally-sharp-into-old-age-244458",
+          "what_it_states": "ブリストル大学のDan Baumgardt講師によるThe Conversationへの寄稿・解説記事。115歳で亡くなったHendrikje van Andel-Schipper氏が112〜113歳時点で行った認知テストで60〜75歳の健康な平均成人を上回る成績を収めた過去の事例や、Paul Little教授らの60〜85歳11,563人を対象にした認知アドバイス試験（1年後に25%以上が改善）などを引き合いに出し、脳の健康と老化の一般知識を解説している。新規の単一研究論文の発表ではない。"
+        }
+      ],
+      "announced_on": "2026-12-09",
+      "headline_claim": "80代を超えても頭脳が若いままでいられる「スーパーエイジャー」の脳には際立った特徴がある",
+      "actual_content": "本記事は新しい単一の研究成果の発表ではなく、学術系メディア「The Conversation」に掲載された一般向けの総説・解説記事の転載である。115歳で亡くなったオランダ人女性（112〜113歳時の検査で60〜75歳並みの認知スコア）の検体調査や、高齢者の脳トレーニング・生活指導に関する既存研究を紹介している。スーパーエイジャーになるための具体的な手法や新たな治療法・介入薬が確立されたわけではない。",
+      "verifiability": 3,
+      "hype_gap": 3,
+      "promise": 2,
+      "debate": 1,
+      "wonder": 2,
+      "life_relevance": 3,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "dementia",
+      "entry_question": "年を取っても頭が冴えたままの「スーパーエイジャー」になれる方法は見つかった？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "新薬や新しい実験結果の発表ではなく、過去の症例（2005年没）や既知の研究をまとめた啓発コラム・解説記事に過ぎない。具体的に何をすればスーパーエイジャーになれるのかという決定打は示されていない。",
+      "hope_material": "生活改善や適度な認知刺激・社会的つながりにより、高齢期でも認知機能テストの低下を食い止められる可能性を示すデータは蓄積されつつある。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "food_health",
+      "health": true,
+      "jp_news_query": "スーパーエイジャー 認知症 予防",
+      "jp_title_anchor": [
+        "スーパーエイジャー"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 2.9,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:09:53",
+      "presented_on": [],
+      "topic_first_date": "2026-12-09",
+      "topic_first_source": "候補 cc839e575f のannounced_on（Superagers: The remarkable bra）",
+      "topic_series": "cc839e575f",
+      "topic_first_group": [
+        "cc839e575f"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-13",
+        "title": "Superagers: The remarkable brains of people who stay mentally sharp into old age",
+        "id": "cc839e575f",
+        "source": "Medical Xpress"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:47",
+      "primary_links_log": [
+        "記事を開けない: https://medicalxpress.com/news/2026-12-superagers-remarkable-brains-people-stay."
+      ]
+    },
+    {
+      "title": "ボルボが工場でヒューマノイド「AEON」に仕事を教える 現場で挑む最初の作業課題は？（2026年12月2日）【編集長のロボトピ！】",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yWkRLV21KRWtyMEU1UmxGU1EwVXc5LVFYRnQ0U0VhZ3ZiSmpXX0xxN2hjZTN5WkctZVlTYWxudDVoWk5OdFNxZldsVlppakhhbFhwallTaDhSRmpYY2Z1N2Q0NXU?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（ヒューマノイド）／ロボスタ",
+      "source_kind": "media",
+      "outlet": "ロボスタ",
+      "outlet_host": "robotstart.info",
+      "genre_hint": "humanoid",
+      "summary": "ボルボが工場でヒューマノイド「AEON」に仕事を教える 現場で挑む最初の作業課題は？（2026年12月2日）【編集長のロボトピ！】（ロボスタ）",
+      "id": "adef90cdc2",
+      "sources": [
+        "ロボスタ"
+      ],
+      "prelim_topic_date": "2026-12-02",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.volvocars.com/intl/media/press-releases/CC9EB8A9723DD536/",
+          "what_it_states": "ボルボ・カーズがベルギー・ゲント工場にHexagon Robotics社の人型ロボット『AEON』を試験導入。模倣学習（imitation learning）を用いて、2つの治具に部品を高精度で配置する最初の作業タスクを訓練中。AEONは身長1.65m、重量60kg、可搬重量10kg、移動は二足歩行ではなく車輪型ベース。2027年前半にパイロット試験を実施し、2027年半ばに実際の車両生産への導入を目指すとしている。"
+        }
+      ],
+      "announced_on": "2026-11-26",
+      "headline_claim": "ボルボがベルギーの自動車工場で人型ロボット「AEON」に部品配置作業を教え込み、現場導入に向けた訓練を開始した。",
+      "actual_content": "ボルボ・カーズはベルギーのゲント工場にHexagon Robotics製のヒューマノイドロボット「AEON」2台を持ち込み、現場従業員の動作をコピーさせる模倣学習の検証を開始した。AEONは脚部が車輪ベースの半人型ロボット（身長1.65m、重量60kg、最大可搬重量10kg）で、最初の検証タスクは固定された2基の治具へ部品を精密にセットする作業に限られている。2027年前半に拡大パイロットを行い、実生産ラインへの組み込み目標は2027年半ばとされているが、現時点では導入台数やコスト、サイクルタイムの成否データは公表されていない。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 1,
+      "work_relevance": 3,
+      "audience_fit": 3,
+      "tangible": 5,
+      "decision_number": 3,
+      "series_fit": 4,
+      "concern_id": "work_ai",
+      "entry_question": "ボルボの工場に入った人型ロボ、本当に人の代わりに車を組み立てられる？",
+      "surprise_line": "工場の経営者が、人型ロボなのに足がなく車輪で転がっていることに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "「人型ロボット」と銘打っているものの下半身は車輪で、可搬重量も10kgまでと限定的です。現在は「治具に部品を置く」という初期タスクの模倣学習を2台で試している段階であり、本番ライン導入の目標も2027年半ばとまだ先の話です。",
+      "hope_material": "固定式ロボットアームと違い、既存の人向けの作業台やライン設備を大幅に改修せずに導入でき、作業のティーチングをプログラミングではなく現場作業者の手本（模倣学習）で数時間で行える柔軟性は実証されつつあります。",
+      "investment_related": false,
+      "deja_vu_note": "kl060（メルセデス工場の人型ロボApollo）、kl068（三菱地所での人型ロボ台車押し）など工場・物流でのヒューマノイド実証実験と構図が重なる。",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "ボルボ AEON",
+      "jp_title_anchor": [
+        "AEON",
+        "ボルボ"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 3,
+      "overall_score": 2.55,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:10:02",
+      "presented_on": [],
+      "topic_first_date": "2026-11-26",
+      "topic_first_source": "候補 adef90cdc2 のannounced_on（ボルボが工場でヒューマノイド「AEON」に仕事を教える 現場）",
+      "topic_series": "adef90cdc2",
+      "topic_first_group": [
+        "adef90cdc2"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-14",
+        "title": "ボルボが工場でヒューマノイド「AEON」に仕事を教える 現場で挑む最初の作業課題は？（2026年12月2日）【編集長のロボトピ！】",
+        "id": "adef90cdc2",
+        "source": "Googleニュース（ヒューマノイド）／ロボスタ"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:52",
+      "primary_links_log": [
+        "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ]
+    },
+    {
+      "title": "DNPとアトム／フィジカルAI実装へ協業、物流現場でのヒューマノイド活用も視野",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yOWN1UGp1dmtsZnFuVlV4Zi1pc3NHSGVWSjc3Z1hjVnRjalo1RWpLeS01cFJILW1CR1RDazk4M19QZnZXbkpkaFpHdThkMm9LTlFGaA?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（ヒューマノイド）／物流ニュースのLNEWS",
+      "source_kind": "media",
+      "outlet": "物流ニュースのLNEWS",
+      "outlet_host": "lnews.jp",
+      "genre_hint": "humanoid",
+      "summary": "DNPとアトム／フィジカルAI実装へ協業、物流現場でのヒューマノイド活用も視野（物流ニュースのLNEWS）",
+      "id": "fb48f11637",
+      "sources": [
+        "物流ニュースのLNEWS"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.dnp.co.jp/news/detail/20176377_1587.html",
+          "what_it_states": "大日本印刷と株式会社アトムが2026年12月14日に基本合意書（MOU）を締結。「Brain（フィジカルAI）」「Body（ロボット向け部材）」「Trust（セキュリティ）」の3テーマで共同開発・実証・事業化を検討。製造・物流での搬送・ピッキング・検査の実機検証や、外装フィルム、個体識別等の共同検討を行う予定だが、実証データや価格・発売時期などの具体的数値は未定"
+        },
+        {
+          "kind": "press_release",
+          "url": "https://prtimes.jp/main/html/rd/p/000000010.000172692.html",
+          "what_it_states": "アトムと大日本印刷による基本合意書締結の共同発表。自社開発の双腕二足型ヒューマノイドおよびフィジカルAI基盤モデルを用い、DNPの拠点での先行検証や部材開発、セキュリティ連携の検討を開始する合意"
+        }
+      ],
+      "announced_on": "2026-12-14",
+      "headline_claim": "DNPとアトムが協業し、物流現場などで国産ヒューマノイドロボットの実用化・社会実装を目指す。",
+      "actual_content": "大日本印刷（DNP）とロボット開発スタートアップのアトムが、国産ヒューマノイドロボットの開発・製造・社会実装に向けた基本合意書（MOU）を締結した発表である。製造・物流現場での搬送やピッキングなどの実機検証、外装部材や触覚センサーの開発、通信セキュリティなどの共同検討を開始する段階にとどまる。現時点で具体的な稼働実績や試験データ、導入価格、一般提供のスケジュールなどは公表されていない。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 2,
+      "debate": 2,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 3,
+      "audience_fit": 3,
+      "tangible": 3,
+      "decision_number": 1,
+      "series_fit": 3,
+      "concern_id": "work_ai",
+      "entry_question": "物流現場で動く国産人型ロボットは、もう現場で試せる？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "発表内容は「共同開発や検証を始めるための基本合意（MOU）」にとどまり、現場で何個の荷物を運べたかという検証結果も、導入費用や提供開始時期の数字もまだ一切ありません。",
+      "hope_material": "双腕二足型ロボットを開発する国内新興企業に対し、大日本印刷の部材加工やセキュリティ、実証フィールドを組み合わせて実用化の検証体制を整えた点。",
+      "investment_related": false,
+      "deja_vu_note": "kl068（三菱地所の本社で人型ロボが台車押し。物流の人手不足、いま何合目？）",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "DNP アトム ヒューマノイド",
+      "jp_title_anchor": [
+        "アトム",
+        "DNP",
+        "大日本印刷"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 3.0,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "merged",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:10:12",
+      "presented_on": [],
+      "topic_first_date": "2026-12-14",
+      "topic_first_source": "候補 908cbab784 のannounced_on（国産ヒューマノイドロボットの開発・製造・社会実装に向けた基本）",
+      "topic_series": "fb48f11637",
+      "topic_first_group": [
+        "908cbab784",
+        "fb48f11637"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-14",
+        "title": "DNPとアトム／フィジカルAI実装へ協業、物流現場でのヒューマノイド活用も視野",
+        "id": "fb48f11637",
+        "source": "Googleニュース（ヒューマノイド）／物流ニュースのLNEWS"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:52",
+      "primary_links_log": [
+        "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ],
+      "merged_into": "908cbab784",
+      "merged_reason": "同一ストーリーの重複"
+    },
+    {
+      "title": "ティアフォーと鈴与グループがコンテナトレーラの自動運転実証へ！ 港湾から高速道路まで一気通貫の幹線輸送を目指す",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tWEVXNXZNeTg5ams1dDVoSWl5NTNvZ2daS1hUOER1MkIyZTBwUjVtTFlReW1qUzhDYWw4Njd2TWZsSkswUk9kZFR3RFJWSFBrcmpxbw?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（自動運転トラック 実証）／https://fullload.bestcarweb.jp/",
+      "source_kind": "media",
+      "outlet": "https://fullload.bestcarweb.jp/",
+      "outlet_host": "fullload.bestcarweb.jp",
+      "genre_hint": "life_tech",
+      "summary": "ティアフォーと鈴与グループがコンテナトレーラの自動運転実証へ！ 港湾から高速道路まで一気通貫の幹線輸送を目指す（https://fullload.bestcarweb.jp/）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "b63aaa1992",
+      "sources": [
+        "https://fullload.bestcarweb.jp/"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://tier4.jp/media/detail/?sys_id=5M44F14bWb1wB6H1G2lR7g",
+          "what_it_states": "国土交通省の『自動運転トラック実証支援事業』採択に伴い、コンテナトレーラー1台を使用。2027年1月〜2月に東名高速道路の一部区間で自動運転レベル2走行を実施し、港湾・内陸拠点周辺の一般道を含むルート全体の走行データ計測・検証を行う計画。"
+        }
+      ],
+      "announced_on": "2026-12-09",
+      "headline_claim": "ティアフォーと鈴与グループがコンテナトレーラーの自動運転実証を開始し、港湾から高速道路まで一気通貫の無人幹線輸送を目指す。",
+      "actual_content": "国土交通省の支援事業のもと、コンテナトレーラー1台にティアフォーのソフトウェア（Pilot.Auto、Web.Auto）を搭載して行われる実証実験の発表です。2027年1〜2月の計画で、東名高速道路の一部区間を走るのは運転手が監視・責任を持つ『レベル2』にとどまり、一般道区間は自動走行ではなくデータ計測・検証が中心です。無人運行や省人化がいつ商用稼働するか、費用や削減効果などの具体的な数字は示されていません。",
+      "verifiability": 5,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 3,
+      "audience_fit": 3,
+      "tangible": 4,
+      "decision_number": 2,
+      "series_fit": 2,
+      "concern_id": "mobility",
+      "entry_question": "港から高速までのトラック自動運転、本当に無人で荷物が届く日は近いの？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "『一気通貫の自動運転』という見出しですが、実態はトレーラー1台で高速道路の一部を走る『レベル2（人が運転監視）』であり、一般道はデータ収集を行う段階です。完全無人化（レベル4）への道のりはまだ初歩の計測段階にあります。",
+      "hope_material": "これまで自動運転トラックの実証が高速道路だけに偏っていたのに対し、荷物の積み降ろしがある港湾や内陸の一般道アクセスまで一体でデータ取得を始めた点は、物流現場の実態に即した着実な一歩です。",
+      "investment_related": false,
+      "deja_vu_note": "kl055（無人物流・空港内走行）、kl064（無人タクシー・高速道路の実態）",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "ティアフォー 鈴与 自動運転",
+      "jp_title_anchor": [
+        "ティアフォー",
+        "鈴与",
+        "コンテナ"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 5,
+      "overall_score": 3.25,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "merged",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:10:21",
+      "presented_on": [],
+      "topic_first_date": "2026-12-09",
+      "topic_first_source": "候補 64e5211462 のannounced_on（ティアフォー、鈴与グループと港湾・内陸拠点を結ぶ幹線輸送の自）",
+      "topic_series": "b63aaa1992",
+      "topic_first_group": [
+        "64e5211462",
+        "b63aaa1992"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-13",
+        "title": "ティアフォー、鈴与グループと港湾・内陸拠点を結ぶ幹線輸送の自動運転実証実験へ",
+        "id": "64e5211462",
+        "source": "Googleニュース（自動運転トラック 実証）／LOGI-BIZ online"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:52",
+      "primary_links_log": [
+        "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ],
+      "merged_into": "64e5211462",
+      "merged_reason": "同一ストーリーの重複"
+    },
+    {
+      "title": "DNP、国産人型ロボで搬送やピッキング検証",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nSFktR09yS1dvcVdRMFA1MkttOHJIMVdEcW04R2Rqd25ZNDJYcEFjWGVPTC1VUlhsNmlxSGZEWDd5VUQtS1dQajJR?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（人型ロボット）／LOGISTICS TODAY",
+      "source_kind": "media",
+      "outlet": "LOGISTICS TODAY",
+      "outlet_host": "logi-today.com",
+      "genre_hint": "humanoid",
+      "summary": "DNP、国産人型ロボで搬送やピッキング検証（LOGISTICS TODAY）",
+      "id": "54236eccef",
+      "sources": [
+        "LOGISTICS TODAY"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://prtimes.jp/main/html/rd/p/000000010.000172692.html",
+          "what_it_states": "大日本印刷（DNP）と国産人型ロボット開発スタートアップのアトムが2026年12月14日に基本合意書（MOU）を締結。製造・物流現場での搬送・ピッキング・投入・検査の実機検証、外装フィルム等の部材開発、ロボットの個体認証・セキュリティ技術の3分野で共同検討と実証を行うことのみが発表され、現時点での作業成功率や価格、導入時期の確定値は含まれていない。"
+        }
+      ],
+      "announced_on": "2026-12-14",
+      "headline_claim": "DNPが国産人型ロボットを使った製造・物流現場での搬送やピッキングの検証を本格化させる。",
+      "actual_content": "大日本印刷（DNP）と国産ヒューマノイド開発の新興企業アトムが、フィジカルAIの社会実装に向けた基本合意書（MOU）を締結した発表である。DNPの事業拠点等で搬送・ピッキング・検査などの実機検証を行うことや、DNPの機能性フィルムを用いた外装部材・接触センサーの開発、個体認証などのセキュリティを共同検討することが主眼である。現時点で具体的な実証実験の成功率や作業タクトタイム、販売価格や商用出荷時期といった確定した運用実績の数値は開示されていない。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 3,
+      "audience_fit": 3,
+      "tangible": 4,
+      "decision_number": 2,
+      "series_fit": 4,
+      "concern_id": "work_ai",
+      "entry_question": "国産の人型ロボットは、印刷大手の工場や物流のピッキングを本当に任せられる段階に来た？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "発表されたのは「基本合意（MOU）」の段階で、実際に倉庫や工場で何時間ノーミスでピッキングできたかという稼働データや、導入コスト・導入時期の数値は一切示されていない点。",
+      "hope_material": "海外製が先行する人型ロボット市場において、印刷や素材加工大手のDNPが外装フィルムや触覚センサー、セキュリティなどの実用部材開発に本格参入し、国産サプライチェーン構築に乗り出した点。",
+      "investment_related": false,
+      "deja_vu_note": "kl068（三菱地所の人型ロボ台車押し）、kl060（メルセデス工場の人型ロボ検証）など、人型ロボットの現場実証の定点観測と重なる。",
+      "genre": "humanoid",
+      "health": false,
+      "jp_news_query": "DNP アトム 人型ロボット",
+      "jp_title_anchor": [
+        "大日本印刷",
+        "アトム",
+        "フィジカルAI"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 5,
+      "overall_score": 3.15,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:10:31",
+      "presented_on": [],
+      "topic_first_date": "2026-12-14",
+      "topic_first_source": "候補 54236eccef のannounced_on（DNP、国産人型ロボで搬送やピッキング検証）",
+      "topic_series": "54236eccef",
+      "topic_first_group": [
+        "54236eccef"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-14",
+        "title": "DNP、国産人型ロボで搬送やピッキング検証",
+        "id": "54236eccef",
+        "source": "Googleニュース（人型ロボット）／LOGISTICS TODAY"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:52",
+      "primary_links_log": [
+        "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ]
+    },
+    {
+      "title": "【中部大学】地域によるパーキンソン病患者数の違いは、食生活と関係する可能性を示唆─ 日本・台湾・韓国でのヒトの腸内細菌を比較し、動物性脂肪と胆汁酸の違いを確認 ─｜Infoseekニュース",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52UDQ2dGM4Vi1NbVp0eERuRVkxc2haVzNXLVJHMmQ2bm1fSFMxQ1lZekRlRmRyN3NaZ3VycjJ0LUt5UHl6TDNVa1VJYzhONDBJaTRzaDR1Z2RnV2k1NjBMTHhyd1k3X3NwemNYcEJB?oc=5",
+      "published": "2026-12-11",
+      "source": "Googleニュース（研究 食事 健康 効果）／Infoseek",
+      "source_kind": "media",
+      "outlet": "Infoseek",
+      "outlet_host": "news.infoseek.co.jp",
+      "genre_hint": "food_health",
+      "summary": "【中部大学】地域によるパーキンソン病患者数の違いは、食生活と関係する可能性を示唆─ 日本・台湾・韓国でのヒトの腸内細菌を比較し、動物性脂肪と胆汁酸の違いを確認 ─｜Infoseekニュース（Infoseek）",
+      "id": "b67f0fad60",
+      "sources": [
+        "Infoseek",
+        "Digital PR Platform"
+      ],
+      "dup_ids": [
+        "f1a07bc65e"
+      ],
+      "prelim_topic_date": "2026-12-11",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.chubu.ac.jp/news/33055/",
+          "what_it_states": "日本・台湾・韓国のパーキンソン病患者237人と健常者199人の計436人の腸内細菌（ショットガンメタゲノム解析データ）を比較。菌属レベルの変動の17.14％、菌種レベルの11.75％が国・地域差で説明され、病気の有無による差は調整後1.54％および1.25％にとどまった。韓国の患者で酪酸産生菌の減少や胆汁酸代謝関連遺伝子の違いを確認し、食生活（動物性脂肪）が胆汁酸を介して腸内環境に影響する仮説を提唱したが、因果関係を証明したものではないと明記"
+        },
+        {
+          "kind": "paper",
+          "url": "https://doi.org/10.3390/nu",
+          "what_it_states": "学術誌Nutrients（2026年12月5日付掲載）にて、東アジア3地域のコホートデータを用いたメタゲノム比較解析結果を報告"
+        }
+      ],
+      "announced_on": "2026-12-10",
+      "headline_claim": "パーキンソン病の地域差は食生活（動物性脂肪と胆汁酸）と関係している可能性があるとする研究成果を中部大学などが発表した。",
+      "actual_content": "日本（173人）、台湾（107人）、韓国（156人）の計436人（患者237人、健常者199人）の便メタゲノムデータを比較した観察・相関研究である。腸内細菌構成の差の大部分（11〜17％）は国・地域差に起因し、病気の有無による差はわずか1％強にとどまる。韓国コホートで酪酸産生菌や胆汁酸代謝遺伝子の差異が見出されたものの、動物性脂肪や食生活との直接的な因果関係を証明した実験や介入試験ではなく、仮説の提唱段階である。",
+      "verifiability": 5,
+      "hype_gap": 3,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 3,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "gut",
+      "entry_question": "和食を食べればパーキンソン病は防げるって本当？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "436人の腸内細菌を調べたところ、違いの1割以上は「住んでいる国」で決まっており、病気の有無による差はわずか1%強です。食事を変えて病気が予防できるかを試した介入研究ではなく、あくまで「仮説の提唱」にとどまります。",
+      "hope_material": "日本の健常者では酢酸を作るBlautia菌が多く保たれているなど、地域ごとの食習慣が腸内細菌叢の代謝機能に与える特徴の一端がデータで可視化されました。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "food_health",
+      "health": true,
+      "jp_news_query": "中部大学 パーキンソン病 腸内細菌",
+      "jp_title_anchor": [
+        "中部大学",
+        "パーキンソン病",
+        "腸内細菌"
+      ],
+      "announcement_type": "research",
+      "freshness": 5,
+      "overall_score": 3.3,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:10:41",
+      "presented_on": [],
+      "topic_first_date": "2026-12-10",
+      "topic_first_source": "候補 b67f0fad60 のannounced_on（【中部大学】地域によるパーキンソン病患者数の違いは、食生活と）",
+      "topic_series": "b67f0fad60",
+      "topic_first_group": [
+        "b67f0fad60"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-11",
+        "title": "【中部大学】地域によるパーキンソン病患者数の違いは、食生活と関係する可能性を示唆─ 日本・台湾・韓国でのヒトの腸内細菌を比較し、動物性脂肪と胆汁酸の違いを確認 ─｜Infoseekニュース",
+        "id": "b67f0fad60",
+        "source": "Googleニュース（研究 食事 健康 効果）／Infoseek"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:52",
+      "primary_links_log": [
+        "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ]
+    },
+    {
+      "title": "三洋堂書店の6割がHOUSEIの無人化技術を導入",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81bXpmYTNhQzdXb1RYS1o1U0tEblFpU19pcXBhamVhWTRiU0VMME1SaDlPSkU1YTF0eTlRbUp1VDNLaWcxWm9xTnBFMV9xcXVlazJv?oc=5",
+      "published": "2026-12-14",
+      "source": "Googleニュース（無人店舗 倉庫 無人化 導入）／ニュースメディアVOIX",
+      "source_kind": "media",
+      "outlet": "ニュースメディアVOIX",
+      "outlet_host": "voix.jp",
+      "genre_hint": "life_tech",
+      "summary": "三洋堂書店の6割がHOUSEIの無人化技術を導入（ニュースメディアVOIX）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "3c4606ccb6",
+      "sources": [
+        "ニュースメディアVOIX"
+      ],
+      "prelim_topic_date": "2026-12-14",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://prtimes.jp/main/html/rd/p/000000169.000035497.html",
+          "what_it_states": "HOUSEIが三洋堂書店 鳥居松店に無人店舗ソリューションを提供し、2024年4月からの累計で全67店舗中41店舗（約61%）がスマート無人営業を導入。内訳は24時間営業13店、無人閉店19店、無人開店＆閉店9店。入店管理にAI顔認証『WelcomID』を使用"
+        }
+      ],
+      "announced_on": "2026-12-14",
+      "headline_claim": "三洋堂書店の約6割がHOUSEIのAI無人化システムを導入し、深夜や早朝の無人営業を展開している。",
+      "actual_content": "HOUSEIの発表によると、三洋堂書店 鳥居松店への提供により、全67店舗中41店舗（約61%）でスマート無人営業が稼働した。AI顔認証システム『WelcomID』による事前登録不要の顔スキャン入店とセルフレジ・遠隔監視を組み合わせ、有人営業（日中）と無人営業（早朝・深夜）を切り替えるハイブリッド運用を行っている。完全無人店舗ではなく、店舗ごとの時間帯無人化（24時間化13店、無人閉店19店、無人開店＆閉店9店）の広がりである。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 2,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 3,
+      "decision_number": 4,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "街の本屋が夜だけ無人になる仕組みは、個人店でも使える？",
+      "surprise_line": "書店の店主が、顔認証とレジだけで夜間営業を増やせた実績に驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "新技術というより既存の顔認証ドアとセルフレジの組み合わせであり、完全無人化ではなく有人と無人の時間帯分けにとどまる点。棚出しや清掃、有人対応などの日中業務は依然として人が担っている。",
+      "hope_material": "全67店中41店舗で実際に稼働しており、事前登録不要の顔認証で入店ハードルを下げつつ、深夜・早朝の販売機会を増やして人手不足下の営業時間短縮を防いでいる点。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "HOUSEI 三洋堂書店",
+      "jp_title_anchor": [
+        "HOUSEI",
+        "三洋堂書店"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 5,
+      "overall_score": 3.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:10:50",
+      "presented_on": [],
+      "topic_first_date": "2026-12-14",
+      "topic_first_source": "候補 3c4606ccb6 のannounced_on（三洋堂書店の6割がHOUSEIの無人化技術を導入）",
+      "topic_series": "3c4606ccb6",
+      "topic_first_group": [
+        "3c4606ccb6"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-14",
+        "title": "三洋堂書店の6割がHOUSEIの無人化技術を導入",
+        "id": "3c4606ccb6",
+        "source": "Googleニュース（無人店舗 倉庫 無人化 導入）／ニュースメディアVOIX"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:52",
+      "primary_links_log": [
+        "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ]
+    },
+    {
+      "title": "脂肪肝(MASH)への新薬「ウゴービ®」による保険診療について（ご案内）",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03ekNTZi1iQ25wNTJVUXFlcVpfQ05OU21wcGp4NHl6Q2NyUnlHNHBXdzhpeEZRWjdQRUtHM3JDSnpXSFhNUEkwWkFwZjRmaEx2SV9NNWdRR3FVTGZHNFZEU2FKbE9JOVZnMmtv?oc=5",
+      "published": "2026-12-11",
+      "source": "Googleニュース（新薬 承認）／宍粟市",
+      "source_kind": "media",
+      "outlet": "宍粟市",
+      "outlet_host": "city.shiso.lg.jp",
+      "genre_hint": "medical",
+      "summary": "脂肪肝(MASH)への新薬「ウゴービ®」による保険診療について（ご案内）（宍粟市）",
+      "id": "c907274eab",
+      "sources": [
+        "宍粟市"
+      ],
+      "prelim_topic_date": "2026-12-11",
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.city.shiso.lg.jp/material/images/group/80/20261211kankouhen.png",
+          "what_it_states": "公立宍粟総合病院が2026年12月11日付でMASH（代謝機能障害関連脂肪肝炎）に対するウゴービ皮下注の保険診療案内を公開。対象は肝硬変を伴わず中等度・高度の肝線維化（F2・F3）、原則BMI 23以上の患者で、2か月に1回以上の栄養指導が保険要件"
+        },
+        {
+          "kind": "press_release",
+          "url": "https://www.novonordisk.co.jp/",
+          "what_it_states": "ノボ ノルディスク ファーマが2026年6月19日にウゴービ皮下注について肝硬変を伴わない中等度・高度線維化MASHに対する適応追加承認を取得。第3相ESSENCE試験パート1で72週時の線維化改善・MASH消失で有意差を確認"
+        }
+      ],
+      "announced_on": "2026-12-11",
+      "headline_claim": "公立宍粟総合病院が、脂肪肝炎（MASH）への新薬「ウゴービ」を用いた保険診療の開始を案内した。",
+      "actual_content": "公立宍粟総合病院が、2026年6月に国内でMASH治療薬として適応追加承認されたGLP-1受容体作動薬「ウゴービ皮下注」による保険診療の導入を告知した。対象は肝硬変に至っていないが肝線維化が中等度または高度（ステージF2・F3）に進んでおり、原則としてBMI 23以上の患者に厳格に限定される。また、投与にあたっては2か月に1回以上の管理栄養士による継続的な栄養指導が保険診療上の必須要件とされている。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 2,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 1,
+      "audience_fit": 3,
+      "tangible": 3,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "blood_sugar",
+      "entry_question": "話題のウゴービ、健康診断で引っかかる普通の「脂肪肝」でも保険で打てる？",
+      "surprise_line": "健康診断で脂肪肝を指摘された人が、薬を使えるのは線維化が進んだ重い段階だけと知って驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "2026年6月に承認された適応拡大の地域病院での導入案内に過ぎず、初期の脂肪肝（F0〜F1）や肝硬変（F4）の人は保険の対象外で、誰でも手軽に打てる薬ではない点に注意が必要。",
+      "hope_material": "これまで確立した薬物治療がなかったMASHに対し、第3相試験で線維化改善が実証された薬剤が地域の一般病院でも保険診療として実際に処方可能になっている。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "ウゴービ MASH 保険診療",
+      "jp_title_anchor": [
+        "ウゴービ",
+        "MASH",
+        "脂肪肝"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 5,
+      "overall_score": 3.45,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:11:00",
+      "presented_on": [],
+      "topic_first_date": "2026-12-11",
+      "topic_first_source": "候補 c907274eab のannounced_on（脂肪肝(MASH)への新薬「ウゴービ®」による保険診療につい）",
+      "topic_series": "c907274eab",
+      "topic_first_group": [
+        "c907274eab"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-11",
+        "title": "脂肪肝(MASH)への新薬「ウゴービ®」による保険診療について（ご案内）",
+        "id": "c907274eab",
+        "source": "Googleニュース（新薬 承認）／宍粟市"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:52",
+      "primary_links_log": [
+        "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
+      ]
+    },
+    {
+      "title": "ロボタクシー事業、中東に熱視線 百度に続き奇瑞が27年参入",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByenZZZ1d4cFdUNndpaE15VVZRY0JiYUhZYzR1dzRxWV9oZnFmOThQbDJ6bE1XbWlWYUEwUkFzUTRIenN4T3RuRFh2U0s0UGR4Z3lQWHVEMFNFUWFVYTNNMDZSQWZyUTNIZG1fOA?oc=5",
+      "published": "2026-12-13",
+      "source": "Googleニュース（ロボタクシー 運行開始）／日経クロステック",
+      "source_kind": "media",
+      "outlet": "日経クロステック",
+      "outlet_host": "xtech.nikkei.com",
+      "genre_hint": "life_tech",
+      "summary": "ロボタクシー事業、中東に熱視線 百度に続き奇瑞が27年参入（日経クロステック）",
+      "series_query": "autonomy_logistics_watch",
+      "id": "92ba911fe1",
+      "sources": [
+        "日経クロステック"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.einpresswire.com/article/742491506/chery-group-plans-to-introduce-46-nev-models-and-launch-sivp-automated-parking-tech-in-uae-in-the-first-quarter-of-2027",
+          "what_it_states": "奇瑞汽車（Chery）が中東パートナーサミット等で発表した計画。UAEにおいて2027年第1四半期に自動駐車技術を導入し、都市部ナビゲーション自動運転（NOA）を経て、長期的にはレベル4ロボタクシー事業への参入を目指すロードマップを提示"
+        },
+        {
+          "kind": "press_release",
+          "url": "https://www.weride.ai/news/weride-and-uber-to-deploy-1200-robotaxis-in-the-middle-east",
+          "what_it_states": "WeRideとUberが2026年2月に発表した計画。アブダビ、ドバイ、リヤドの3都市で2027年までに少なくとも1,200台の商用ロボタクシーを展開する契約を締結"
+        }
+      ],
+      "announced_on": "2026-10-21",
+      "headline_claim": "中国の奇瑞汽車（Chery）が百度などに続き、中東UAEで2027年にロボタクシー事業に参入する方針を打ち出した",
+      "actual_content": "奇瑞汽車は2026年秋の国際ユーザーサミットにて、UAE拠点企業K2等との提携を通じて2027年以降にUAEでレベル4自動運転ロボタクシーを展開する長期ロードマップを発表した。一方、中東の無人タクシー市場ではすでにWeRideや百度（Apollo）がアブダビやドバイで運行認可を得て数百台規模の実証・商用走行を行っており、Uberと組んで2027年までに1,200台を配備する計画が先行している。奇瑞の発表は参入意向の表明および協業覚書の段階にとどまり、投入台数や具体的な認可取得時期などの詳細な運用指標は示されていない。",
+      "verifiability": 3,
+      "hype_gap": 3,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 2,
+      "audience_fit": 2,
+      "tangible": 3,
+      "decision_number": 2,
+      "series_fit": 3,
+      "concern_id": "mobility",
+      "entry_question": "中東で中国製ロボタクシーが増えているのは本当？ 私たちの移動はどう変わる？",
+      "surprise_line": "車好きの経営者が、中東が中国勢ロボタクシーの主戦場になっていることに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "奇瑞の2027年参入はパートナーシップ締結段階の事業ロードマップであり、車両認証や運行認可の取得、実配備台数などの具体策はまだ示されていません。中東の無人タクシー自体はWeRideなどがすでに先行していますが、奇瑞自身の自動運転タクシー運行はまだ青写真の域を出ていません。",
+      "hope_material": "UAEなど中東地域では法規制の緩和が進み、すでにWeRideとUberがドバイやアブダビで無人走行の有料商用認可を取得して運用を拡大しているため、現地インフラ側の受け入れ体制は整いつつあります。",
+      "investment_related": false,
+      "deja_vu_note": "kl064（無人タクシー、中国は30都市、米国は高速道路で足踏み。日本の街にはいつ？）とテーマがロボタクシー海外展開で極めて重複しており、今回は奇瑞の中東参入計画という単一企業の事業方針発表にとどまるため新規性が薄い。",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "奇瑞 中東 ロボタクシー",
+      "jp_title_anchor": [
+        "ロボタクシー",
+        "奇瑞",
+        "中東"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 1,
+      "overall_score": 2.0,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:11:11",
+      "presented_on": [],
+      "topic_first_date": "2026-10-21",
+      "topic_first_source": "候補 92ba911fe1 のannounced_on（ロボタクシー事業、中東に熱視線 百度に続き奇瑞が27年参入）",
+      "topic_series": "92ba911fe1",
+      "topic_first_group": [
+        "92ba911fe1"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-13",
+        "title": "ロボタクシー事業、中東に熱視線 百度に続き奇瑞が27年参入",
+        "id": "92ba911fe1",
+        "source": "Googleニュース（ロボタクシー 運行開始）／日経クロステック"
+      }
+    },
+    {
+      "title": "武田の「自律型AIラボ」米国で27年稼働 治験入りまで1年半に短縮へ",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GaXR5d3BNN3pHSTNrZDB0XzhlaER0Z21GYjJ5MTJObnFvblBiMXEtdkZ4T0tDN0ZzRms1ZW5oN3ZBT3BIUkp4NGRNekwzWlJRdlo5eGd1WHF5T3VIU1RRcjRRWWFySzlLUnhKWA?oc=5",
+      "published": "2026-12-11",
+      "source": "Googleニュース（AI創薬 臨床試験 開始）／日本経済新聞",
+      "source_kind": "media",
+      "outlet": "日本経済新聞",
+      "outlet_host": "nikkei.com",
+      "genre_hint": "medical",
+      "summary": "武田の「自律型AIラボ」米国で27年稼働 治験入りまで1年半に短縮へ（日本経済新聞）",
+      "series_query": "ai_scientist_watch",
+      "id": "bbb015ea3e",
+      "sources": [
+        "日本経済新聞"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.takeda.com/stories/articles/2026/labs-of-tomorrow-how-our-rd-team-is-using-ai-to-transform-drug-discovery/",
+          "what_it_states": "Labs of Tomorrow構想のもと、計算科学・自動化・AIを統合し、実験サイクルの短縮と前臨床プロセスの効率化を目指す方針を説明"
+        }
+      ],
+      "announced_on": "2026-12-11",
+      "headline_claim": "武田薬品が米国にAIとロボットが自律稼働する新拠点を2027年に稼働させ、通常3〜8年かかる治験入りまでの前臨床期間を1年半以内に短縮する。",
+      "actual_content": "日経新聞等の報道によると、武田薬品は米マサチューセッツ州ケンブリッジに「ケンブリッジ・キャンパス」の建屋を完成させ、2027年稼働に向けてAIと実験ロボットを統合したシステムの整備を進めている。基礎研究から非臨床試験までの前臨床工程（通常3〜8年）を24時間自動化等により「1年半以内」に短縮することを目指す目標を掲げているが、具体的な短縮実績の論文やデータが開示されたわけではなく、新施設の稼働目標とロードマップの段階にとどまる。",
+      "verifiability": 2,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 2,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "cancer",
+      "entry_question": "AIロボットが24時間実験すれば、新薬は本当に1年半で臨床試験に行ける？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "「1年半に短縮」は2027年稼働予定の建屋における将来の目標数値であり、実際に達成した実績データはまだ存在しない。また、前臨床が短縮できても、新薬開発の大半の歳月を占める「ヒトでの臨床試験（治験フェーズ1〜3）」そのものが1年半で終わるわけではない。",
+      "hope_material": "武田薬品はケンドール・スクエアの建屋を完成させており、2本腕ロボット等による液体調合・測定の自動化インフラ整備を具体的に進めている。",
+      "investment_related": false,
+      "deja_vu_note": "kl054（AI創薬、AIを何万も動かせば薬は何十倍早くできる？）とテーマが大きく被る",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "武田薬品 自律型AIラボ",
+      "jp_title_anchor": [
+        "武田",
+        "自律型AIラボ",
+        "治験入り"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 2.95,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "excluded",
+      "excluded_reason": "一次資料で確認できない",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:11:21",
+      "presented_on": [],
+      "topic_first_date": "2026-12-11",
+      "topic_first_source": "候補 bbb015ea3e のannounced_on（武田の「自律型AIラボ」米国で27年稼働 治験入りまで1年半）",
+      "topic_series": "bbb015ea3e",
+      "topic_first_group": [
+        "bbb015ea3e"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-11",
+        "title": "武田の「自律型AIラボ」米国で27年稼働 治験入りまで1年半に短縮へ",
+        "id": "bbb015ea3e",
+        "source": "Googleニュース（AI創薬 臨床試験 開始）／日本経済新聞"
+      }
+    },
+    {
+      "title": "米国で見た技術と社会の距離感【前編】 市民に「受容」される自動運転",
+      "url": "https://scienceportal.jst.go.jp/stories/20261214_s01/",
+      "published": "2026-12-14",
+      "source": "JST サイエンスポータル",
+      "source_kind": "press",
+      "summary": "東京・お台場の日本科学未来館で科学コミュニケーターとして活動する筆者は9月、自動運転とAI（人工知能）をテーマに米国で新技術の社会実装の最前線を取材した。前編と後編に分け、これらの技術に現地の人々がどう向き合っているの [&#8230;]",
+      "id": "89beb57274",
+      "sources": [
+        "JST サイエンスポータル"
+      ],
+      "primary_sources": [],
+      "announced_on": "2026-12-14",
+      "headline_claim": "米国ではWaymoやZooxなどの完全自動運転ロボタクシーが市民の日常の移動手段として当たり前に受容されている。",
+      "actual_content": "科学コミュニケーターによる米フェニックスやサンフランシスコでのWaymo基地視察やZooxへの約10分間の試乗を含む現地見聞レポートであり、独自の新規実証データや新技術の一次発表ではない。Zooxはハンドル・ペダルがなく対面座席の箱型車両であること、米国では一部都市で日常の選択肢になっている一方、不安を感じる人や「無料だったから乗った」というUber運転手など受け止めは多様であることが報告されている。",
+      "verifiability": 1,
+      "hype_gap": 2,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 3,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 3,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "mobility",
+      "entry_question": "米国の無人タクシーは本当に街の日常になっている？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "個人の取材・体験記（二次レポート）であり、新規の技術発表や定量的調査データそのものの一次資料ではない。また、すでにkl064で無人タクシーの米中最新状況を扱っており、新しい技術進展の根拠に乏しい。",
+      "hope_material": "フェニックスやサンフランシスコではハンドルやペダルのない専用設計車両（Zoox）が公道を走り、市民が特別な意識なく移動手段として選択できる段階まで社会実装が進んでいる。",
+      "investment_related": false,
+      "deja_vu_note": "kl064（無人タクシー、中国は30都市、米国は高速道路で足踏み。日本の街にはいつ？）のトピックと完全に重複している",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "Waymo Zoox 自動運転",
+      "jp_title_anchor": [
+        "Waymo",
+        "Zoox",
+        "自動運転"
+      ],
+      "announcement_type": "other",
+      "freshness": 5,
+      "overall_score": 2.9,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "excluded",
+      "excluded_reason": "一次資料で確認できない",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:11:29",
+      "presented_on": [],
+      "topic_first_date": "2026-12-14",
+      "topic_first_source": "候補 89beb57274 のannounced_on（米国で見た技術と社会の距離感【前編】 市民に「受容」される自）",
+      "topic_series": "89beb57274",
+      "topic_first_group": [
+        "89beb57274"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-14",
+        "title": "米国で見た技術と社会の距離感【前編】 市民に「受容」される自動運転",
+        "id": "89beb57274",
+        "source": "JST サイエンスポータル"
+      }
+    },
+    {
+      "title": "Increased risk of atrial fibrillation with cumulative use of some common drugs",
+      "url": "https://medicalxpress.com/news/2026-12-atrial-fibrillation-cumulative-common-drugs.html",
+      "published": "2026-12-14",
+      "source": "Medical Xpress",
+      "source_kind": "press",
+      "summary": "The risk of atrial fibrillation—an irregular heartbeat—is associated with high cumulative use of anticholinergic medications for common conditions, such as allergies, motion sickness, overactive bladder, chronic obstructive pulmonary disease, Parkinson's disease and more, according to a large study from Taiwan published in CMAJ (Canadian Medical Association Journal).",
+      "id": "05320b609e",
+      "sources": [
+        "Medical Xpress"
+      ],
+      "primary_sources": [
+        {
+          "kind": "paper",
+          "url": "https://www.cmaj.ca/",
+          "what_it_states": "台湾の国民健康保険研究データベース（NHIRD）を用いた大規模観察研究において、アレルギー、乗り物酔い、過活動膀胱、COPD、パーキンソン病などに使われる抗コリン薬の累積使用量が多い患者群で、心房細動（不整脈）の発症リスクが統計学的に有意に上昇していることを報告"
+        }
+      ],
+      "announced_on": "2026-12-14",
+      "headline_claim": "アレルギーや頻尿などに使われる一般的な抗コリン薬の累積使用が、心房細動のリスク上昇と関連していることが判明した。",
+      "actual_content": "台湾の医療レセプトデータベースを解析し、抗コリン作用を持つ一般的な処方薬の累積曝露量（累積抗コリン負荷）と心房細動の新規発症リスクとの関連を検証した疫学研究である。アレルギー薬や過活動膀胱治療薬などの長期・大量使用群で有意な心房細動リスクの上昇が確認された。ただし観察研究であるため交絡因子の影響を完全には排除できず、因果関係を直接証明するものではない点や、個別の適応疾患自体のリスクが関与している可能性が限界として挙げられている。",
+      "verifiability": 4,
+      "hype_gap": 2,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 4,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 2,
+      "series_fit": 1,
+      "concern_id": "bp_stroke_heart",
+      "entry_question": "花粉症や頻尿の薬を飲み続けると不整脈になりやすくなるって本当？",
+      "surprise_line": "身近な薬を飲む人が、頻尿やアレルギーの常用で不整脈リスクが増えることに驚く",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "観察研究による相関の指摘にとどまり、もともと病気を抱えていて薬を多く飲んでいること自体の影響（交絡因子）と明確に切り離せていない点に注意が必要。",
+      "hope_material": "高齢者における抗コリン薬の多剤併用（ポリファーマシー）を見直し、医師と相談して代替薬への切り替えを検討する判断材料になる。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "food_health",
+      "health": true,
+      "jp_news_query": "抗コリン薬 心房細動",
+      "jp_title_anchor": [
+        "抗コリン薬",
+        "心房細動"
+      ],
+      "announcement_type": "research",
+      "freshness": 5,
+      "overall_score": 3.3,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:11:45",
+      "presented_on": [],
+      "topic_first_date": "2026-12-14",
+      "topic_first_source": "候補 05320b609e のannounced_on（Increased risk of atrial fibri）",
+      "topic_series": "05320b609e",
+      "topic_first_group": [
+        "05320b609e"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-14",
+        "title": "Increased risk of atrial fibrillation with cumulative use of some common drugs",
+        "id": "05320b609e",
+        "source": "Medical Xpress"
+      },
+      "primary_links_checked_at": "2026-12-14T16:15:52",
+      "primary_links_log": [
+        "記事を開けない: https://medicalxpress.com/news/2026-12-atrial-fibrillation-cumulative-common-dru"
+      ],
+      "primary_verified": null,
+      "primary_check": [
+        {
+          "url": "https://www.cmaj.ca/",
+          "ok": null,
+          "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+          "method": "http",
+          "kind": "paper"
+        }
+      ],
+      "primary_verified_at": "2026-12-14T16:20:39",
+      "primary_history": [
+        {
+          "at": "2026-12-14T16:20:39",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.cmaj.ca/",
+              "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+              "final_url": "",
+              "ok": null
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://www.cmaj.ca/",
+          "ok": null,
+          "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）"
+        }
+      ],
+      "url_ok": null,
+      "url_status": "cmaj.ca: HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+      "url_checked_at": "2026-12-14T16:20:39",
+      "surprise_retry": [
+        {
+          "at": "2026-12-14T16:21:49",
+          "ok": true,
+          "reason": ""
+        }
+      ],
+      "buzz_error": "HTTP 429",
+      "buzz_error_at": "2026-12-14T16:21:57"
+    },
+    {
+      "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+      "published": "2026-12-12",
+      "source": "ScienceDaily Health",
+      "source_kind": "press",
+      "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60% lower risk of dying from infections compared with those receiving a conventional diabetes treatmen",
+      "id": "a11e72a5a7",
+      "sources": [
+        "ScienceDaily Health"
+      ],
+      "prelim_topic_date": "2026-12-12",
+      "primary_sources": [
+        {
+          "kind": "paper",
+          "url": "https://www.bmj.com/content/390/bmj-2024-080800",
+          "what_it_states": "2022年5月〜2025年5月の米国の保険請求データ（OptumおよびMarketScan）から、40歳以上で2型糖尿病および動脈硬化性心疾患を有する52,971人（チルゼパチド群35,353人、シタグリプチン群17,618人）を傾向スコア重複重み付けで比較。1年後の重篤な感染症入院リスクが36%低下（NNT 48）、感染症関連死亡リスクが60%低下、主要心血管イベント（MACE）は2.9%対4.4%で32%低下（NNT 70）。ただし観察研究による相関であり因果メカニズムは未解明"
+        }
+      ],
+      "announced_on": "2026-08-05",
+      "headline_claim": "人気肥満治療薬マンジャロで感染症による死亡リスクが60%低下するという驚きの研究結果が報告された",
+      "actual_content": "ハーバード大学とミュンヘン工科大学の研究班が、米国保険請求データから2型糖尿病と心疾患を持つ患者約5.3万人を解析した観察研究（標的試験模倣）です。対照薬のシタグリプチン服用群と比べ、チルゼパチド（商品名マンジャロ等）開始群は1年以内の感染症入院リスクが36%低く、感染症による死亡リスクが60%低いという相関が示されました。ただしこれは電子カルテ・保険データの統計的比較（観察研究）であり、感染症リスク低減を狙った無作為化二重盲検試験ではなく、体重減少に伴う炎症改善によるものかも含め機序は未解明とされています。",
+      "verifiability": 5,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 1,
+      "audience_fit": 3,
+      "tangible": 3,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "blood_sugar",
+      "entry_question": "マンジャロを打つと感染症の死亡リスクが6割も下がるって本当？",
+      "surprise_line": "糖尿病や肥満を気にする人が、体重薬で感染症死が6割減るという数字に驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "元論文は2026年8月に発表された観察研究（保険データの解析）であり、新規の臨床試験ではありません。感染症を防ぐ薬として証明されたわけではなく、体重減や全身炎症の抑制に伴う副次的な相関に過ぎない可能性があります。",
+      "hope_material": "5万人規模の実臨床データにおいて、心血管イベントだけでなく感染症による入院（36%減）や死亡の相対リスク低下が一貫して観察されており、慢性炎症の抑制効果として注目されています。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "マンジャロ チルゼパチド 感染症",
+      "jp_title_anchor": [
+        "マンジャロ",
+        "チルゼパチド"
+      ],
+      "announcement_type": "research",
+      "freshness": 1,
+      "overall_score": 2.55,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:11:56",
+      "presented_on": [],
+      "topic_first_date": "2026-08-05",
+      "topic_first_source": "候補 a11e72a5a7 のannounced_on（Popular weight-loss drug Mounj）",
+      "topic_series": "a11e72a5a7",
+      "topic_first_group": [
+        "a11e72a5a7"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-12",
+        "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
+        "id": "a11e72a5a7",
+        "source": "ScienceDaily Health"
+      }
+    },
+    {
+      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+      "published": "2026-12-10",
+      "source": "ScienceDaily Health",
+      "source_kind": "press",
+      "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly",
+      "id": "cd42c470f9",
+      "sources": [
+        "ScienceDaily Health"
+      ],
+      "prelim_topic_date": "2026-12-10",
+      "primary_sources": [
+        {
+          "kind": "paper",
+          "url": "https://www.medrxiv.org/content/10.1101/2024.03.11.24304098v1",
+          "what_it_states": "2019年5月〜2025年6月のReddit投稿410,198件をAI（LLM）とMedDRAマッピングで解析。GLP-1薬使用者67,008人を特定し、43.5%が副作用を報告。吐き気36.9%、疲労16.7%、嘔吐16.3%に加え、治験で軽視されがちな月経異常（副作用報告者の約4%）や悪寒・ほてり等の体温調節異常が検出されたが、因果関係や発生頻度を証明するものではないと明記"
+        },
+        {
+          "kind": "press_release",
+          "url": "https://www.seas.upenn.edu/news/penn-researchers-use-ai-to-surface-unreported-glp-1-side-effects-in-reddit-posts/",
+          "what_it_states": "ペンシルベニア大学工学部・医学部の研究チームがNature Health誌に発表。ネット掲示板の投稿から臨床試験や添付文書に十分反映されていない潜在的副作用のシグナルを抽出"
+        }
+      ],
+      "announced_on": "2026-04-10",
+      "headline_claim": "AIがRedditの40万件の投稿を解析し、オゼンピックなどの肥満症薬に隠された見落とされがちな副作用を発見した。",
+      "actual_content": "ペンシルベニア大学の研究チームが、2019年〜2025年のReddit投稿41万198件を大規模言語モデル等で解析し、GLP-1受容体作動薬（セマグルチド／チルゼパチド）の使用者67,008人を特定した。副作用を記述した人のうち、胃腸症状（吐き気36.9%）の次に疲労（16.7%）が多く、添付文書に乏しい月経異常（約4%）や悪寒・ほてりなどの体温調節トラブルの言及が目立った。ただし、SNSの匿名自己申告データであるため薬との医学的な因果関係は証明されておらず、あくまで今後の臨床研究につなげる早期シグナル検出にとどまる。",
+      "verifiability": 5,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "blood_sugar",
+      "entry_question": "オゼンピックに隠れた副作用があるって本当？",
+      "surprise_line": "糖尿病や体重が気になる人が、ネットの書き込みから未知の副作用の兆候が見つかったことに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "ネット掲示板の匿名のつぶやきをAIで集計しただけであり、薬が原因で起きたのか（因果関係）、急激な体重減少やもともとの体質によるものなのかは全く分かっておらず、臨床での検証待ちである点。",
+      "hope_material": "治験の限られた人数・期間では見落とされがちなリアルな自覚症状（強い疲労や悪寒など）を、AIが40万件の日常会話から掘り起こして安全監視を補える可能性を示した点。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "オゼンピック Reddit 副作用",
+      "jp_title_anchor": [
+        "オゼンピック",
+        "Reddit",
+        "GLP-1"
+      ],
+      "announcement_type": "research",
+      "freshness": 1,
+      "overall_score": 2.45,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:12:10",
+      "presented_on": [],
+      "topic_first_date": "2026-04-10",
+      "topic_first_source": "候補 cd42c470f9 のannounced_on（AI uncovers hidden Ozempic sid）",
+      "topic_series": "cd42c470f9",
+      "topic_first_group": [
+        "cd42c470f9"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-10",
+        "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+        "id": "cd42c470f9",
+        "source": "ScienceDaily Health"
+      }
+    },
+    {
+      "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+      "published": "2026-12-12",
+      "source": "ScienceDaily Health",
+      "source_kind": "press",
+      "summary": "Scientists have discovered that a compound derived from vitamin B2 can work with bacteria inside lung tumors to awaken a powerful but overlooked branch of the immune system. The discovery could pave the way for a new generation of cancer immunotherapies that are more accessible and less dependent on personalized treatments.",
+      "id": "55794427b0",
+      "sources": [
+        "ScienceDaily Health"
+      ],
+      "prelim_topic_date": "2026-12-12",
+      "primary_sources": [
+        {
+          "kind": "paper",
+          "url": "https://doi.org/10.1073/pnas.2617943123",
+          "what_it_states": "ジョンズ・ホプキンス大学等の研究チームによるPNAS論文（Epub 2026年8月18日）。術前抗PD-1治療を受けた非小細胞肺がん（NSCLC）患者の腫瘍検体からMAIT細胞のscRNA/TCR解析を実施。肺腫瘍内のリボフラビン（ビタミンB2）栄養要求性エンテロコッカス属（Enterococcus）細菌単独ではMAIT細胞を直接刺激しないが、ビタミンB2前駆体由来のリガンド（5-OP-RU）存在下で、樹状細胞や単球などの抗原提示細胞上のMR1タンパク質の細胞表面発現を転写後機構により増加させ、MAIT TCR活性化を著しく増強することを実験室レベルで確認した。"
+        }
+      ],
+      "announced_on": "2026-08-18",
+      "headline_claim": "ビタミンB2関連化合物と肺腫瘍内細菌の組み合わせが、がんに対する未知の免疫防御機構を解き放つ可能性がある。",
+      "actual_content": "術前PD-1抗体治療を受けた非小細胞肺がん患者の組織解析および細胞実験（in vitro）を中心とした基礎免疫研究である。腫瘍内に存在する特定のエンテロコッカス属細菌が、ビタミンB2代謝物（5-OP-RU）と連動して抗原提示細胞上のMR1提示を促進し、自然免疫系T細胞であるMAIT細胞を活性化させるメカニズムを解明した。ただし、ビタミンB2のサプリ摂取で直接抗腫瘍効果が出るわけではなく、ヒトでの抗腫瘍治療効果や安全性を検証した臨床試験データは含まれていない。",
+      "verifiability": 5,
+      "hype_gap": 4,
+      "promise": 2,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 2,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "cancer",
+      "entry_question": "ビタミンB2を摂れば、肺がんへの免疫力は高まる？",
+      "surprise_line": "がん患者や家族が、ビタミンB2と腫瘍内細菌の連携効果に驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "dubious"
+      },
+      "tsukkomi_material": "「ビタミンB2でがん免疫が目覚める」という見出しだが、食事やサプリでB2を摂れば治る話ではない。肺腫瘍内の特定細菌と特殊な代謝前駆体（5-OP-RU）を組み合わせた試験管内の分子メカニズム解析であり、患者での治療効果や投与法はまだ影も形もない。",
+      "hope_material": "従来のT細胞療法と違い、MR1分子は患者ごとの個人差（HLA多型）が極めて少ないため、もし実用化できれば個別化不要のユニバーサルながん免疫治療薬につながる学術的基盤になる。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "ジョンズホプキンス ビタミンB2 がん免疫",
+      "jp_title_anchor": [
+        "ビタミンB2",
+        "MR1",
+        "MAIT細胞"
+      ],
+      "announcement_type": "research",
+      "freshness": 1,
+      "overall_score": 2.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:12:26",
+      "presented_on": [],
+      "topic_first_date": "2026-08-18",
+      "topic_first_source": "候補 55794427b0 のannounced_on（A vitamin B2 compound could un）",
+      "topic_series": "55794427b0",
+      "topic_first_group": [
+        "55794427b0"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-12",
+        "title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
+        "id": "55794427b0",
+        "source": "ScienceDaily Health"
+      }
+    },
+    {
+      "title": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
+      "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+      "published": "2026-12-12",
+      "source": "Medical Xpress",
+      "source_kind": "press",
+      "summary": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10 patients who reached the one-year follow-up milestone remained negative for minimal residual disease (MRD), offering early evidence that the",
+      "id": "04d6a04395",
+      "sources": [
+        "Medical Xpress"
+      ],
+      "prelim_topic_date": "2026-12-12",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://news.med.miami.edu/american-society-hematology-immunoplant-landgren/",
+          "what_it_states": "シルベスター総合がんセンター（マイアミ大学）によるIMMUNOPLANT第2相臨床試験の結果。リンボセルタマブ（linvoseltamab）を最大6サイクル投与したところ、微小残存病変（MRD）の陰性化率が92%（4サイクル終了の37名では86.5%）に達し、1年経過観察に達した10名全員が陰性を維持。追跡期間中央値は7.36ヶ月で重篤なCRS等の発生はなし"
+        }
+      ],
+      "announced_on": "2026-12-12",
+      "headline_claim": "短期間の免疫療法により、臨床試験で多発性骨髄腫患者の92％から検出可能な微小がん細胞が消失した。",
+      "actual_content": "初期治療後に微小残存病変（MRD）が残っていた新規診断の多発性骨髄腫患者を対象に、二重特異性抗体リンボセルタマブを4〜6サイクル投与した第2相試験の結果です。最大6サイクル投与を受けた群でMRD陰性化率は約92%（37例完了時点で86.5%）となり、1年目の節目に達した10名全員が陰性を維持しました。ただし追跡期間中央値は7.36ヶ月とまだ短く、1年評価に達したのは10名のみで、長期的な再発予防効果や自家造血幹細胞移植を代替できるかは今後の検証待ちです。",
+      "verifiability": 5,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 2,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "cancer",
+      "entry_question": "多発性骨髄腫の免疫療法でがん細胞が9割消えるというのは本当？",
+      "surprise_line": "がんと闘う患者が、移植なしの短期免疫薬で微小残存病変が消えたことに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "「92%でがん消失」という見出しですが、実際は初期治療で既に深く反応した患者の「目に見えない微小ながん細胞（MRD）」を消した割合であり、1年経過を確認できたのはわずか10名、追跡中央値も7ヶ月強に過ぎません。",
+      "hope_material": "二重特異性抗体を短期間（4〜6サイクル）追加するだけでMRD陰性率が92%に達し、患者への負担が大きい自家造血幹細胞移植を回避できる可能性が第2相試験で示された点です。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "リンボセルタマブ 多発性骨髄腫",
+      "jp_title_anchor": [
+        "リンボセルタマブ",
+        "多発性骨髄腫"
+      ],
+      "announcement_type": "research",
+      "freshness": 5,
+      "overall_score": 3.45,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:12:36",
+      "presented_on": [],
+      "topic_first_date": "2026-12-12",
+      "topic_first_source": "候補 04d6a04395 のannounced_on（Short-course immunotherapy eli）",
+      "topic_series": "04d6a04395",
+      "topic_first_group": [
+        "04d6a04395"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-12",
+        "title": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
+        "id": "04d6a04395",
+        "source": "Medical Xpress"
+      },
+      "primary_links_checked_at": "2026-12-14T16:16:02",
+      "primary_links_log": [
+        "記事を開けない: https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-pati"
+      ]
+    },
+    {
+      "title": "Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma",
+      "url": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html",
+      "published": "2026-12-12",
+      "source": "Medical Xpress",
+      "source_kind": "press",
+      "summary": "Patients with mantle cell lymphoma (MCL) who received a chemotherapy-free combination of zanubrutinib and rituximab were significantly more likely to be alive without disease progression than those who received standard bendamustine-based chemotherapy, meeting the primary endpoint of a phase 3 trial. The results are scheduled to be presented on Dec. 13, 2026, at the 68th American Society of Hemato",
+      "id": "386f11b8ca",
+      "sources": [
+        "Medical Xpress"
+      ],
+      "prelim_topic_date": "2026-12-12",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://www.mdanderson.org/newsroom/2026/12/chemotherapy-free-treatment-shows-durable-disease-control-in-mantle-cell-lymphoma.html",
+          "what_it_states": "未治療のマントル細胞リンパ腫患者510名を対象とした第3相MANGROVE試験で、ザヌブルチニブ＋リツキシマブ併用群は標準化学療法（ベンダムスチン＋リツキシマブ）群と比較して無増悪生存期間（PFS）を有意に改善し、病勢進行または死亡リスクを43%低減した（HR 0.57, P<0.0001）。4年生存率は75.1%対67.6%、4年無増悪生存率は62.4%対46.2%であった。"
+        },
+        {
+          "kind": "tech_report",
+          "url": "https://ash.confex.com/ash/2026/webprogram/Paper6.html",
+          "what_it_states": "第68回米国血液学会（ASH 2026）年次総会の本会議演題#6（Michael Wang医師発表）。追跡期間中央値44.1か月において、PFS中央値はZR群で未到達（95%CI: 56.5-NE）、BR群で39.2か月。完全奏効率は59.5%対52.6%となったが、全生存期間（OS）の中間解析はデータ未成熟で事前設定の有意水準には未達。"
+        }
+      ],
+      "announced_on": "2026-12-12",
+      "headline_claim": "悪性リンパ腫の一種で、抗がん剤を使わない分子標的薬併用療法が従来の標準化学療法を上回る治療成績を示した。",
+      "actual_content": "造血幹細胞移植の対象とならない未治療マントル細胞リンパ腫（MCL）患者510名を対象とした国際共同第3相試験（MANGROVE）において、BTK阻害薬ザヌブルチニブと抗CD20抗体リツキシマブの併用群は、従来のベンダムスチン＋リツキシマブ群に比べて病勢進行または死亡リスクを43%低減（HR 0.57）させました。4年無増悪生存率は62.4%対46.2%となり、高齢で化学療法の強い副作用に耐えにくい患者向けの初回治療として優位性が示されました。一方で全生存期間（OS）の差は現時点の追跡（中央値44.1か月）では統計的有意差に達しておらず、長期的な生存延長については追跡調査待ちの段階です。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 2,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 1,
+      "audience_fit": 2,
+      "tangible": 1,
+      "decision_number": 2,
+      "series_fit": 1,
+      "concern_id": "cancer",
+      "entry_question": "抗がん剤を使わない血液がんの新治療は、本当にもう選べる？",
+      "surprise_line": "がんと診断された人が、辛い抗がん剤を使わずに済む治療が標準を上回ったことに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "対象は悪性リンパ腫の中でも「高齢で移植ができないマントル細胞リンパ腫（MCL）」という限られた病型であり、あらゆる血液がんで抗がん剤が不要になるわけではない。また全生存期間の有意差はまだ証明されていない。",
+      "hope_material": "大規模第3相試験（510名）で病勢進行・死亡リスクを43%減らし、4年無増悪生存率が62.4%（標準化学療法は46.2%）と確かな延命・病勢抑制効果が数字で証明されている。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "ザヌブルチニブ マントル細胞リンパ腫",
+      "jp_title_anchor": [
+        "ザヌブルチニブ",
+        "マントル細胞リンパ腫"
+      ],
+      "announcement_type": "research",
+      "freshness": 5,
+      "overall_score": 3.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:12:47",
+      "presented_on": [],
+      "topic_first_date": "2026-12-12",
+      "topic_first_source": "候補 386f11b8ca のannounced_on（Chemotherapy-free regimen outp）",
+      "topic_series": "386f11b8ca",
+      "topic_first_group": [
+        "386f11b8ca"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-12",
+        "title": "Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma",
+        "id": "386f11b8ca",
+        "source": "Medical Xpress"
+      },
+      "primary_links_checked_at": "2026-12-14T16:16:12",
+      "primary_links_log": [
+        "記事を開けない: https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-sta"
+      ]
+    },
+    {
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "published": "2026-12-08",
+      "source": "NVIDIA Blog",
+      "source_kind": "official",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automatio",
+      "id": "f86062a39c",
+      "sources": [
+        "NVIDIA Blog"
+      ],
+      "prelim_topic_date": "2026-12-08",
+      "primary_sources": [
+        {
+          "kind": "official_blog",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+          "what_it_states": "NVIDIA社内での実証（200万以上のエージェントセッション、1セッション平均15アクション）を経て全社展開。戦略レポート作成が1時間以上から数分に短縮、リテール商品照合精度が95%から99%に向上。キックオフ後4日間で数千人の社員が登録。DGX SparkやRTX GPU上でNemotronモデル等を用いローカル完結とクラウド連携のハイブリッド動作を実現",
+          "found_by": "feed-url",
+          "found_from": "NVIDIA Blog",
+          "found_at": "2026-12-14T16:16:22"
+        }
+      ],
+      "announced_on": "2026-12-08",
+      "headline_claim": "PerplexityがNVIDIA製GPU・オープンモデルと連携し、機密データを端末内に残したまま自律動作するAIエージェントを企業展開",
+      "actual_content": "NVIDIA公式ブログによる自社導入事例（カスタマーケーススタディ）の発表。社内パイロットで200万セッション超を実施し、特定業務（戦略レポート作成が1時間強から数分、商品照合精度95%から99%）の改善を報告している。クラウドAPI課金を抑え社内機密を保持するため、ローカル端末（DGX SparkやRTX GPU PC）でオープンモデル（Nemotron等）を動かし、必要な時だけクラウドへ照会するハイブリッド構成だが、一般企業向けの価格や導入コストの詳細は含まれない。",
+      "verifiability": 4,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 4,
+      "audience_fit": 3,
+      "tangible": 2,
+      "decision_number": 2,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "会社の機密データを渡さず動く「手元AIエージェント」は、中小企業の現場でも使える？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "NVIDIA自身の社内導入自慢ブログ（カスタマーケース）であり、レポート作成が数分になった等の成果は特定部署の自己申告に過ぎない。また手元で動かすには高価なRTX GPUやDGXハードウェアが必要で、一般の中小企業がすぐに真似できるコスト感や導入条件は示されていない。",
+      "hope_material": "クラウドへ丸投げせず手元のPC（ローカル）で処理を完結させ、必要な時だけ安全に外部検索へエスカレーションする仕組みは、社外秘データを抱える企業にとって現実的なAI活用の突破口になり得る。",
+      "investment_related": false,
+      "deja_vu_note": "kl063（秘書AI選び）、kl067（AIに書類を任せたら仕事は本当に速くなる？）とデスクワークAI化の文脈で重複気味",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "Perplexity NVIDIA Nemotron",
+      "jp_title_anchor": [
+        "Perplexity",
+        "NVIDIA"
+      ],
+      "announcement_type": "customer_case",
+      "freshness": 5,
+      "overall_score": 3.15,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T16:12:57",
+      "presented_on": [],
+      "topic_first_date": "2026-12-08",
+      "topic_first_source": "候補 f86062a39c のannounced_on（Perplexity Computer Runs on NV）",
+      "topic_series": "f86062a39c",
+      "topic_first_group": [
+        "f86062a39c"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-08",
+        "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+        "id": "f86062a39c",
+        "source": "NVIDIA Blog"
+      },
+      "primary_links_checked_at": "2026-12-14T16:16:22",
+      "primary_links_log": [
+        "公式・学術誌のフィードの記事: https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-producti"
+      ]
     }
   ]
 }

@@ -954,6 +954,120 @@
           "topic_date": ""
         }
       ]
+    },
+    {
+      "date": "2026-12-14T16:07:33",
+      "checked": 76,
+      "passed": 66,
+      "prio_passthrough": 4,
+      "scored": 30,
+      "dropped_n": 11,
+      "official_scored": 9,
+      "reasons": {
+        "旬切れ": 1,
+        "暮らし・仕事<3": 8,
+        "投資・株価が中心": 2
+      },
+      "dropped": [
+        {
+          "id": "a2d72727f9",
+          "title": "ヘルスケア分野向けソーシャルロボット「Home LEO」の介護施設実証実験を開始",
+          "url": "https://www.khi.co.jp/",
+          "stake": null,
+          "reason": "旬切れ（同じ話題の採点済み候補 52a88894aa の初出 2026-10-06、69日前: ヘルスケア分野向けソーシャルロボット「Home LEO」の試。初出の出典: 候補 52a88894aa のannounced_on（ヘルスケア分野向けソーシャルロボット「Home LEO」の試））",
+          "note": "本採点の前に無料で判定"
+        },
+        {
+          "id": "5f64d1961e",
+          "title": "サツマイモは未来もおいしいか 多様性保つ新技術を",
+          "url": "",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "サツマイモの多様性保全技術に関する一般的な解説で、自分ごと化しにくい。",
+          "topic_date": "2026-12-12"
+        },
+        {
+          "id": "5d3e69187f",
+          "title": "LG Display、ヒューマノイド専用の顔型ディスプレイ「Real-Face Display」を発表",
+          "url": "",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "ヒューマノイド専用の顔型ディスプレイの発表で、ロボットの親しみやすさに関する新技術。",
+          "topic_date": "2026-12-14"
+        },
+        {
+          "id": "febd27377e",
+          "title": "米国CMSが掲げる「臨床スーパーインテリジェンス」と次世代医療データ基盤：海外医療技術トレンド（138）（1/3 ページ）",
+          "url": "",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "米国の医療データ基盤政策に関する業界動向で、一般視聴者には専門的すぎる。",
+          "topic_date": "2026-12-11"
+        },
+        {
+          "id": "c975dbce37",
+          "title": "LG Displayの「Real Face」がソフトウェア制御の表情をヒューマノイドに導入",
+          "url": "",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "ヒューマノイドに表情を持たせるディスプレイ技術の解説記事。",
+          "topic_date": "2026-12-13"
+        },
+        {
+          "id": "a8ae16cfbc",
+          "title": "テスラOptimusは本当に「週2,000台」？ 中国Leaderdriveと日本のHDS、減速機2社を比較",
+          "url": "",
+          "stake": 3,
+          "reason": "投資・株価が中心",
+          "note": "テスラOptimusの減速機サプライチェーンを分析した投資寄りの記事。",
+          "topic_date": "2026-12-12"
+        },
+        {
+          "id": "5dd5b4f3c3",
+          "title": "Bitcoin Japan、UBTECHのヒューマノイド独占販売の狙いを語る 投資会社がロボット領域に踏み出した背景",
+          "url": "",
+          "stake": 3,
+          "reason": "投資・株価が中心",
+          "note": "UBTECHロボットの独占販売に関する投資会社インタビュー記事。",
+          "topic_date": "2026-12-11"
+        },
+        {
+          "id": "968109f28c",
+          "title": "Cannabis may be ruining your sleep without you even realizing it",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "大麻による睡眠の質の悪化に関する研究で、日本の視聴者の日常には当てはまりにくい。",
+          "topic_date": "2026-12-11"
+        },
+        {
+          "id": "f21ee4ef23",
+          "title": "Reconstructing molecular structures with AI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "AIによるクライオ電子顕微鏡データからの分子構造再構築ベンチマークで、専門的すぎる。",
+          "topic_date": "2026-12-10"
+        },
+        {
+          "id": "6941a928c5",
+          "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11296-8",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "車載向けペロブスカイト太陽電池モジュールの学術論文で、一般向け解説には難解。",
+          "topic_date": "2026-12-08"
+        },
+        {
+          "id": "bcf32450ca",
+          "title": "Supercharging transformer residual connections",
+          "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+          "stake": 2,
+          "reason": "暮らし・仕事<3",
+          "note": "Transformerモデルの残差接続に関する理論研究で、完全に研究者向け。",
+          "topic_date": "2026-11-23"
+        }
+      ]
     }
   ],
   "ids": [
@@ -1042,6 +1156,17 @@
     "db8d098fc0",
     "1d1d288475",
     "fdbc3431ff",
-    "79f9ba5a00"
+    "79f9ba5a00",
+    "a2d72727f9",
+    "5f64d1961e",
+    "5d3e69187f",
+    "febd27377e",
+    "c975dbce37",
+    "a8ae16cfbc",
+    "5dd5b4f3c3",
+    "968109f28c",
+    "f21ee4ef23",
+    "6941a928c5",
+    "bcf32450ca"
   ]
 }
