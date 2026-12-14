@@ -1148,3 +1148,8 @@
 {"ts": "2026-12-14T11:46:28+09:00", "kind": "feedback", "agent": "kl-manager", "episode": "kl069", "source": "user", "severity": "major", "text": "大きな驚きはなくても、多くの人が興味を持ってる案件はたくさんあると思う。（Muse経由 2026-12-14 11:44。驚きと注目度のバランスへの見解を求める）"}
 {"ts": "2026-12-14T11:50:14+09:00", "kind": "call", "agent": "kl-manager", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
 {"ts": "2026-12-14T11:51:11+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "なるさんの3指摘への回答。驚き4の壁が最大の関門（50→5）、暗号の話の取りこぼしを特定、2つの入口案と先行事例確認の拡大を提案。採点件数減の影響は進行担当が補足"}
+{"ts": "2026-12-14T12:34:40+09:00", "kind": "call", "agent": "kl-planner", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-14T12:35:10+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-14T12:35:22+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "暗号・前立腺がんの2案。銀行の入口が既に新方式と実測で発見し、仮の問いの誤りを訂正"}
+{"ts": "2026-12-14T12:35:22+09:00", "kind": "feedback", "agent": "kl-manager", "episode": "kl069", "source": "qa", "severity": "minor", "text": "判断待ちに出した『銀行の鍵はいつ替わる？』は、銀行の入口の多くが既に新方式で前提が誤り。もう替わっていないかを先に実物で確かめる（進行担当も確認せずに出した）"}
+{"ts": "2026-12-14T12:35:36+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "見たい1（前立腺がん・4）／見たくない1（暗号・2、何の話か分からない）"}
