@@ -96016,6 +96016,200 @@
       "url_ok": true,
       "url_status": "anthropic.com: HTTP 200「Joint statement from Anthropic」 ／ openai.com: HTTP 200「Joint statement from OpenAI an」",
       "url_checked_at": "2026-12-14T12:37:24"
+    },
+    {
+      "title": "Google翻訳アプリの同時通訳が高速化 Gemini 4 Live Translate 手持ちのイヤホンで70以上の言語",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "published": "2026-12-02",
+      "source": "Google",
+      "source_kind": "official",
+      "genre_hint": "ai",
+      "summary": "Introducing Gemini 4 Live Translate: cuts initial live translation start time from over three seconds to under two, rolling out in Google Translate app on Android and iOS worldwide with any headphones.",
+      "id": "b49a89fc73",
+      "sources": [
+        "Google"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "what_it_states": "Gemini 4 Live Translateは70以上の言語に対応し、翻訳音声が流れ始める初期待ち時間を従来の3秒超から2秒未満（ベンチマーク値で3.20秒から1.83秒）へ半減させた。自動エコー低減機能を備え、Android/iOSのGoogle翻訳アプリ、Google Meet、APIで展開される。"
+        }
+      ],
+      "announced_on": "2026-12-02",
+      "headline_claim": "手持ちのイヤホンでGoogle翻訳アプリを使うと、2秒未満で70以上の言語を同時通訳してくれる。",
+      "actual_content": "Googleが発表したGemini 4 Live Translateは、最初の翻訳音声が出るまでの待ち時間を3.20秒から1.83秒へと約43%短縮しました。一方で「最初の単語が出る早さ」を優先した結果、話者の発言全体に対する翻訳の追従遅れ（単語レベルの遅延）は従来の約4.00秒から4.81秒へと約20%伸びています。また、日本語と英語のように文末で否定がつく語順の違いがある場合、文の途中で訳し始めると誤訳や手戻りが生じやすい言語構造の制約は残ります。",
+      "verifiability": 5,
+      "hype_gap": 3,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 2,
+      "decision_number": 4,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "手持ちのイヤホンで2秒未満の同時通訳、海外客の接客で本当に使える？",
+      "surprise_line": "観光地の店主が、手持ちのイヤホンで2秒未満で通訳が始まることに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "2秒未満というのは「最初の1語目が聞こえ始める早さ」であって、文全体の追従遅れは逆に4.8秒へと伸びている点です。日本語のように「〜ではない」と最後に否定が来る言語では、先走って訳し始めると話がひっくり返るリスクがあります。",
+      "hope_material": "専用の翻訳端末をわざわざ買わなくても、無料のGoogle翻訳アプリと手持ちの普通のイヤホンですぐに試せる点です。最初の声掛けや道案内など、短いやり取りのテンポは確実に上がります。",
+      "investment_related": false,
+      "deja_vu_note": "kl050（SiriとGeminiの音声AI連携）とGemini音声関連で一部重複するが、今回は翻訳アプリの同時通訳に特化している。",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "Gemini 4 Live Translate Google翻訳",
+      "jp_title_anchor": [
+        "Gemini 4 Live",
+        "Live Translate",
+        "Google翻訳"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 4,
+      "overall_score": 3.35,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-14",
+      "first_seen_at": "2026-12-14T12:44:40",
+      "presented_on": [],
+      "topic_first_date": "2026-12-02",
+      "topic_first_source": "候補 b49a89fc73 のannounced_on（Google翻訳アプリの同時通訳が高速化 Gemini 4 ）",
+      "topic_series": "b49a89fc73",
+      "topic_first_group": [
+        "b49a89fc73"
+      ],
+      "freshness_basis": "topic_first_date",
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "ok": true,
+          "status": "HTTP 200「Gemini 4 Live &amp; Gemini 4 L」",
+          "page_title": "Gemini 4 Live &amp; Gemini 4 Live Translate: Real-time AI",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_blog"
+        }
+      ],
+      "primary_verified_at": "2026-12-14T12:44:44",
+      "primary_history": [
+        {
+          "at": "2026-12-14T12:44:44",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+              "status": "HTTP 200「Gemini 4 Live &amp; Gemini 4 L」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "ok": true,
+          "status": "HTTP 200「Gemini 4 Live &amp; Gemini 4 L」"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "blog.google: HTTP 200「Gemini 4 Live &amp; Gemini 4 L」",
+      "url_checked_at": "2026-12-14T12:44:44",
+      "buzz_history": [
+        {
+          "at": "2026-12-14T12:44:54",
+          "query": "Gemini 4",
+          "measured": 5,
+          "outlets": 14,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "Magenta RealTime 3 vs Gemini 4 Live：ウェイトかAPIか？",
+              "outlet": "OrcaRouter",
+              "date": "2026-12-09"
+            },
+            {
+              "title": "Gemini 4 LiveとGemini 4 Live Translateが登場！ 70以上の言語のライブ翻訳に対応",
+              "outlet": "AppBank",
+              "date": "2026-12-08"
+            },
+            {
+              "title": "Google Meetのリアルタイム音声翻訳が「Gemini 4 Live Translate」にアップグレード",
+              "outlet": "窓の杜",
+              "date": "2026-12-07"
+            }
+          ],
+          "trend": 0.12,
+          "articles_14d": 25,
+          "raw_items": 100,
+          "jp_measured": 5,
+          "outlets_foreign": 36,
+          "foreign_boost": false,
+          "query_en": "Gemini 4"
+        }
+      ],
+      "buzz_measured_at": "2026-12-14T12:44:54",
+      "buzz_measured": 5,
+      "buzz_outlets": 14,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "Magenta RealTime 3 vs Gemini 4 Live：ウェイトかAPIか？",
+          "outlet": "OrcaRouter",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Gemini 4 LiveとGemini 4 Live Translateが登場！ 70以上の言語のライブ翻訳に対応",
+          "outlet": "AppBank",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google Meetのリアルタイム音声翻訳が「Gemini 4 Live Translate」にアップグレード",
+          "outlet": "窓の杜",
+          "date": "2026-12-07"
+        }
+      ],
+      "buzz_trend": 0.12,
+      "buzz_articles_14d": 25,
+      "buzz_raw_items": 100,
+      "buzz_query": "Gemini 4",
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 36,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Gemini 4",
+      "buzz_adopted_at": "2026-12-14T12:44:54",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-14T12:45:02",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "Timekettle（タイムケトル） WT2 Edge / W4",
+            "feature": "イヤホンとアプリを使い、0.5〜3秒未満の遅延で40言語以上の双方向リアルタイム同時通訳を行う機能が2021年頃から製品",
+            "url": "https://jp.timekettle.co/"
+          },
+          {
+            "service": "Google 翻訳アプリ（ライブ翻訳機能）",
+            "feature": "手持ちの任意のイヤホンを接続して音声のライブ通訳を聞く機能は2025年末〜2026年春頃からAndroid/iOS向けに",
+            "url": "https://blog.google/"
+          }
+        ],
+        "reason": "イヤホンによる2〜3秒以内の多言語同時通訳はTimekettle等で既に実現しており、Google自身も手持ちイヤホンでのライブ翻訳を先行提供しているため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "Gemini 4採用により最初の翻訳音声が出るまでの待ち時間を3.20秒から1.83秒へ約43%短縮した点。",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
     }
   ]
 }

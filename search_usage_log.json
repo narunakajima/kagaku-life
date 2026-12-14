@@ -3940,18 +3940,32 @@
       "queries": 0,
       "json_failed": false,
       "reformat": "none"
+    },
+    {
+      "at": "2026-12-14T12:44:40",
+      "kind": "score_item",
+      "queries": 0,
+      "json_failed": false,
+      "reformat": "none"
+    },
+    {
+      "at": "2026-12-14T12:45:02",
+      "kind": "prior_art",
+      "queries": 0,
+      "json_failed": false,
+      "reformat": "none"
     }
   ],
   "totals": {
     "score_item": {
-      "calls": 126,
+      "calls": 127,
       "queries": 34,
       "json_failed": 0,
       "reformat_ok": 0,
       "reformat_failed": 0
     },
     "prior_art": {
-      "calls": 51,
+      "calls": 52,
       "queries": 3,
       "json_failed": 0,
       "reformat_ok": 0,
