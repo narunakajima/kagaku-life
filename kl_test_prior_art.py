@@ -37,7 +37,7 @@ def row(i, genre, interest, wonder, lane="本命", prior=None, **kw):
 
 # --- 状態の判定 ---
 check("未判定 → unchecked・通す", k.prior_art_state({"wonder": 4}) == "unchecked" and k.prior_art_ok({"wonder": 4}))
-check("古い版 → unchecked", k.prior_art_state({"prior_art": dict(pa(), version="old")}) == "unchecked")
+check("古い版の該当なし → unchecked（2026-12-14: 古い版でも realized はそのまま使う）", k.prior_art_state({"prior_art": {"version": "old", "status": "not_realized"}}) == "unchecked")
 check("not_realized → clear・通す", k.prior_art_state({"prior_art": pa("not_realized")}) == "clear")
 check("realized（例外なし）→ excluded・入れない", k.prior_art_state({"prior_art": pa()}) == "realized_excluded"
       and not k.prior_art_ok({"prior_art": pa()}))

@@ -1153,3 +1153,5 @@
 {"ts": "2026-12-14T12:35:22+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "暗号・前立腺がんの2案。銀行の入口が既に新方式と実測で発見し、仮の問いの誤りを訂正"}
 {"ts": "2026-12-14T12:35:22+09:00", "kind": "feedback", "agent": "kl-manager", "episode": "kl069", "source": "qa", "severity": "minor", "text": "判断待ちに出した『銀行の鍵はいつ替わる？』は、銀行の入口の多くが既に新方式で前提が誤り。もう替わっていないかを先に実物で確かめる（進行担当も確認せずに出した）"}
 {"ts": "2026-12-14T12:35:36+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "見たい1（前立腺がん・4）／見たくない1（暗号・2、何の話か分からない）"}
+{"ts": "2026-12-14T12:36:54+09:00", "kind": "call", "agent": "kl-planner", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-14T12:38:53+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "暗号案の作り直しを検証。証明書の99%超が期限前に自動で切り替わる見込みで、あおりになるため不採用を推薦"}

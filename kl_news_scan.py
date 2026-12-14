@@ -2844,17 +2844,25 @@ def retry_surprise(cands: list):
     return len(todo), got
 
 
+# 2026-12-14（なるさんの承認。D-2612-11 の例外）: 対象をAI・ソフト・製品から、乗り物・医療・店のサービスなど全分野と海外に広げた。
+# 背景: 山手線の自動運転が「AIの機能ではないので該当なし」で通り、ゆりかもめ・香椎線などの先例を見落とした（kl069）。
 PRIOR_ART_PROMPT = (
-    "日本語の科学ニュース解説YouTube番組のネタ候補です。この候補の中心主張（見出しが言っている新しいこと）について、"
-    "『既に主要なAIエージェント・AIサービス（ChatGPT・Claude・Gemini・Copilot 等）・OS標準機能（iOS・Android・Windows・macOS）・"
-    "パスワードマネージャー・主要なクラウド／家電／ロボットの製品等で、一般ユーザーが普通に使える形で実現済みではないか』をGoogle検索で調べてください。\n"
-    "- **先行事例に数えないもの:** この発表そのもの（同じ発表元の同じ製品・同じ機能。例: 発表された新モデルを、その発表元のサービスが提供していること）。"
-    "『同じ分野の別のもの』『似た一般的な機能』も数えない。数えるのは、**同じ仕組み・同じ約束（見出しの中心主張）を、別の提供元が既に一般ユーザー向けに出している場合**だけ。\n"
-    "- status: realized（実現済み。一般ユーザーが今日使える）／not_realized（調べたが見当たらない）／unsure（判断できない）。"
-    "迷ったら unsure（realized にするには、具体的なサービス名と機能名が挙げられること）\n"
-    "- evidence: 実現済みの根拠。[{\"service\": \"サービス名\", \"feature\": \"機能名\", \"url\": \"公式ページ（分かれば）\"}] を1〜3件。"
-    "realized のときは必須。\n"
-    "- reason: 30〜80字で判断の理由\n"
+    "日本語の科学ニュース解説YouTube番組のネタ候補です。視聴者は日本の50〜60代の一般の人（経営者・自営業を含む）です。"
+    "この候補の中心主張（見出しが言っている新しいこと）について、『視聴者から見て同じことが、もう世の中で実現していないか』をGoogle検索で調べてください。\n"
+    "- **対象は全分野:** AI・アプリ・スマホ・家電・ロボットに加え、電車・車・飛行機などの乗り物、病院の治療・検査、店・配達・宿などのサービス、工場、農業、街の設備。"
+    "**国内と海外の両方**を調べる。『AIやIT製品の機能ではないから該当しない』という判断はしない。\n"
+    "- **方式・会社・路線・病院が違っても、視聴者が受け取る中身（できること・体験）が同じなら先例に数える**"
+    "（例: 『山手線が運転士なしで走る』に対する、ゆりかもめやポートライナー。別の方式で同じ病巣だけを治す治療）。\n"
+    "- **先例に数えないもの:** この発表そのもの（同じ発表元の同じ製品・同じ計画・同じ研究）。分野が同じだけで、できることが違うもの。研究室の試作・構想だけで、人が使う・受ける・乗るところまで行っていないもの。\n"
+    "- status は次の4つから1つ:\n"
+    "  - realized: 先例があり、**日本の一般の人の多くが既に知っている・使っている・見たことがある**（新しい話だと言われても驚かない）\n"
+    "  - realized_minor: 先例はあるが、日本の一般の人の多くは知らない（海外だけ、一部の病院・地域だけ、専門家だけが知っている 等）\n"
+    "  - not_realized: 国内と海外を調べたが、先例が見当たらない\n"
+    "  - unsure: 調べきれない・判断できない。realized と realized_minor には、具体的な名前（路線名・病院名・製品名など）が必要\n"
+    "- evidence: 先例の根拠。[{\"service\": \"どこの何か（路線・病院・会社・製品の名前）\", \"feature\": \"何が、いつから実現しているか\", \"url\": \"公式ページ（分かれば）\"}] を1〜3件。"
+    "realized・realized_minor のときは必須。\n"
+    "- reason: 30〜80字で判断の理由（何を調べたかを含める）\n"
+    "- new_point: 先例があっても残る新しい点を1行（60字以内）。候補の中身・一次資料に書かれていることだけで言い切る。言い切れなければ空\n"
     "- novelty_exception: realized のとき、今回のニュースの新規性が『技術が初めて登場した』ことではなく"
     "『標準化・業界横断の合意・大手の足並み・社会全体に広がる段階に入った』ことにあるなら true。それ以外は false\n"
     "- novelty_line: novelty_exception が true のとき、「何が今回初めてか」を1行（60字以内）。一次資料に書かれていることだけで言い切る。言い切れなければ空\n"
@@ -2951,7 +2959,7 @@ def backfill_prior_art(cands: list, force: bool = False, only_ids: list = None):
                   + f"\nタイトル: {c['title']}\n見出し: {c.get('headline_claim', '')}\n"
                   f"中身: {(c.get('actual_content') or c.get('summary') or '')[:700]}\n発表日: {c.get('announced_on') or c.get('published')}\n"
                   f"一次資料: {', '.join((s.get('url') or '') for s in (c.get('primary_sources') or [])[:3])}\n\n"
-                  'JSONオブジェクトのみ出力: {"status": "", "evidence": [], "reason": "", "novelty_exception": false, '
+                  'JSONオブジェクトのみ出力: {"status": "", "evidence": [], "reason": "", "new_point": "", "novelty_exception": false, '
                   '"novelty_line": "", "novelty_line_primary": false}')
         out = {}
         try:
@@ -2967,23 +2975,24 @@ def backfill_prior_art(cands: list, force: bool = False, only_ids: list = None):
             if not known:
                 time.sleep(1.0)
                 continue
-        st = out.get("status") if out.get("status") in ("realized", "not_realized", "unsure") else "unsure"
+        st = out.get("status") if out.get("status") in ("realized", "realized_minor", "not_realized", "unsure") else "unsure"
         ev = [{"service": str(e.get("service", ""))[:40], "feature": str(e.get("feature", ""))[:60], "url": str(e.get("url", ""))[:200]}
               for e in (out.get("evidence") or []) if isinstance(e, dict)]
         if known:
             st = "realized"
             ev = known_ev      # 運営確認済みの根拠だけを残す（AIが足す根拠は URL・サービス名の誤りが混ざるため）
         ev = ev[:3]
-        if st == "realized" and not any(e["service"] and e["feature"] for e in ev):
+        if st in ("realized", "realized_minor") and not any(e["service"] and e["feature"] for e in ev):
             st = "unsure"      # 根拠（どのサービスのどの機能か）が挙げられない realized は認めない
         exc = bool(out.get("novelty_exception")) and st == "realized"
         c["prior_art"] = {"version": PRIOR_ART_VERSION, "checked_at": datetime.now().isoformat(timespec="seconds"), "status": st,
                           "evidence": ev, "reason": (str(out.get("reason", "")) or (f"運営確認済みの先行事例に一致（{known['id']}）" if known else ""))[:120],
                           "known_id": known["id"] if known else "", "novelty_exception": exc,
+                          "new_point": str(out.get("new_point") or "").strip()[:80],
                           "novelty_line": str(out.get("novelty_line", "")).strip()[:80] if exc else "",
                           "novelty_line_primary": bool(out.get("novelty_line_primary")) if exc else False}
         got += 1
-        print(f"  {'🔁' if st == 'realized' else '○'} 先行事例 {st}: {c['title'][:44]} → {prior_art_evidence_text(c) if st == 'realized' else ''}")
+        print(f"  {'🔁' if st.startswith('realized') else '○'} 先行事例 {st}: {c['title'][:44]} → {prior_art_evidence_text(c) if st.startswith('realized') else ''}")
         time.sleep(1.0)
     print(f"先行事例チェック: {got}/{len(todo)}件")
     return len(todo), got
@@ -3224,7 +3233,8 @@ def interest(c: dict) -> int:
 #    "evidence": [{"service": "サービス名", "feature": "機能名", "url": "任意"}], "reason": "30〜80字",
 #    "novelty_exception": bool,         # 新規性が「初登場」でなく「標準化・業界横断の合意・大手の足並み・社会全体へ広がる段階」にあるか
 #    "novelty_line": "何が今回初めてか（1行）", "novelty_line_primary": bool}   # 1行が一次資料等で言い切れるか
-PRIOR_ART_VERSION = "2026-11-11"
+PRIOR_ART_VERSION = "2026-12-14"      # 全分野・海外に広げ、realized_minor（先例はあるが知られていない）を足した。古い版の not_realized・unsure は調べ直す
+PRIOR_ART_MINOR_WONDER_CAP = 3    # 先例はあるが知られていない候補の驚きの上限（新しい点が1行で言えなければ保留）
 PRIOR_ART_WONDER_CAP = 2          # 実現済みと判定された候補の驚き（wonder）の上限
 HONMEI_MIN_WONDER = 4             # ベスト3の1位（本命の筆頭）に置く驚きの下限（3以下は1位に置かない）
 WEAK_DAY_LABEL = "本命なし・弱い日"
@@ -3233,10 +3243,13 @@ WEAK_DAY_LABEL = "本命なし・弱い日"
 def prior_art_state(c: dict) -> str:
     """unchecked（未判定・古い版）／clear（実現済みでない）／realized_excluded（実現済み→本命に入れない・驚き上限）／
     realized_exception（実現済みだが、新規性の例外が一次資料等で言い切れている→本命の対象）／
-    realized_held（例外を主張するが『何が今回初めてか』の1行が空・言い切れない→ベスト3に入れず保留）。"""
+    realized_held（例外を主張するが『何が今回初めてか』の1行が空・言い切れない→ベスト3に入れず保留）／
+    minor_ok（先例はあるが知られていない→残す。驚きは上限3）／minor_held（同じだが、残る新しい点が言えない→保留）。"""
     pa = c.get("prior_art")
-    if not isinstance(pa, dict) or pa.get("version") != PRIOR_ART_VERSION:
-        return "unchecked"
+    if not isinstance(pa, dict) or (pa.get("version") != PRIOR_ART_VERSION and pa.get("status") != "realized"):
+        return "unchecked"      # 古い版でも、実現済みの判定（と人が確認した例外）はそのまま使う
+    if pa.get("status") == "realized_minor":
+        return "minor_ok" if (pa.get("new_point") or pa.get("novelty_line") or "").strip() else "minor_held"
     if pa.get("status") != "realized":
         return "clear"
     if not pa.get("novelty_exception"):
@@ -3249,7 +3262,7 @@ def prior_art_state(c: dict) -> str:
 
 def prior_art_ok(c: dict) -> bool:
     """ベスト3に入れてよいか。実現済み（例外なし）と、例外を主張して言い切れない候補は入れない。未判定は通す。"""
-    return prior_art_state(c) not in ("realized_excluded", "realized_held")
+    return prior_art_state(c) not in ("realized_excluded", "realized_held", "minor_held")
 
 
 def prior_art_evidence_text(c: dict, n: int = 2) -> str:
@@ -3263,12 +3276,57 @@ def wonder_eff(c: dict) -> int:
     w = _neutral3(c, "wonder")
     if prior_art_state(c) in ("realized_excluded", "realized_held"):
         w = min(w, PRIOR_ART_WONDER_CAP)
+    elif prior_art_state(c) in ("minor_ok", "minor_held"):
+        w = min(w, PRIOR_ART_MINOR_WONDER_CAP)
     return w
 
 
 def honmei_strong(c: dict) -> bool:
     """ベスト3の1位に置ける強さか。驚き（先行事例の上限適用後）が HONMEI_MIN_WONDER 以上。驚きが未付与の候補は判断しない（True）。"""
-    return c.get("wonder") is None or wonder_eff(c) >= HONMEI_MIN_WONDER
+    return c.get("wonder") is None or wonder_eff(c) >= HONMEI_MIN_WONDER or second_gate_ok(c)
+
+
+# ---- 本命の2つ目の入口（2026-12-14、なるさんの承認。D-2612-11 の例外、2027-02-15 まで・週1本まで）----
+# 背景: 「大きな驚きはなくても、多くの人が興味を持ってる案件はたくさんある」（なるさん）。直近185件でゲートを通った50件のうち、驚き4以上は5件だけだった。
+# 驚きがちょうど3でも、広く報じられ（実測の注目度が SECOND_GATE_MIN_BUZZ 以上）、次の3つを人が一次資料で確かめて記録した候補は、本命として扱う。
+#   1 change: すでに身近にある話ではなく、最近何が変わったかを1行で言える
+#   2 stake : 見る人が1年以内に、日本で自分が使う・払う・困る
+#   3 fact  : 値段・時期・使える条件のどれかが、発表元の資料にある（資料のURLが必須）
+# 報道の多さだけでは本命にしない（山手線は21媒体でも 1・2 で落ちる）。AIは判定しない。記録は second-gate コマンド。
+SECOND_GATE_WONDER = 3
+SECOND_GATE_MIN_BUZZ = 4
+SECOND_GATE_UNTIL = "2027-02-15"
+SECOND_GATE_MAX_PER_WEEK = 1
+
+
+def second_gate_eligible(c: dict) -> bool:
+    """2つ目の入口の確認に進める形か（試行の期間内・驚き3・実測の注目度4以上・先例の確認が済んでいて外れていない）。"""
+    return (_today() <= SECOND_GATE_UNTIL and c.get("wonder") is not None and wonder_eff(c) == SECOND_GATE_WONDER
+            and c.get("buzz_measured") is not None and _clamp5(c["buzz_measured"]) >= SECOND_GATE_MIN_BUZZ
+            and prior_art_ok(c) and prior_art_state(c) != "unchecked")
+
+
+def second_gate_ok(c: dict) -> bool:
+    g = c.get("second_gate") or {}
+    return second_gate_eligible(c) and all((g.get(k) or "").strip() for k in ("change", "stake", "fact", "fact_url", "by"))
+
+
+def cmd_second_gate(ids: list, change: str, stake_line: str, fact: str, fact_url: str, by: str):
+    if len(ids) != 1 or not all(x.strip() for x in (change, stake_line, fact, fact_url, by)):
+        sys.exit("second-gate: --id（1件）・--change・--stake・--fact・--fact-url・--by がすべて必要です（1つでも言い切れなければ本命にしない）")
+    cands = load_candidates()
+    c = next((x for x in cands["items"] if x["id"] == ids[0]), None)
+    if c is None:
+        sys.exit(f"second-gate: 候補が見つかりません: {ids[0]}")
+    if not second_gate_eligible(c):
+        sys.exit(f"second-gate: 対象外です（驚き{wonder_eff(c)}・注目度の実測{c.get('buzz_measured')}・先例 {prior_art_state(c)}・期限 {SECOND_GATE_UNTIL}）。"
+                 f"必要なのは 驚き{SECOND_GATE_WONDER}・実測{SECOND_GATE_MIN_BUZZ}以上・先例の確認済み")
+    if not re.match(r"https?://", fact_url.strip()):
+        sys.exit("second-gate: --fact-url は発表元の資料のURLにしてください")
+    c["second_gate"] = {"change": change.strip()[:100], "stake": stake_line.strip()[:100], "fact": fact.strip()[:100], "fact_url": fact_url.strip(),
+                        "by": by.strip(), "at": datetime.now().isoformat(timespec="seconds")}
+    _save_candidates(cands)
+    print(f"2つ目の入口で本命の対象にしました: {c['title'][:50]}（確認者 {by}）")
 
 
 _NARROW_AUDIENCE = re.compile(r"(経営者|社長|エンジニア|開発者|情シス|IT担当|管理者|担当者|研究者|投資家|医師|薬剤師|弁護士|CISO|CTO)")
@@ -3294,8 +3352,17 @@ def prior_art_lines(c: dict) -> list:
         prop = (pa.get("novelty_line") or "").strip()
         out.append(f"🔁 先行事例あり・「何が今回初めてか」が一次資料で確認されておらず保留（先行: {prior_art_evidence_text(c)}"
                    + (f"／AI案の1行: {prop}＝確認待ち。企画担当が一次資料を読み prior-art --confirm で確認すれば本命の対象）" if prop else "／例外の主張なし）"))
+    elif st == "minor_ok":
+        out.append(f"🔁 先例あり（あまり知られていない。驚きは上限{PRIOR_ART_MINOR_WONDER_CAP}）: {prior_art_evidence_text(c)}／残る新しい点: {(pa.get('new_point') or pa.get('novelty_line') or '').strip()}（台本前に一次資料で確認）")
+    elif st == "minor_held":
+        out.append(f"🔁 先例あり・残る新しい点が言えず保留: {prior_art_evidence_text(c)}")
     elif st == "unchecked" and c.get("interest_version") == INTEREST_VERSION:
         out.append("🔁 先行事例チェック: 未判定")
+    if second_gate_ok(c):
+        g = c["second_gate"]
+        out.append(f"🚪 2つ目の入口で本命の対象（試行）: 変わったこと＝{g['change']}／使う・払う・困る＝{g['stake']}／資料の事実＝{g['fact']}（{g['fact_url']}、確認 {g['by']}）")
+    elif second_gate_eligible(c):
+        out.append("🚪 2つ目の入口の確認待ち（驚き3・広く報道。企画担当が3条件を一次資料で確かめ、second-gate で記録すれば本命の対象）")
     if narrow_audience(c):
         out.append("⚠️ 驚きの1行の「誰が」が特定の職種・立場に狭い可能性（エマの初見判定で確認）")
     return out
@@ -3789,6 +3856,12 @@ def best3(rows: list):
     if WEEKLY_MODE and not (picks and picks[0].get("weak_day")):
         # 週次方式: 本命（驚き4以上・確認済み）以外は1件ずつ「参考」と明記する（弱い週は無理に本命として埋めない）
         picks = [p if (honmei_strong(p["c"]) and not p.get("reserve")) else dict(p, ref_only=True) for p in picks]
+        n2 = 0      # 2026-12-14: 2つ目の入口の本命は週1本まで。2本目からは参考
+        for i, p in enumerate(picks):
+            if not p.get("ref_only") and second_gate_ok(p["c"]):
+                n2 += 1
+                if n2 > SECOND_GATE_MAX_PER_WEEK:
+                    picks[i] = dict(p, ref_only=True)
     if WEEKLY_MODE:
         # 2026-11-24: 本命が3本に満たない週だけ、ワイルドカード（驚き5・合い方3）を1件まで最後に足す（本命には数えない。件数の上限 n_max の外）
         wc = wildcard_pick(rows, picks, h_max)
@@ -5129,7 +5202,7 @@ def cmd_list(top: int, check_urls: bool):
     for r in prior_art_rows(rows, ("realized_excluded",)):
         print(f"   🔁 先行事例ありのため本命から外した: {r['c']['title'][:50]}（面白さ{r['interest']}＝驚き{wonder_eff(r['c'])}"
               f"＜上限{PRIOR_ART_WONDER_CAP}適用＞）根拠: {prior_art_evidence_text(r['c'])}")
-    for r in prior_art_rows(rows, ("realized_held",)):
+    for r in prior_art_rows(rows, ("realized_held", "minor_held")):
         print(f"   😶 先行事例あり・「何が今回初めてか」が言い切れず保留: {r['c']['title'][:50]}（{(r['c'].get('prior_art') or {}).get('reason', '')}）")
     unv = [r for r in picks if r["c"].get("primary_verified", "未") is None or "primary_verified" not in r["c"]]
     if unv:
@@ -5413,7 +5486,7 @@ def cmd_slack(note_path: str, record: bool = True):
                 f"再試行{len(r['c'].get('surprise_retry') or [])}回: {esc(r['c'].get('surprise_hold_reason') or '次の enrich で付け直します')}" for r in held))[:2900]}]})
     # 2026-11-11 (handoff 2026-11-11-001): 先行事例チェックで本命から外した候補・例外が言い切れず保留の候補（判定の根拠つき）
     pa_ex = [r for r in prior_art_rows(rows, ("realized_excluded",)) if r["series"] not in in_best][:3]
-    pa_hold = [r for r in prior_art_rows(rows, ("realized_held",)) if r["series"] not in in_best][:3]
+    pa_hold = [r for r in prior_art_rows(rows, ("realized_held", "minor_held")) if r["series"] not in in_best][:3]
     if pa_ex or pa_hold:
         txt = []
         if pa_ex:
@@ -5640,7 +5713,7 @@ def cmd_list_by_genre(per: int):
 def main():
     ap = argparse.ArgumentParser(description="ニュース起点のネタ選定（collect → score → links → verify → repair → tag → enrich → buzz → list → metrics）")
     ap.add_argument("command", choices=["collect", "score", "links", "verify", "repair", "list", "tag", "enrich", "buzz", "check-urls", "slack", "yt",
-                                        "dedupe", "prior-art", "metrics"])
+                                        "dedupe", "prior-art", "second-gate", "metrics"])
     ap.add_argument("--days", type=int, default=21)
     ap.add_argument("--top", type=int, default=15)
     ap.add_argument("--by-genre", action="store_true", help="list: 5ジャンルごとに上位を出す（--top はジャンルあたりの件数）")
@@ -5662,7 +5735,11 @@ def main():
     ap.add_argument("--no-trending", action="store_true", help="collect: 話題の補完検索（gemini_trending）だけ止める。分野の絞り込みは行う（--no-gemini と違う）")
     ap.add_argument("--no-record", action="store_true", help="slack: 提示した日（presented_on）を news_candidates.json に記録しない（試験用） / metrics: data/news_weekly_metrics.jsonl に記録しない")
     ap.add_argument("--confirm", default="", help="prior-art: 例外の確認。一次資料を読んで言い切れた「何が今回初めてか」の1行（--id と --by が必要）")
-    ap.add_argument("--by", default="", help="prior-art --confirm: 確認者（例: kl-planner）")
+    ap.add_argument("--by", default="", help="prior-art --confirm / second-gate: 確認者（例: kl-planner）")
+    ap.add_argument("--change", default="", help="second-gate: 最近何が変わったか（1行）")
+    ap.add_argument("--stake", default="", help="second-gate: 見る人が1年以内に日本で使う・払う・困ること（1行）")
+    ap.add_argument("--fact", default="", help="second-gate: 発表元の資料にある値段・時期・使える条件（1行）")
+    ap.add_argument("--fact-url", default="", help="second-gate: その資料のURL")
     ap.add_argument("--note", default="", help="slack: ジャンルの間隔などを拾うテキスト（kl_concern_select.py の出力）")
     ap.add_argument("--week", default="", help="metrics: 数える週（その週の任意の日 YYYY-MM-DD。既定は今週）")
     ap.add_argument("--weekly", action="store_true", help="週次スレート方式（指示004）: score の本採点上限を30件に（2026-12-02。予備採点は80件まで）、slack/list の下書きを6〜9件に、新規優先を7日以内に。夜間ワークフローが月曜だけ付ける")
@@ -5684,6 +5761,8 @@ def main():
         cmd_enrich(args.force)
     elif args.command == "prior-art":
         cmd_prior_art(args.id, args.force, args.confirm, args.by)
+    elif args.command == "second-gate":
+        cmd_second_gate(args.id, args.change, args.stake, args.fact, args.fact_url, args.by)
     elif args.command == "buzz":
         cmd_buzz(args.max or GNEWS_MAX_PER_RUN, args.force, args.remeasure_hours, args.id, args.dry_run)
     elif args.command == "links":

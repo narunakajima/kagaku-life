@@ -72,6 +72,9 @@ def cmd_add(main_ids, backup_ids, week):
     n_series = sum(1 for i in main_ids if ns.series_candidate_info(idx[i]))
     if n_series > 1:      # 指示004 項目8: シリーズ優先枠は「週の3本中1本まで」
         sys.exit(f"シリーズ候補（定点観測）が制作{n_series}本です。週の3本中1本までにしてください")
+    n_second = sum(1 for i in main_ids if ns.second_gate_ok(idx[i]))
+    if n_second > ns.SECOND_GATE_MAX_PER_WEEK:      # 2026-12-14: 本命の2つ目の入口（驚き3・広い関心）は週1本まで
+        sys.exit(f"2つ目の入口の候補が制作{n_second}本です。週{ns.SECOND_GATE_MAX_PER_WEEK}本までにしてください")
     week = week or _monday(date.today()).isoformat()
     d = _load()
     entries = [_entry(idx[i], "main") for i in main_ids] + [_entry(idx[i], "backup") for i in backup_ids]
