@@ -1134,3 +1134,7 @@
 {"ts": "2026-12-14T10:31:05+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl069", "step": "1 ニュース収集・採点", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-14T10:38:12+09:00", "kind": "call", "agent": "kl-planner", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
 {"ts": "2026-12-14T10:38:25+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "弱い週。推奨3本=山手線の自動運転(プール410d786dd5)・前立腺がん凍結手術(728248a26d)・AI秘書統合回、次点=Amazon階段ロボ・三井不動産警備ロボ。上位2本は本採点に回っていないプール記事の掘り起こし"}
+{"ts": "2026-12-14T10:39:24+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-14T10:40:14+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "見たい3（前立腺がん・山手線・Amazon階段ロボの順）／見たくない2（警備ロボ・AI秘書）。AI秘書は何をするものか分からず結論がタイトルで終わる"}
+{"ts": "2026-12-14T10:41:15+09:00", "kind": "call", "agent": "kl-planner", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-14T10:41:50+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "エマ判定後の書き直し1回（AI秘書のタイトル・フック・驚き、警備ロボは落とす、Amazonは公式の範囲に弱めた）"}
