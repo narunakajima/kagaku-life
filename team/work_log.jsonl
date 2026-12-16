@@ -1171,3 +1171,6 @@
 {"ts": "2026-12-16T12:28:22+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl069", "step": "1.5", "result": "ok", "retries": 0, "note": "案A（新幹線の公開動画）を直して採用。GO。論点3つ（手が動く→裏で進む→押す場所を教える）。予測『中』"}
 {"ts": "2026-12-16T12:38:10+09:00", "kind": "call", "agent": "kl-writer", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
 {"ts": "2026-12-16T12:38:15+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl069", "step": "2", "result": "ok", "retries": 0, "note": "rounds_v4、論点3つ、二人ともsoon。4,362字。V2の確認を反映"}
+{"ts": "2026-12-16T12:46:57+09:00", "kind": "call", "agent": "kl-script-reviewer", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-16T12:47:02+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl069", "step": "5", "result": "ok", "retries": 0, "note": "GO。7か所直す（setupの重複削除、Museを『パソコンの用事』につなぐ、沙織の判定理由を時期の理由に）。要確認の発言は進行担当が文字起こしで確認済み"}
+{"ts": "2026-12-16T12:47:06+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl069", "step": "4.5", "result": "ok", "retries": 0, "note": "check❌0、事実確認済み（V3カードの文言は進行担当が動画で確認した内容に合わせただけで再照合なし）、自己チェック報告あり"}
