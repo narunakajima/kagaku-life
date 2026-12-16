@@ -1201,3 +1201,5 @@
 {"ts": "2026-12-16T13:18:45+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl069", "step": "5.6", "result": "ok", "retries": 0, "note": "冒頭の差分レビュー2回（S01〜S05）: 前回2件直った、新しい直す1（丸で→まるで）を案どおり直した"}
 {"ts": "2026-12-16T13:29:51+09:00", "kind": "call", "agent": "kl-art-director", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
 {"ts": "2026-12-16T13:29:55+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl069", "step": "6.7", "result": "ok", "retries": 0, "note": "54枚確認。S13の札とまとめのカードの重なりと、S07グラフの単位（分→分ほど）を直す。作り直し画像なし"}
+{"ts": "2026-12-16T13:54:47+09:00", "kind": "call", "agent": "kl-manager", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-16T13:54:53+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl069", "step": "8", "result": "ok", "retries": 0, "note": "TTS上限停止の判断: S13_L08の『札』誤読は言い換えで解消。『判定するのは、この使い方。…』に変更、S13差分レビュー後にtts reset。L07『付ける→尽きる』はWhisperのみで音素は一致のため誤読とせず耳確認"}
