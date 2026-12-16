@@ -1,0 +1,1320 @@
+{
+  "episode_id": "kl069",
+  "format": "dialogue",
+  "structure": "rounds_v4",
+  "template": "basic",
+  "source_type": "news",
+  "news_date": "2026-12-14",
+  "verdict_as_of": "2026-12-16",
+  "genre": "ai",
+  "health": false,
+  "topic_pattern": "ai_capability",
+  "intro_card": false,
+  "episode_title": "話すだけでパソコンの用事が済む時代は、もう来ているのか",
+  "youtube_title": "ChatGPTのSkydive、話すだけでパソコンの用事は済む？（12月時点）",
+  "entry_question": "話すだけでパソコンの用事が済む時代は、もう来ているのか",
+  "claim_verdict": {
+    "dreamer": "soon",
+    "skeptic": "pending"
+  },
+  "verdict": {
+    "dreamer": "soon",
+    "skeptic": "soon"
+  },
+  "hook_lines": [
+    "声だけでパソコンが動く",
+    "新幹線もブラウザで調べた"
+  ],
+  "thumbnail_prompt": "A bright, warm home desk in Japan, continuous across the whole frame with no panels or borders. The top 45% of the frame is only a softly blurred room with a window and plants. In the center band, a silver laptop computer stands open; on its screen a large glowing white mouse pointer moves on its own with a motion trail across a generic calendar and web browser, and a round glowing sound-wave indicator shows it is listening to a voice. No hands on the keyboard. No brand logos, no readable text, no people. Clean illustration style, high contrast in the center.",
+  "thumbnail_headline": "話すだけで\nパソコンが動く？",
+  "thumbnail_exprs": {
+    "dreamer": "excited",
+    "skeptic": "doubt"
+  },
+  "depicts_real_product": true,
+  "youtube_tags": [
+    "ChatGPT",
+    "Skydive",
+    "OpenAI",
+    "Meta",
+    "Muse",
+    "Muse Voice",
+    "音声操作",
+    "声でパソコン操作",
+    "AIエージェント",
+    "パソコン操作 AI",
+    "ChatGPT Pro",
+    "マック",
+    "科学ニュース"
+  ],
+  "references": [
+    {
+      "title": "Meet Skydive",
+      "authors": [],
+      "year": 2026,
+      "venue": "OpenAI（2026年12月14日）",
+      "url": "https://openai.com/index/meet-skydive/",
+      "is_preprint": false,
+      "institution": "OpenAI",
+      "source_kind": "official_blog"
+    },
+    {
+      "title": "Using Skydive on your Mac",
+      "authors": [],
+      "year": 2026,
+      "venue": "OpenAI Help Center",
+      "url": "https://help.openai.com/articles/20001745",
+      "is_preprint": false,
+      "institution": "OpenAI",
+      "source_kind": "company_website"
+    },
+    {
+      "title": "GPT-6.1 Terra system card: Skydive",
+      "authors": [],
+      "year": 2026,
+      "venue": "OpenAI",
+      "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+      "is_preprint": false,
+      "institution": "OpenAI",
+      "source_kind": "tech_report"
+    },
+    {
+      "title": "About ChatGPT Pro tiers",
+      "authors": [],
+      "year": 2026,
+      "venue": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/9793128",
+      "is_preprint": false,
+      "institution": "OpenAI",
+      "source_kind": "company_website"
+    },
+    {
+      "title": "Give Your Muse a Voice",
+      "authors": [],
+      "year": 2026,
+      "venue": "Meta Newsroom（2026年11月5日）",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/",
+      "is_preprint": false,
+      "institution": "Meta",
+      "source_kind": "official_blog"
+    },
+    {
+      "title": "Muse を日本で提供開始",
+      "authors": [],
+      "year": 2026,
+      "venue": "Meta 日本（2026年10月23日）",
+      "url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/",
+      "is_preprint": false,
+      "institution": "Meta",
+      "source_kind": "press_release"
+    },
+    {
+      "title": "Meta Muse の音声通話、日本の一部の利用者に",
+      "authors": [],
+      "year": 2026,
+      "venue": "ギズモード・ジャパン（2026年12月14日）",
+      "url": "https://www.gizmodo.jp/article/2612-meta-muse-voice-call-japan/",
+      "is_preprint": false,
+      "institution": "ギズモード・ジャパン",
+      "source_kind": "media"
+    },
+    {
+      "title": "【人間終了】ChatGPTの音声操作「Skydive」、今年一ヤバい機能かも。絶対見てください",
+      "authors": [],
+      "year": 2026,
+      "venue": "YouTube（fussa AI ch、2026年12月15日）",
+      "url": "https://www.youtube.com/watch?v=tV4o_U_132I",
+      "is_preprint": false,
+      "institution": "fussa AI ch",
+      "source_kind": "video"
+    },
+    {
+      "title": "【超速報】ChatGPT新機能「Skydive」が凄すぎる！声だけでPCが動く驚きの実演デモ",
+      "authors": [],
+      "year": 2026,
+      "venue": "YouTube（社長のAI実践チャンネル、2026年12月14日）",
+      "url": "https://www.youtube.com/watch?v=uEAsMPyqwBk",
+      "is_preprint": false,
+      "institution": "社長のAI実践チャンネル",
+      "source_kind": "video"
+    },
+    {
+      "title": "Muse Voice の試用記",
+      "authors": [],
+      "year": 2026,
+      "venue": "note（2026年12月13日）",
+      "url": "https://note.com/cool_wolf2261/n/na91de819ba8f",
+      "is_preprint": false,
+      "institution": "note の個人の記事",
+      "source_kind": "personal_review"
+    },
+    {
+      "title": "【超便利】Meta Museの音声チャット「Muse Voice」の色々な使い方を解説！",
+      "authors": [],
+      "year": 2026,
+      "venue": "YouTube（AI共創イノベーション、2026年12月14日）",
+      "url": "https://www.youtube.com/watch?v=Oo7K3V6vYmE",
+      "is_preprint": false,
+      "institution": "AI共創イノベーション",
+      "source_kind": "video"
+    },
+    {
+      "title": "Skydive の試用記",
+      "authors": [],
+      "year": 2026,
+      "venue": "note（2026年12月15日）",
+      "url": "https://note.com/kazu_t/n/n44e8875c78b1",
+      "is_preprint": false,
+      "institution": "note の個人の記事",
+      "source_kind": "personal_review"
+    },
+    {
+      "title": "OpenAI's Skydive brings real-time Mac control to ChatGPT",
+      "authors": [],
+      "year": 2026,
+      "venue": "MacRumors（2026年12月14日）",
+      "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+      "is_preprint": false,
+      "institution": "MacRumors",
+      "source_kind": "media"
+    },
+    {
+      "title": "Claude Duet の一般提供",
+      "authors": [],
+      "year": 2026,
+      "venue": "Impress Watch（2026年12月11日）",
+      "url": "https://www.watch.impress.co.jp/docs/news/2164081.html",
+      "is_preprint": false,
+      "institution": "Impress Watch",
+      "source_kind": "media"
+    },
+    {
+      "title": "Gemini in Chrome の日本での提供",
+      "authors": [],
+      "year": 2026,
+      "venue": "Google Japan Blog（2026年4月21日）",
+      "url": "https://blog.google/intl/ja-jp/products/android-chrome-play/gemini-in-chrome/",
+      "is_preprint": false,
+      "institution": "Google",
+      "source_kind": "official_blog"
+    }
+  ],
+  "youtube_description": "2026年12月14日の OpenAI「Skydive」の発表と、Meta「Muse」の声の会話を、12月16日時点で確かめた二人の見立てです。\n\n話すだけでパソコンの用事が済む時代は、もう来ているのか。期待担当の大輔と、確かめ担当の沙織が、会社の発表・報道・試した人が公開した動画や記事で確かめます。(1) 声で頼むと、目の前でパソコンが動く？ (2) 話している間に、裏で用事が進む？ (3) どこを押すか、声で教えてもらえる？ の3つです。\n二人は Skydive・Muse を自分では使っておらず、公開されている情報から集めて紹介しています。\n\n■ この回の判定（2026年12月16日時点の、二人の見立て）\n札を付けた使い方: 予定を入れる・調べる・下書きを書くといったパソコンの用事を、声で頼んで横で見ながら済ませる使い方が、マックや高いプランの人だけでなく、ふつうのパソコンを持つ人に届くのはいつか。\n・大輔「もうすぐ来る」: OpenAI は Windows にも「近く」出すとしている（日付なし）。パソコンやブラウザを操作するAIは、ほかの会社のものも日本で出ている。\n・沙織「もうすぐ来る」: 送信や完全な削除の前に止まる、マウスを動かせば人に戻る、という止める仕組みがそろっていて、任せきりにせずに使い始められる。\n「1年ほどのうちに」は二人の見立てで、発表に時期は書かれていません。\n\n■ 補足\n・「1つの作業がおよそ11分からおよそ2分」は、OpenAI がパソコン操作の試験（OSWorld 2.1）で自ら測った数字です。正しくできた割合は前と同程度とされています。外部の検証は、今回調べた範囲では見つかりませんでした。\n・Skydive は、2026年12月16日時点で、マック（macOS 26 以降）の ChatGPT アプリで、Pro（月100・200・500ドル。EEA・英国・スイスを除く）と Business Premium の利用者が対象です。Plus などは対象外です。OpenAI の資料に日本の国名・対応言語の記載はありません。日本の Pro の利用者が使えたと話す公開の動画があります。\n・「日本円で1万数千円」は、月100ドルの大きさの目安です（為替で変わります）。\n・Muse の声の会話は、2026年11月5日に米国で始まりました。日本での提供について Meta の正式な発表は、12月16日時点で見つかっていません。12月13日ごろから日本の一部の利用者に電話のマークが出たという報道と、試した人の報告があります。\n・Muse の声の会話で、日本語で裏の用事（調べ物・予約など）が済んだ例は、今回集めた範囲では見つかりませんでした。裏で画像・動画・小さなアプリの作成が進んだ日本語の声の動画はありますが、どの国のアカウントかは示されていません。\n・この動画は発表の紹介で、特定のサービスへの加入や投資をすすめるものではありません。\n\n※サムネイルと、パソコン・スマホの画面の絵は、特定の製品に見えないように描いたイメージ図です。\n\n■ 参考資料\n・OpenAI「Meet Skydive」（2026年12月14日） https://openai.com/index/meet-skydive/\n・OpenAI ヘルプ「Using Skydive on your Mac」 https://help.openai.com/articles/20001745\n・OpenAI「GPT-6.1 Terra system card: Skydive」 https://deploymentsafety.openai.com/gpt-6-1-terra/skydive\n・OpenAI ヘルプ「About ChatGPT Pro tiers」 https://help.openai.com/en/articles/9793128\n・Meta「Give Your Muse a Voice」（2026年11月5日） https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/\n・Meta 日本「Muse を日本で提供開始」（2026年10月23日） https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/\n・MacRumors（2026年12月14日） https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/\n・ギズモード・ジャパン（2026年12月14日） https://www.gizmodo.jp/article/2612-meta-muse-voice-call-japan/\n・Impress Watch「Claude Duet」（2026年12月11日） https://www.watch.impress.co.jp/docs/news/2164081.html\n・Google Japan Blog「Gemini in Chrome」 https://blog.google/intl/ja-jp/products/android-chrome-play/gemini-in-chrome/\n\n■ 試した人が公開した動画・記事\n・fussa AI ch（YouTube、2026年12月15日） https://www.youtube.com/watch?v=tV4o_U_132I\n・社長のAI実践チャンネル（YouTube、2026年12月14日） https://www.youtube.com/watch?v=uEAsMPyqwBk\n・AI共創イノベーション（YouTube、2026年12月14日） https://www.youtube.com/watch?v=Oo7K3V6vYmE\n・note（2026年12月13日） https://note.com/cool_wolf2261/n/na91de819ba8f\n・note（2026年12月15日） https://note.com/kazu_t/n/n44e8875c78b1\n",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 6,
+      "ken_burns": "gentle_zoom",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "「大阪出張、どの新幹線に乗ればいい？」と声で聞くだけ。",
+          "expression": "excited"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "大輔「「大阪出張、どの新幹線に乗ればいい？」と声で聞くだけ。」"
+    },
+    {
+      "scene_id": 2,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 6,
+      "ken_burns": "zoom_in",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "日本語の声で、矢印が動いて、調べて答えまで出した。",
+          "expression": "excited"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "大輔「日本語の声で、矢印が動いて、調べて答えまで出した。」"
+    },
+    {
+      "scene_id": 3,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 9,
+      "ken_burns": "gentle_zoom",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "それくらい、スマホで自分でやった方が早くない？",
+          "expression": "doubt"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "沙織「それくらい、スマホで自分でやった方が早くない？」"
+    },
+    {
+      "scene_id": 4,
+      "type": "teaser",
+      "bgm_role": "intro",
+      "reuse_scene_id": 11,
+      "ken_burns": "zoom_in",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.45
+      },
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "話すだけでパソコンの用事が済む時代、もう来てる？",
+          "expression": "thinking",
+          "tag": "question"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "沙織「話すだけでパソコンの用事が済む時代、もう来てる？」"
+    },
+    {
+      "scene_id": 5,
+      "type": "setup",
+      "bgm_role": "intro",
+      "image_asset": "base_cafe_b",
+      "ken_burns": "zoom_out",
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 2,
+          "source_card": {
+            "kind": "blog",
+            "source": "OpenAI の発表「Meet Skydive」（2026年12月14日）",
+            "quote": "画面全体をライブ映像で送り続け、AIが画面を見続けられるようにする",
+            "quote_type": "要約",
+            "highlight": "ライブ映像",
+            "items": [
+              "ChatGPT のマック用アプリの新しい機能",
+              "声か文字で頼むと、マウスとキーボードを動かす",
+              "人がマウスを動かせば、いつでも人が優先"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 4,
+          "source_card": {
+            "kind": "blog",
+            "source": "Meta の発表「Give Your Muse a Voice」（2026年11月5日）",
+            "quote": "話している間に、頼んだことを裏で処理する",
+            "quote_type": "要約",
+            "highlight": "裏で処理",
+            "items": [
+              "Muse（ミューズ）の声の会話",
+              "まずアメリカで提供",
+              "右上の電話マークから始める"
+            ]
+          },
+          "reference_index": 4
+        },
+        {
+          "from_line": 5,
+          "recap_card": {
+            "title": "最後に出す札（4つ）",
+            "badge": "判定の札",
+            "items": [
+              "もうすぐ来る",
+              "3年はかかる",
+              "根拠待ち",
+              "まだ眉唾"
+            ]
+          }
+        },
+        {
+          "from_line": 6,
+          "recap_card": {
+            "title": "今日の問い",
+            "badge": "今日の問い",
+            "items": [
+              "話すだけで",
+              "パソコンの用事が済む時代は",
+              "もう来ているのか"
+            ]
+          }
+        },
+        {
+          "from_line": 7,
+          "recap_card": {
+            "title": "二人の予想",
+            "badge": "予想",
+            "items": [
+              "大輔: もう来てる。予定・調べ物・下書きは声で",
+              "沙織: まだ。来ているのは、見張りつきの試し"
+            ]
+          }
+        },
+        {
+          "from_line": 9,
+          "source_card": {
+            "kind": "docs",
+            "source": "OpenAI のヘルプ「Using Skydive on your Mac」",
+            "quote": "Skydive は macOS 26 以降のマックで使える",
+            "quote_type": "要約",
+            "highlight": "マック",
+            "items": [
+              "Pro と会社向けの Business Premium",
+              "Plus は対象外"
+            ]
+          },
+          "reference_index": 1
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "今日は、声で頼むと動くAIの話。二つの会社の発表を持ってきた。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "一つ目は、チャットGPTの会社、オープンAI。12月14日に、スカイダイブという機能を始めた。",
+          "expression": "neutral",
+          "display": "一つ目は、ChatGPTの会社、OpenAI。12月14日に、Skydive（スカイダイブ）という機能を始めた。"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "声で頼むと、AIがパソコンの画面を見ながら、マウスとキーボードを代わりに動かす。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "二つ目は、インスタグラムの会社、メタの、ミューズというAI。電話のように話しかけると、話している間に、頼んだ用事を裏で進める、とメタは言ってる。",
+          "expression": "neutral",
+          "display": "二つ目は、インスタグラムの会社、Meta（メタ）の、Muse（ミューズ）というAI。電話のように話しかけると、話している間に、頼んだ用事を裏で進める、とMetaは言ってる。"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "材料は、会社の発表と報道、それに、試した人が公開した動画や記事。最後に、もうすぐ来る、3年はかかる、根拠待ち、まだ眉唾、の4つから札を出す。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "今日の問い。話すだけでパソコンの用事が済む時代は、もう来ているのか。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕は、もう来てる、と見る。予定を入れる、調べ物をする、メールの下書きを書く。こういうパソコンの用事は、声で頼めば済む。",
+          "expression": "excited",
+          "tag": "prediction"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私は、まだ来ていない、と見る。来ているのは、限られた人が横で見張りながら試すところまで。AIが間違えたら、結局、自分の手で直すことになるから。",
+          "expression": "doubt",
+          "tag": "prediction"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それに、スカイダイブが使えるのは、今は、アップルのパソコン、マックで、月100ドルからの高いプランの人だけ。",
+          "expression": "neutral"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "大輔「今日は、声で頼むと動くAIの話。二つの会社の発表を持ってきた。」\n沙織「一つ目は、チャットGPTの会社、オープンAI。12月14日に、スカイダイブという機能を始めた。」\n大輔「声で頼むと、AIがパソコンの画面を見ながら、マウスとキーボードを代わりに動かす。」\n沙織「二つ目は、インスタグラムの会社、メタの、ミューズというAI。電話のように話しかけると、話している間に、頼んだ用事を裏で進める、とメタは言ってる。」\n大輔「材料は、会社の発表と報道、それに、試した人が公開した動画や記事。最後に、もうすぐ来る、3年はかかる、根拠待ち、まだ眉唾、の4つから札を出す。」\n沙織「今日の問い。話すだけでパソコンの用事が済む時代は、もう来ているのか。」\n大輔「僕は、もう来てる、と見る。予定を入れる、調べ物をする、メールの下書きを書く。こういうパソコンの用事は、声で頼めば済む。」\n沙織「私は、まだ来ていない、と見る。来ているのは、限られた人が横で見張りながら試すところまで。AIが間違えたら、結局、自分の手で直すことになるから。」\n沙織「それに、スカイダイブが使えるのは、今は、アップルのパソコン、マックで、月100ドルからの高いプランの人だけ。」\n［画面の資料カード］OpenAI の発表「Meet Skydive」（2026年12月14日） 「画面全体をライブ映像で送り続け、AIが画面を見続けられるようにする」（要約） ・ChatGPT のマック用アプリの新しい機能 ・声か文字で頼むと、マウスとキーボードを動かす ・人がマウスを動かせば、いつでも人が優先\n［画面の資料カード］Meta の発表「Give Your Muse a Voice」（2026年11月5日） 「話している間に、頼んだことを裏で処理する」（要約） ・Muse（ミューズ）の声の会話 ・まずアメリカで提供 ・右上の電話マークから始める\n［画面のまとめカード（判定の札）］最後に出す札（4つ） ・もうすぐ来る ・3年はかかる ・根拠待ち ・まだ眉唾\n［画面のまとめカード（今日の問い）］今日の問い ・話すだけで ・パソコンの用事が済む時代は ・もう来ているのか\n［画面のまとめカード（予想）］二人の予想 ・大輔: もう来てる。予定・調べ物・下書きは声で ・沙織: まだ。来ているのは、見張りつきの試し\n［画面の資料カード］OpenAI のヘルプ「Using Skydive on your Mac」 「Skydive は macOS 26 以降のマックで使える」（要約） ・Pro と会社向けの Business Premium ・Plus は対象外"
+    },
+    {
+      "scene_id": 6,
+      "type": "paper",
+      "round": 1,
+      "round_title": "声で頼むと、目の前でパソコンが動く？",
+      "bgm_role": "main",
+      "ken_burns": "gentle_zoom",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 4,
+          "source_card": {
+            "kind": "blog",
+            "source": "OpenAI の発表「Meet Skydive」（2026年12月14日）",
+            "quote": "頼みごとを言い終わる前に、最初の一歩を始めることが多い",
+            "quote_type": "要約",
+            "highlight": "言い終わる前に",
+            "items": [
+              "画面全体をライブ映像で見続ける",
+              "前は、画面の写真を送っては次を待つ方式",
+              "見ている前で動き、途中で方向を変えられる"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 6,
+          "scene_image": true
+        }
+      ],
+      "image_prompt": "A bright, warm home study in Japan: a silver laptop computer sits open on a wooden desk next to a cup of tea and a paper notebook. On the laptop screen, a generic calendar app on the left and a generic web browser window on the right, with a large glowing white mouse pointer moving on its own across the screen, leaving a soft motion trail as it clicks a button. A small round sound-wave indicator glows at the bottom of the screen to show the computer is listening to a voice. No hands touch the mouse or the keyboard. The interface is simple and generic with no brand logos and no readable text. Soft morning light, clean illustration style.",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "まず、線を引いておく。AIに声で話しかけて調べ物をするのは、前からある。スマホのシリや、チャットGPTの声の会話でもできた。",
+          "expression": "neutral",
+          "display": "まず、線を引いておく。AIに声で話しかけて調べ物をするのは、前からある。スマホのSiri（シリ）や、ChatGPTの声の会話でもできた。"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "AIがパソコンを操作する機能も、前からある。チャットGPTにも、ほかの会社のAIにもあった。じゃあ、今回は何が新しいの？",
+          "expression": "thinking",
+          "display": "AIがパソコンを操作する機能も、前からある。ChatGPTにも、ほかの会社のAIにもあった。じゃあ、今回は何が新しいの？"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "見方が変わった。前は、AIが画面の写真を撮って、考えて、また写真を撮る、のくり返しだった。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "オープンAIの発表では、スカイダイブは、画面を動画のように見続ける。それで、頼みごとを言い終わる前に、一歩目を始めることが多い、とも書いてる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "見ている前で動くから、途中で口をはさめる。速さも、ずいぶん上がったんだ。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "次は、どこで使える？ 僕が見てるのは、何画面もまたぐ、家や店のパソコンの用事。予定を入れて、電車を調べて、メールを書く。それを、まとめて声で頼む。",
+          "expression": "excited",
+          "tag": "use_case"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "で、その速さ、誰が測ったの？",
+          "expression": "doubt"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "大輔「まず、線を引いておく。AIに声で話しかけて調べ物をするのは、前からある。スマホのシリや、チャットGPTの声の会話でもできた。」\n沙織「AIがパソコンを操作する機能も、前からある。チャットGPTにも、ほかの会社のAIにもあった。じゃあ、今回は何が新しいの？」\n大輔「見方が変わった。前は、AIが画面の写真を撮って、考えて、また写真を撮る、のくり返しだった。」\n沙織「オープンAIの発表では、スカイダイブは、画面を動画のように見続ける。それで、頼みごとを言い終わる前に、一歩目を始めることが多い、とも書いてる。」\n大輔「見ている前で動くから、途中で口をはさめる。速さも、ずいぶん上がったんだ。」\n大輔「次は、どこで使える？ 僕が見てるのは、何画面もまたぐ、家や店のパソコンの用事。予定を入れて、電車を調べて、メールを書く。それを、まとめて声で頼む。」\n沙織「で、その速さ、誰が測ったの？」\n［画面の資料カード］OpenAI の発表「Meet Skydive」（2026年12月14日） 「頼みごとを言い終わる前に、最初の一歩を始めることが多い」（要約） ・画面全体をライブ映像で見続ける ・前は、画面の写真を送っては次を待つ方式 ・見ている前で動き、途中で方向を変えられる"
+    },
+    {
+      "scene_id": 7,
+      "type": "check",
+      "image_asset": "cards/kl069_S07_v1",
+      "round": 1,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "visuals": [
+        {
+          "from_line": 1,
+          "chart": {
+            "kind": "bar",
+            "title": "1つの作業にかかった平均の時間（会社の試験）",
+            "unit": "分",
+            "highlight": 1,
+            "source": "OpenAI の発表「Meet Skydive」（2026年12月14日）",
+            "items": [
+              {
+                "label": "前のパソコン操作",
+                "value": 11
+              },
+              {
+                "label": "スカイダイブ",
+                "value": 2
+              }
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 2,
+          "source_card": {
+            "kind": "blog",
+            "source": "OpenAI の発表「Meet Skydive」（2026年12月14日）",
+            "quote": "正しくできた割合は、前のパソコン操作と同じくらい",
+            "quote_type": "要約",
+            "highlight": "同じくらい",
+            "items": [
+              "測ったのは OpenAI 自身",
+              "パソコン操作の試験（OSWorld 2.1）",
+              "前はおよそ11分、今回はおよそ2分"
+            ]
+          },
+          "reference_index": 0
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "速さは、オープンAI自身が測った。パソコン操作の試験で、1つの作業にかかる時間が、平均でおよそ11分から、およそ2分になった。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "会社が自分で測った数字ね。外の人が測った数字は、私が探した範囲では見つからなかった。それに、正しくできた割合は、前と同じくらい。",
+          "expression": "doubt",
+          "tag": "weakness"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "そう。うまくできる割合が上がったんじゃなくて、速くなった。横で待たされずに、見ていられる速さになった、ということ。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "会社の試験は分かった。じゃあ、ふつうの人の、ふつうの用事では？",
+          "expression": "thinking"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "大輔「速さは、オープンAI自身が測った。パソコン操作の試験で、1つの作業にかかる時間が、平均でおよそ11分から、およそ2分になった。」\n沙織「会社が自分で測った数字ね。外の人が測った数字は、私が探した範囲では見つからなかった。それに、正しくできた割合は、前と同じくらい。」\n大輔「そう。うまくできる割合が上がったんじゃなくて、速くなった。横で待たされずに、見ていられる速さになった、ということ。」\n沙織「会社の試験は分かった。じゃあ、ふつうの人の、ふつうの用事では？」\n［画面のグラフ］OpenAI の発表「Meet Skydive」（2026年12月14日） 1つの作業にかかった平均の時間（会社の試験） ・前のパソコン操作 11分 ・スカイダイブ 2分\n［画面の資料カード］OpenAI の発表「Meet Skydive」（2026年12月14日） 「正しくできた割合は、前のパソコン操作と同じくらい」（要約） ・測ったのは OpenAI 自身 ・パソコン操作の試験（OSWorld 2.1） ・前はおよそ11分、今回はおよそ2分"
+    },
+    {
+      "scene_id": 8,
+      "type": "check",
+      "image_asset": "cards/kl069_S08_v1",
+      "round": 1,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "diary",
+            "source": "日本の投稿者が公開した試用の動画（YouTube、2026年12月15日）",
+            "quote": "今朝アップデートしたら、自分の Pro のプランで対象になっていた",
+            "quote_type": "要約",
+            "highlight": "対象になっていた",
+            "items": [
+              "投稿者: 日本の会社の経営者（月100ドルのプラン）",
+              "日本語の声で、カレンダーに予定を入れる",
+              "入れ間違いを自分で消して、やり直した"
+            ]
+          },
+          "reference_index": 7
+        },
+        {
+          "from_line": 5,
+          "source_card": {
+            "kind": "diary",
+            "source": "日本の投稿者が公開した試用の動画（YouTube、2026年12月15日）",
+            "quote": "品川から新大阪、12時の会議に間に合えばいい。どの電車に乗るべきかブラウザで調べて",
+            "quote_type": "要約",
+            "highlight": "ブラウザで調べて",
+            "items": [
+              "ブラウザを開き、広告を閉じ、日付を選んだ",
+              "8時25分の品川発を選んだ",
+              "理由: 会場が分からないので余裕をみた"
+            ]
+          },
+          "reference_index": 7
+        },
+        {
+          "from_line": 12,
+          "source_card": {
+            "kind": "diary",
+            "source": "日本語で試した別の投稿者の動画（YouTube、2026年12月14日）",
+            "quote": "動画を探して中身を図にし、表計算のソフトにまとめる",
+            "quote_type": "要約",
+            "highlight": "表計算",
+            "items": [
+              "日本語の声で頼んだ",
+              "1回目は図の文字が重なった",
+              "直させて、できた"
+            ]
+          },
+          "reference_index": 8
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "日本の人が、日本語の声で試した動画がある。投稿したのは日本の会社の経営者で、月100ドルのプランで使えた、と話してる。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "カレンダーに、電話の予定と昼休みを入れた。大阪出張の予定も入れた。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "全部、一回でうまくいったの？",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "一回じゃない。予定を入れる途中で操作を間違えて、自分で消してやり直した。「今日じゃなく明日」と頼み直したら、ちゃんと動かした。",
+          "expression": "deflated"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "新幹線は？",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "「品川から新大阪、12時の会議に間に合えばいい。どの電車か調べて」と頼んだ。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そうしたら、インターネットを見るソフト、ブラウザを開いた。広告を閉じて、日付を選んで、8時25分の品川発を選んだ、のね。",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "選んだ理由も、聞いてたわね。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "会場が分からないから、駅からの移動を考えて余裕をみた、と答えた。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "……それくらい、スマホで自分で調べた方が早くない？ 新幹線を一本探すだけなら、慣れた人は、自分の指の方が早い。",
+          "expression": "doubt",
+          "tag": "barrier",
+          "pause": 0.4
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、一つで済む用事は、自分の指でやる。声で頼むのは、予定表とブラウザとメールをまたぐような、長い用事。",
+          "expression": "convinced",
+          "tag": "workaround"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "日本語で試した、別の人の動画もある。動画を探して、中身を図にして、表計算のソフトにまとめるまで、声で頼んでた。1回目は図がはみ出して文字が見にくくて、直させてから、できた。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "……そこは認める。いくつもの画面を手で行き来するより、口で頼んで横で見ている方が、手間は少ない。間違えても、見ていれば、その場で直させられる。",
+          "expression": "convinced",
+          "tag": "turn",
+          "pause": 0.4
+        },
+        {
+          "speaker": "dreamer",
+          "text": "日本語の声で、予定を入れて、ブラウザで調べて答えを出すところまで、公開の動画でもう動いてる。目の前で手が動く形は、もう来てる。",
+          "expression": "convinced",
+          "tag": "hope"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "大輔「日本の人が、日本語の声で試した動画がある。投稿したのは日本の会社の経営者で、月100ドルのプランで使えた、と話してる。」\n大輔「カレンダーに、電話の予定と昼休みを入れた。大阪出張の予定も入れた。」\n沙織「全部、一回でうまくいったの？」\n大輔「一回じゃない。予定を入れる途中で操作を間違えて、自分で消してやり直した。「今日じゃなく明日」と頼み直したら、ちゃんと動かした。」\n沙織「新幹線は？」\n大輔「「品川から新大阪、12時の会議に間に合えばいい。どの電車か調べて」と頼んだ。」\n沙織「そうしたら、インターネットを見るソフト、ブラウザを開いた。広告を閉じて、日付を選んで、8時25分の品川発を選んだ、のね。」\n沙織「選んだ理由も、聞いてたわね。」\n大輔「会場が分からないから、駅からの移動を考えて余裕をみた、と答えた。」\n沙織「……それくらい、スマホで自分で調べた方が早くない？ 新幹線を一本探すだけなら、慣れた人は、自分の指の方が早い。」\n大輔「だったら、一つで済む用事は、自分の指でやる。声で頼むのは、予定表とブラウザとメールをまたぐような、長い用事。」\n大輔「日本語で試した、別の人の動画もある。動画を探して、中身を図にして、表計算のソフトにまとめるまで、声で頼んでた。1回目は図がはみ出して文字が見にくくて、直させてから、できた。」\n沙織「……そこは認める。いくつもの画面を手で行き来するより、口で頼んで横で見ている方が、手間は少ない。間違えても、見ていれば、その場で直させられる。」\n大輔「日本語の声で、予定を入れて、ブラウザで調べて答えを出すところまで、公開の動画でもう動いてる。目の前で手が動く形は、もう来てる。」\n［画面の資料カード］日本の投稿者が公開した試用の動画（YouTube、2026年12月15日） 「今朝アップデートしたら、自分の Pro のプランで対象になっていた」（要約） ・投稿者: 日本の会社の経営者（月100ドルのプラン） ・日本語の声で、カレンダーに予定を入れる ・入れ間違いを自分で消して、やり直した\n［画面の資料カード］日本の投稿者が公開した試用の動画（YouTube、2026年12月15日） 「品川から新大阪、12時の会議に間に合えばいい。どの電車に乗るべきかブラウザで調べて」（要約） ・ブラウザを開き、広告を閉じ、日付を選んだ ・8時25分の品川発を選んだ ・理由: 会場が分からないので余裕をみた\n［画面の資料カード］日本語で試した別の投稿者の動画（YouTube、2026年12月14日） 「動画を探して中身を図にし、表計算のソフトにまとめる」（要約） ・日本語の声で頼んだ ・1回目は図の文字が重なった ・直させて、できた"
+    },
+    {
+      "scene_id": 9,
+      "type": "paper",
+      "round": 2,
+      "round_title": "話している間に、裏で用事が進む？",
+      "bgm_role": "main",
+      "ken_burns": "gentle_zoom",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 4,
+          "source_card": {
+            "kind": "press",
+            "source": "Meta 日本「Muse を日本で提供開始」（2026年10月23日）",
+            "quote": "高度な音声モード等の日本での提供状況は、別途案内する",
+            "quote_type": "要約",
+            "highlight": "別途案内",
+            "items": [
+              "Muse は日本で10月23日から",
+              "スマホ・Web で使える。基本の機能は無料"
+            ]
+          },
+          "reference_index": 5
+        },
+        {
+          "from_line": 5,
+          "scene_image": true
+        }
+      ],
+      "image_prompt": "A person's hand (only the hand and wrist, seen from behind the shoulder, no face) holds a smartphone on a tree-lined park path in the late afternoon. The phone screen shows a generic voice-call screen: a round soft-colored abstract avatar circle and a green phone-call icon, with a gentle sound-wave line. Above the phone, three small translucent floating task cards drift upward like quiet background work (a map pin card, a checklist card, an image card), with no readable text. No brand logos. Warm, calm illustration style.",
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "二つ目、メタのミューズは、やり方が逆。自分のパソコンは動かさない。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "ミューズは、使う人ごとに、ネットの向こうに、AI専用のコンピュータを持っていて、そこで動く。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "声の会話では、電話のように話しかけると、話している間に、頼んだ用事を裏で進める。メタが挙げる例は、散歩中や、手がふさがっているときに頼むこと。旅行の計画を立てる、という例もある。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ミューズ自体は、日本でも10月から使える。基本の機能は無料。ただ、そのときの日本向けの発表では、声の会話の日本での提供は、別に知らせる、のまま。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "メタの例のその先で、僕が期待してるのは、店や会社の仕事。お客さんの相手をしながら、手を止めずに、来月の仕入れの候補を調べておいて、と頼む。",
+          "expression": "excited",
+          "tag": "use_case"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "でも、日本では、声の会話について、メタの正式な発表がまだ無い。",
+          "expression": "doubt",
+          "tag": "barrier"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "沙織「二つ目、メタのミューズは、やり方が逆。自分のパソコンは動かさない。」\n大輔「ミューズは、使う人ごとに、ネットの向こうに、AI専用のコンピュータを持っていて、そこで動く。」\n大輔「声の会話では、電話のように話しかけると、話している間に、頼んだ用事を裏で進める。メタが挙げる例は、散歩中や、手がふさがっているときに頼むこと。旅行の計画を立てる、という例もある。」\n沙織「ミューズ自体は、日本でも10月から使える。基本の機能は無料。ただ、そのときの日本向けの発表では、声の会話の日本での提供は、別に知らせる、のまま。」\n大輔「メタの例のその先で、僕が期待してるのは、店や会社の仕事。お客さんの相手をしながら、手を止めずに、来月の仕入れの候補を調べておいて、と頼む。」\n沙織「でも、日本では、声の会話について、メタの正式な発表がまだ無い。」\n［画面の資料カード］Meta 日本「Muse を日本で提供開始」（2026年10月23日） 「高度な音声モード等の日本での提供状況は、別途案内する」（要約） ・Muse は日本で10月23日から ・スマホ・Web で使える。基本の機能は無料"
+    },
+    {
+      "scene_id": 10,
+      "type": "check",
+      "image_asset": "cards/kl069_S10_v1",
+      "round": 2,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "news",
+            "source": "ギズモード・ジャパンの記事（2026年12月14日）",
+            "quote": "12月13日の夕方ごろから、日本の一部の利用者に電話のマークが出たという報告",
+            "quote_type": "要約",
+            "highlight": "日本の一部の利用者",
+            "items": [
+              "記事の筆者のアプリには、まだ出ていない"
+            ]
+          },
+          "reference_index": 6
+        },
+        {
+          "from_line": 2,
+          "source_card": {
+            "kind": "diary",
+            "source": "試した人の記事（note、2026年12月13日）",
+            "quote": "日本のアカウントで、日本語の通話ができた",
+            "quote_type": "要約",
+            "highlight": "日本語の通話",
+            "items": [
+              "日本語で選べる声は4種類",
+              "会話中の答えは文字ほど良くない（筆者の感想）"
+            ]
+          },
+          "reference_index": 9
+        },
+        {
+          "from_line": 4,
+          "source_card": {
+            "kind": "diary",
+            "source": "日本語の声で試した投稿者の動画（YouTube、2026年12月14日）",
+            "quote": "会話を続けている間に、画像・動画・小さなアプリの作成が進み、終わると順に出てきた",
+            "quote_type": "要約",
+            "highlight": "会話を続けている間に",
+            "items": [
+              "日本語の声で頼んだ",
+              "どこの国のアカウントかは言っていない"
+            ]
+          },
+          "reference_index": 10
+        },
+        {
+          "from_line": 6,
+          "source_card": {
+            "kind": "press",
+            "source": "Meta 日本「Muse を日本で提供開始」（2026年10月23日）",
+            "quote": "メールの送信や商品の購入など、重要な操作の前に本人に確認する",
+            "quote_type": "要約",
+            "highlight": "本人に確認",
+            "items": [
+              "使う人ごとの専用のコンピュータで動く",
+              "パスワードや支払い方法は Muse から見えない"
+            ]
+          },
+          "reference_index": 5
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "報道では、12月13日の夕方ごろから、日本の一部の人のアプリに、電話のマークが出始めた。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "試した人の記事では、日本語で会話ができて、日本語で選べる声は4種類。ただ、書いた人は、会話中の答えは、文字でやりとりするときほど良くない、と感じたそうよ。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それに、日本語で話しながら、裏で調べ物や予約が済んだ、という例は、私が集めた範囲では見つからなかった。",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "裏で進んだ例なら、ある。日本語の声で話しながら、絵や短い動画を作らせて、小さなアプリまで作らせた動画。話を続けている間に進んで、終わると順に出てきた。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "その動画は、どこの国のアカウントか、言っていないのよね。だから、日本で同じように動く、とまでは言えない。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だったら、日本では、電話のマークが出た人から、まず軽い用事で試す。大事な操作は、ミューズが先に本人に確かめる、とメタは書いてる。メールを送る、物を買う、の前に。",
+          "expression": "convinced",
+          "tag": "workaround"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "そこは安心できる作りね。勝手に送ったり、買ったりはしない。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "日本でも、日本語で電話がつながり始めた。話している間に裏で作業が進む形は、日本語の声の動画で、もう動いてる。",
+          "expression": "convinced",
+          "tag": "hope"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "大輔「報道では、12月13日の夕方ごろから、日本の一部の人のアプリに、電話のマークが出始めた。」\n沙織「試した人の記事では、日本語で会話ができて、日本語で選べる声は4種類。ただ、書いた人は、会話中の答えは、文字でやりとりするときほど良くない、と感じたそうよ。」\n沙織「それに、日本語で話しながら、裏で調べ物や予約が済んだ、という例は、私が集めた範囲では見つからなかった。」\n大輔「裏で進んだ例なら、ある。日本語の声で話しながら、絵や短い動画を作らせて、小さなアプリまで作らせた動画。話を続けている間に進んで、終わると順に出てきた。」\n沙織「その動画は、どこの国のアカウントか、言っていないのよね。だから、日本で同じように動く、とまでは言えない。」\n大輔「だったら、日本では、電話のマークが出た人から、まず軽い用事で試す。大事な操作は、ミューズが先に本人に確かめる、とメタは書いてる。メールを送る、物を買う、の前に。」\n沙織「そこは安心できる作りね。勝手に送ったり、買ったりはしない。」\n大輔「日本でも、日本語で電話がつながり始めた。話している間に裏で作業が進む形は、日本語の声の動画で、もう動いてる。」\n［画面の資料カード］ギズモード・ジャパンの記事（2026年12月14日） 「12月13日の夕方ごろから、日本の一部の利用者に電話のマークが出たという報告」（要約） ・記事の筆者のアプリには、まだ出ていない\n［画面の資料カード］試した人の記事（note、2026年12月13日） 「日本のアカウントで、日本語の通話ができた」（要約） ・日本語で選べる声は4種類 ・会話中の答えは文字ほど良くない（筆者の感想）\n［画面の資料カード］日本語の声で試した投稿者の動画（YouTube、2026年12月14日） 「会話を続けている間に、画像・動画・小さなアプリの作成が進み、終わると順に出てきた」（要約） ・日本語の声で頼んだ ・どこの国のアカウントかは言っていない\n［画面の資料カード］Meta 日本「Muse を日本で提供開始」（2026年10月23日） 「メールの送信や商品の購入など、重要な操作の前に本人に確認する」（要約） ・使う人ごとの専用のコンピュータで動く ・パスワードや支払い方法は Muse から見えない"
+    },
+    {
+      "scene_id": 11,
+      "type": "paper",
+      "round": 3,
+      "round_title": "どこを押すか、声で教えてもらえる？",
+      "bgm_role": "main",
+      "ken_burns": "gentle_zoom",
+      "shows_product": true,
+      "badge_text": "イメージ図（実物と異なる場合があります）",
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 3,
+          "source_card": {
+            "kind": "blog",
+            "source": "OpenAI の発表「Meet Skydive」（2026年12月14日）",
+            "quote": "写真編集ソフトのレイヤーマスクの使い方を教えて、と頼むと、画面のどこを押せばいいかを丸で囲む",
+            "quote_type": "要約",
+            "highlight": "丸で囲む",
+            "items": [
+              "代わりに押すだけでなく、教える使い方",
+              "OpenAI の発表にある例"
+            ]
+          },
+          "reference_index": 0
+        },
+        {
+          "from_line": 5,
+          "scene_image": true
+        }
+      ],
+      "image_prompt": "Close-up of a laptop screen on an office desk showing a generic photo-editing application with layers panel and tool buttons. A bright hand-drawn-style yellow circle and a curved arrow are drawn over one small button in the layers panel, as if someone is showing where to click. A small round sound-wave indicator at the bottom of the screen. No brand logos, no readable text, no people. Clean, friendly illustration style.",
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "最後は、代わりにやってもらうんじゃなくて、教えてもらう使い方。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "パソコンで「これ、どこを押すんだっけ」と、人に聞くしかない場面ね。",
+          "expression": "amused"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "オープンAIの発表に、例がある。写真を直すソフトの使い方を教えて、と頼むと、画面のどこを押せばいいか、丸で囲んで示す。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "発表の例のその先で、僕が期待してるのは、職場。新しく入った人が、会計のソフトの使い方を、声で聞きながら覚える。教える側の手が空く。",
+          "expression": "excited",
+          "tag": "use_case"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "本物なら、私も使いたい。新しい統計のソフトを覚えるとき、説明書を探すより、画面に丸を描いてもらう方が早い。だから、誰が使えるのかを確かめたい。",
+          "expression": "thinking",
+          "tag": "skeptic_wish"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "日本語で頼んで、画面に絵や文字を描かせた、試した人の記事もある。",
+          "expression": "neutral"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "大輔「最後は、代わりにやってもらうんじゃなくて、教えてもらう使い方。」\n沙織「パソコンで「これ、どこを押すんだっけ」と、人に聞くしかない場面ね。」\n大輔「オープンAIの発表に、例がある。写真を直すソフトの使い方を教えて、と頼むと、画面のどこを押せばいいか、丸で囲んで示す。」\n大輔「発表の例のその先で、僕が期待してるのは、職場。新しく入った人が、会計のソフトの使い方を、声で聞きながら覚える。教える側の手が空く。」\n沙織「本物なら、私も使いたい。新しい統計のソフトを覚えるとき、説明書を探すより、画面に丸を描いてもらう方が早い。だから、誰が使えるのかを確かめたい。」\n大輔「日本語で頼んで、画面に絵や文字を描かせた、試した人の記事もある。」\n［画面の資料カード］OpenAI の発表「Meet Skydive」（2026年12月14日） 「写真編集ソフトのレイヤーマスクの使い方を教えて、と頼むと、画面のどこを押せばいいかを丸で囲む」（要約） ・代わりに押すだけでなく、教える使い方 ・OpenAI の発表にある例"
+    },
+    {
+      "scene_id": 12,
+      "type": "check",
+      "image_asset": "cards/kl069_S12_v1",
+      "round": 3,
+      "bgm_role": "main",
+      "ken_burns": "static",
+      "visuals": [
+        {
+          "from_line": 1,
+          "source_card": {
+            "kind": "docs",
+            "source": "OpenAI のヘルプ「Using Skydive on your Mac」",
+            "quote": "Skydive は macOS 26 以降のマックで、Pro と Business Premium で使える",
+            "quote_type": "要約",
+            "highlight": "マック",
+            "items": [
+              "Pro と会社向けの Business Premium",
+              "Plus は対象外"
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 3,
+          "source_card": {
+            "kind": "docs",
+            "source": "OpenAI のヘルプ「Using Skydive on your Mac」",
+            "quote": "聞いているだけの時間も、利用の枠を使う",
+            "quote_type": "要約",
+            "highlight": "聞いているだけ",
+            "items": [
+              "枠の半分で、続けるか確認する"
+            ]
+          },
+          "reference_index": 1
+        },
+        {
+          "from_line": 5,
+          "source_card": {
+            "kind": "blog",
+            "source": "OpenAI の発表「Meet Skydive」（2026年12月14日）",
+            "quote": "メッセージの送信やファイルの完全な削除などの前に、数秒止まる",
+            "quote_type": "要約",
+            "highlight": "数秒止まる",
+            "items": [
+              "マウスを動かせば、いつでも人が優先",
+              "画面の映像と声は残さない",
+              "話した内容の文字の記録は残ることがある"
+            ]
+          },
+          "reference_index": 0
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "ただ、使える人が狭い。スカイダイブは、今はマックだけ。しかも、月100ドル、日本円で1万数千円からの、プロという高いプランか、会社向けの上のプランの人だけ。",
+          "expression": "doubt",
+          "tag": "barrier"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "ウィンドウズのパソコンにも、近く出す、とは書いてある。ただ、日付は無い。",
+          "expression": "thinking",
+          "display": "Windows（ウィンドウズ）のパソコンにも、近く出す、とは書いてある。ただ、日付は無い。"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "時間にも上限がある。一番安いプロで目いっぱい使って、週に5時間くらいが目安。話を聞いているだけの時間も数える。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "新幹線を調べた動画の投稿者も、1日にすると40分くらいの計算だ、と話してた。役に立つかは、もっと使ってみないと分からない、とも。",
+          "expression": "deflated"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それに、画面を丸ごとAIに見せることになる。中身は残るの？",
+          "expression": "doubt"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "会社は、画面の映像と声は残さない、と書いてる。ただ、気になる頼みごとがあったときは、話した中身の文字の記録が残ることがある。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だから、教わる使い方が、一番の入口になる。押すのは自分だから、間違っても自分で止められる。代わりに動かすときも、メッセージを送る前や、ファイルを完全に消す前は、数秒止まる。マウスを動かせば、すぐ人に戻る。",
+          "expression": "convinced",
+          "tag": "workaround"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "条件が合う人なら、操作に迷ったときの、いい聞き先になる。そこは期待できる。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "押す場所を丸で教えて、頼めばそのまま押す。「どこを押すんだっけ」に、声で答える道具が、もう出てる。",
+          "expression": "convinced",
+          "tag": "hope"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "沙織「ただ、使える人が狭い。スカイダイブは、今はマックだけ。しかも、月100ドル、日本円で1万数千円からの、プロという高いプランか、会社向けの上のプランの人だけ。」\n大輔「ウィンドウズのパソコンにも、近く出す、とは書いてある。ただ、日付は無い。」\n沙織「時間にも上限がある。一番安いプロで目いっぱい使って、週に5時間くらいが目安。話を聞いているだけの時間も数える。」\n大輔「新幹線を調べた動画の投稿者も、1日にすると40分くらいの計算だ、と話してた。役に立つかは、もっと使ってみないと分からない、とも。」\n沙織「それに、画面を丸ごとAIに見せることになる。中身は残るの？」\n大輔「会社は、画面の映像と声は残さない、と書いてる。ただ、気になる頼みごとがあったときは、話した中身の文字の記録が残ることがある。」\n大輔「だから、教わる使い方が、一番の入口になる。押すのは自分だから、間違っても自分で止められる。代わりに動かすときも、メッセージを送る前や、ファイルを完全に消す前は、数秒止まる。マウスを動かせば、すぐ人に戻る。」\n沙織「条件が合う人なら、操作に迷ったときの、いい聞き先になる。そこは期待できる。」\n大輔「押す場所を丸で教えて、頼めばそのまま押す。「どこを押すんだっけ」に、声で答える道具が、もう出てる。」\n［画面の資料カード］OpenAI のヘルプ「Using Skydive on your Mac」 「Skydive は macOS 26 以降のマックで、Pro と Business Premium で使える」（要約） ・Pro と会社向けの Business Premium ・Plus は対象外\n［画面の資料カード］OpenAI のヘルプ「Using Skydive on your Mac」 「聞いているだけの時間も、利用の枠を使う」（要約） ・枠の半分で、続けるか確認する\n［画面の資料カード］OpenAI の発表「Meet Skydive」（2026年12月14日） 「メッセージの送信やファイルの完全な削除などの前に、数秒止まる」（要約） ・マウスを動かせば、いつでも人が優先 ・画面の映像と声は残さない ・話した内容の文字の記録は残ることがある"
+    },
+    {
+      "scene_id": 13,
+      "type": "verdict",
+      "bgm_role": "outro",
+      "image_asset": "base_cafe",
+      "ken_burns": "zoom_out",
+      "verdict_from_line": 11,
+      "visuals": [
+        {
+          "from_line": 1,
+          "scene_image": true
+        },
+        {
+          "from_line": 2,
+          "recap_card": {
+            "title": "三つの形の答え合わせ",
+            "items": [
+              "目の前で動く: 日本語の声で予定と調べ物まで",
+              "裏で進む: 日本でも電話がつながり始めた",
+              "教えてもらう: 押す場所を丸で示す",
+              "今は: マックで月100ドルからの人だけ"
+            ]
+          }
+        },
+        {
+          "from_line": 4,
+          "recap_card": {
+            "title": "予想からの変化",
+            "badge": "予想",
+            "items": [
+              "大輔「声で頼めば済む」→ 言い過ぎ",
+              "沙織「まだ来ていない」→ 外れ",
+              "当たり: 横で見ながら使う段階"
+            ]
+          }
+        },
+        {
+          "from_line": 7,
+          "recap_card": {
+            "title": "札を付ける使い方",
+            "badge": "札の対象",
+            "items": [
+              "何を: 予定・調べ物・下書きの用事",
+              "どう: 声で頼んで、横で見ながら",
+              "誰が: ふつうのパソコンを持つ人に",
+              "いつ: 届くのはいつか"
+            ]
+          }
+        },
+        {
+          "from_line": 11,
+          "scene_image": true
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "skeptic",
+          "text": "今日の答え合わせ。目の前で手が動く形は、日本語の声で、予定入れと調べ物まで動いた。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "話しながら裏で進む形は、日本でも電話がつながり始めた。押す場所を教える形も、もう出てる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "だから問いの答え。話すだけでパソコンの用事が済む時代は、もう来てる。ただし今は、限られた人が、横で見ながら使う段階。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私は、まだ来ていない、と言った。そこは外れた。ただ、横で見ながら、というところは当たり。",
+          "expression": "amused",
+          "tag": "vs_prediction"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕は、声で頼めば済む、と言った。そこは言い過ぎ。やり直しもあったし、使える人も時間も限られてる。",
+          "expression": "deflated",
+          "tag": "vs_prediction"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "オープンAIは、考えるのと同じ速さで使える、と言ってる。でも、速さは会社が測った数字だけ。判定するのは、その先の使い方。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "札を付けるのは、この使い方。予定を入れる、調べる、下書きを書く。そういうパソコンの用事を、声で頼んで、横で見ながら済ませる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "この使い方が、マックや高いプランの人だけでなく、ふつうのパソコンを持つ人に届くのは、いつか。",
+          "expression": "thinking"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "僕の札は、もうすぐ来る。ウィンドウズにも近く出す、と会社が書いてるし、パソコンやブラウザを操作するAIは、ほかの会社のものが日本でももう出てるから。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "私も、もうすぐ来る。理由は別で、止める仕組みがそろってるから。送る前や消す前に止まって、マウスを動かせば人に戻る。これなら、任せきりにせずに使い始められる。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "この札は、今日明日ではないけど、1年ほどのうちには来そう、という意味。これは二人の見立てで、発表に時期は書いてない。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "今日の持ち帰り。一つで済む用事は、自分の指で。何画面もまたぐ用事は、声で頼んで横で見る。その使い方が、もう始まってる。",
+          "expression": "convinced",
+          "tag": "takeaway"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "これは、12月16日時点の、二人の見立て。",
+          "expression": "neutral"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "沙織「今日の答え合わせ。目の前で手が動く形は、日本語の声で、予定入れと調べ物まで動いた。」\n大輔「話しながら裏で進む形は、日本でも電話がつながり始めた。押す場所を教える形も、もう出てる。」\n大輔「だから問いの答え。話すだけでパソコンの用事が済む時代は、もう来てる。ただし今は、限られた人が、横で見ながら使う段階。」\n沙織「私は、まだ来ていない、と言った。そこは外れた。ただ、横で見ながら、というところは当たり。」\n大輔「僕は、声で頼めば済む、と言った。そこは言い過ぎ。やり直しもあったし、使える人も時間も限られてる。」\n沙織「オープンAIは、考えるのと同じ速さで使える、と言ってる。でも、速さは会社が測った数字だけ。判定するのは、その先の使い方。」\n大輔「札を付けるのは、この使い方。予定を入れる、調べる、下書きを書く。そういうパソコンの用事を、声で頼んで、横で見ながら済ませる。」\n沙織「この使い方が、マックや高いプランの人だけでなく、ふつうのパソコンを持つ人に届くのは、いつか。」\n大輔「僕の札は、もうすぐ来る。ウィンドウズにも近く出す、と会社が書いてるし、パソコンやブラウザを操作するAIは、ほかの会社のものが日本でももう出てるから。」\n沙織「私も、もうすぐ来る。理由は別で、止める仕組みがそろってるから。送る前や消す前に止まって、マウスを動かせば人に戻る。これなら、任せきりにせずに使い始められる。」\n沙織「この札は、今日明日ではないけど、1年ほどのうちには来そう、という意味。これは二人の見立てで、発表に時期は書いてない。」\n大輔「今日の持ち帰り。一つで済む用事は、自分の指で。何画面もまたぐ用事は、声で頼んで横で見る。その使い方が、もう始まってる。」\n沙織「これは、12月16日時点の、二人の見立て。」\n［画面のまとめカード（ふりかえり）］三つの形の答え合わせ ・目の前で動く: 日本語の声で予定と調べ物まで ・裏で進む: 日本でも電話がつながり始めた ・教えてもらう: 押す場所を丸で示す ・今は: マックで月100ドルからの人だけ\n［画面のまとめカード（予想）］予想からの変化 ・大輔「声で頼めば済む」→ 言い過ぎ ・沙織「まだ来ていない」→ 外れ ・当たり: 横で見ながら使う段階\n［画面のまとめカード（札の対象）］札を付ける使い方 ・何を: 予定・調べ物・下書きの用事 ・どう: 声で頼んで、横で見ながら ・誰が: ふつうのパソコンを持つ人に ・いつ: 届くのはいつか"
+    },
+    {
+      "scene_id": 14,
+      "type": "closing",
+      "bgm_role": "outro",
+      "image_asset": "base_cafe_b",
+      "ken_burns": "zoom_out",
+      "visuals": [
+        {
+          "from_line": 1,
+          "step_card": {
+            "title": "今日の一歩",
+            "badge": "次の一歩",
+            "items": [
+              "手持ちのスマホかパソコンの声の機能で",
+              "用事を一つ、声で頼んでみる",
+              "Muse を入れている人は、電話マークを見てみる"
+            ]
+          }
+        },
+        {
+          "from_line": 5,
+          "image_asset": "base_cafe_b"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "dreamer",
+          "text": "今日の一歩。手持ちのスマホかパソコンの、声の機能で、用事を一つ、声で頼んでみる。予定を一つ入れる、でもいい。",
+          "expression": "excited",
+          "tag": "next_step"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ミューズを入れている人は、画面の右上に、電話のマークが出ているか見てみて。出ていれば、声の会話を試せる。",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "声で頼むのに慣れておけば、パソコンを代わりに動かすAIが手元に来たとき、すぐ使える。",
+          "expression": "excited"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "ウィンドウズに来たときと、外の人が測った数字が出たときに、また確かめよう。",
+          "expression": "amused"
+        },
+        {
+          "speaker": "dreamer",
+          "text": "次はどんな研究が、誰かの幸せな未来を運んでくるのか。",
+          "expression": "convinced"
+        },
+        {
+          "speaker": "skeptic",
+          "text": "それが本物かどうか、また一緒に確かめましょう。元の発表は概要欄に載せています。チャンネル登録して、待っていてください。",
+          "expression": "neutral"
+        }
+      ],
+      "narrator": "dialogue",
+      "narration": "大輔「今日の一歩。手持ちのスマホかパソコンの、声の機能で、用事を一つ、声で頼んでみる。予定を一つ入れる、でもいい。」\n沙織「ミューズを入れている人は、画面の右上に、電話のマークが出ているか見てみて。出ていれば、声の会話を試せる。」\n大輔「声で頼むのに慣れておけば、パソコンを代わりに動かすAIが手元に来たとき、すぐ使える。」\n沙織「ウィンドウズに来たときと、外の人が測った数字が出たときに、また確かめよう。」\n大輔「次はどんな研究が、誰かの幸せな未来を運んでくるのか。」\n沙織「それが本物かどうか、また一緒に確かめましょう。元の発表は概要欄に載せています。チャンネル登録して、待っていてください。」\n［画面のまとめカード（次の一歩）］今日の一歩 ・手持ちのスマホかパソコンの声の機能で ・用事を一つ、声で頼んでみる ・Muse を入れている人は、電話マークを見てみる"
+    }
+  ],
+  "shorts": [
+    {
+      "shorts_id": 1,
+      "scenes": [
+        {
+          "narrator": "dreamer",
+          "narration": "声だけでパソコンが動く",
+          "expression": "excited",
+          "scene_id": 6,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        },
+        {
+          "narrator": "dreamer",
+          "narration": "「大阪出張、どの新幹線？」と日本語の声で聞くと、AIがブラウザを開いて、調べて答えを出した。",
+          "expression": "excited",
+          "scene_id": 6,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        },
+        {
+          "narrator": "skeptic",
+          "narration": "でも、使えるのは今、マックで、月100ドルからの高いプランの人だけ。",
+          "expression": "doubt",
+          "scene_id": 11,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        },
+        {
+          "narrator": "dreamer",
+          "narration": "押す場所を、画面に丸で描いて教える使い方もある。",
+          "expression": "convinced",
+          "scene_id": 11,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        },
+        {
+          "narrator": "skeptic",
+          "narration": "話すだけで用事が済む時代、もう来てる？ 判定は本編で。",
+          "expression": "thinking",
+          "scene_id": 9,
+          "badge_text": "イメージ図（実物と異なる場合があります）"
+        }
+      ]
+    }
+  ]
+}
