@@ -612,6 +612,19 @@
         "status": "pass",
         "consecutive_fails": 0
       }
+    },
+    "image_qa": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "image_qa",
+        "case": "kl069",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-12-16 13:26:33",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
     }
   }
 }
