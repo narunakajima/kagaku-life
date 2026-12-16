@@ -61,6 +61,7 @@
 | Google Drive格納 | `kl_finalize.py` |
 | 動画生成 | `kl_video_gen.py` |
 | Freesoundダウンロード（KL専用、2026-10-06〜） | `kl_freesound_download.py`（LW共有の `$HOME/lamp-whisper/freesound_download.py` は使わない） |
+| Openverseダウンロード（併用、2026-12-16〜） | `kl_openverse_download.py` |
 
 ---
 
@@ -1662,6 +1663,7 @@ kl002-BGM-outro）。旧形式向きの曲（ピアノのバラード・泣き�
      探し直すときは `--role main` を付ける。下限を満たす候補が無いと30秒以上に緩めて探し直し「短い曲」と表示する
    - score 順の1位が良い曲とは限らないので `--count 2〜3` で複数取る。候補だけ見るなら `--list 10`
    - 0件・候補不足なら `--round 1` で次のページへ進むか、語を変える
+   - Freesoundで候補不足なら併用可。`python3 kl_openverse_download.py "<Q>" "$HOME/Desktop/kagaku-life/BGM/" --role main --count 2 --library "$HOME/kagaku-life/bgm_library.json"`。ライセンスは未検証なので出典ページで確認、確認できない曲は使わない
 3. 新規ダウンロード分を `kl_bgm_qa.py --dir` でボーカル混入チェックする（3回の多数決。1回でも「あり」なら不合格）。
    **判定が割れた曲**は、表示された時刻の前後5秒を聴いて確かめるか、`--model gemini-pro-latest` で取り直す
    （flash はソロピアノに「男性ボーカル」と答えるなど、判定が割れやすい。pro は実測で6曲×3回すべて一致した）。
@@ -1677,7 +1679,7 @@ kl002-BGM-outro）。旧形式向きの曲（ピアノのバラード・泣き�
    - 新規曲の場合: `kl_bgm_library.py --add --episode kl{NNN} --role {role} --file {path} --stem {name}
      --bpm {BPM} --mood {bright,playful 等} --instruments {synth,lofi-beat 等} --has-beat yes --era dialogue`
      （Google Driveへ移動・`bgm_sources`に記録・ライブラリに新規追加。`duration` は自動で実測。ファイル名から
-     FreesoundのIDが分からないときは `--source-id {ID}`）
+     FreesoundのIDが分からないときは `--source-id {ID}`）。**Openverse曲は `--license-verified-by {名前} --license-verified-on {YYYY-MM-DD}` が必須**（無いと登録が止まる）
    - 既存ライブラリ曲を採用した場合: `kl_bgm_library.py --use-library --episode kl{NNN} --role {role} --stem {library_id}`
      （ダウンロード・移動不要、`bgm_sources`に既存パスを記録・`used_in`を更新）
 8. CC BYライセンス曲があれば `kl_inject_bgm_credit.py --episode kl{NNN} --credit-file {path}`
