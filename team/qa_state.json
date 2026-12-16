@@ -625,6 +625,29 @@
         "status": "pass",
         "consecutive_fails": 0
       }
+    },
+    "tts": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "tts",
+        "case": "kl069",
+        "fails": [],
+        "warns": [
+          "参考: S07_L06.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）",
+          "参考: S10_L04.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）",
+          "参考: S12_L02.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）"
+        ],
+        "limit": 3,
+        "at": "2026-12-16 13:59:03",
+        "status": "pass",
+        "consecutive_fails": 0
+      },
+      "resets": [
+        {
+          "reason": "S13_L08 の『札』の誤読（漢字は差・方・番、ひらがなは普段）が読ませ方を変えても直らないため、語を言い換えて再生成する。編集長判断 2026-12-16",
+          "at": "2026-12-16 13:57:20"
+        }
+      ]
     }
   }
 }

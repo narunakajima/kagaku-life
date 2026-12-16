@@ -1203,3 +1203,6 @@
 {"ts": "2026-12-16T13:29:55+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl069", "step": "6.7", "result": "ok", "retries": 0, "note": "54枚確認。S13の札とまとめのカードの重なりと、S07グラフの単位（分→分ほど）を直す。作り直し画像なし"}
 {"ts": "2026-12-16T13:54:47+09:00", "kind": "call", "agent": "kl-manager", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
 {"ts": "2026-12-16T13:54:53+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl069", "step": "8", "result": "ok", "retries": 0, "note": "TTS上限停止の判断: S13_L08の『札』誤読は言い換えで解消。『判定するのは、この使い方。…』に変更、S13差分レビュー後にtts reset。L07『付ける→尽きる』はWhisperのみで音素は一致のため誤読とせず耳確認"}
+{"ts": "2026-12-16T13:55:53+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-16T13:57:12+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-16T13:57:20+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl069", "step": "8", "result": "ok", "retries": 0, "note": "S13再チェック2回（TTS誤読の言い換え）: 目的の2件は直った。新しい直す2件は既に許容済みの2件と同じ"}
