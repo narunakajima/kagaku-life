@@ -11,7 +11,7 @@
   "topic_pattern": "ai_capability",
   "intro_card": false,
   "episode_title": "話すだけでパソコンの用事が済む時代は、もう来ているのか",
-  "youtube_title": "ChatGPTのSkydive、話すだけでパソコンの用事は済む？（12月時点）",
+  "youtube_title": "「どこを押すんだっけ」に声で答えるAI。ChatGPT Skydiveの現在地（12月時点）",
   "entry_question": "話すだけでパソコンの用事が済む時代は、もう来ているのか",
   "claim_verdict": {
     "dreamer": "soon",
@@ -25,8 +25,8 @@
     "声だけでパソコンが動く",
     "新幹線もブラウザで調べた"
   ],
-  "thumbnail_prompt": "A bright, warm home desk in Japan, continuous across the whole frame with no panels or borders. The top 45% of the frame is only a softly blurred room with a window and plants. In the center band, a silver laptop computer stands open; on its screen a large glowing white mouse pointer moves on its own with a motion trail across a generic calendar and web browser, and a round glowing sound-wave indicator shows it is listening to a voice. No hands on the keyboard. No brand logos, no readable text, no people. Clean illustration style, high contrast in the center.",
-  "thumbnail_headline": "話すだけで\nパソコンが動く？",
+  "thumbnail_prompt": "A bright, warm home desk in Japan, continuous across the whole frame with no panels or borders. The top 45% of the frame is only a softly blurred room with a window and plants. In the center band, a silver laptop computer stands open; on its screen a large glowing white mouse pointer moves on its own with a motion trail across a generic calendar and web browser, and a round glowing sound-wave indicator shows it is listening to a voice. No hands on the keyboard. No brand logos, no readable text, no people. Clean illustration style, high contrast in the center. On the laptop screen, one button is circled by a bold hand-drawn yellow highlight ring (a marker-style circle around the button, clearly a highlight, not a check mark or grade symbol), near where the pointer is heading.",
+  "thumbnail_headline": "どこを押す？\nAIが丸で教える",
   "thumbnail_exprs": {
     "dreamer": "excited",
     "skeptic": "doubt"
@@ -273,6 +273,11 @@
       "badge_text": "イメージ図（実物と異なる場合があります）",
       "lines": [
         {
+          "speaker": "dreamer",
+          "text": "早さだけじゃない。押す所を聞けば、AIが画面に丸を付ける。",
+          "expression": "excited"
+        },
+        {
           "speaker": "skeptic",
           "text": "話すだけでパソコンの用事が済む時代、もう来てる？",
           "expression": "thinking",
@@ -280,7 +285,7 @@
         }
       ],
       "narrator": "dialogue",
-      "narration": "沙織「話すだけでパソコンの用事が済む時代、もう来てる？」"
+      "narration": "大輔「早さだけじゃない。押す所を聞けば、AIが画面に丸を付ける。」\n沙織「話すだけでパソコンの用事が済む時代、もう来てる？」"
     },
     {
       "scene_id": 5,
@@ -381,9 +386,9 @@
         },
         {
           "speaker": "skeptic",
-          "text": "二つ目は、インスタグラムの会社、メタの、ミューズというAI。電話のように話しかけると、話している間に、頼んだ用事を裏で進める、とメタは言ってる。",
+          "text": "二つ目は、インスタグラムの会社、メタの、ミューズというAI。こっちは画面を動かすんじゃなく、スマホやパソコンから電話のように話しかけると、話している間に、頼んだ用事を裏で進める、とメタは言ってる。",
           "expression": "neutral",
-          "display": "二つ目は、インスタグラムの会社、Meta（メタ）の、Muse（ミューズ）というAI。電話のように話しかけると、話している間に、頼んだ用事を裏で進める、とMetaは言ってる。"
+          "display": "二つ目は、インスタグラムの会社、Meta（メタ）の、Muse（ミューズ）というAI。こっちは画面を動かすんじゃなく、スマホやパソコンから電話のように話しかけると、話している間に、頼んだ用事を裏で進める、とMetaは言ってる。"
         },
         {
           "speaker": "dreamer",
@@ -409,7 +414,7 @@
         }
       ],
       "narrator": "dialogue",
-      "narration": "大輔「今日は、声で頼むと動くAIの話。二つの会社の発表を持ってきた。」\n沙織「一つ目は、チャットGPTの会社、オープンAI。12月14日に、スカイダイブという機能を始めた。」\n大輔「声で頼むと、AIがパソコンの画面を見ながら、マウスとキーボードを代わりに動かす。」\n沙織「二つ目は、インスタグラムの会社、メタの、ミューズというAI。電話のように話しかけると、話している間に、頼んだ用事を裏で進める、とメタは言ってる。」\n大輔「材料は、オープンAIとメタの発表と報道、それに、試した人が公開した動画や記事。最後に、いつ来そうかを、画面の4つの札で判定する。」\n沙織「今日の問い。話すだけでパソコンの用事が済む時代は、もう来ているのか。」\n大輔「僕は、もう来てる、と見る。予定を入れる、調べ物をする、メールの下書きを書く。こういうパソコンの用事は、声で頼めば済む。」\n沙織「私は、まだ来ていない、と見る。来ているのは、限られた人が横で見張りながら試すところまで。AIが間違えたら、結局、自分の手で直すことになるから。」\n［画面の資料カード］OpenAI の発表「Meet Skydive」（2026年12月14日） 「画面全体をライブ映像で送り続け、AIが画面を見続けられるようにする」（要約） ・ChatGPT のマック用アプリの新しい機能 ・声か文字で頼むと、マウスとキーボードを動かす ・人がマウスを動かせば、いつでも人が優先\n［画面の資料カード］Meta の発表「Give Your Muse a Voice」（2026年11月5日） 「話している間に、頼んだことを裏で処理する」（要約） ・Muse（ミューズ）の声の会話 ・まずアメリカで提供 ・右上の電話マークから始める\n［画面のまとめカード（判定の札）］最後に出す札（4つ） ・もうすぐ来る ・3年はかかる ・根拠待ち ・まだ眉唾\n［画面のまとめカード（今日の問い）］今日の問い ・話すだけで ・パソコンの用事が済む時代は ・もう来ているのか\n［画面のまとめカード（予想）］二人の予想 ・大輔: もう来てる。予定・調べ物・下書きは声で ・沙織: まだ。来ているのは、見張りつきの試し"
+      "narration": "大輔「今日は、声で頼むと動くAIの話。二つの会社の発表を持ってきた。」\n沙織「一つ目は、チャットGPTの会社、オープンAI。12月14日に、スカイダイブという機能を始めた。」\n大輔「声で頼むと、AIがパソコンの画面を見ながら、マウスとキーボードを代わりに動かす。」\n沙織「二つ目は、インスタグラムの会社、メタの、ミューズというAI。こっちは画面を動かすんじゃなく、スマホやパソコンから電話のように話しかけると、話している間に、頼んだ用事を裏で進める、とメタは言ってる。」\n大輔「材料は、オープンAIとメタの発表と報道、それに、試した人が公開した動画や記事。最後に、いつ来そうかを、画面の4つの札で判定する。」\n沙織「今日の問い。話すだけでパソコンの用事が済む時代は、もう来ているのか。」\n大輔「僕は、もう来てる、と見る。予定を入れる、調べ物をする、メールの下書きを書く。こういうパソコンの用事は、声で頼めば済む。」\n沙織「私は、まだ来ていない、と見る。来ているのは、限られた人が横で見張りながら試すところまで。AIが間違えたら、結局、自分の手で直すことになるから。」\n［画面の資料カード］OpenAI の発表「Meet Skydive」（2026年12月14日） 「画面全体をライブ映像で送り続け、AIが画面を見続けられるようにする」（要約） ・ChatGPT のマック用アプリの新しい機能 ・声か文字で頼むと、マウスとキーボードを動かす ・人がマウスを動かせば、いつでも人が優先\n［画面の資料カード］Meta の発表「Give Your Muse a Voice」（2026年11月5日） 「話している間に、頼んだことを裏で処理する」（要約） ・Muse（ミューズ）の声の会話 ・まずアメリカで提供 ・右上の電話マークから始める\n［画面のまとめカード（判定の札）］最後に出す札（4つ） ・もうすぐ来る ・3年はかかる ・根拠待ち ・まだ眉唾\n［画面のまとめカード（今日の問い）］今日の問い ・話すだけで ・パソコンの用事が済む時代は ・もう来ているのか\n［画面のまとめカード（予想）］二人の予想 ・大輔: もう来てる。予定・調べ物・下書きは声で ・沙織: まだ。来ているのは、見張りつきの試し"
     },
     {
       "scene_id": 6,
@@ -1355,7 +1360,12 @@
   "beginner_review": {
     "passed_at": "2026-12-16",
     "rounds": 4,
-    "report": "/private/tmp/claude-503/s/544855746820/scratchpad/kl069_beginner_review_r4_diff.md",
-    "lines_digest": "1f166fbaba8a"
-  }
+    "report": "/private/tmp/claude-503/s/544855746820/scratchpad/kl069_beginner_review_teaser_diff2.md",
+    "lines_digest": "8238b7c1b602",
+    "rechecked_scenes": [
+      "4",
+      "5"
+    ]
+  },
+  "thumbnail_headline_b": "話すだけで\nパソコンが動く？"
 }
