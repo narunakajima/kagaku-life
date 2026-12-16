@@ -84,6 +84,27 @@ epic/horror 等の禁止は旧方針から残す。旧方針の「温かく・�
   実測（2026-10-06、新条件での総ヒット数／手元の除外後の候補数）: synth arpeggio 27/22、lofi beat 74/46、thinking music 43/25、
   electric piano 44/30、lofi chill 122/33。「tech pop」「optimistic ending」は0件、「curious pizzicato」「quirky playful」は
   ほぼ0件なので使わない。避ける語: warm, gentle, heartfelt, emotional, cinematic, epic, ambient, meditation, relax, sad, music box
+**Openverse の検索（`kl_openverse_download.py`、2026-12-16新設、案件 2026-12-16-003。Freesound と併用）:**
+- Freesound は現行のまま残す（一本化しない。Freesound 用に調整した条件と、一次ソース API でのライセンス確認の確実さを維持）。
+  Openverse は候補の入手先を増やす併用。対象は当面 Wikimedia Commons（`source=wikimedia_audio`）のみ。Jamendo は第2段階
+- ライセンスは**CC0 / CC BY のみ・商用可**（`license=cc0,by&license_type=commercial`。手元でも再確認し、by-sa・by-nc・pdm は落とす）。
+  CC BY は従来どおり `kl_inject_bgm_credit.py` でクレジットを入れる
+- **Openverse はライセンスを出典元の申告どおりに表示するだけで、検証しない。** 採用した曲は、出典ページ（Commons のファイルページ。
+  メタ情報の `url`、`--list` にも表示）でライセンスを確認してから使う。**確認できない曲は使わない**（メタ情報は `license_verified: false`）
+- レート制限: 匿名は 20回/分・200回/日として扱う（スクリプトは 3.2 秒以上あけて呼び、429 で中止）。OAuth2 の任意登録（課金なし）で
+  上限を上げるかは、利用実態を見て判断する
+- 音声は ogg が多い。`kl_bgm_qa.py`・`kl_bgm_final_check.py` は mp3 しか見ないので、**スクリプトがダウンロード直後に ffmpeg で
+  mp3 に変換し（元ファイルは削除）**、QA（kl-new.md 手順3）の前に mp3 になっている。変換失敗の警告が出たら手で変換する。
+  `main_BGM_candidate_...mp3` の形でコピーする（ファイル名の `ov{8桁}` を残すと `kl_bgm_library.py --add` が `source_id`・クレジットを拾う）
+- **ライセンス確認の記録:** `kl_bgm_library.py --add` は Openverse の曲に `--license-verified-by {確認者} --license-verified-on {YYYY-MM-DD}`
+  が無いと登録を止める（確認できない曲は使わない）。登録すると `source`・`license_url`・`license_verified_by/on`・`source_url` が
+  `bgm_library.json` に残る。出典ページ（Commons）で見る項目: CC0 か CC BY か・版・作者名（CC BY は必須）・削除依頼や出所の疑義の
+  表示が無いこと・作者本人の投稿か移入元の明記
+- 日次カウンタは `~/.claude/scripts/.kl_openverse_daily`（実行をまたいで 200回/日を数える）。作者不明の CC BY・ogg/mp3/wav/flac 以外は候補から落とす
+- 使い方・オプションは Freesound 版と同じ（`--list 10`、`--count 2〜3`、`--role`、`--round`）。Wikimedia は category が空の曲が多く、
+  クラシックの録音が目立つので、クエリは楽器・ジャンル語（piano, jazz, lofi など）で試し、環境音・声の語は手元で除外される
+- 既出リスト: `~/.claude/scripts/.kl_openverse_seen_ids`（KL専用）
+
 - ライブラリ外の候補（未採用、記録のみ）: YouTube Audio Library（YouTube上の利用は許諾が明確、多くはクレジット不要。
   ダウンロードは手作業、YouTube以外での利用は不可）、Pixabay Music（クレジット不要。Content ID の申し立てリスク、出所の管理が弱い）
 

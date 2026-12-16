@@ -89,7 +89,8 @@ def _find_sidecar(stem: str, bgm_file: Path, ext: str) -> Path:
     """
     cands = [Path(f"/tmp/kl_bgm_credits/{stem}{ext}"),
              Path(f"/tmp/kl_bgm_credits/{bgm_file.stem}{ext}")]
-    m = re.search(r'_candidate_\d+_(\d+)_', f"{stem} {bgm_file.stem}")
+    # Freesound は数字の id、Openverse（kl_openverse_download.py）は "ov"+uuid先頭8桁
+    m = re.search(r'_candidate_\d+_(ov[0-9a-f]{8}|\d+)_', f"{stem} {bgm_file.stem}")
     if m:
         cands.append(Path(f"/tmp/kl_bgm_credits/id_{m.group(1)}{ext}"))
     if ext == ".credit.txt":
@@ -104,6 +105,25 @@ def cmd_add(episode_id: str, bgm_file: Path, stem: str, role: str = None, meta: 
     episode JSON の bgm_sources[role] にパスを記録する。
     """
     library = _load_library()
+
+    # Openverse の曲（kl_openverse_download.py）はライセンスが未検証の申告なので、出典ページでの確認の記録（確認者・確認日）が
+    # 無ければ登録しない（2026-12-16、案件 2026-12-16-003）。Freesound の経路は変えない
+    _pre = _find_sidecar(stem, bgm_file, ".meta.json")
+    _pre_meta = json.loads(_pre.read_text(encoding="utf-8")) if _pre else {}
+    is_ov = str(_pre_meta.get("source", "")).startswith("openverse") or \
+        bool(re.search(r'_candidate_\d+_ov[0-9a-f]{8}_', f"{stem} {bgm_file.stem}"))
+    vmeta = meta or {}
+    if is_ov and not _pre:
+        print("❌ Openverse の曲ですが、/tmp/kl_bgm_credits/ にメタ情報（.meta.json）がありません。"
+              "ダウンロードし直すか、--source-id ov{8桁} を付けてください（ライセンス・クレジットを取り違えないため）")
+        sys.exit(1)
+    if is_ov and _pre_meta.get("license") == "CC BY" and not _find_sidecar(stem, bgm_file, ".credit.txt"):
+        print("❌ CC BY の曲ですが、クレジットファイル（.credit.txt）がありません。ダウンロードし直してください")
+        sys.exit(1)
+    if is_ov and not (vmeta.get("license_verified_by") and vmeta.get("license_verified_on")):
+        print("❌ Openverse の曲です。出典ページ（Commons）でライセンス（CC0／CC BY・版・作者名・出所の疑義なし）を確認し、"
+              "--license-verified-by と --license-verified-on を付けてください。確認できない曲は使いません")
+        sys.exit(1)
 
     bgm_folder = DRIVE_BASE / "BGM"
     bgm_folder.mkdir(exist_ok=True)
@@ -154,6 +174,13 @@ def cmd_add(episode_id: str, bgm_file: Path, stem: str, role: str = None, meta: 
         "era": meta.get("era") or "",
         "role_fit": meta.get("role_fit") or ([role] if role else []),
     }
+    if is_ov:
+        extra.update({
+            "source": fs_meta.get("source") or "openverse/wikimedia_audio",
+            "license_url": fs_meta.get("license_url"),
+            "license_verified_by": meta.get("license_verified_by"),
+            "license_verified_on": meta.get("license_verified_on"),
+        })
 
     existing = next((e for e in library if e["path"] == rel_path), None)
     if existing:
@@ -245,6 +272,8 @@ def cli():
                         help="掛け合い形式向き（dialogue）か、旧形式向き（legacy_monologue）か")
     parser.add_argument("--role-fit", help="合う役割をカンマ区切り（例: intro,outro）。省略時は --role")
     parser.add_argument("--source-id", help="FreesoundのID（ファイル名から分からないときのクレジット・重複除外用）")
+    parser.add_argument("--license-verified-by", help="Openverse 曲: 出典ページでライセンスを確認した人（必須）")
+    parser.add_argument("--license-verified-on", help="Openverse 曲: 確認日 YYYY-MM-DD（必須）")
     args = parser.parse_args()
 
     if args.add:
@@ -258,6 +287,8 @@ def cli():
             "era": args.era,
             "role_fit": _csv(args.role_fit),
             "source_id": args.source_id,
+            "license_verified_by": args.license_verified_by,
+            "license_verified_on": args.license_verified_on,
         }
         if args.source_id:
             for ext in (".credit.txt", ".meta.json"):

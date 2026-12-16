@@ -203,7 +203,7 @@ def reconcile(month: str, billed: float) -> int:
     if abs(ratio) > RECONCILE_WARN:
         print(f"⚠️ 差が±{RECONCILE_WARN:.0%}を超えています。確認する点: 単価の更新漏れ（rates.json）、単価なしモデル（{unpriced}回）、"
               "記録していないスクリプト（kl_bgm_tag_library / kl_cast_gen / kl_cast_video）、プロンプト200k超の割増、"
-              "Gemini 以外の課金（Freesound 等）。")
+              "Gemini 以外の課金（Freesound 等。Openverse は無料・匿名）。")
         return 1
     print("差は許容内です。")
     return 0
