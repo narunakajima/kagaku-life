@@ -1214,3 +1214,7 @@
 {"ts": "2026-12-16T15:41:54+09:00", "kind": "call", "agent": "kl-community", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
 {"ts": "2026-12-16T15:42:21+09:00", "kind": "call", "agent": "kl-manager", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
 {"ts": "2026-12-16T15:42:25+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl069", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案確認: kl067・kl068 OK、kl066 は「ロボ店」を「ロボのある店」に直してOK"}
+{"ts": "2026-12-16T15:45:02+09:00", "kind": "work", "agent": "kl-community", "episode": "kl066", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント投稿（経験を聞く）"}
+{"ts": "2026-12-16T15:45:02+09:00", "kind": "work", "agent": "kl-community", "episode": "kl067", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント投稿（経験を聞く）"}
+{"ts": "2026-12-16T15:45:02+09:00", "kind": "work", "agent": "kl-community", "episode": "kl068", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント投稿（経験を聞く）"}
+{"ts": "2026-12-16T15:45:14+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl069", "step": "進行", "result": "retry", "retries": 0, "note": "ティザーの流用画像の差し替え漏れを動画確認で発見し本編を作り直し。TTS上限停止1回。予約は承認依頼に書いた12/19に合わせた"}
