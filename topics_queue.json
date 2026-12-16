@@ -4014,8 +4014,76 @@
         "kevin_prediction": "上（P-20261210-01）",
         "question_gate_approved": "2026-12-10 案A（ミア案1・編集長手直し、なるさん、Muse経由）"
       }
+    },
+    {
+      "episode_id": "kl069",
+      "status": "confirmed",
+      "slot_type": "user_pitch",
+      "genre": "ai",
+      "health": false,
+      "domain": "life",
+      "concern_id": null,
+      "entry_question": "話すだけでパソコンの用事が済む時代は、もう来ているのか",
+      "title": "",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-12-14",
+      "references": [
+        {
+          "title": "Meet Skydive",
+          "year": 2026,
+          "venue": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "source_kind": "official_blog",
+          "institution": "OpenAI"
+        },
+        {
+          "title": "Using Skydive on your Mac",
+          "year": 2026,
+          "venue": "OpenAI Help Center",
+          "url": "https://help.openai.com/articles/20001745",
+          "source_kind": "company_website",
+          "institution": "OpenAI"
+        },
+        {
+          "title": "GPT-6.1 Terra system card: Skydive",
+          "year": 2026,
+          "venue": "OpenAI",
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/skydive",
+          "source_kind": "tech_report",
+          "institution": "OpenAI"
+        },
+        {
+          "title": "Give Your Muse a Voice",
+          "year": 2026,
+          "venue": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/",
+          "source_kind": "official_blog",
+          "institution": "Meta"
+        },
+        {
+          "title": "Muse を日本で提供開始",
+          "year": 2026,
+          "venue": "Meta 日本",
+          "url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/",
+          "source_kind": "press_release",
+          "institution": "Meta"
+        }
+      ],
+      "notes": "なるさんの持ち込み（2026-12-16、Muse経由。12/14週はC案で新作なしの予定だったが例外として1本）。問いはなるさんが確定。Skydive・Muse とも公開情報から集めた第三者の情報として扱い、なるさんの体験談・推薦にしない。体験者も登場させない。17倍（反応の速さ）・日本で正式に使える、は言わない。準備は script_prep/kl069_question.md、編集長の組み立ては同ファイル末尾。予測の段: 中（ケビン）。news_candidates に ID が無いため kl_slate.py predict は未記録。",
+      "topic_pattern": "ai_capability",
+      "pitch": {
+        "question": "話すだけでパソコンの用事が済む時代は、もう来ているのか",
+        "hook": [
+          "大輔「『新幹線を調べて、予定に入れて』。声で頼むだけで、パソコンの矢印が勝手に動いて、最後まで済ませる。日本語で試した人の動画が、もう出てるんだ」",
+          "沙織「それくらい、スマホで自分でやった方が早くない？　話すだけでパソコンの用事が済む時代って、本当にもう来てるの？」"
+        ],
+        "surprise_line": "パソコンは自分の手で操作するものと思っている人が、AIに声で頼むとマウスの矢印が動き出し、日本でも日本語の声で新幹線を調べて予定に入れるところまで済んだ公開の実演が、もう出ていることに驚く",
+        "emma": "見たい（3案中1位）"
+      }
     }
   ],
-  "total_topics": 68,
-  "last_updated": "2026-12-10"
+  "total_topics": 69,
+  "last_updated": "2026-12-16"
 }

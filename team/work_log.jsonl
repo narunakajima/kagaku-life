@@ -1163,3 +1163,9 @@
 {"ts": "2026-12-14T12:45:38+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "参考元2つの取り込み方を決定（手動で週2回・3話題まで）。翻訳の案を条件つきで推奨"}
 {"ts": "2026-12-14T12:45:38+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "翻訳の案: 見たい（3/5）。イヤホン翻訳は既に知っている。興味は『返事は相手に届くか』"}
 {"ts": "2026-12-14T16:27:48+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl069", "step": "進行", "result": "retry", "retries": 0, "note": "12/14週は新作なし（なるさんがCを選択）。4案→暗号→翻訳と出し直し3回。銀行の時期の説明を訂正、集める段階の漏れの見立ても訂正"}
+{"ts": "2026-12-16T12:25:19+09:00", "kind": "call", "agent": "kl-planner", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-16T12:25:26+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl069", "step": "1", "result": "ok", "retries": 0, "note": "持ち込み（Skydive×Muse音声会話）の一次資料・公開レビューを収集。Museは Meta 公式あり、日本の音声会話は非公式の配り始め。フック3案（推奨A）"}
+{"ts": "2026-12-16T12:26:17+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-16T12:26:37+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl069", "step": "1.5", "result": "ok", "retries": 0, "note": "見たい2／見たくない1。1位は新幹線の動画の案（ミアの案A）。『マックで月100ドル』を冒頭で言うと『自分に関係ない』に変わる"}
+{"ts": "2026-12-16T12:27:57+09:00", "kind": "call", "agent": "kl-manager", "session": "ce6e7b5f-bcd7-400c-ac77-c03d785adc92"}
+{"ts": "2026-12-16T12:28:22+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl069", "step": "1.5", "result": "ok", "retries": 0, "note": "案A（新幹線の公開動画）を直して採用。GO。論点3つ（手が動く→裏で進む→押す場所を教える）。予測『中』"}
