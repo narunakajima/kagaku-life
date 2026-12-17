@@ -24,7 +24,7 @@ ap.add_argument("--fps", type=int, default=24)
 ap.add_argument("--width", type=int, default=930)
 ap.add_argument("--height", type=int, default=768)
 ap.add_argument("--strength", type=float, default=0.22, help="奥行きの押し出し量（板の幅=2 に対する割合）")
-ap.add_argument("--move", default="orbit", choices=["orbit", "dolly", "rise"])
+ap.add_argument("--move", default="orbit", choices=["orbit", "dolly", "rise", "push"])
 ap.add_argument("--overscan", type=float, default=1.08, help="端が見えないよう寄せる倍率（動きを強くしたら上げる）")
 ap.add_argument("--amount", type=float, default=1.0, help="カメラの動きの大きさ（1=標準）")
 a = ap.parse_args(argv)
@@ -117,11 +117,13 @@ if a.move == "orbit":      # 左から右へ、わずかに回り込む
     keys = [((-0.07 * k, 0.0, dist), f0), ((0.07 * k, 0.0, dist), f1)]
 elif a.move == "dolly":    # まっすぐ少し寄る
     keys = [((0.0, 0.0, dist), f0), ((0.0, 0.0, dist * (1 - 0.06 * k)), f1)]
+elif a.move == "push":     # 横へ流れながら寄る（向きは固定。画面全体が動き、手前ほど大きくずれる）
+    keys = [((-0.08 * k, 0.0, dist), f0), ((0.08 * k, 0.0, dist * (1 - 0.10 * k)), f1)]
 else:                      # 下から上へ、わずかに上がる
     keys = [((0.0, -0.05 * k, dist), f0), ((0.0, 0.05 * k, dist), f1)]
 for loc, fr in keys:
     cam.location = loc
-    cam.rotation_euler = aim(loc)
+    cam.rotation_euler = (0.0, 0.0, 0.0) if a.move == "push" else aim(loc)
     cam.keyframe_insert("location", frame=fr)
     cam.keyframe_insert("rotation_euler", frame=fr)
 # 動きは、ゆっくり始まりゆっくり終わる
