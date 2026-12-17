@@ -25,6 +25,7 @@ ap.add_argument("--width", type=int, default=930)
 ap.add_argument("--height", type=int, default=768)
 ap.add_argument("--strength", type=float, default=0.22, help="奥行きの押し出し量（板の幅=2 に対する割合）")
 ap.add_argument("--move", default="orbit", choices=["orbit", "dolly", "rise"])
+ap.add_argument("--overscan", type=float, default=1.08, help="端が見えないよう寄せる倍率（動きを強くしたら上げる）")
 ap.add_argument("--amount", type=float, default=1.0, help="カメラの動きの大きさ（1=標準）")
 a = ap.parse_args(argv)
 
@@ -95,9 +96,9 @@ scene.collection.objects.link(cam)
 scene.camera = cam
 frame_aspect = a.width / a.height
 # 写真の高さ（2/aspect）を画面の高さに合わせる。端が見えないよう、少し（8%）寄せて撮る
-half_h = (1.0 / aspect) / 1.08
+half_h = (1.0 / aspect) / a.overscan
 if frame_aspect > aspect:   # 画面のほうが横長なら、幅で合わせる
-    half_h = (1.0 / frame_aspect) / 1.08
+    half_h = (1.0 / frame_aspect) / a.overscan
 fov_v = 2 * math.atan(cam_data.sensor_height / 2 / cam_data.lens)
 dist = half_h / math.tan(fov_v / 2) + a.strength   # 押し出した分だけ下げる
 
