@@ -1,0 +1,49 @@
+{
+ "episode": "kl069",
+ "scene": 7,
+ "duration": 43.57,
+ "bg": "base_cafe.png",
+ "visuals": [
+  {
+   "chart": {
+    "kind": "bar",
+    "title": "1つの作業にかかった平均の時間（OpenAI の試験）",
+    "unit": "分ほど",
+    "highlight": 1,
+    "source": "OpenAI の発表「Meet Skydive」（2026年12月14日）",
+    "items": [
+     {
+      "label": "前からの方式",
+      "value": 11
+     },
+     {
+      "label": "スカイダイブ",
+      "value": 2
+     }
+    ]
+   },
+   "start": 0.0,
+   "end": 18.69,
+   "label": "グラフ",
+   "color": "rgb(200,112,52)"
+  },
+  {
+   "source_card": {
+    "kind": "blog",
+    "source": "OpenAI の発表「Meet Skydive」（2026年12月14日）",
+    "quote": "正しくできた割合は、前のパソコン操作と同じくらい",
+    "quote_type": "要約",
+    "highlight": "同じくらい",
+    "items": [
+     "測ったのは OpenAI 自身",
+     "パソコン操作の試験（OSWorld 2.1）",
+     "前はおよそ11分、今回はおよそ2分"
+    ]
+   },
+   "start": 18.69,
+   "end": 43.57,
+   "label": "技術ブログ",
+   "color": "rgb(48,150,140)"
+  }
+ ]
+}
