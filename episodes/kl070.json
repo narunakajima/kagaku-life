@@ -13,7 +13,7 @@
   "topic_pattern": "reversal",
   "intro_card": false,
   "episode_title": "人型ロボが、人と並ぶ『働き手』として数えられる日。あと何が足りない？",
-  "youtube_title": "人型ロボ、98%でも「まだ遅い」。人と働けるのはいつ？（12月時点・定点観測 第4回）",
+  "youtube_title": "人型ロボ、注文どおりの部品並べ98%。作った会社は「本番にはまだ遅い」。働き手になる日は？（12月時点・定点観測 第4回）",
   "entry_question": "人型ロボが、人と並ぶ『働き手』として数えられる日。あと何が足りない？",
   "claim_verdict": {
     "dreamer": "soon",
@@ -24,11 +24,11 @@
     "skeptic": "decade"
   },
   "hook_lines": [
-    "人型ロボが98%やり切った",
-    "なのに「まだ遅い」？"
+    "部品を注文どおり98%",
+    "でも速さが足りない"
   ],
   "thumbnail_prompt": "Inside a large, bright, clean industrial test hall of a car factory logistics area, continuous across the whole frame with no panels or borders. The top 48% of the frame is only softly blurred ceiling lights and distant metal racks, nothing important there. Keep the left 28% and right 28% quiet (softly blurred grey racks and containers). Main subject, small and low in the frame, centered left-to-right: a humanoid robot with a round disc-shaped head (a dark circular face plate framed by a glowing white ring, no human face, no eyes), a charcoal-black body frame with light sky-blue cover panels on the chest, upper arms, forearms and thighs, chunky black cylindrical joints at the shoulders, elbows, hips and knees, two legs, dark mechanical hands, walking while carrying one grey car door trim panel toward a wheeled cart with numbered vertical slots; the TOP OF THE ROBOT'S HEAD at about 50% of the frame height. Hopeful and intriguing. No people, no text, no logos, no brand names.",
-  "thumbnail_headline": "98%でも\nまだ遅い？",
+  "thumbnail_headline": "部品並べ98%\nでも速さ不足",
   "thumbnail_exprs": {
     "dreamer": "excited",
     "skeptic": "doubt"
@@ -113,11 +113,11 @@
       "lines": [
         {
           "speaker": "dreamer",
-          "text": "注文どおりに部品を並べる仕事。人型ロボが98%をやり切った。",
+          "text": "注文どおりに部品を並べる仕事。人型ロボは98%正しく並べた。",
           "expression": "excited"
         }
       ],
-      "narration": "大輔「注文どおりに部品を並べる仕事。人型ロボが98%をやり切った。」",
+      "narration": "大輔「注文どおりに部品を並べる仕事。人型ロボは98%正しく並べた。」",
       "narrator": "dialogue"
     },
     {
@@ -131,11 +131,11 @@
       "lines": [
         {
           "speaker": "skeptic",
-          "text": "手助けは20分に1回、多くは声かけ。でも本番にはまだ遅い。",
+          "text": "手助けは20分に1回、多くは声かけ。速さは本番に足りない。",
           "expression": "thinking"
         }
       ],
-      "narration": "沙織「手助けは20分に1回、多くは声かけ。でも本番にはまだ遅い。」",
+      "narration": "沙織「手助けは20分に1回、多くは声かけ。速さは本番に足りない。」",
       "narrator": "dialogue"
     },
     {
@@ -1167,5 +1167,6 @@
     "rounds": 2,
     "report": "/private/tmp/claude-503/s/132932492839/scratchpad/kl070_beginner_review_r2.md",
     "lines_digest": "67e376feb0b1"
-  }
+  },
+  "thumbnail_headline_b": "手助けの多くは\n声かけだけ"
 }
