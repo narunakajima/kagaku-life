@@ -237,7 +237,7 @@ def known_bpm(track: Path) -> float:
     分かる場合はテンポの採点をこちらで置き換える。
     """
     texts = [track.stem]
-    m = re.search(r"_candidate_\d+_(\d+)_", track.stem)
+    m = re.search(r"_candidate_\d+_(ov[0-9a-f]{8}|\d+)_", track.stem)  # ov: Openverse（2026-12-18）
     for key in ([track.stem] + ([f"id_{m.group(1)}"] if m else [])):
         meta = Path(f"/tmp/kl_bgm_credits/{key}.meta.json")
         if meta.exists():

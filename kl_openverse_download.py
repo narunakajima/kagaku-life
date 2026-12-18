@@ -52,7 +52,7 @@ BASE_URL = "https://api.openverse.org/v1/audio/"
 SOURCE = "wikimedia_audio"
 SEEN_IDS_FILE = os.path.expanduser("~/.claude/scripts/.kl_openverse_seen_ids")
 DAILY_FILE = os.path.expanduser("~/.claude/scripts/.kl_openverse_daily")
-ALLOWED_FILETYPES = {"ogg", "oga", "mp3", "wav", "flac"}
+ALLOWED_FILETYPES = {"ogg", "oga", "ogx", "mp3", "wav", "flac"}  # ogx: Commons が Ogg 音声に付ける種別（中身は ogg/oga。2026-12-18 追加）。mid（MIDI）は音源でないので除外のまま
 CREDITS_DIR = fs.CREDITS_DIR
 USER_AGENT = "kagaku-life-bgm/1.0 (BGM candidate search)"
 
@@ -204,6 +204,8 @@ def pick(eligible):
 
 def download(item: dict, output_dir: str, slot: int) -> str:
     ext = (item.get("filetype") or os.path.splitext(item["url"])[1].lstrip(".") or "ogg").lower()
+    if ext == "ogx":
+        ext = "ogg"
     safe = re.sub(r"[^\w\-]", "_", item.get("title") or "untitled")[:40]
     path = os.path.join(output_dir, f"BGM_candidate_{slot:02d}_{short_id(item)}_{safe}.{ext}")
     req = urllib.request.Request(item["url"], headers={"User-Agent": USER_AGENT})
@@ -212,7 +214,7 @@ def download(item: dict, output_dir: str, slot: int) -> str:
     if ext != "mp3":
         # mp3 以外は、ボーカルQA（kl_bgm_qa.py は *.mp3 だけを見る）の前に mp3 へ変換する
         mp3 = os.path.splitext(path)[0] + ".mp3"
-        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-codec:a", "libmp3lame",
+        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-vn", "-codec:a", "libmp3lame",
                             "-q:a", "2", mp3], capture_output=True)
         if r.returncode == 0 and os.path.exists(mp3):
             os.remove(path)
