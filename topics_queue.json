@@ -4082,8 +4082,83 @@
         "surprise_line": "パソコンは自分の手で操作するものと思っている人が、AIに声で頼むとマウスの矢印が動き出し、日本でも日本語の声で出張の予定を入れ、乗る新幹線をブラウザで調べて答えるところまでの公開の実演が、もう出ていることに驚く",
         "emma": "見たい（3案中1位）"
       }
+    },
+    {
+      "episode_id": "kl070",
+      "status": "confirmed",
+      "slot_type": "news",
+      "genre": "humanoid",
+      "health": false,
+      "domain": "life",
+      "concern_id": null,
+      "entry_question": "人型ロボが、人と並ぶ「働き手」として数えられる日。あと何が足りない？",
+      "title": "",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-12-16",
+      "series": "humanoid_watch",
+      "series_no": 4,
+      "ledger_origin": true,
+      "references": [
+        {
+          "title": "Actions and Agents for Long-Horizon Work",
+          "year": 2026,
+          "venue": "Boston Dynamics Blog",
+          "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+          "source_kind": "official_blog",
+          "institution": "Boston Dynamics"
+        },
+        {
+          "title": "End-to-End Sequencing at HMGMA (webinar)",
+          "year": 2026,
+          "venue": "Boston Dynamics",
+          "url": "https://bostondynamics.com/webinars/end-to-end-sequencing-at-the-hyundai-metaplant/",
+          "source_kind": "company_website",
+          "institution": "Boston Dynamics"
+        },
+        {
+          "title": "Boston Dynamics Opens Robotics Metaplant Application Center",
+          "year": 2026,
+          "venue": "Boston Dynamics News",
+          "url": "https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks/",
+          "source_kind": "press_release",
+          "institution": "Boston Dynamics"
+        },
+        {
+          "title": "Hyundai Motor Group CES 2026",
+          "year": 2026,
+          "venue": "Hyundai Motor Group",
+          "url": "https://www.hyundaimotorgroup.com/en/story/CONT0000000000196736",
+          "source_kind": "press_release",
+          "institution": "Hyundai Motor Group"
+        },
+        {
+          "title": "Boston Dynamics Unveils New Atlas Robot",
+          "year": 2026,
+          "venue": "Boston Dynamics Blog",
+          "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+          "source_kind": "official_blog",
+          "institution": "Boston Dynamics"
+        }
+      ],
+      "news_candidate_ids": [],
+      "notes": "影の台帳由来（Muse の試行スキャン 2026-12-18、なるさんの選択 12:18。news_candidates には無い）。試験は工場の敷地内の試験と訓練の場（生産ラインではない）。『ラインの約半分』・GlobalFoundries・コスト60〜80%減は報道のみで使わない。公式の写真・映像は使わず Commons の CC BY-SA 写真。問いは STEP 1.5 でケビン決定（案2、定点観測 第4回）。準備は script_prep/kl070_question.md。",
+      "topic_pattern": "reversal",
+      "pitch": {
+        "question": "人型ロボが、人と並ぶ「働き手」として数えられる日。あと何が足りない？",
+        "title": "人型ロボ、98%こなしても「まだ遅い」。人と並んで働けるのはいつ？（12月時点・定点観測 第4回）",
+        "hook": [
+          "大輔「車の部品を順番に並べる人型ロボ。1週間の試験で、98%をやり切った」",
+          "沙織「でも作った会社が自分で書いてるの。『本番にはまだ遅い。今の2倍の速さが要る』って」"
+        ],
+        "surprise_line": "人型ロボの発表はできたことだけを見せるものだと思っている人が、作った会社自身が「20分に1回は人の手助けが要る」「今の約2倍の速さが要る」と数字で書いたことに驚く",
+        "emma": "見たい（3案中一番）",
+        "kevin_prediction": "下（P-20261218-01）",
+        "question_gate_approved": "編集長決定: ケビン 2026-12-18 案2（定点観測 第4回）"
+      }
     }
   ],
-  "total_topics": 69,
-  "last_updated": "2026-12-16"
+  "total_topics": 70,
+  "last_updated": "2026-12-18"
 }
