@@ -27,7 +27,7 @@
     "部品を注文どおり98%",
     "でも速さが足りない"
   ],
-  "thumbnail_prompt": "Inside a large, bright, clean industrial test hall of a car factory logistics area, continuous across the whole frame with no panels or borders. The top 48% of the frame is only softly blurred ceiling lights and distant metal racks, nothing important there. Keep the left 28% and right 28% quiet (softly blurred grey racks and containers). Main subject, small and low in the frame, centered left-to-right: a humanoid robot with a round disc-shaped head (a dark circular face plate framed by a glowing white ring, no human face, no eyes), a charcoal-black body frame with light sky-blue cover panels on the chest, upper arms, forearms and thighs, chunky black cylindrical joints at the shoulders, elbows, hips and knees, two legs, dark mechanical hands, walking while carrying one grey car door trim panel toward a wheeled cart with numbered vertical slots; the TOP OF THE ROBOT'S HEAD at about 50% of the frame height. Hopeful and intriguing. No people, no text, no logos, no brand names.",
+  "thumbnail_prompt": "Inside a large, bright, clean industrial test hall of a car factory logistics area, continuous across the whole frame with no panels or borders. The top 48% of the frame is only softly blurred ceiling lights and distant metal racks, nothing important there. Keep the left 28% and right 28% quiet (softly blurred grey racks and containers). Main subject, small and low in the frame, centered left-to-right: a humanoid robot with a round disc-shaped head (a dark circular face plate framed by a glowing white ring, no human face, no eyes), a charcoal-black body frame with light sky-blue cover panels on the chest, upper arms, forearms and thighs, chunky black cylindrical joints at the shoulders, elbows, hips and knees, two legs, dark mechanical hands, walking while carrying one grey car door trim panel toward a wheeled cart with numbered vertical slots; the robot is SMALL in the frame: its whole body, from the top of its head down to its feet, spans only from 52% to 95% of the frame height, so the robot's head is entirely in the LOWER HALF of the image (the top of the head just below the middle line). Everything above the middle line is only blurred ceiling, lights and distant racks. Hopeful and intriguing. No people, no text, no logos, no brand names.",
   "thumbnail_headline": "部品並べ98%\nでも速さ不足",
   "thumbnail_exprs": {
     "dreamer": "excited",
@@ -812,18 +812,17 @@
         {
           "from_line": 8,
           "source_card": {
-            "kind": "press",
-            "source": "ボストン・ダイナミクスの発表（2026年1月5日）",
-            "quote": "All Atlas deployments are already fully committed for 2026",
+            "kind": "blog",
+            "source": "ボストン・ダイナミクスの技術ブログ（2026年12月16日）",
+            "quote": "We are expanding early deployments beyond automotive to a large number of customer sites",
             "quote_type": "原文",
-            "highlight": "fully committed for 2026",
+            "highlight": "beyond automotive",
             "items": [
-              "2026年の分: 行き先は全部決まっている",
-              "ほかのお客さん: 2027年の初めから",
-              "ヒョンデ: 一番大きな株主"
+              "車の会社の外の現場へも、早めの導入",
+              "業種は書かれていない"
             ]
           },
-          "reference_index": 4
+          "reference_index": 0
         }
       ],
       "lines": [
@@ -871,7 +870,7 @@
           "tag": "hope"
         }
       ],
-      "narration": "沙織「ボストン・ダイナミクス自身も、お金のことを書いてる。人型ロボを入れるお金は、それが生み出す価値より安くないといけない、と。」\n大輔「値段が出たら、自分の仕事の価値と比べられる、ってことだ。」\n沙織「本物なら、私は病院の検査室で使いたい。採った検体を、検査の順番どおりに並べて運ぶ仕事。だから、値段と速さが知りたいの。」\n大輔「決まった順に、そろえて運ぶ。今回の順番並べと、同じ形だね。」\n沙織「車の会社の外にも、早めの導入を広げてる、と今回のブログにある。どの業種かは、書いてないけど。」\n大輔「それに、ヒョンデは今年の1月に計画を出してる。2028年までに、このジョージアの工場で、順番並べを始める。身内でも、自分の工場に入れる時期を、決めて言ってる。」\n沙織「身内の計画でも、時期まで書いて出したのは、前進ね。」\n大輔「作った会社は、車の会社の外の現場にも、早めの導入を広げてる、と書いてる。働き手の候補が、車の工場の外にも見え始めた。」\n［画面の資料カード］ボストン・ダイナミクスの技術ブログ（2026年12月16日） 「deploying a humanoid has to cost less than the value it creates.」（原文） ・作った会社自身の言葉 ・アトラスの値段: 書かれていない\n［画面の資料カード］ボストン・ダイナミクスの技術ブログ（2026年12月16日） 「We are expanding early deployments beyond automotive to a large number of customer sites」（原文） ・車の会社の外の現場へも、早めの導入 ・業種は書かれていない\n［画面の資料カード］ヒョンデのグループの発表（2026年1月6日） 「Atlas robots trained at RMAC will start sequencing tasks at HMGMA」（原文） ・ヒョンデの計画 ・2028年までに: ジョージアの工場で順番並べを始める\n［画面の資料カード］ボストン・ダイナミクスの発表（2026年1月5日） 「All Atlas deployments are already fully committed for 2026」（原文） ・2026年の分: 行き先は全部決まっている ・ほかのお客さん: 2027年の初めから ・ヒョンデ: 一番大きな株主",
+      "narration": "沙織「ボストン・ダイナミクス自身も、お金のことを書いてる。人型ロボを入れるお金は、それが生み出す価値より安くないといけない、と。」\n大輔「値段が出たら、自分の仕事の価値と比べられる、ってことだ。」\n沙織「本物なら、私は病院の検査室で使いたい。採った検体を、検査の順番どおりに並べて運ぶ仕事。だから、値段と速さが知りたいの。」\n大輔「決まった順に、そろえて運ぶ。今回の順番並べと、同じ形だね。」\n沙織「車の会社の外にも、早めの導入を広げてる、と今回のブログにある。どの業種かは、書いてないけど。」\n大輔「それに、ヒョンデは今年の1月に計画を出してる。2028年までに、このジョージアの工場で、順番並べを始める。身内でも、自分の工場に入れる時期を、決めて言ってる。」\n沙織「身内の計画でも、時期まで書いて出したのは、前進ね。」\n大輔「作った会社は、車の会社の外の現場にも、早めの導入を広げてる、と書いてる。働き手の候補が、車の工場の外にも見え始めた。」\n［画面の資料カード］ボストン・ダイナミクスの技術ブログ（2026年12月16日） 「deploying a humanoid has to cost less than the value it creates.」（原文） ・作った会社自身の言葉 ・アトラスの値段: 書かれていない\n［画面の資料カード］ボストン・ダイナミクスの技術ブログ（2026年12月16日） 「We are expanding early deployments beyond automotive to a large number of customer sites」（原文） ・車の会社の外の現場へも、早めの導入 ・業種は書かれていない\n［画面の資料カード］ヒョンデのグループの発表（2026年1月6日） 「Atlas robots trained at RMAC will start sequencing tasks at HMGMA」（原文） ・ヒョンデの計画 ・2028年までに: ジョージアの工場で順番並べを始める\n［画面の資料カード］ボストン・ダイナミクスの技術ブログ（2026年12月16日） 「We are expanding early deployments beyond automotive to a large number of customer sites」（原文） ・車の会社の外の現場へも、早めの導入 ・業種は書かれていない",
       "narrator": "dialogue"
     },
     {

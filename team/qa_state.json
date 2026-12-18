@@ -665,7 +665,7 @@
           "数字: S12 に数字が17つ（1シーンに多い。大きさの感覚を添えるか、カードに任せる）"
         ],
         "limit": 10,
-        "at": "2026-12-18 14:49:28",
+        "at": "2026-12-18 14:56:24",
         "status": "pass",
         "consecutive_fails": 0
       }
@@ -679,6 +679,19 @@
         "warns": [],
         "limit": 3,
         "at": "2026-12-18 14:43:19",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "image_qa": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "image_qa",
+        "case": "kl070",
+        "fails": [],
+        "warns": [],
+        "limit": 3,
+        "at": "2026-12-18 14:57:03",
         "status": "pass",
         "consecutive_fails": 0
       }
