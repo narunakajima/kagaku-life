@@ -695,6 +695,23 @@
         "status": "pass",
         "consecutive_fails": 0
       }
+    },
+    "tts": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "tts",
+        "case": "kl070",
+        "fails": [],
+        "warns": [
+          "参考: S05_L02.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）",
+          "参考: S05_L07.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）",
+          "参考: S12_L04.wav 音素の小さな差＋Whisper も台本と違う（耳で確認）"
+        ],
+        "limit": 3,
+        "at": "2026-12-18 15:15:57",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
     }
   }
 }
