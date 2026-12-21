@@ -30,13 +30,14 @@ import time
 from datetime import date
 from pathlib import Path
 
+from kl_paths import KL_DRIVE
+
 from google import genai
 from google.genai import types
 
 BASE_DIR = Path(__file__).parent
 LIBRARY_JSON = Path(os.environ.get("KL_BGM_LIBRARY_JSON") or (BASE_DIR / "bgm_library.json"))  # 検証用に一時コピーへ向けられる
-DRIVE_BASE = (Path.home() / "Library/CloudStorage" / "GoogleDrive-naru.nakajima@gmail.com"
-              / "マイドライブ" / "Kagaku-Life")
+DRIVE_BASE = KL_DRIVE
 API_KEY = os.environ.get("GEMINI_API_KEY_KL") or os.environ.get("GEMINI_API_KEY", "")
 # タグ付けだけ Pro 固定（Flash は dreamy が付きやすく role_fit が空になる。ユーザー決定 2026-11-10 指示007）。
 # -latest 系は使わない。モデル不存在(404)でも Flash へ自動フォールバックしない（タグ品質が黙って落ちるため）。

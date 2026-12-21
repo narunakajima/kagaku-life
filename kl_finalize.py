@@ -23,16 +23,11 @@ import shutil
 import sys
 from pathlib import Path
 
+from kl_paths import KL_DRIVE
+
 BASE_DIR = Path(__file__).parent
 DESKTOP_DIR = Path.home() / "Desktop" / "kagaku-life"
-GDRIVE_ROOT = (
-    Path.home()
-    / "Library"
-    / "CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
-    / "マイドライブ"
-    / "Kagaku-Life"
-)
+GDRIVE_ROOT = KL_DRIVE
 
 
 def copy_if_exists(src: Path, dst: Path) -> bool:

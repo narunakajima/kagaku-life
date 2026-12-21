@@ -23,16 +23,11 @@ import sys
 import webbrowser
 from pathlib import Path
 
+from kl_paths import KL_DRIVE
+
 BASE_DIR = Path(__file__).parent
 DESKTOP_DIR = Path.home() / "Desktop" / "kagaku-life"
-DRIVE_BGM_DIR = (
-    Path.home()
-    / "Library/CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
-    / "マイドライブ"
-    / "Kagaku-Life"
-    / "BGM"
-)
+DRIVE_BGM_DIR = KL_DRIVE / "BGM"
 
 TYPE_LABEL = {
     "teaser": "ティザー",

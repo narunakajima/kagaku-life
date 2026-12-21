@@ -17,15 +17,11 @@ import re
 import sys
 from pathlib import Path
 
+from kl_paths import KL_DRIVE
+
 BASE_DIR = Path(__file__).parent
 LIBRARY_JSON = BASE_DIR / "bgm_library.json"
-DRIVE_BASE = (
-    Path.home()
-    / "Library/CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
-    / "マイドライブ"
-    / "Kagaku-Life"
-)
+DRIVE_BASE = KL_DRIVE
 
 
 def _load_library() -> list:

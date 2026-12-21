@@ -14,12 +14,13 @@ import sys
 import time
 from pathlib import Path
 
+from kl_paths import KL_DRIVE
+
 import kl_dialogue as D
 import kl_tts_gen as T
 
 OUT_ROOT = T.DESKTOP_DIR / "tts_lite_sample"
-DRIVE_DIR = (Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ"
-             / "Kagaku-Life" / "検討用_TTS試聴")
+DRIVE_DIR = KL_DRIVE / "検討用_TTS試聴"
 
 
 def main():

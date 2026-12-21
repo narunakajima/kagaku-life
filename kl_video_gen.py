@@ -29,18 +29,14 @@ import sys
 import tempfile
 from pathlib import Path
 
+from kl_paths import KL_DRIVE
+
 from PIL import ImageFont
 
 sys.stdout.reconfigure(line_buffering=True)
 
 BASE_DIR = Path(__file__).parent
-DRIVE_BASE = (
-    Path.home()
-    / "Library/CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
-    / "マイドライブ"
-    / "Kagaku-Life"
-)
+DRIVE_BASE = KL_DRIVE
 DESKTOP_DIR = Path.home() / "Desktop" / "kagaku-life"
 
 FFMPEG = shutil.which("ffmpeg") or "ffmpeg"

@@ -22,19 +22,14 @@ import sys
 from collections import defaultdict
 from datetime import date, datetime
 from pathlib import Path
+
+from kl_paths import KL_DRIVE
 from zoneinfo import ZoneInfo
 
 BASE = Path(__file__).resolve().parent
 # 2026-10-04: 保存先をGoogle Driveの同期フォルダに移した（MacBook・iMacで共有するため。
 # Reporting APIは古いレポートを一定期間で消すので、どちらの端末で取得した分も1か所に残す）
-GDRIVE_ROOT = (
-    Path.home()
-    / "Library"
-    / "CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
-    / "マイドライブ"
-    / "Kagaku-Life"
-)
+GDRIVE_ROOT = KL_DRIVE
 RAW = GDRIVE_ROOT / "analytics" / "raw"
 EPISODES_DIR = BASE / "episodes"
 TOPICS_QUEUE_JSON = BASE / "topics_queue.json"

@@ -32,6 +32,8 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+from kl_paths import KL_DRIVE
 from typing import Optional
 from zoneinfo import ZoneInfo
 
@@ -56,14 +58,7 @@ YT_CLIENT_SECRETS = SECRETS_DIR / "yt_client_secrets.json"
 YT_TOKEN = SECRETS_DIR / "yt_token_kl.json"
 
 BASE_DIR = Path(__file__).parent
-GDRIVE_ROOT = (
-    Path.home()
-    / "Library"
-    / "CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
-    / "マイドライブ"
-    / "Kagaku-Life"
-)
+GDRIVE_ROOT = KL_DRIVE
 
 
 def get_youtube_client():

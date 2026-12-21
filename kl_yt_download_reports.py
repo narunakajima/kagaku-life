@@ -17,6 +17,8 @@ import gzip
 import sys
 from pathlib import Path
 
+from kl_paths import KL_DRIVE
+
 import google_auth_httplib2
 import httplib2
 from google.auth.transport.requests import Request
@@ -34,14 +36,7 @@ SCOPES = [
 
 # 2026-10-04: 保存先をGoogle Driveの同期フォルダに移した（MacBook・iMacで共有するため。
 # Reporting APIは古いレポートを一定期間で消すので、どちらの端末で取得した分も1か所に残す）
-GDRIVE_ROOT = (
-    Path.home()
-    / "Library"
-    / "CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
-    / "マイドライブ"
-    / "Kagaku-Life"
-)
+GDRIVE_ROOT = KL_DRIVE
 OUTPUT_DIR = GDRIVE_ROOT / "analytics" / "raw"
 
 

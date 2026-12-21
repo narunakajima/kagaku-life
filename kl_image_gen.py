@@ -59,6 +59,8 @@ import shutil
 import sys
 from pathlib import Path
 
+from kl_paths import KL_DRIVE
+
 from google import genai
 from google.genai import types
 from PIL import Image, ImageDraw, ImageFont
@@ -814,8 +816,7 @@ def main():
     if args.recomposite_thumbnail:
         # Desktopに背景が無ければ、Driveに保存済みの背景（kl_finalize.pyが格納）を使う
         bg = out_dir / "thumbnail_bg.png"
-        drive_bg = (Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/Kagaku-Life"
-                    / args.episode.upper() / "images" / "thumbnail_bg.png")
+        drive_bg = KL_DRIVE / args.episode.upper() / "images" / "thumbnail_bg.png"
         if not bg.exists() and drive_bg.exists():
             shutil.copyfile(drive_bg, bg)
         if not bg.exists():
