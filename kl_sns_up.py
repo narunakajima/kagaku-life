@@ -33,6 +33,8 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from git_push import push_with_retry
+
 from kl_paths import KL_DRIVE
 from typing import Optional
 from zoneinfo import ZoneInfo
@@ -500,14 +502,11 @@ def commit_remaining_changes(episode_id: str):
         print(f"  警告: git commit 失敗: {result.stderr.strip()}")
         return
 
-    result = subprocess.run(
-        ["git", "-C", str(BASE_DIR), "push"],
-        capture_output=True, text=True,
-    )
-    if result.returncode == 0:
+    ok, err = push_with_retry(BASE_DIR)
+    if ok:
         print(f"  ✓ 残りの変更を git push しました")
     else:
-        print(f"  警告: git push 失敗: {result.stderr.strip()}")
+        print(f"  警告: git push 失敗（コミット済み・未送信）: {err}")
 
 
 def cli():
