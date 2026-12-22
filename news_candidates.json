@@ -101289,7 +101289,30 @@
         "3ff45fcd66",
         "ff3b348097",
         "86f8224a8c"
-      ]
+      ],
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-22T14:19:44",
+        "status": "realized",
+        "evidence": [
+          {
+            "service": "OpenAI「ChatGPT」（高度な音声モード）",
+            "feature": "2024年12月よりスマホアプリでカメラ映像や画面をリアルタイム共有しながら音声会話できる機能を提供",
+            "url": "https://help.openai.com/en/articles/8400551-chatgpt-voice-mode"
+          },
+          {
+            "service": "Google「Gemini Live」",
+            "feature": "スマホアプリ上でカメラ映像や端末画面を共有しながら、AIと音声でリアルタイムに対話・相談できる機能を提供",
+            "url": "https://support.google.com/gemini/answer/15274899?hl=ja"
+          }
+        ],
+        "reason": "ChatGPTの高度な音声モードやGoogleのGemini Liveにおいて、スマホカメラ映像を見せながら音声対話する体験は既に広く実用化されているため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "全二重ビデオ構造によりAIが話している最中も映像を処理し、状況変化に応じた自発的な助言や割り込みが可能になった点。",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
     },
     {
       "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
@@ -103216,10 +103239,10 @@
       ],
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
-        "date": "2026-12-18",
-        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-        "id": "82e2ef08ec",
-        "source": "OpenAI"
+        "date": "2026-12-12",
+        "title": "OpenAIの最新AIモデル「GPT-6.3 Astra(アストラ)」の概要・Codex(ChatGPT Work)での使い方・作れるアプリや3Dゲーム、動画を徹底解説！",
+        "id": "e4af609619",
+        "source": "Googleニュース（生成AI 新モデル）／ライブドアニュース"
       }
     },
     {
@@ -103410,7 +103433,30 @@
       "buzz_foreign_boost": false,
       "buzz_query_en": "ChatGPT for",
       "buzz_adopted_at": "2026-12-21T05:51:44",
-      "buzz_adopted_n": 1
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-22T14:19:51",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "Jasper AI（Jasper Brand Voice / Campaigns",
+            "feature": "自社のブランド規定や社内ナレッジを取り込み、トーンを維持しながら企画から広告文・画像・ブログなど各種キャンペーン素材を一",
+            "url": "https://www.jasper.ai"
+          },
+          {
+            "service": "HubSpot（Breeze / AI Campaign Assistant）",
+            "feature": "CRMや社内データ・ブランド設定を参照し、企画段階からメール、LP、広告クリエイティブ、SNS投稿までを一気通貫で生成・",
+            "url": "https://www.hubspot.com"
+          }
+        ],
+        "reason": "ブランド規定や社内資料を学ばせて広告や動画等の施策を一括生成するAIマーケティングツールはJasper等で実用化済だが、一般層への浸透は限定的。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "ChatGPT自身がCanvaやRunway等とプラグイン連携し、指示の起点となって各外部制作ツールを一括操作できる点",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
     },
     {
       "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
