@@ -1308,3 +1308,6 @@
 {"ts": "2026-12-23T14:09:10+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl071", "step": "5.5", "result": "ok", "retries": 0, "note": "直して再レビュー1回（上限の例外）。致命的0なら残りは許容して合格。構成は変更なし"}
 {"ts": "2026-12-23T14:11:22+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "9bbdfcf4-a2fc-4554-8f9a-a8671c442fdc"}
 {"ts": "2026-12-23T14:11:29+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl071", "step": "5.5", "result": "ok", "retries": 0, "note": "r5（最終差分）致命的0・直す3（編集長が許容）・できれば5"}
+{"ts": "2026-12-23T14:22:53+09:00", "kind": "call", "agent": "kl-art-director", "session": "9bbdfcf4-a2fc-4554-8f9a-a8671c442fdc"}
+{"ts": "2026-12-23T14:22:59+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl071", "step": "6.5", "result": "ok", "retries": 0, "note": "CRITICAL 0件。カード3枚の文面を修正。shorts1_S04は誤検知と判定"}
+{"ts": "2026-12-23T14:23:00+09:00", "kind": "work", "agent": "kl-art-director", "episode": "kl071", "step": "6.7", "result": "ok", "retries": 0, "note": "CRITICAL 0件。カード3枚の文面を修正。shorts1_S04は誤検知と判定"}
