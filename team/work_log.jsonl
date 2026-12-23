@@ -1318,3 +1318,7 @@
 {"ts": "2026-12-23T14:49:15+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl071", "step": "11", "result": "ok", "retries": 0, "note": "条件つき進行可。音声3行（S05_L03/L04・S14_L07）を作り直し。版→はん は表記だけの変更で再レビュー不要"}
 {"ts": "2026-12-23T16:22:43+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl071", "step": "完成動画承認", "result": "retry", "retries": 0, "note": "承認の video_sha 700139aa4633e972 が最終版 35f72dd97e795f0d と不一致。Drive に作り直し前の動画が残っており、確認依頼に video_sha を書いていなかった。アップロードせず再確認を依頼"}
 {"ts": "2026-12-23T17:20:23+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl071", "step": "完成動画承認", "result": "ok", "retries": 0, "note": "最終版の承認（video_sha 35f72dd97e795f0d 一致、即時公開、upload=yes）"}
+{"ts": "2026-12-23T17:22:10+09:00", "kind": "call", "agent": "kl-community", "session": "9bbdfcf4-a2fc-4554-8f9a-a8671c442fdc"}
+{"ts": "2026-12-23T17:22:26+09:00", "kind": "work", "agent": "kl-community", "episode": "kl071", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案3本（kl069・kl070・kl071）。問いの形: kl069・kl070=経験、kl071=選ばせる。未返信コメント0件"}
+{"ts": "2026-12-23T17:22:53+09:00", "kind": "call", "agent": "kl-manager", "session": "9bbdfcf4-a2fc-4554-8f9a-a8671c442fdc"}
+{"ts": "2026-12-23T17:22:57+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl071", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案確認: kl069・kl070・kl071 を直してOK（挨拶を削り2文に、例を動画の台詞に合わせた）"}
