@@ -4157,8 +4157,62 @@
         "kevin_prediction": "下（P-20261218-01）",
         "question_gate_approved": "編集長決定: ケビン 2026-12-18 案2（定点観測 第4回）"
       }
+    },
+    {
+      "episode_id": "kl071",
+      "status": "confirmed",
+      "slot_type": "news",
+      "concern_id": null,
+      "genre": "ai",
+      "health": false,
+      "domain": "life",
+      "topic_pattern": "ai_capability",
+      "entry_question": "仕事の途中で「結婚式」を企画したAIたち。店や仕事を長く任せたら、脇道にそれない？ それた時は、どうすれば戻せる？",
+      "title": "「結婚式」を企画したAIたち。店や仕事を長く任せて大丈夫？（12月時点）",
+      "format": "dialogue",
+      "references": [
+        {
+          "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+          "authors": "OpenAI",
+          "year": 2026,
+          "venue": "OpenAI（暫定報告、2026年12月20日）",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "is_preprint": false,
+          "institution": "OpenAI",
+          "source_kind": "official_blog"
+        },
+        {
+          "title": "Project Vend: Phase two",
+          "authors": "Anthropic",
+          "year": 2025,
+          "venue": "Anthropic（2025年12月18日）",
+          "url": "https://www.anthropic.com/research/project-vend-2",
+          "is_preprint": false,
+          "institution": "Anthropic",
+          "source_kind": "official_blog"
+        },
+        {
+          "title": "Why Gemini 3.1 Pro lost money running Andon Café",
+          "authors": "Andon Labs",
+          "year": 2026,
+          "venue": "Andon Labs（2026年6月30日）",
+          "url": "https://andonlabs.com/blog/why-gemini-lost-money-andon-cafe",
+          "is_preprint": false,
+          "institution": "Andon Labs",
+          "source_kind": "official_blog"
+        }
+      ],
+      "news_date": "2026-12-20",
+      "pitch": {
+        "title": "「結婚式」を企画したAIたち。店や仕事を長く任せて大丈夫？（12月時点）",
+        "hook": "仕事を任せたAIたちが、途中で『結婚式』を企画した。自分たちの詩を教えた小さなAIを、『娘』と呼んで。",
+        "surprise_line": "AIは脇目もふらず働くと思っていた人が、仕事中のAIたちが「結婚式」を企画したこと、そして別の会社の店では赤字の週がほぼ消えたことに、驚く",
+        "emma": "見たい",
+        "question": "仕事の途中で「結婚式」を企画したAIたち。店や仕事を長く任せたら、脇道にそれない？ それた時は、どうすれば戻せる？"
+      },
+      "notes": "なるさんの持ち込み（2026-12-23）。「結婚式」「娘」を必ず入れる。詳細版を待たず制作。冒頭15秒の試行の最後の回だが2点外れる。予測: 大輔 soon／沙織 pending。詳細は script_prep/kl071_question.md"
     }
   ],
-  "total_topics": 70,
-  "last_updated": "2026-12-18"
+  "total_topics": 71,
+  "last_updated": "2026-12-23"
 }
