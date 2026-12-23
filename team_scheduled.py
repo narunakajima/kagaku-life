@@ -73,7 +73,7 @@ PROMPT = """あなたは {team} の進行担当です。今日は{name}の月次
 
 - ユーザーの承認が要る変更（CLAUDE.md・手順書・担当の定義・名簿・制作ルールの設定ファイル）は反映しない。
   評価ファイルの「ユーザーの承認が要る提案」に残す（承認の段階は、ユーザーが後で行う）
-- 編集長が自分で変えてよいもの（team/evaluations/・team/notebooks/・team/scorecards.jsonl・team/actions.jsonl）は書いてよい
+- 編集長が自分で変えてよいもの（team/evaluations/・team/notebooks/・team/bulletin/・team/scorecards.jsonl・team/actions.jsonl）は書いてよい
 - トークンの失効などでブラウザでの再認証が必要になったら、その処理は待たずに止め、何をすれば続けられるかを報告に書く
   （取れたデータだけで評価を続けられるなら続け、評価ファイルに「データ不足」と明記する）
 - 最後に、変更をコミットしてプッシュする（今のブランチ。CLAUDE.md のマシン判定どおり hostname を確かめる）

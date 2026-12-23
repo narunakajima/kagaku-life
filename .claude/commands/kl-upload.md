@@ -182,6 +182,9 @@ Shortsの「関連動画」（本編への誘導）は、**公開後に Muse（�
    Chrome が使えないなど実施できないときは、無理をせず、完了報告で「固定コメントは要確認（未実施）」と理由を伝える。
 3. 記録: `python3 team_log.py add --agent kl-community --episode kl{NNN} --step 3.7 --result ok --note "固定コメント投稿"` で記録する。
    失敗してもアップロード自体には影響しない。
+4. **掲示板への転記（2026-12-29 の制作分から）:** STEP 3.6・3.7 でクロエを呼んだときだけ、クロエの最後の担当メモの気づきを、転記した日の月のファイルへ原文で追記する:
+   `python3 kl_bulletin.py add --episode kl{NNN} --agent kl-community --notice "…"`（無ければ「気づきなし」）→ `python3 kl_bulletin.py record --episode kl{NNN} --upload`。
+   `--episode` は、この `/kl-upload` でアップロードした回（複数の本編をまとめて扱っても、書き込みは1つ。どの動画の話かは気づきの中に書く）。
 
 
 **【締め（必須。2026-11-19、kl059 の作業漏れの再発防止）】** この STEP が終わったら、同じ応答の中で続けて行う: (1) `python3 kl_report.py step --case kl{NNN} --step "upload 3.7 固定コメント" --by <担当者名> --next "STEP 4 コミット・push 確認"` で報告文を作り、#cc-reports の案件スレッドに投稿して #cc-inbox を読む。(2) 次の工程（STEP 4 コミット・push 確認）をその場で実行する。「次は〇〇」と書いて応答を終えない（待ってよいのは、完了通知が来る作業か呼び出し中の担当者があるときだけ。`--waiting bg|agent`）。(3) 待機から戻ったら、最初に #cc-inbox と結果ファイルを確かめる。

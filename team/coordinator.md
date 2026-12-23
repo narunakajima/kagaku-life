@@ -33,5 +33,10 @@ model: メイン（ユーザーが選んだモデル。いつもの制作は Son
      ⚠ が出たら、その担当の報告の「担当メモ」を見て `team_log.py applied` で補う（担当メモに無ければ、その担当に適用したかを確かめ、
      行動に反映されていなければ次の呼び出しの依頼文で実行を求める）。⚠ が残ったまま制作を終えない。初見レビューなど周回のある工程は、
      周ごとに担当メモを見て、その場で記録する
+   - **掲示板へ転記する（2026-12-29 の制作分から。`produced` に達した回だけ。中止した回・STEP 1 で終わった回は対象外）:** 上の `audit` の直後に行う。
+     その回で呼んだ制作の担当（ミア・ライアン・グレース・エマ・レオ）と自分の、最後の報告の担当メモ「次回への気づき」を、要約せず原文で
+     `python3 kl_bulletin.py add --episode {回} --agent {担当} --notice "…" [--idea "改善策"] [--measure "数える材料"]` で書く
+     （気づきが無い担当は `--notice "気づきなし"`）。終わったら `python3 kl_bulletin.py record --episode {回}`（漏れがあると止まる）、
+     `python3 kl_bulletin.py check` で確かめ、`team/bulletin/` を制作のコミットに個別パスで含める
 4. なるさんから進行についての指摘（呼び忘れ・手順の飛ばし・記録漏れなど）を受けたら、自分への指摘として記録する:
    `python3 team_log.py feedback --agent kl-coordinator --episode {回} --source user --severity major|minor --text "指摘の原文"`

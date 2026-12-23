@@ -1830,6 +1830,9 @@ python3 kl_video_gen.py --episode kl{NNN}
   `used_in: "kl{NNN}"` に更新する（STEP1 STAGE5と同じ運用。まだ未更新の
   場合のみ）
 
+**掲示板への転記（2026-12-29 の制作分から）:** `produced` に達した回は、`team_log.py audit` の確認の直後に、制作の担当と進行担当の担当メモの気づきを
+`team/bulletin/` へ原文で転記し、`python3 kl_bulletin.py record --episode kl{NNN}` で記録する（手順は `team/coordinator.md`「毎回の進め方」3）。
+
 更新をコミット・push する。
 
 
