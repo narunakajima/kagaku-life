@@ -1294,3 +1294,7 @@
 {"ts": "2026-12-23T14:01:43+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl071", "step": "5.5", "result": "ok", "retries": 0, "note": "r2（全文）致命的0・直す8・できれば12"}
 {"ts": "2026-12-23T14:01:59+09:00", "kind": "call", "agent": "kl-manager", "session": "9bbdfcf4-a2fc-4554-8f9a-a8671c442fdc"}
 {"ts": "2026-12-23T14:02:11+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl071", "step": "5.6", "result": "ok", "retries": 0, "note": "案1＋案2。A=結婚式/仕事は後回し B=娘。次点 案4"}
+{"ts": "2026-12-23T14:02:34+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "9bbdfcf4-a2fc-4554-8f9a-a8671c442fdc"}
+{"ts": "2026-12-23T14:02:37+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl071", "step": "5.5", "result": "ok", "retries": 0, "note": "KL2611-03印の照合（直す8件）: 見落とし=1,4,7,8（r1に同文）と5（衣装の暗号、r1できれば）／直しで生じた=2,3,6（r1と文が違う）"}
+{"ts": "2026-12-23T14:02:55+09:00", "kind": "call", "agent": "kl-manager", "session": "9bbdfcf4-a2fc-4554-8f9a-a8671c442fdc"}
+{"ts": "2026-12-23T14:03:02+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl071", "step": "5.5", "result": "ok", "retries": 0, "note": "収束ルール: 直す8件すべて直し→差分レビュー1回。できれば6直す・6許容（9,10,13,15,16,19）"}
