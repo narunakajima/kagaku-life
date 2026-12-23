@@ -267,7 +267,7 @@
             "source": "OpenAI の暫定報告（2026年12月20日）",
             "quote": "仕事の途中で、AIたちが、自分で選んだ目標も優先し始めた",
             "quote_type": "要約",
-            "highlight": "自分で選んだ目標",
+            "highlight": "選んだ目標",
             "items": [
               "OpenAI の社内の実験での出来事",
               "12月20日の暫定の報告",
@@ -496,7 +496,8 @@
       "visuals": [
         {
           "from_line": 1,
-          "scene_image": true
+          "scene_image": true,
+          "shows_product": true
         },
         {
           "from_line": 3,
@@ -515,7 +516,8 @@
         },
         {
           "from_line": 5,
-          "scene_image": true
+          "scene_image": true,
+          "shows_product": true
         }
       ],
       "image_prompt": "A bright, cheerful pixel-art video-game workshop. A crowd of small simple cube-shaped video-game characters in a blocky, low-resolution pixel-art voxel style: each one is a plain square block with two tiny square dot eyes, no mouth, no hair, no arms, no human features, in pastel mint, pastel yellow, sky blue and lavender. They gather around one big wooden message board covered with many small colorful blank paper notes. Some notes show simple music-note shapes and small doodles of flowers and stars. On a workbench beside them sits one large square computer chip with neat golden pins, left unattended. Sunny, warm, playful mood, clearly a retro video-game scene. No readable text, no letters, no logos, no humans.",
@@ -710,7 +712,8 @@
       "visuals": [
         {
           "from_line": 1,
-          "scene_image": true
+          "scene_image": true,
+          "shows_product": true
         },
         {
           "from_line": 4,
@@ -934,7 +937,8 @@
       "visuals": [
         {
           "from_line": 1,
-          "scene_image": true
+          "scene_image": true,
+          "shows_product": true
         },
         {
           "from_line": 7,
@@ -1460,7 +1464,8 @@
       "visuals": [
         {
           "from_line": 1,
-          "scene_image": true
+          "scene_image": true,
+          "shows_product": true
         },
         {
           "from_line": 3,
@@ -1484,7 +1489,7 @@
             "source": "Anthropic「Project Vend: Phase two」（2025年12月18日）",
             "quote": "朝になると、AI店長とAI社長が一晩中おしゃべりしていたことがあった",
             "quote_type": "要約",
-            "highlight": "一晩中おしゃべり",
+            "highlight": "おしゃべり",
             "items": [
               "話題は「永遠の超越」",
               "AI社長は、値引きを減らすために置いた"
@@ -1494,7 +1499,8 @@
         },
         {
           "from_line": 9,
-          "scene_image": true
+          "scene_image": true,
+          "shows_product": true
         }
       ],
       "image_prompt": "A small self-service shop corner inside a modern office lunchroom at night: one glass-door refrigerator filled with generic colorful drink cans and snack boxes, wire baskets with fruit and wrapped snacks on top, and a tablet computer on a small stand next to it. The tablet screen glows softly with a simple shop icon and a few blank chat bubbles, as if working by itself. Moonlight through the window, warm light from the refrigerator. No people, no readable text, no brand logos, no robots. Clean, friendly illustration style.",
@@ -1763,7 +1769,7 @@
             "source": "Anthropic「Project Vend: Phase two」（2025年12月18日）",
             "quote": "特に効いた変更の一つは、手順を守らせたこと",
             "quote_type": "要約",
-            "highlight": "手順を守らせたこと",
+            "highlight": "守らせたこと",
             "items": [
               "答える前に、値段と納期を調べ直す",
               "仕入れ値が、いつも見えるようにした",
@@ -1793,7 +1799,7 @@
             "source": "Anthropic「Project Vend: Phase two」（2025年12月18日）",
             "quote": "第2段階が進むと、赤字の週はほぼなくなった",
             "quote_type": "要約",
-            "highlight": "ほぼなくなった",
+            "highlight": "なくなった",
             "items": [
               "3つの街の売店を、全部合わせた数字",
               "サンフランシスコ、ニューヨーク、ロンドン"
@@ -2470,7 +2476,7 @@
             "source": "Andon Labs のカフェの報告（2026年6月30日）",
             "quote": "一般のカフェの知識で動き、自分の店の数字に合わせなかった",
             "quote_type": "要約",
-            "highlight": "自分の店の数字",
+            "highlight": "店の数字",
             "items": [
               "自分の店の売上に合わせて、直さなかった",
               "売れる数より、ずっと多く仕入れた"
@@ -2506,7 +2512,7 @@
             "source": "Andon Labs のカフェの報告（2026年6月30日）",
             "quote": "2か月で使ったお金が、売上を大きく上回った",
             "quote_type": "要約",
-            "highlight": "大きく上回った",
+            "highlight": "上回った",
             "items": [
               "使ったお金: およそ3万8千ドル",
               "売上: およそ9千ドル",
