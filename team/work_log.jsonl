@@ -1322,3 +1322,5 @@
 {"ts": "2026-12-23T17:22:26+09:00", "kind": "work", "agent": "kl-community", "episode": "kl071", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案3本（kl069・kl070・kl071）。問いの形: kl069・kl070=経験、kl071=選ばせる。未返信コメント0件"}
 {"ts": "2026-12-23T17:22:53+09:00", "kind": "call", "agent": "kl-manager", "session": "9bbdfcf4-a2fc-4554-8f9a-a8671c442fdc"}
 {"ts": "2026-12-23T17:22:57+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl071", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案確認: kl069・kl070・kl071 を直してOK（挨拶を削り2文に、例を動画の台詞に合わせた）"}
+{"ts": "2026-12-23T17:25:11+09:00", "kind": "work", "agent": "kl-community", "episode": "kl071", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント投稿・固定済み（kl069・kl070・kl071、制作専用Chrome、文の一致を確認）"}
+{"ts": "2026-12-23T17:25:11+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl071", "step": "進行", "result": "retry", "retries": 0, "note": "制作〜即時公開を同日で完了。初見レビュー5周、エマの呼び出し=問い1・r1〜r5・印付け・パッケージ1。やり直し: 動画1回（カードにイメージ図バッジが重なる）。漏れ: 完成動画の確認依頼に video_sha を書かず、作り直した動画をDriveへ同期する前に依頼した→承認の番号が不一致になり再確認1回（約1時間）"}
