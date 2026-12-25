@@ -36,8 +36,11 @@ Whisper との二重確認（2026-12-10〜、11月の月次評価 提案4）:
   「Whisper が台本と違う語を聞いたか」だけが残る。判定:
   ・音素認識がしきい値を超え、Whisper も台本と違う → 不一致（ok=False。作り直しの対象）
   ・音素認識だけがしきい値を超え、Whisper は台本どおり → 参考の⚠（ok=True、reference に理由。期待する読みの誤りの可能性が高い）
-  ・音素認識の差はしきい値未満（WEAK_DELTA_THRESHOLD 超）だが、Whisper が台本と違う → 参考の⚠（kl065 Shorts の
-    「横へ→横い」のような語末1母音の差は、音素認識のしきい値を超えにくいため。耳で確かめる候補として残す）
+  ・音素認識の差はしきい値未満（WEAK_DELTA_THRESHOLD 超）だが、Whisper も同じ所で台本と違う → 不一致（2026-12-25〜。
+    それまでは参考の⚠。kl065 Shorts の「横へ→横い」、kl071 の「その先→背の先」のような1音の差は、音素認識のしきい値を超えにくい）
+  ・2026-12-25〜: 読みが同じでも、Whisper が台本と別の漢字の語（同音の別語）を書いたら「Whisper は台本と違う」とみなす
+    （kl071「途中の版」→ TTS はバン、Whisper は「晩」。辞書は版も晩もバンと読むため、読みだけでは見逃した）。
+    数字の書き方だけの差（三つ／3つ）は差にしない
   Whisper を使えないとき（未導入・読み込み失敗）は従来どおり音素認識だけで判定する。KL_READING_QA_WHISPER=0 で止められる。
   Whisper も文脈で正しい語に直して書き起こすので、両方そろって外れない読み誤りは見逃しうる（限界は従来と同じ）。
 """
@@ -69,7 +72,8 @@ DELTA_THRESHOLD = 4.5                 # ポケットの不一致判定（nat）�
 NUMBER_DELTA_THRESHOLD = 2.0          # 数字の範囲に重なるポケット
 SLOW_RETRY_RATIO = 0.75               # 認識音素数/期待音素数 がこれ未満なら 0.8 倍速で再認識
 POCKET_MERGE_GAP = 3                  # 間の一致がこの数以下の差はまとめる（45→54 の入れ替わり対策）
-WEAK_DELTA_THRESHOLD = 2.0            # これを超える差（しきい値未満）は、Whisper も台本と違えば参考の⚠にする
+WEAK_DELTA_THRESHOLD = 0.5            # これを超える差（しきい値未満）は Whisper でも確かめ、Whisper も同じ所で台本と違えば不一致にする
+#   （2026-12-25、kl071 の見落とし。当初は 2.0 で参考の⚠どまりだったため「その先→背の先」「ふだ→ふっだ」が通った）
 WHISPER_ENABLED = os.environ.get("KL_READING_QA_WHISPER", "1") != "0"
 # 既定は large-v3-turbo（small より日本語の書き起こしが正確。手元に無ければ small）。KL_READING_QA_WHISPER_MODEL で変えられる
 WHISPER_MODEL = os.environ.get("KL_READING_QA_WHISPER_MODEL") or (
@@ -249,9 +253,9 @@ def _janome():
     return _JANOME
 
 
-def text_phonemes(text: str) -> list:
-    """文字列 → 音素列（janome の発音）。台本と Whisper の書き起こしを同じ辞書で読むためのもの。
-    辞書に読みの無い語は、カナならそのまま、数字・英字は1字ずつの記号（#3 など）にして、そのまま比べる。"""
+def text_tokens(text: str) -> list:
+    """文字列 → [(表記, 音素列)]（janome の発音）。辞書に読みの無い語は、カナならそのまま、
+    数字・英字は1字ずつの記号（#3 など）にする。句読点・記号は飛ばす。"""
     import unicodedata
     out = []
     for tok in _janome().tokenize(unicodedata.normalize("NFKC", text or "")):
@@ -261,20 +265,58 @@ def text_phonemes(text: str) -> list:
         ph = tok.phonetic if tok.phonetic and tok.phonetic != "*" else None
         if ph is None and re.fullmatch(r"[ぁ-ゖァ-ヴー]+", surf):
             ph = to_katakana(surf)
-        if ph is not None:
-            out += kana_to_phonemes(ph)
-        else:
-            out += [f"#{c}" for c in surf.lower() if c.isalnum()]
+        out.append((surf, kana_to_phonemes(ph) if ph is not None else [f"#{c}" for c in surf.lower() if c.isalnum()]))
     return out
+
+
+def text_phonemes(text: str) -> list:
+    """文字列 → 音素列（janome の発音）。台本と Whisper の書き起こしを同じ辞書で読むためのもの。"""
+    return [p for _, ph in text_tokens(text) for p in ph]
+
+
+_KANJI = re.compile(r"[\u3400-\u9fff々]")    # 同音の別語の判定に使う
 
 
 def whisper_vs_script(text: str, heard_text: str) -> dict:
     """台本と Whisper の書き起こしを同じ辞書でカナにして比べる。ok=True なら Whisper は台本どおりに聞いた。
-    diffs[].pos は台本側（janome の読み、tolerant 後）の音素の位置。"""
-    a, _ = tolerant(text_phonemes(text))
-    b, _ = tolerant(text_phonemes(heard_text))
-    diffs = [{"script": "".join(_kana_of(a[a0:a1])), "whisper": "".join(_kana_of(b[b0:b1])), "pos": [a0, a1]}
-             for a0, a1, b0, b1 in find_pockets(a, b)]
+    diffs[].pos は台本側（janome の読み、tolerant 後）の音素の位置。
+    ・数字の書き方だけの差（台本「三つ」・Whisper「3つ」のように、片方だけが算用数字・英字）は差にしない（2026-12-25）。
+      両方が数字の差（45→54 など）は残す。
+    ・2026-12-25〜: 読みが同じでも、Whisper が台本と別の漢字の語を書いたら（同音の別語）差として足す。kl071「途中の版」を
+      TTS がバンと読み、Whisper は「途中の晩」と書いた。辞書は版も晩もバンと読むので、読みだけでは台本どおりに見えた。
+      Whisper がかなで書いただけ（分かったら→わかったら）や、同じ字を書いた場合（kl066 の「店」）は差にしない。"""
+    toks = text_tokens(text)
+    raw = [p for _, ph in toks for p in ph]
+    a, ai = tolerant(raw)
+    htoks = text_tokens(heard_text)
+    b, _ = tolerant([p for _, ph in htoks for p in ph])
+    diffs = []
+    for a0, a1, b0, b1 in find_pockets(a, b):
+        sa, sb = a[a0:a1], b[b0:b1]
+        num_a, num_b = any(t.startswith("#") for t in sa), any(t.startswith("#") for t in sb)
+        if num_a != num_b:
+            continue        # 数字の書き方だけの差
+        diffs.append({"script": "".join(_kana_of(sa)), "whisper": "".join(_kana_of(sb)), "pos": [a0, a1]})
+    if htoks:
+        heard_by_reading = {}
+        for surf, ph in htoks:
+            heard_by_reading.setdefault(tuple(ph), set()).add(surf)
+
+        def tol_pos(r):        # 元の列の位置 → tolerant 後の位置
+            return next((k for k, j in enumerate(ai) if j >= r), len(a))
+        heard_surfs = {s_ for s_, _ in htoks}
+        r = 0
+        for surf, ph in toks:
+            if _KANJI.search(surf) and len(ph) >= 2 and surf not in heard_surfs:
+                own = set(_KANJI.findall(surf))
+                other = sorted(h for h in heard_by_reading.get(tuple(ph), ())
+                               if h != surf and _KANJI.search(h) and set(_KANJI.findall(h)) != own)   # 売上／売り上げ は同じ語
+                if other:
+                    p0 = tol_pos(r)
+                    diffs.append({"script": surf, "whisper": other[0], "pos": [p0, max(tol_pos(r + len(ph)), p0 + 1)],
+                                  "homophone": True})
+            r += len(ph)
+        diffs.sort(key=lambda d: d["pos"][0])
     return {"text": heard_text, "ok": not diffs and bool(b), "diffs": diffs, "script_phonemes": " ".join(a)}
 
 
@@ -555,14 +597,16 @@ class ReadingQA:
         both = [d for d in mism if whisper_off_near(d, best["expected_phonemes"], w)]
         only = [d for d in mism if d not in both]
         weak_hit = [d for d in weak if whisper_off_near(d, best["expected_phonemes"], w)]
-        if mism and not both:
+        # 2026-12-25〜: 音素の差がしきい値未満でも、Whisper が同じ所で台本と違う語を聞いたら不一致にする（作り直しの対象）。
+        # kl071 の「その先→背の先」「ふだ→ふっだ（Whisper: 不断）」は参考の⚠どまりで、ほかの参考に埋もれて通った
+        for d in weak_hit:
+            d["weak_with_whisper"] = True
+        if mism and not both and not weak_hit:
             res.update(ok=True, mismatches=[], number_mismatch=False, phoneme_only=only,
                        reference="音素認識だけが外れた（Whisper はその箇所を台本どおりに聞いた）。期待する読みの誤りの可能性が高い")
-        elif both:
-            res.update(mismatches=both, number_mismatch=any(d["number"] for d in both), phoneme_only=only)
-        elif weak_hit:
-            res.update(weak_with_whisper=weak_hit,
-                       reference="音素認識の差はしきい値未満だが、Whisper も同じ箇所で台本と違う語を聞いた。耳で確かめる候補")
+        elif both or weak_hit:
+            bad = both + weak_hit
+            res.update(ok=False, mismatches=bad, number_mismatch=any(d["number"] for d in bad), phoneme_only=only)
         return res
 
 

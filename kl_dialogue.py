@@ -2309,6 +2309,14 @@ def photo_record_errors(ep: dict, where: str, asset: str) -> list:
     return errs
 
 
+VISUAL_CARD_KINDS = ("source_card", "chart", "recap_card", "step_card")
+
+
+def _episode_number(ep: dict) -> int:
+    m = _re.search(r"(\d+)", str(ep.get("episode_id", "")))
+    return int(m.group(1)) if m else 0
+
+
 def validate_visuals(ep: dict) -> list:
     """scene.visuals の確認（visuals が無い回は何もしない＝既存の回の結果は変わらない）。"""
     errs = []
@@ -2328,6 +2336,14 @@ def validate_visuals(ep: dict) -> list:
             continue
         if s.get("source_card") or s.get("chart"):
             errs.append(f"S{sid}: visuals のあるシーンでは、source_card・chart は visuals の要素として書いてください")
+        # バッジ（「イメージ図」など）が資料カード・グラフ・まとめカードに重ならないこと（2026-12-25、kl071 の最終確認で
+        # 「資料カードに『実物と異なる場合があります』が出ている」と分かり、動画を作り直した。kl069 にも同じ重なりがあった）。
+        # どの画像にも shows_product が無いと、_visual_badge がシーン全体にバッジを出す。kl072 以降で不合格にする
+        _cards = [k + 1 for k, v in enumerate(vis) if isinstance(v, dict) and any(c in v for c in VISUAL_CARD_KINDS)]
+        if s.get("badge_text") and _cards and not any(isinstance(v, dict) and v.get("shows_product") for v in vis) \
+                and _episode_number(ep) >= 72:
+            errs.append(f"S{sid}: badge_text「{s['badge_text'][:12]}…」が visuals の{_cards}番目（資料カード・グラフ・まとめカード）にも"
+                        f"重なります。バッジを出す画像（イメージ図の絵）の要素に \"shows_product\": true を付けてください")
         prev = 0
         for k, v in enumerate(vis):
             where = f"S{sid} visuals[{k}]"

@@ -21,8 +21,10 @@ Slack への投稿そのものは、セッションの Slack ツール（スレ�
       team_log.py add も同時に実行する（報告と記録を1つの操作に）。
       --waiting は、応答を終えたあと何を待つか。none（既定）は「次の工程を今すぐ実行する」の意味で、
       この状態で応答を終えようとすると Stop フックが止める。
-  python3 kl_report.py decision --case kl060 --step "12 完成動画の確認" --needs-user "…" [--ref …]
+  python3 kl_report.py decision --case kl060 --step "12 完成動画の確認" --needs-user "…" [--ref …] [--video]
       needs_decision の1行を表示し、状態を waiting=approval にする（承認待ちで止まってよい）。
+      --video（完成動画の確認では必須、2026-12-25〜）: Drive の本編・Shorts が Desktop と同じかを確かめ、
+      行の末尾に video_sha=<本編の SHA-256 の先頭16桁> を付ける。違う・無いときは何も出さずに終了コード2で止まる。
   python3 kl_report.py consumed --case kl060
       承認の結果ファイルを読んで取り込んだ印を付ける（Stop フックの「未読の承認あり」を解除）。
   python3 kl_report.py done   --case kl060
@@ -71,6 +73,37 @@ def save(d, touch=True):
     tmp = STATE.with_name(STATE.name + f".tmp{os.getpid()}")
     tmp.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
     os.replace(tmp, STATE)
+
+
+def _sha256(path: Path) -> str:
+    import hashlib
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def video_fingerprint(case: str):
+    """完成動画の確認依頼の前に、Drive の本編・Shorts が Desktop の最終版と同じかを確かめ、本編の video_sha を返す。
+    (video_sha の先頭16桁, 問題のリスト)。2026-12-25、kl071 で作り直す前の動画が Drive に残ったまま確認を頼み、
+    承認の video_sha が最終版と合わなかった（確認依頼に video_sha を書いていなかった）ため。
+    Desktop に動画が無い（片付け済み）ときは Drive だけで計算する。"""
+    from kl_paths import KL_DRIVE
+    desk = Path.home() / "Desktop" / "kagaku-life" / "output"
+    drive = Path(KL_DRIVE) / case.upper() / "output"
+    problems, main_sha = [], ""
+    for name in (f"{case}.mp4", f"{case}_shorts.mp4"):
+        d, g = desk / name, drive / name
+        if not g.exists():
+            problems.append(f"Drive に {case.upper()}/output/{name} がありません")
+            continue
+        gs = _sha256(g)
+        if d.exists() and _sha256(d) != gs:
+            problems.append(f"{name}: Desktop と Drive の中身が違います（Drive は古い版の可能性。Desktop {_sha256(d)[:16]} / Drive {gs[:16]}）")
+        if name == f"{case}.mp4":
+            main_sha = gs[:16]
+    return main_sha, problems
 
 
 def line(case, event, step, by, state, nxt, eta, needs_user, ref):
@@ -174,6 +207,8 @@ def main():
     p.add_argument("--case", required=True); p.add_argument("--step", required=True)
     p.add_argument("--by", default="ダニエル"); p.add_argument("--needs-user", required=True)
     p.add_argument("--ref", default="なし"); p.add_argument("--note", default="")
+    p.add_argument("--video", action="store_true",
+                   help="完成動画の確認依頼。Drive の本編・Shorts を Desktop と照合し、video_sha（本編の SHA-256 の先頭16桁）を付ける")
     p = sub.add_parser("consumed"); p.add_argument("--case", required=True)
     p = sub.add_parser("done"); p.add_argument("--case", required=True)
     p = sub.add_parser("fail")
@@ -224,7 +259,20 @@ def main():
         return 0
 
     if a.cmd == "decision":
+        vsha = ""
+        if a.video:
+            vsha, problems = video_fingerprint(a.case)
+            if problems:
+                print("❌ 完成動画の確認依頼を作れません（投稿しないこと）:", file=sys.stderr)
+                for x in problems:
+                    print("  - " + x, file=sys.stderr)
+                print(f"  → python3 kl_finalize.py --episode {a.case} で Drive を最終版にそろえてから、もう一度実行する",
+                      file=sys.stderr)
+                return 2
         msg = line(a.case, "needs_decision", a.step, a.by, "判断待ち", "ご回答後に反映", "-", a.needs_user, a.ref)
+        if vsha:
+            msg += f" / video_sha={vsha}"
+            s["video_sha"] = vsha
         if a.note:
             msg += "\n" + a.note
         s.update({"last_step": a.step, "last_reported_at": time.time(), "pending_next": "承認待ち",
