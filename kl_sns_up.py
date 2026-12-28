@@ -430,6 +430,9 @@ def _run_locked(guard, episode_id, ep_json, ep, main_video, shorts_video, thumbn
             f"▶ 本編はこちら: https://youtu.be/{main_id}\n\n"
             f"毎週更新中！チャンネル登録はこちら:\n{CHANNEL_HANDLE_URL}"
         )
+        # 2026-12-29: Shorts で使った写真などのクレジット（任意。エピソードJSONの shorts_credits に行のリストで書く）
+        if ep.get("shorts_credits"):
+            shorts_description += "\n\n【写真クレジット】\n" + "\n".join(ep["shorts_credits"])
         state["shorts_started_at"] = datetime.now(JST).isoformat()
         _save_ep(ep_json, ep)
         guard.record(episode_id, "shorts_started_at", state["shorts_started_at"])
