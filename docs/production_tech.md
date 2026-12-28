@@ -576,13 +576,13 @@ Shorts（`shorts`フィールド）は2026-08-21に追加した（経緯は下�
   {"from_line": 7, "source_card": {"kind": "press", "source": "…", "quote": "…", "items": ["…"]}, "reference_index": 0},
   {"from_line": 9, "chart": {"kind": "number", "source": "…", "title": "…", "value": 6, "unit": "社"}, "reference_index": 0},
   {"from_line": 12, "recap_card": {"title": "二人の答え合わせ", "items": ["論点1 …：手応えあり"]}},
-  {"from_line": 15, "step_card": {"title": "今日できる一歩", "items": ["…"]}, "bg_asset": "photos/kl055_S15_b"}
+  {"from_line": 15, "image_asset": "photos/kl055_S15_b", "real_photo": true}
 ]
 ```
 
 - **種類（1要素にちょうど1つ）:** `scene_image`（シーン自体の画像。シーンに `image_prompt`／`image_asset`／`reuse_scene_id` のどれかが要る）、
   `image_asset`（`assets/{名前}.png`。写真 `photos/…` か固定背景 `base_cafe*`）、`source_card`・`chart`（シーン直下と同じ書き方。`reference_index` が references にあること）、
-  `recap_card`（ふりかえり）・`step_card`（今日の一歩）。まとめの2種は二人のまとめで、足元に「二人のまとめ（資料の引用ではありません）」が出る（`footer` で文を替えられる）
+  `recap_card`（ふりかえり）・`step_card`（今日の一歩。過去回用で、2026-12-29 から新しい回では使わない）。まとめの2種は二人のまとめで、足元に「二人のまとめ（資料の引用ではありません）」が出る（`footer` で文を替えられる）
 - **`from_line`:** 1始まりの行番号（`verdict_from_line` と同じ）。最初の要素は 1、昇順・重複なし、1〜行数
 - **時間:** 境目は、その行の話し始め（`lines[].t0`）の0.3秒前（`VISUAL_XFADE` 0.6秒の半分）で、0.6秒のクロスフェードでつなぐ。
   音声の後（全行に `t0` がある）なら、`check` が1枚3秒以上（`VISUAL_MIN_SECONDS`）を確かめる
