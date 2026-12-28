@@ -1344,3 +1344,6 @@
 {"ts": "2026-12-28T15:47:12+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "1", "result": "ok", "retries": 0, "note": "3回目4案: 見たい3（G 一番、C、H）／見たくない1（F）"}
 {"ts": "2026-12-28T15:49:37+09:00", "kind": "call", "agent": "kl-manager", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
 {"ts": "2026-12-28T15:50:39+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "1", "result": "retry", "retries": 0, "note": "なるさんの指摘を受けて推奨をD（作らない）からGへ変更。指摘への回答と改善アクション KL2612-02/03。回答の『要約だけ6』は表では7だったので進行側で直して投稿"}
+{"ts": "2026-12-28T15:53:49+09:00", "kind": "call", "agent": "kl-planner", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T15:54:18+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl072", "step": "1", "result": "retry", "retries": 0, "note": "Gの正式な採点: 驚き3（先例の上限）・注目度2で本命にならず。目安の点（驚き4・注目度4）で推奨したのが誤り"}
+{"ts": "2026-12-28T15:54:18+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl072", "step": "1", "result": "retry", "retries": 0, "note": "Gを採点前に推奨として判断待ちに出し、採点後に訂正した。次からは採点と先例の確認を終えた案だけを出す"}

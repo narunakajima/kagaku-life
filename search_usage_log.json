@@ -4423,19 +4423,33 @@
       "queries": 0,
       "json_failed": false,
       "reformat": "none"
+    },
+    {
+      "at": "2026-12-28T15:51:33",
+      "kind": "score_item",
+      "queries": 0,
+      "json_failed": false,
+      "reformat": "none"
+    },
+    {
+      "at": "2026-12-28T15:52:24",
+      "kind": "prior_art",
+      "queries": 2,
+      "json_failed": false,
+      "reformat": "none"
     }
   ],
   "totals": {
     "score_item": {
-      "calls": 129,
+      "calls": 130,
       "queries": 34,
       "json_failed": 0,
       "reformat_ok": 0,
       "reformat_failed": 0
     },
     "prior_art": {
-      "calls": 58,
-      "queries": 3,
+      "calls": 59,
+      "queries": 5,
       "json_failed": 0,
       "reformat_ok": 0,
       "reformat_failed": 0
