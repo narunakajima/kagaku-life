@@ -799,6 +799,23 @@
         "status": "pass",
         "consecutive_fails": 0
       }
+    },
+    "fact_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "fact_check",
+        "case": "kl072",
+        "fails": [],
+        "warns": [
+          "資料[0] caution",
+          "資料[1] caution",
+          "資料[5] caution"
+        ],
+        "limit": 3,
+        "at": "2026-12-28 21:00:38",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
     }
   }
 }
