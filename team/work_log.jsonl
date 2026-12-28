@@ -1338,3 +1338,7 @@
 {"ts": "2026-12-28T15:28:27+09:00", "kind": "call", "agent": "kl-manager", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
 {"ts": "2026-12-28T15:28:58+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "1", "result": "ok", "retries": 0, "note": "再評価: 推奨を A から D（作らない）に変更、次点 C（基準の例外）。理由はエマの判定の反転と、全条件を満たす案が無いこと"}
 {"ts": "2026-12-28T15:38:49+09:00", "kind": "feedback", "agent": "kl-manager", "episode": "kl072", "source": "user", "severity": "major", "text": "何度も指摘しているにもかかわらず、全く改善されないのは、編集長の責任だと厳しく指摘しておいてください（2026-12-28 15:36、Muse 経由。ネタ選びについて。直前の指摘: Youtube見ても色んなネタが豊富に出てる。そんな毎回弱い週とかいうのはにわかに信じ難い）"}
+{"ts": "2026-12-28T15:46:07+09:00", "kind": "call", "agent": "kl-planner", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T15:46:24+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl072", "step": "1", "result": "retry", "retries": 0, "note": "3回目: 取りこぼし（街の道を走る国産車）を参考元とYouTubeの確認で発見。G/F/H を提出。前2回は採点済みの候補だけで『弱い週』と判断していた"}
+{"ts": "2026-12-28T15:46:52+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T15:47:12+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "1", "result": "ok", "retries": 0, "note": "3回目4案: 見たい3（G 一番、C、H）／見たくない1（F）"}
