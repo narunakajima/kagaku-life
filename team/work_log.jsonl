@@ -1392,3 +1392,5 @@
 {"ts": "2026-12-28T21:17:54+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "r2の15件を1周目の台詞と照合: 同じ文が前からあった=見落とし8（2,4,7,8,9,11,12,13）、文が変わった・新しい=直しで生じた7（1,3,5,6,10,14,15）。エマの印は9件が判別できない"}
 {"ts": "2026-12-28T21:19:05+09:00", "kind": "call", "agent": "kl-manager", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
 {"ts": "2026-12-28T21:19:25+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "直して差分レビュー。4・6・7は意味の取り違えにつながる。S12の判決の行は削って概要欄へ。問いと論点は変えない。控訴の件は概要欄だけ"}
+{"ts": "2026-12-28T21:21:24+09:00", "kind": "call", "agent": "kl-writer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T21:21:29+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "r2の15件+D(音)を反映。3969字のまま"}
