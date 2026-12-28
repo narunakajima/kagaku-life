@@ -111916,6 +111916,788 @@
         "novelty_line": "",
         "novelty_line_primary": false
       }
+    },
+    {
+      "title": "オランダ裁判所、MetaのAIグラスの販売を禁止　プライバシー侵害とGDPR違反で",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
+      "published": "2026-12-25",
+      "source": "ITmedia NEWS",
+      "source_kind": "media",
+      "summary": "オランダのアムステルダム地方裁判所は、プライバシー侵害やGDPR違反を理由に、米MetaのAIグラスの販売禁止と法的根拠のないデータ処理停止を命じる仮処分を下した。通常の眼鏡と見分けにくい設計やLEDの視認性の低さが盗撮を容易にすると判断した。同社は控訴する方針だ。",
+      "id": "3cf8d95b53",
+      "sources": [
+        "ITmedia NEWS"
+      ],
+      "primary_sources": [
+        {
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+          "type": "official",
+          "what_it_states": "アムステルダム地方裁判所の公式発表（2026-12-24）。暫定の判断で、オランダでのMetaのカメラ付き眼鏡の販売と、オランダに住む人の記録のAI学習への利用を禁じた。",
+          "found_by": "kl-planner（手で確認）"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://uitspraken.rechtspraak.nl/",
+          "what_it_states": "オランダ・アムステルダム地方裁判所による暫定仮処分決定（ECLI:NL:RBAMS:2026:12601および12602）。Meta製スマートグラス（Ray-Ban Meta等）の国内販売即時停止、およびオランダ居住者の録画・録音データをAI学習や処理に利用することの停止を命令。不履行の場合、2027年1月18日より1日あたり10万ユーロ（最大1,000万ユーロ）の制裁金を科す。"
+        }
+      ],
+      "announced_on": "2026-12-24",
+      "headline_claim": "オランダの裁判所が、プライバシー侵害とGDPR違反を理由にMetaのAIスマートグラスの国内販売禁止とデータ処理停止を命じた。",
+      "actual_content": "アムステルダム地方裁判所は消費者団体や権利保護団体の仮処分申請を認め、Metaのスマートグラスが通常の眼鏡と外見上見分けがつかず、撮影通知用LEDの視認性も不十分で無断撮影が容易であると認定した。これにより、人々に「見られているかもしれない」という心理的萎縮を生じさせプライバシーの根幹を損なうとして、オランダ国内での販売停止を命じた。さらに、撮影データを法的根拠や同意なくサーバー処理・AI学習に用いる行為を禁じ、2027年1月17日までの遵守報告を求めた（従わない場合は1日10万ユーロ・上限1,000万ユーロの制裁金）。なお、これは本案前の仮処分であり、既存購入者の個人利用の禁止や製品回収までは命じられておらず、Metaは控訴する方針を示している。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 3,
+      "debate": 5,
+      "wonder": 4,
+      "life_relevance": 4,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 4,
+      "decision_number": 4,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "カメラ付きAIメガネは、街や店で自由に使えるようになる？",
+      "surprise_line": "お店の店主が、AI眼鏡が「普通の眼鏡に見える」こと自体を理由に販売停止されたことに驚く",
+      "expected_verdicts": {
+        "dreamer": "pending",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "「小さなランプが光るから周囲に通知できている」というメーカー側の言い分が裁判所で完全に退けられた点です。普通の眼鏡に見えること自体がリスクと判断されたため、デザインや通知方法の抜本的見直し、あるいは各国の法規制をクリアするまで普及の足踏みは避けられません。",
+      "hope_material": "今回の判決はオランダ国内の暫定仮処分にとどまり、既に購入した個人の利用まで違法化されたわけではありません。ハードウェア側で誰が見ても撮影中と分かる確実な仕組みや、撮影データのオンデバイス処理（AI学習への無断流用防止）が確立されれば、正当なビジネス利用への道筋が整理される契機になります。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "オランダ スマートグラス",
+      "jp_title_anchor": [
+        "オランダ"
+      ],
+      "announcement_type": "policy",
+      "freshness": 5,
+      "overall_score": 3.8,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-28",
+      "first_seen_at": "2026-12-28T18:45:00",
+      "presented_on": [],
+      "added_note": "kl072 8回目（2026-12-28 ミア）: 測る前に検索語と照合語を直し、裁判所の公式発表のURLを一次資料に足した",
+      "topic_first_date": "2026-12-24",
+      "topic_first_source": "候補 3cf8d95b53 のannounced_on（オランダ裁判所、MetaのAIグラスの販売を禁止　プライバシ）",
+      "topic_series": "3cf8d95b53",
+      "topic_first_group": [
+        "3cf8d95b53"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-24",
+        "title": "オランダの裁判所 メタに「スマートグラス」販売禁止の判断",
+        "id": "d191fb6896",
+        "source": "NHK 科学・文化"
+      },
+      "primary_verified": null,
+      "primary_check": [
+        {
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+          "ok": true,
+          "status": "HTTP 200「Verkoop Meta-bril in Nederland」",
+          "page_title": "Verkoop Meta-bril in Nederland verboden | Rechtspraak",
+          "anchor_hit": false,
+          "method": "http",
+          "kind": "",
+          "found_by": "kl-planner（手で確認）"
+        },
+        {
+          "url": "https://uitspraken.rechtspraak.nl/",
+          "ok": true,
+          "status": "HTTP 200「Rechtspraak.nl - Zoeken in uit」",
+          "page_title": "Rechtspraak.nl - Zoeken in uitspraken",
+          "anchor_hit": false,
+          "method": "http",
+          "kind": "official_page"
+        }
+      ],
+      "primary_verified_at": "2026-12-28T18:45:54",
+      "primary_history": [
+        {
+          "at": "2026-12-28T18:45:54",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+              "status": "HTTP 200「Verkoop Meta-bril in Nederland」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://uitspraken.rechtspraak.nl/",
+              "status": "HTTP 200「Rechtspraak.nl - Zoeken in uit」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+          "ok": true,
+          "status": "HTTP 200「Verkoop Meta-bril in Nederland」"
+        },
+        {
+          "url": "https://uitspraken.rechtspraak.nl/",
+          "ok": true,
+          "status": "HTTP 200「Rechtspraak.nl - Zoeken in uit」"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "rechtspraak.nl: HTTP 200「Verkoop Meta-bril in Nederland」 ／ uitspraken.rechtspraak.nl: HTTP 200「Rechtspraak.nl - Zoeken in uit」",
+      "url_checked_at": "2026-12-28T18:45:54",
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-28T18:46:03",
+        "status": "not_realized",
+        "evidence": [],
+        "reason": "AIスマートグラスがプライバシー侵害やGDPR違反を理由に裁判所から国内販売禁止・データ処理停止を命じられた先例は国内外で見当たらないため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      },
+      "buzz_history": [
+        {
+          "at": "2026-12-28T18:51:41",
+          "query": "オランダ スマートグラス",
+          "measured": 5,
+          "outlets": 40,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "オランダでMeta製スマートグラスが即時販売禁止に",
+              "outlet": "Mogura VR",
+              "date": "2026-12-28"
+            },
+            {
+              "title": "メタ（Meta）、オランダでスマートグラスの販売禁止を命じられる",
+              "outlet": "Oui Speak Fashion",
+              "date": "2026-12-28"
+            },
+            {
+              "title": "オランダでMeta製スマートグラスの販売禁止 プライバシー侵害を懸念",
+              "outlet": "Plus Web3",
+              "date": "2026-12-28"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 53,
+          "raw_items": 100
+        }
+      ],
+      "buzz_measured_at": "2026-12-28T18:51:41",
+      "buzz_measured": 5,
+      "buzz_outlets": 40,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "オランダでMeta製スマートグラスが即時販売禁止に",
+          "outlet": "Mogura VR",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "メタ（Meta）、オランダでスマートグラスの販売禁止を命じられる",
+          "outlet": "Oui Speak Fashion",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "オランダでMeta製スマートグラスの販売禁止 プライバシー侵害を懸念",
+          "outlet": "Plus Web3",
+          "date": "2026-12-28"
+        }
+      ],
+      "buzz_trend": 1.0,
+      "buzz_articles_14d": 53,
+      "buzz_raw_items": 100,
+      "buzz_query": "オランダ スマートグラス",
+      "buzz_adopted_at": "2026-12-28T18:51:41",
+      "buzz_adopted_n": 1
+    },
+    {
+      "title": "GNヒアリングジャパン、AIで雑音を抑える補聴器「リサウンド・センシア」を2027年1月15日に発売 耳かけ型から耳あな型まで",
+      "url": "https://prtimes.jp/main/html/rd/p/000000046.000045184.html",
+      "published": "2026-12-23",
+      "source": "GNヒアリングジャパン プレスリリース（手動追加）",
+      "source_kind": "official",
+      "genre_hint": "medical",
+      "summary": "GNヒアリングジャパンが2026年12月23日に発表した医療機器の補聴器。周囲の音を自動で判別し、話し相手の声を4つのマイクで捉え、AIで背景の雑音を減らす。AIの雑音抑制は充電式の耳かけ型の機能で、4つのグレードがある。会社は、耳かけ型として世界最小のAI補聴器（2026年8月時点）としている。値段と、聞き取りがどれだけ良くなるかの数字は発表に書いていない。AIで雑音を抑える補聴器は、他社が2024年から発売している。",
+      "added_by": "kl-planner（手動追加）",
+      "added_note": "kl072 8回目（AIガジェット）。収集（news_pool）に無かったため 2026-12-28 に手で追加。採点は通常の score_item を1件だけに使用",
+      "id": "30587cb341",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://prtimes.jp/main/html/rd/p/000000046.000045184.html",
+          "what_it_states": "GNヒアリングジャパンが2027年1月15日に発売するプレミアム補聴器「リサウンド・センシア」を発表。アコースティックIQ、4マイクの正面フォーカス、DNNノイズリダクションの3機能を連動。充電式RIEおよび耳あな型（ITC/ITE/CIC）の4グレードで展開。充電式RIEはDNNを自動作動させても終日駆動可能とし、耳かけ型（RIE）として2026年8月時点で世界最小のAI補聴器と主張。ただし具体的な価格や、dB単位の改善量・被験者試験等の具体的数値はプレスリリースに記載なし。"
+        }
+      ],
+      "announced_on": "2026-12-23",
+      "headline_claim": "GNヒアリングがAIで雑音を自動抑制する「世界最小」の補聴器を2027年1月に発売する",
+      "actual_content": "GNヒアリングジャパンが2027年1月15日発売の補聴器「リサウンド・センシア」を発表しました。環境分析、4マイク指向性、ディープニューラルネットワーク（DNN）による雑音低減を組み合わせた新プラットフォームを搭載し、耳かけ型として世界最小（2026年8月時点）をうたっています。ただし、国内プレスリリースには肝心の本体価格や、雑音下での聞き取りが何dB・何％改善したかといった客観的な試験データは明記されていません。",
+      "verifiability": 3,
+      "hype_gap": 3,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 4,
+      "work_relevance": 3,
+      "audience_fit": 3,
+      "tangible": 5,
+      "decision_number": 2,
+      "series_fit": 1,
+      "concern_id": "hearing",
+      "entry_question": "AIで雑音を消す「世界最小」補聴器、聞き取りやすさは本当に変わる？",
+      "surprise_line": "",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "プレスリリースには「世界最高精度」や「世界最小」といった言葉が並ぶものの、実際の聞き取り改善度（dBや認識率）の数値や販売価格が一切書かれておらず、他社が先行するAI補聴器と比べて何がどこまで優れているのか資料から判断できません。",
+      "hope_material": "2027年1月15日と発売日が決まっており、AIのDNN処理を常時動かしてもバッテリーが丸1日持つ充電式RIEとして実用化される点は確かめられます。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "リサウンド・センシア GNヒアリング",
+      "jp_title_anchor": [
+        "リサウンド・センシア",
+        "GNヒアリング"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 5,
+      "overall_score": 3.25,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-28",
+      "first_seen_at": "2026-12-28T18:45:11",
+      "presented_on": [],
+      "topic_first_date": "2026-12-23",
+      "topic_first_source": "候補 30587cb341 のannounced_on（GNヒアリングジャパン、AIで雑音を抑える補聴器「リサウンド）",
+      "topic_series": "30587cb341",
+      "topic_first_group": [
+        "30587cb341"
+      ],
+      "freshness_basis": "topic_first_date",
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000046.000045184.html",
+          "ok": true,
+          "status": "HTTP 200「会話に夢中になれる、楽しめる。新AIプラットフォーム搭載の世」",
+          "page_title": "会話に夢中になれる、楽しめる。新AIプラットフォーム搭載の世界最小AI補聴器*「リサウンド・センシア™」2027年1月15日発売 | GNヒアリングジャパン株式会社のプレスリリース",
+          "final_url": "https://prtimes.com/main/html/rd/p/000000046.000045184.html",
+          "redirects": [
+            "301 https://prtimes.com/main/html/rd/p/000000046.000045184.html"
+          ],
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "press_release"
+        }
+      ],
+      "primary_verified_at": "2026-12-28T18:46:49",
+      "primary_history": [
+        {
+          "at": "2026-12-28T18:46:49",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://prtimes.jp/main/html/rd/p/000000046.000045184.html",
+              "status": "HTTP 200「会話に夢中になれる、楽しめる。新AIプラットフォーム搭載の世」",
+              "final_url": "https://prtimes.com/main/html/rd/p/000000046.000045184.html",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000046.000045184.html",
+          "ok": true,
+          "status": "HTTP 200「会話に夢中になれる、楽しめる。新AIプラットフォーム搭載の世」"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "prtimes.jp: HTTP 200「会話に夢中になれる、楽しめる。新AIプラットフォーム搭載の世」",
+      "url_checked_at": "2026-12-28T18:46:49",
+      "buzz_history": [
+        {
+          "at": "2026-12-28T18:46:54",
+          "query": "リサウンド・センシア GNヒアリング",
+          "measured": 2,
+          "outlets": 1,
+          "yahoo": false,
+          "evidence": [
+            {
+              "title": "GNヒアリングジャパン、AIプラットフォーム搭載の補聴器を発売",
+              "outlet": "Dellows News",
+              "date": "2026-12-27"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 1,
+          "raw_items": 2
+        }
+      ],
+      "buzz_measured_at": "2026-12-28T18:46:54",
+      "buzz_measured": 2,
+      "buzz_outlets": 1,
+      "yahoo": false,
+      "buzz_evidence": [
+        {
+          "title": "GNヒアリングジャパン、AIプラットフォーム搭載の補聴器を発売",
+          "outlet": "Dellows News",
+          "date": "2026-12-27"
+        }
+      ],
+      "buzz_trend": 1.0,
+      "buzz_articles_14d": 1,
+      "buzz_raw_items": 2,
+      "buzz_query": "リサウンド・センシア GNヒアリング",
+      "buzz_adopted_at": "2026-12-28T18:46:54",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-28T18:47:01",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "フォナック（オーデオ インフィニオ スフィア）",
+            "feature": "専用DNNチップ（DEEPSONIC）により毎秒数十億回のリアルタイムAI処理で会話と雑音を分離・抑制する耳かけ型補聴器",
+            "url": "https://prtimes.jp/main/html/rd/p/000000045.000034639.html"
+          },
+          {
+            "service": "スターキー（Signature CIC R / Genesis AIシリーズ）",
+            "feature": "ディープニューラルネットワーク（DNN）プロセッサーを内蔵し、環境分析と雑音抑制を行う超小型耳あな型・耳かけ型補聴器を2",
+            "url": "https://www.starkeyjp.com/hearing-aids/signature-series-hearing-aids"
+          }
+        ],
+        "reason": "AI（DNN）によるリアルタイム雑音抑制や環境認識を行う小型補聴器はフォナックやスターキー等が既に国内市販しており、補聴器ユーザーや専門家の間では実用化済み。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "GNヒアリングとして耳かけ型補聴器で世界最小（2026年8月時点）をうたう筐体サイズ",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
+    },
+    {
+      "title": "ポケトーク、店や駅の窓口に置く手放しのAI同時翻訳機「ポケトークX」を発売 月22,000円から、44言語",
+      "url": "https://prtimes.jp/main/html/rd/p/000000144.000108954.html",
+      "published": "2026-12-18",
+      "source": "ポケトーク プレスリリース（手動追加）",
+      "source_kind": "official",
+      "genre_hint": "life_tech",
+      "summary": "ポケトークが2026年12月18日に発売した。両面に画面があり、向かい合う2人の言葉を翻訳して表示する据え置き型の機械。44言語。月額レンタル22,000円、買い切り440,000円（税込、2年分の利用料込み、3年目以降は年132,000円）。製品の発表は2025年11月で、試用の予約は700台超。羽田空港のうどん店の注文口、香川県の駅の改札や観光案内所に置く。翻訳の正確さの数字は発表に書いていない。透明な画面に翻訳を出す窓口用の製品は、他社が以前から駅などに入れている。",
+      "added_by": "kl-planner（手動追加）",
+      "added_note": "kl072 8回目（AIガジェット）。収集（news_pool）に無かったため 2026-12-28 に手で追加。採点は通常の score_item を1件だけに使用",
+      "id": "23df19d7d7",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://prtimes.jp/main/html/rd/p/000000144.000108954.html",
+          "what_it_states": "2026年12月18日発売。両面ディスプレイを備えた据え置き型AI同時翻訳機で44言語対応。月額レンタル22,000円（税込）、年額レンタル220,000円（税込）、買い切り440,000円（端末代＋2年利用料込み、3年目以降は年額132,000円）。発売前トライアル予約700台超。香川県3市町の観光案内窓口や羽田空港うどん店等に導入"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://pocketalk.jp/pt-x",
+          "what_it_states": "カウンター用据え置き機。片面ディスプレイは着脱式で約30cm離して設置可能。指向性マイク「Voice Focus Mic」搭載、人感センサーで自動起動、44言語の自動言語判別に対応"
+        }
+      ],
+      "announced_on": "2026-12-18",
+      "headline_claim": "ポケトークが店や駅の窓口に置くだけで会話を即座に訳す据え置き型翻訳機「ポケトークX」を発売した",
+      "actual_content": "ポケトークが2026年12月18日に発売した据え置き型の対面翻訳機で、本体両面に画面を備え44言語の発話を自動判別して同時翻訳・表示する。価格は月額22,000円（年額220,000円）のレンタル、または本体＋2年ライセンス付きで買い切り440,000円（3年目以降は年132,000円）である。発売前の試用予約は700台超で、羽田空港飲食店や香川県の観光窓口等で導入が始まったが、翻訳精度や騒音下での認識率などの客観的な検証数値は公表されていない。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 2,
+      "work_relevance": 4,
+      "audience_fit": 4,
+      "tangible": 5,
+      "decision_number": 5,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "窓口に置くポケトークX、月2万2千円でインバウンド対応は本当に任せられる？",
+      "surprise_line": "お店や宿を営む人が、手渡し不要で置くだけの翻訳機が月2万円台で使えることに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "pending"
+      },
+      "tsukkomi_material": "翻訳のエンジンや精度を示す客観的な比較データが一次資料になく、タブレット2台や他社の透明スクリーン型翻訳システムと比べて月2万2千円（買い切り44万円＋維持費）が見合うかは現場の騒音と利用頻度次第である点。",
+      "hope_material": "端末の手渡しやボタン操作が不要で、相手と目を合わせたまま44言語を自動判別して両面表示できる実機が、月額22,000円ですぐ導入可能な点。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "ポケトークX 発売",
+      "jp_title_anchor": [
+        "ポケトークX",
+        "ポケトーク X"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 4,
+      "overall_score": 3.0,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-28",
+      "first_seen_at": "2026-12-28T18:45:23",
+      "presented_on": [],
+      "topic_first_date": "2026-12-18",
+      "topic_first_source": "候補 23df19d7d7 のannounced_on（ポケトーク、店や駅の窓口に置く手放しのAI同時翻訳機「ポケト）",
+      "topic_series": "23df19d7d7",
+      "topic_first_group": [
+        "23df19d7d7"
+      ],
+      "freshness_basis": "topic_first_date",
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000144.000108954.html",
+          "ok": true,
+          "status": "HTTP 200「“据え置き型”AI同時翻訳機「ポケトークX」、本日12月18」",
+          "page_title": "“据え置き型”AI同時翻訳機「ポケトークX」、本日12月18日（金）販売開始 | ポケトーク株式会社のプレスリリース",
+          "final_url": "https://prtimes.com/main/html/rd/p/000000144.000108954.html",
+          "redirects": [
+            "301 https://prtimes.com/main/html/rd/p/000000144.000108954.html"
+          ],
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "press_release"
+        },
+        {
+          "url": "https://pocketalk.jp/pt-x",
+          "ok": true,
+          "status": "HTTP 200「ポケトーク X | 待望の据え置き型かつハンズフリーのAI通」",
+          "page_title": "ポケトーク X | 待望の据え置き型かつハンズフリーのAI通訳機",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_page"
+        }
+      ],
+      "primary_verified_at": "2026-12-28T18:46:32",
+      "primary_history": [
+        {
+          "at": "2026-12-28T18:46:32",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://prtimes.jp/main/html/rd/p/000000144.000108954.html",
+              "status": "HTTP 200「“据え置き型”AI同時翻訳機「ポケトークX」、本日12月18」",
+              "final_url": "https://prtimes.com/main/html/rd/p/000000144.000108954.html",
+              "ok": true
+            },
+            {
+              "url": "https://pocketalk.jp/pt-x",
+              "status": "HTTP 200「ポケトーク X | 待望の据え置き型かつハンズフリーのAI通」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000144.000108954.html",
+          "ok": true,
+          "status": "HTTP 200「“据え置き型”AI同時翻訳機「ポケトークX」、本日12月18」"
+        },
+        {
+          "url": "https://pocketalk.jp/pt-x",
+          "ok": true,
+          "status": "HTTP 200「ポケトーク X | 待望の据え置き型かつハンズフリーのAI通」"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "prtimes.jp: HTTP 200「“据え置き型”AI同時翻訳機「ポケトークX」、本日12月18」 ／ pocketalk.jp: HTTP 200「ポケトーク X | 待望の据え置き型かつハンズフリーのAI通」",
+      "url_checked_at": "2026-12-28T18:46:32",
+      "buzz_history": [
+        {
+          "at": "2026-12-28T18:46:37",
+          "query": "ポケトークX 発売",
+          "measured": 2,
+          "outlets": 2,
+          "yahoo": false,
+          "evidence": [
+            {
+              "title": "「ネギ抜き大盛り」もスムーズ。カウンター用翻訳機「ポケトーク X」がうどん屋さんを救う",
+              "outlet": "Gizmodo",
+              "date": "2026-12-23"
+            },
+            {
+              "title": "ポケトーク、窓口向けの据え置き型AI同時翻訳機「ポケトークX」を発売",
+              "outlet": "千葉テレビ放送株式会社",
+              "date": "2026-12-20"
+            }
+          ],
+          "trend": 0.5,
+          "articles_14d": 2,
+          "raw_items": 7
+        }
+      ],
+      "buzz_measured_at": "2026-12-28T18:46:37",
+      "buzz_measured": 2,
+      "buzz_outlets": 2,
+      "yahoo": false,
+      "buzz_evidence": [
+        {
+          "title": "「ネギ抜き大盛り」もスムーズ。カウンター用翻訳機「ポケトーク X」がうどん屋さんを救う",
+          "outlet": "Gizmodo",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "ポケトーク、窓口向けの据え置き型AI同時翻訳機「ポケトークX」を発売",
+          "outlet": "千葉テレビ放送株式会社",
+          "date": "2026-12-20"
+        }
+      ],
+      "buzz_trend": 0.5,
+      "buzz_articles_14d": 2,
+      "buzz_raw_items": 7,
+      "buzz_query": "ポケトークX 発売",
+      "buzz_adopted_at": "2026-12-28T18:46:37",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-28T18:46:43",
+        "status": "realized",
+        "evidence": [
+          {
+            "service": "TOPPAN「VoiceBiz UCDisplay」",
+            "feature": "窓口に設置する透明ディスプレイ越しに会話音声をリアルタイム翻訳・表示するシステムとして、2023年より西武鉄道や都営地下",
+            "url": "https://solution.toppan.co.jp/bpo/service/ucdisplay.html"
+          },
+          {
+            "service": "ピクシーダストテクノロジーズ「VUEVO Display」",
+            "feature": "窓口の対面コミュニケーション向けに、発話音声を自動認識して透明ディスプレイ両面にリアルタイム字幕・多言語翻訳表示する据え",
+            "url": "https://vuevo.net/display/"
+          }
+        ],
+        "reason": "駅や自治体窓口で透明画面越しに会話を即座に翻訳・表示する据え置き型システムは複数実用化され、テレビ等でも広く報じられているため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "ポケトークブランドによる本体両面に画面を備えた据置型専用機で、月22,000円から提供される点",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
+    },
+    {
+      "title": "PLAUD、スマホなしで録音と文字起こしができるAIイヤホン「Plaud One」を国内で発売 36,300円",
+      "url": "https://prtimes.jp/main/html/rd/p/000000034.000161544.html",
+      "published": "2026-12-11",
+      "source": "PLAUD プレスリリース（手動追加）",
+      "source_kind": "official",
+      "genre_hint": "ai",
+      "summary": "PLAUDが2026年12月14日に国内で発売した。イヤホンと充電ケースの両方で録音でき、ケースに通信機能が入っていて、スマートフォンやWi-Fiが無くても録音を送って文字起こしと要約ができる。声で頼むとメールや資料の下書き、予定の登録もする。36,300円（税込）で、10月21日の事前登録の開始時は44,000円だった。文字起こしは月300分まで付く。一部の機能は今後の更新で対応する。会社は仕事で会話の多い人向けとしている。",
+      "added_by": "kl-planner（手動追加）",
+      "added_note": "kl072 8回目（AIガジェット）。収集（news_pool）に無かったため 2026-12-28 に手で追加。採点は通常の score_item を1件だけに使用",
+      "id": "ce109282eb",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://prtimes.jp/main/html/rd/p/000000034.000161544.html",
+          "what_it_states": "2026年12月14日に36,300円（税込）で発売。充電ケースに4G LTEのeSIMを内蔵し、スマホやWi-Fi不要で単体通信が可能。ケースで対面録音（最大5m）、イヤホンで通話/オンライン会議を録音（連続録音最大3.5時間、ケース込み再生最大32時間）。文字起こし枠は月300分付属。一部AI機能はアップデート対応"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://jp.plaud.ai/",
+          "what_it_states": "Plaud One製品仕様：Bluetooth 5.4、ハイブリッドANC最大40dB、ケース重量62.5g、イヤホン各4.5g、IP54/IP52防塵防水、対応コーデックSBC"
+        }
+      ],
+      "announced_on": "2026-12-11",
+      "headline_claim": "スマホやWi-Fiが手元になくても、イヤホンとケースだけで録音から文字起こし・資料作成まで完結するAIデバイスが発売された。",
+      "actual_content": "PLAUDが2026年12月14日に発売した「Plaud One」は、税込36,300円の会話型AIイヤホン。充電ケースに4G LTE通信用eSIMを内蔵し、追加通信契約なしで録音データをクラウドへ転送して文字起こし・要約・タスク実行（Plaud Agent）を行える。ケースは最大5mの集音に対応し、イヤホン単体の録音時間は最大3.5時間、文字起こし無料枠は月300分までで、一部のエージェント機能は今後のアップデート対応となる。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 2,
+      "work_relevance": 5,
+      "audience_fit": 4,
+      "tangible": 5,
+      "decision_number": 5,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "スマホなしで動くAIイヤホン、仕事の議事録や電話メモに本当に使える？",
+      "surprise_line": "自営業の人が、スマホを開かずにケース単体で要約まで送れる点に驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "付属する無料の文字起こしは月300分（5時間分）だけで、長時間の会議や商談が多い人は有料プラン追加が必要になる点や、外部サービス連携などの一部機能が後日アップデート待ちである点。",
+      "hope_material": "追加の通信契約や月額通信料なしでケース単体で4G LTE通信ができ、36,300円で即日導入して文字起こし・要約ワークフローを自動化できる点。",
+      "investment_related": false,
+      "deja_vu_note": "kl063（秘書AI選び）、kl067（AIに書類を任せたら仕事は速くなる？）とテーマは近いが、こちらはハードウェア（通信内蔵イヤホン・ケース）による実用ガジェットの発売。",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "Plaud One",
+      "jp_title_anchor": [
+        "Plaud One"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 3,
+      "overall_score": 2.85,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-28",
+      "first_seen_at": "2026-12-28T18:45:32",
+      "presented_on": [],
+      "topic_first_date": "2026-12-11",
+      "topic_first_source": "候補 ce109282eb のannounced_on（PLAUD、スマホなしで録音と文字起こしができるAIイヤホン）",
+      "topic_series": "ce109282eb",
+      "topic_first_group": [
+        "ce109282eb"
+      ],
+      "freshness_basis": "topic_first_date",
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000034.000161544.html",
+          "ok": true,
+          "status": "HTTP 200「AI議事録デバイスブランドPlaud、会話型ウェアラブルAI」",
+          "page_title": "AI議事録デバイスブランドPlaud、会話型ウェアラブルAI「Plaud One」を12月14日発売！ | PLAUD株式会社のプレスリリース",
+          "final_url": "https://prtimes.com/main/html/rd/p/000000034.000161544.html",
+          "redirects": [
+            "301 https://prtimes.com/main/html/rd/p/000000034.000161544.html"
+          ],
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "press_release"
+        },
+        {
+          "url": "https://jp.plaud.ai/",
+          "ok": true,
+          "status": "HTTP 200「Plaud(プラウド) | 自動文字起こし・AIボイスレコー」",
+          "page_title": "Plaud(プラウド) | 自動文字起こし・AIボイスレコーダー・議事録作成",
+          "anchor_hit": false,
+          "method": "http",
+          "kind": "official_page"
+        }
+      ],
+      "primary_verified_at": "2026-12-28T18:46:11",
+      "primary_history": [
+        {
+          "at": "2026-12-28T18:46:11",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://prtimes.jp/main/html/rd/p/000000034.000161544.html",
+              "status": "HTTP 200「AI議事録デバイスブランドPlaud、会話型ウェアラブルAI」",
+              "final_url": "https://prtimes.com/main/html/rd/p/000000034.000161544.html",
+              "ok": true
+            },
+            {
+              "url": "https://jp.plaud.ai/",
+              "status": "HTTP 200「Plaud(プラウド) | 自動文字起こし・AIボイスレコー」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000034.000161544.html",
+          "ok": true,
+          "status": "HTTP 200「AI議事録デバイスブランドPlaud、会話型ウェアラブルAI」"
+        },
+        {
+          "url": "https://jp.plaud.ai/",
+          "ok": true,
+          "status": "HTTP 200「Plaud(プラウド) | 自動文字起こし・AIボイスレコー」"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "prtimes.jp: HTTP 200「AI議事録デバイスブランドPlaud、会話型ウェアラブルAI」 ／ jp.plaud.ai: HTTP 200「Plaud(プラウド) | 自動文字起こし・AIボイスレコー」",
+      "url_checked_at": "2026-12-28T18:46:11",
+      "buzz_history": [
+        {
+          "at": "2026-12-28T18:46:19",
+          "query": "Plaud One",
+          "measured": 4,
+          "outlets": 2,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "イヤホンとeSIM内蔵の充電ケースで会話の記録、資料の作成、タスク実行まで支援する会話型ウェアラブルAIデバイス「Plaud One」",
+              "outlet": "@DIME アットダイム",
+              "date": "2026-12-18"
+            },
+            {
+              "title": "会話型ウェアラブルAI「Plaud One」が国内発売 eSIM内蔵ケースとイヤホンで「録る」から「動かす」へ【Creative & Productive】",
+              "outlet": "DogsorCaravan トレイルランニング・スカイランニングのオンラインメディア",
+              "date": "2026-12-16"
+            }
+          ],
+          "trend": 0.0,
+          "articles_14d": 2,
+          "raw_items": 8,
+          "jp_measured": 3,
+          "outlets_foreign": 2,
+          "foreign_boost": false,
+          "query_en": "Plaud One"
+        }
+      ],
+      "buzz_measured_at": "2026-12-28T18:46:19",
+      "buzz_measured": 4,
+      "buzz_outlets": 2,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "イヤホンとeSIM内蔵の充電ケースで会話の記録、資料の作成、タスク実行まで支援する会話型ウェアラブルAIデバイス「Plaud One」",
+          "outlet": "@DIME アットダイム",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "会話型ウェアラブルAI「Plaud One」が国内発売 eSIM内蔵ケースとイヤホンで「録る」から「動かす」へ【Creative & Productive】",
+          "outlet": "DogsorCaravan トレイルランニング・スカイランニングのオンラインメディア",
+          "date": "2026-12-16"
+        }
+      ],
+      "buzz_trend": 0.0,
+      "buzz_articles_14d": 2,
+      "buzz_raw_items": 8,
+      "buzz_query": "Plaud One",
+      "buzz_jp_measured": 3,
+      "buzz_outlets_foreign": 2,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Plaud One",
+      "buzz_adopted_at": "2026-12-28T18:46:19",
+      "buzz_adopted_n": 1,
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-28T18:46:25",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "iFLYTEK「VOITER SR502J」",
+            "feature": "4G SIMカードに対応し、スマホやWi-Fiがない屋外やオフライン環境でも端末単体で音声をクラウドに送ってリアルタイム",
+            "url": "https://store.canon.jp/online/secure/voiter.aspx"
+          }
+        ],
+        "reason": "スマホやWi-Fiなしで単体通信して文字起こしまで完結する録音機器は既に実用化されているが、一般には浸透していないため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "ワイヤレスイヤホンとeSIM内蔵充電ケースの組み合わせで、契約不要のLTE通信により文字起こしや資料作成を完結できる点。",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      }
     }
   ]
 }
