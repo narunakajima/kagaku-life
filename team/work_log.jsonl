@@ -1370,3 +1370,8 @@
 {"ts": "2026-12-28T18:58:47+09:00", "kind": "call", "agent": "kl-manager", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
 {"ts": "2026-12-28T18:59:09+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "1", "result": "ok", "retries": 0, "note": "AIガジェットの希望を受けた推奨: AIグラス（3cf8d95b53）1位、ダイハツ2位、AIの相談3位。予測は中で D-2612-10 の『上』に届かず、選ばれたら希望による例外として記録"}
 {"ts": "2026-12-28T20:18:05+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "1", "result": "ok", "retries": 0, "note": "なるさんが推奨のAIグラスを採用（12/28 20:16、Muse経由）。D-2612-10 は希望による例外"}
+{"ts": "2026-12-28T20:25:21+09:00", "kind": "call", "agent": "kl-planner", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T20:25:40+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl072", "step": "1.5", "result": "ok", "retries": 0, "note": "判決文2本を全文読み、問い3案（A家族・外出／B街・店／Cこれからの眼鏡）。『理由は2つ』の誤りなど12件を訂正。落とした型5"}
+{"ts": "2026-12-28T20:26:14+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T20:26:26+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案: 見たい2（A 1位・B 僅差の2位）／見たくない1（C）"}
+{"ts": "2026-12-28T20:27:51+09:00", "kind": "call", "agent": "kl-manager", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
