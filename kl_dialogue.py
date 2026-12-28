@@ -139,7 +139,7 @@ STRUCTURE_V3 = "rounds_v3"
 #   - 沙織も「本物なら私はこれに使いたい」（skeptic_wish）を言う。沙織が譲る turn を必須にする（v3 は ⚠）
 #   - 画面の札は verdict（二人が育てた使い道への札）だけ。claim_verdict（発表の言い方の見立て）は記録用で、画面に出さない
 #     （2026-10-26、kl049 の初見レビューと制作者の「札が2組あって追いにくい。分かりやすくしよう」で、2組表示をやめた）
-#   - 判定の後に、視聴者が今日・今月できる一歩（next_step）を言う
+#   - 「今日の一歩」（next_step）は任意（2026-12-29、なるさんの指示で必須から外した。過去回の tag は有効のまま）
 STRUCTURE_V4 = "rounds_v4"
 V3_FAMILY = (STRUCTURE_V3, STRUCTURE_V4)          # v3 の規則が効く構成（v4 は v3 を引き継ぐ）
 ROUND_STRUCTURES = (STRUCTURE_V2, STRUCTURE_V3, STRUCTURE_V4)
@@ -156,7 +156,6 @@ V4_TAGS = {
     "workaround": "壁に対する越え方（条件・使い方・待てば変わること）。各論点に1つ以上",
     "hope": "論点の最後の行で言う「残った手応え」（資料で確かめられた、前向きに使える事実）",
     "skeptic_wish": "沙織（skeptic）が言う「本物なら、私はこれに使いたい」",
-    "next_step": "判定の後に言う、視聴者が今日・今月できる一歩（verdict か closing の中）",
 }
 # 論点の最後の3行に置くと「潰して終わる」形になりやすい言い回し（⚠）
 V4_DOWNBEAT_PHRASES = ("測ってない", "測っていない", "分からない", "わからない", "資料は無い", "資料は、まだ無い",
@@ -2821,7 +2820,7 @@ def main():
         print("構成: rounds_v4（実現ラウンド。v2・v3 の規則＋下記）")
         print(f"  必須タグ: {', '.join(required_tags(ep))}（life_scene は不要）")
         print("  各論点: 最後の行が hope（残った手応え）・workaround（越え方）が1つ以上／skeptic_wish は沙織／"
-              "沙織が譲る turn が1つ以上／next_step は verdict か closing")
+              "沙織が譲る turn が1つ以上")
         print("  判定: 画面の札は verdict（使い方への札）だけ。claim_verdict（発表の言い方の見立て）は記録用で、台詞では札の言葉を使わず一言で触れる")
     elif st == STRUCTURE_V3:
         print("構成: rounds_v3（使い道ラウンド。v2 の規則＋下記）")
