@@ -111977,7 +111977,7 @@
       "overall_score": 3.8,
       "scan_version": "2026-11-07-interest",
       "interest_version": "2026-11-07",
-      "status": "available",
+      "status": "used",
       "excluded_reason": "",
       "scored_at": "2026-12-28",
       "first_seen_at": "2026-12-28T18:45:00",
@@ -112018,10 +112018,28 @@
           "kind": "official_page"
         }
       ],
-      "primary_verified_at": "2026-12-28T18:45:54",
+      "primary_verified_at": "2026-12-28T20:17:53",
       "primary_history": [
         {
           "at": "2026-12-28T18:45:54",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+              "status": "HTTP 200「Verkoop Meta-bril in Nederland」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://uitspraken.rechtspraak.nl/",
+              "status": "HTTP 200「Rechtspraak.nl - Zoeken in uit」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-12-28T20:17:53",
           "verdict": null,
           "urls": [
             {
@@ -112053,7 +112071,7 @@
       ],
       "url_ok": true,
       "url_status": "rechtspraak.nl: HTTP 200「Verkoop Meta-bril in Nederland」 ／ uitspraken.rechtspraak.nl: HTTP 200「Rechtspraak.nl - Zoeken in uit」",
-      "url_checked_at": "2026-12-28T18:45:54",
+      "url_checked_at": "2026-12-28T20:17:53",
       "prior_art": {
         "version": "2026-12-14",
         "checked_at": "2026-12-28T18:46:03",
@@ -112121,7 +112139,8 @@
       "buzz_raw_items": 100,
       "buzz_query": "オランダ スマートグラス",
       "buzz_adopted_at": "2026-12-28T18:51:41",
-      "buzz_adopted_n": 1
+      "buzz_adopted_n": 1,
+      "used_in": "kl072"
     },
     {
       "title": "GNヒアリングジャパン、AIで雑音を抑える補聴器「リサウンド・センシア」を2027年1月15日に発売 耳かけ型から耳あな型まで",

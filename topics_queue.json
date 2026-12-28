@@ -4211,8 +4211,55 @@
         "question": "仕事の途中で「結婚式」を企画したAIたち。店や仕事を長く任せたら、脇道にそれない？ それた時は、どうすれば戻せる？"
       },
       "notes": "なるさんの持ち込み（2026-12-23）。「結婚式」「娘」を必ず入れる。詳細版を待たず制作。冒頭15秒の試行の最後の回だが2点外れる。予測: 大輔 soon／沙織 pending。詳細は script_prep/kl071_question.md"
+    },
+    {
+      "episode_id": "kl072",
+      "status": "confirmed",
+      "slot_type": "news",
+      "concern_id": null,
+      "genre": "ai",
+      "health": false,
+      "domain": "life",
+      "topic_pattern": "reversal",
+      "entry_question": "自分や親がAIの眼鏡をかけて出かける日、まわりの人も安心できるには何がそろえばいい？",
+      "title": "MetaのAI眼鏡、オランダでいったん販売禁止。街や店で安心して使うには？（12月時点）",
+      "format": "dialogue",
+      "references": [
+        {
+          "title": "Verkoop Meta-bril in Nederland verboden",
+          "authors": "Rechtbank Amsterdam",
+          "year": 2026,
+          "venue": "アムステルダム地方裁判所の公式発表（2026年12月24日）",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+          "is_preprint": false,
+          "institution": "Rechtbank Amsterdam",
+          "source_kind": "press_release"
+        },
+        {
+          "title": "Meta's AI Glasses: Your Questions Answered",
+          "authors": "Meta",
+          "year": 2026,
+          "venue": "Meta（2026年7月）",
+          "url": "https://about.fb.com/news/2026/07/metas-ai-glasses-your-questions-answered/",
+          "is_preprint": false,
+          "institution": "Meta",
+          "source_kind": "official_blog"
+        }
+      ],
+      "news_date": "2026-12-24",
+      "news_candidate_ids": [
+        "3cf8d95b53"
+      ],
+      "pitch": {
+        "title": "MetaのAI眼鏡、オランダでいったん販売禁止。街や店で安心して使うには？（12月時点）",
+        "hook": "大輔「見ているものをAIに聞ける眼鏡。日本でも、もう買える」／沙織「オランダの裁判所が、その販売をいったん禁止した。理由は2つ。気づかれずに撮れること。もう1つは、撮った記録の扱い方」",
+        "surprise_line": "街や店で人と会うすべての人が、「普通の眼鏡に見えること」が販売禁止の理由の一つになったことに驚く",
+        "emma": "見たい",
+        "question": ""
+      },
+      "notes": "なるさんの希望（2026-12-28「AIグラスとかスマホ以外のAIガジェットの話題がいい」）を受け、3回の選び直しの後に選ばれた。D-2612-10（AIデバイスは予測『上』の週だけ）には予測『中』で届かず、希望による例外。問いは未確定（STEP 1.5 でなるさんに確認する。特定の会社への批判に見えうるため）。守る線は handoff/progress/kl072_step1.md「ケビン 7回目」"
     }
   ],
-  "total_topics": 71,
-  "last_updated": "2026-12-23"
+  "total_topics": 72,
+  "last_updated": "2026-12-28"
 }
