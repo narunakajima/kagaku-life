@@ -1428,3 +1428,8 @@
 {"ts": "2026-12-29T05:34:53+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl072", "step": "5 台本レビュー", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-29T05:36:33+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
 {"ts": "2026-12-29T05:36:52+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "5.5 初見レビュー（1周目）", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-29T05:39:23+09:00", "kind": "call", "agent": "kl-writer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-29T05:40:51+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-29T05:41:47+09:00", "kind": "feedback", "agent": "kl-writer", "episode": "kl072", "source": "user", "severity": "major", "text": "構成上、「今日の一歩」はいらないと思います。台本の作り直しに反映してください。／「今日の一歩」は今後もいりません。kl072だけでなく、今後のKLの構成から外す決まりとして、手順書・共有メモへの反映も含めて対応してください。"}
+{"ts": "2026-12-29T05:41:47+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "5.5 初見レビュー（2周目）と直し", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-29T05:42:29+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
