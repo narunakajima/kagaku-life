@@ -1403,3 +1403,5 @@
 {"ts": "2026-12-28T21:28:54+09:00", "kind": "call", "agent": "kl-manager", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
 {"ts": "2026-12-28T21:29:06+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "S13の4件を直す。上流の問題なし。S11〜S13の再チェックを1回だけ認め、致命的0なら合格、残る【直す】は許容"}
 {"ts": "2026-12-28T21:29:49+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "ケビンの確定台詞をS13に反映。9行目は『何を』見かけるかが抜けていたので『こういう買い物を』だけ戻した"}
+{"ts": "2026-12-28T21:30:33+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T21:30:52+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "差分3回目（例外、S11〜S13） 致命的0・直す2（許容）・できれば3。合格"}
