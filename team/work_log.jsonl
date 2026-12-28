@@ -1422,3 +1422,9 @@
 {"ts": "2026-12-28T22:23:21+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl072", "step": "12", "result": "ok", "retries": 0, "note": "本編10分00秒・Shorts33秒。フレーム45枚を確認、崩れなし。Shorts1カット目の聞き取り3/3"}
 {"ts": "2026-12-29T05:27:44+09:00", "kind": "feedback", "agent": "kl-writer", "episode": "kl072", "source": "user", "severity": "major", "text": "完成動画を確認しました。気になるところは、前提として「使っている人は周りの人に一声かける」というのがありましたが、どう考えてもそれは現実的ではないです。声をかけるのは難しいという前提で、台本を作り直してほしいです。"}
 {"ts": "2026-12-29T05:27:44+09:00", "kind": "feedback", "agent": "kl-manager", "episode": "kl072", "source": "user", "severity": "major", "text": "完成動画を確認しました。気になるところは、前提として「使っている人は周りの人に一声かける」というのがありましたが、どう考えてもそれは現実的ではないです。声をかけるのは難しいという前提で、台本を作り直してほしいです。（問いゲートの論点3案に「ひと声」が入っていたのを承認）"}
+{"ts": "2026-12-29T05:32:40+09:00", "kind": "call", "agent": "kl-writer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-29T05:32:53+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl072", "step": "2", "result": "retry", "retries": 0, "note": "なるさんの指摘で声かけ前提を外し S08・S10〜S14 を組み直し"}
+{"ts": "2026-12-29T05:34:34+09:00", "kind": "call", "agent": "kl-script-reviewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-29T05:34:53+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl072", "step": "5 台本レビュー", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-29T05:36:33+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-29T05:36:52+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "5.5 初見レビュー（1周目）", "result": "ok", "retries": 0, "note": ""}
