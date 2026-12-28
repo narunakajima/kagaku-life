@@ -1379,3 +1379,6 @@
 {"ts": "2026-12-28T20:57:11+09:00", "kind": "call", "agent": "kl-writer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
 {"ts": "2026-12-28T20:57:16+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl072", "step": "2", "result": "ok", "retries": 0, "note": "台本v1。check ❌0 ⚠1、14シーン、3724字"}
 {"ts": "2026-12-28T21:01:01+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl072", "step": "4", "result": "ok", "retries": 0, "note": "ファクトチェック high_risk 0。判決文は最初『検索だけで照合』だったため、公開データのURLを一時的に渡して本文69465字で照合し直し、合格。資料番号の付け違い2件は STEP5 で直す"}
+{"ts": "2026-12-28T21:04:30+09:00", "kind": "call", "agent": "kl-script-reviewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T21:04:39+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl072", "step": "5", "result": "ok", "retries": 0, "note": "GO（条件: 再照合）。Metaの反論を論点1に追加、ひと声の根拠を声明¶9に、資料番号2件を修正"}
+{"ts": "2026-12-28T21:06:54+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl072", "step": "4.5", "result": "ok", "retries": 0, "note": "check ❌0、再照合 ok 7・注意0"}
