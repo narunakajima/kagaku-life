@@ -1411,3 +1411,4 @@
 {"ts": "2026-12-28T21:32:41+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "5.6", "result": "ok", "retries": 0, "note": "タイトルは案1+案5の組み合わせ。サムネA=AIに聞く時/ランプは光らない、B=オランダで/販売いったん禁止。冒頭は変更なし。次点は案1、案7"}
 {"ts": "2026-12-28T21:33:07+09:00", "kind": "applied", "agent": "kl-coordinator", "episode": "kl072", "ids": ["KL2612-01"], "skipped": [], "reason": ""}
 {"ts": "2026-12-28T21:33:07+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl072", "step": "5.6", "result": "ok", "retries": 0, "note": "KL2612-01: checkの⚠は3件（S10の限界の行・行頭の指示語・判定の時期の手がかり）で、静止画の⚠は0。概算で最長34秒（S13 7〜9行目）。残した理由: 3件とも台詞を読んで問題なし"}
+{"ts": "2026-12-28T21:38:50+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl072", "step": "6", "result": "retry", "retries": 0, "note": "1回目は20/22合格。S09（眼鏡のつるの歪み）・S11（画風と明るさ）は、指示文の「写真風」が番組のイラスト画風とぶつかっていたため直して再生成。Shorts2枚目は scene_id を外して実物の写真に。サムネの眼鏡を大きくした。最終は全部合格"}
