@@ -24,7 +24,7 @@
     "法廷でかけていた眼鏡",
     "カメラは見えていた？"
   ],
-  "thumbnail_prompt": "A single pair of ordinary-looking dark tortoiseshell eyeglasses seen from the front, with one small round dark glass circle set flush in each of the two upper outer corners of the front frame (a tiny camera lens on one side, and a matching small indicator lamp that is switched off and unlit on the other side), large and sharply lit, resting on a clean light wooden counter, exactly in the center band of the frame (between 45% and 70% from the top). Behind it, a softly blurred, bright greengrocer shop with colorful fresh vegetables. The top 45% of the frame is only a plain, softly blurred cream-colored wall. The bottom 25% is only the plain wooden counter. High contrast on the glasses, bright and friendly mood, realistic editorial photography look. No people, no hands, no readable text, no logos. Neither circle is glowing. The glasses are very large, spanning about 45% of the frame width, and the two upper corners with the small dark circles are clearly visible above the middle of the counter, not lower than 60% from the top.",
+  "thumbnail_prompt": "A single pair of ordinary-looking dark tortoiseshell eyeglasses seen from the front, with one small round dark glass circle set flush in each of the two upper outer corners of the front frame (as seen by the viewer: a small indicator lamp that is switched off and unlit in the left corner, and a matching tiny camera lens in the right corner), large and sharply lit, resting on a clean light wooden counter, exactly in the center band of the frame (between 45% and 70% from the top). Behind it, a softly blurred, bright greengrocer shop with colorful fresh vegetables. The top 45% of the frame is only a plain, softly blurred cream-colored wall. The bottom 25% is only the plain wooden counter. High contrast on the glasses, bright and friendly mood, realistic editorial photography look. No people, no hands, no readable text, no logos. Neither circle is glowing. The glasses are very large, spanning about 45% of the frame width, and the two upper corners with the small dark circles are clearly visible above the middle of the counter, not lower than 60% from the top.",
   "thumbnail_headline": "AIに聞く時\nランプは光らない",
   "thumbnail_exprs": {
     "dreamer": "surprised",
@@ -251,7 +251,8 @@
               "急ぎの手続きによる、いったんの判断",
               "対象: Metaの眼鏡（Ray-Ban・Oakleyの型も）",
               "場所: オランダの中だけ"
-            ]
+            ],
+            "badge": "判決"
           },
           "reference_index": 0
         },
@@ -419,7 +420,8 @@
             "highlight": "人が慣れて",
             "items": [
               "写真や動画の時に、気づかれにくくなる"
-            ]
+            ],
+            "badge": "会社の文書"
           },
           "reference_index": 3
         }
@@ -484,7 +486,8 @@
             "items": [
               "Metaが出したのは、自分で書いた文書2点",
               "人で試した結果は、付いていなかった"
-            ]
+            ],
+            "badge": "判決"
           },
           "reference_index": 0
         },
@@ -499,7 +502,8 @@
             "items": [
               "訴えた側の弁護士が、法廷でかけていた",
               "裁判所が、判決に書いた感想"
-            ]
+            ],
+            "badge": "判決"
           },
           "reference_index": 0
         },
@@ -513,7 +517,8 @@
             "highlight": "認めたことにはならない",
             "items": [
               "気づけることと、いいと言うことは別"
-            ]
+            ],
+            "badge": "判決"
           },
           "reference_index": 0
         },
@@ -529,7 +534,8 @@
               "AIに聞く時も、分かる光",
               "音や、声の合図",
               "普通の眼鏡と、見分けられる形"
-            ]
+            ],
+            "badge": "声明"
           },
           "reference_index": 6
         },
@@ -633,7 +639,8 @@
             "highlight": "まず眼鏡の中",
             "items": [
               "人に見せるかどうかは、かけている人が決める"
-            ]
+            ],
+            "badge": "判決"
           },
           "reference_index": 0
         },
@@ -707,7 +714,8 @@
             "items": [
               "Metaは、顔を消してから送ると説明",
               "裁判所は、裏づけが足りないと見た"
-            ]
+            ],
+            "badge": "判決"
           },
           "reference_index": 0
         },
@@ -716,7 +724,7 @@
           "recap_card": {
             "title": "判決が出した、別々の命令",
             "items": [
-              "売ること: 気づかれにくく、守りが足りない",
+              "売るのは禁止: 気づかれにくく、守りが足りない",
               "映像や音声: 法律が認める理由が要る"
             ],
             "badge": "分けて見る"
@@ -734,7 +742,8 @@
               "オランダに住む人の、映像や音声",
               "理由の例: 写った人の同意",
               "AIに学ばせる時も、理由が要る"
-            ]
+            ],
+            "badge": "判決"
           },
           "reference_index": 0
         },
@@ -755,7 +764,8 @@
               "使うのは、必要な分だけ",
               "誰なのか分からないように、ぼかす",
               "できれば、眼鏡の中で"
-            ]
+            ],
+            "badge": "声明"
           },
           "reference_index": 6
         }
@@ -812,7 +822,7 @@
           "tag": "hope"
         }
       ],
-      "narration": "沙織「さっきの、顔を消すという説明も、裁判所は、裏づけが足りないと見た。それに、顔を消しても、誰なのか分かる手がかりが、全部消えるとは限らない、と。」\n大輔「それも、販売禁止の理由なの？」\n沙織「それは別。命令は、大きく二つ。一つは、売ってはいけない。気づかれにくくて、まわりの人を守る仕組みが足りないから。もう一つは、映像や音声の使い方。」\n大輔「使い方の命令は、どんな中身？」\n沙織「オランダに住む人が写っていて、誰なのか分かる映像。声も同じ。メタが使うには、法律が認める理由が要る。たとえば、写った人の同意。理由が無い限り、使ってはいけない。AIに学ばせる時も、そう。」\n大輔「全部だめ、ではなく、理由を示せるかどうか、か。オランダで、もう持っている人は、返すことになる？」\n沙織「返すように、という命令は出ていない。ただ、AIに聞く機能がどうなるかは、まだ分からない。」\n沙織「どう直せばいいか。ヒントは、さっきのヨーロッパの役所の文書。顔だけでなく、誰なのか見分けがつかないように、できれば眼鏡の中でぼかす。手助けが目的なら、映像の保存は、初めから切っておく。」\n大輔「野菜の名前が知りたいだけなら、映像は残らなくていい。「今のは残りません」と胸を張って言える眼鏡なら、八百屋さんも笑って迎えてくれそうだ。残さない作り方は、もう案として出てるんだから。」\n［画面の資料カード］オランダの裁判所の判決（2026年12月24日） 「顔の部分を消しても、誰なのか分かる情報が全部消えるとは限らない」（要約） ・Metaは、顔を消してから送ると説明 ・裁判所は、裏づけが足りないと見た\n［画面のまとめカード（分けて見る）］判決が出した、別々の命令 ・売ること: 気づかれにくく、守りが足りない ・映像や音声: 法律が認める理由が要る\n［画面の資料カード］オランダの裁判所の判決（2026年12月24日） 「法律が認める理由が無い限り、誰なのか分かる映像や音声を使ってはいけない」（要約） ・オランダに住む人の、映像や音声 ・理由の例: 写った人の同意 ・AIに学ばせる時も、理由が要る\n［画面の資料カード］欧州データ保護会議の声明（2026年10月13日） 「手助けが主な目的なら、映像の保存は、初めから切っておく」（要約） ・使うのは、必要な分だけ ・誰なのか分からないように、ぼかす ・できれば、眼鏡の中で",
+      "narration": "沙織「さっきの、顔を消すという説明も、裁判所は、裏づけが足りないと見た。それに、顔を消しても、誰なのか分かる手がかりが、全部消えるとは限らない、と。」\n大輔「それも、販売禁止の理由なの？」\n沙織「それは別。命令は、大きく二つ。一つは、売ってはいけない。気づかれにくくて、まわりの人を守る仕組みが足りないから。もう一つは、映像や音声の使い方。」\n大輔「使い方の命令は、どんな中身？」\n沙織「オランダに住む人が写っていて、誰なのか分かる映像。声も同じ。メタが使うには、法律が認める理由が要る。たとえば、写った人の同意。理由が無い限り、使ってはいけない。AIに学ばせる時も、そう。」\n大輔「全部だめ、ではなく、理由を示せるかどうか、か。オランダで、もう持っている人は、返すことになる？」\n沙織「返すように、という命令は出ていない。ただ、AIに聞く機能がどうなるかは、まだ分からない。」\n沙織「どう直せばいいか。ヒントは、さっきのヨーロッパの役所の文書。顔だけでなく、誰なのか見分けがつかないように、できれば眼鏡の中でぼかす。手助けが目的なら、映像の保存は、初めから切っておく。」\n大輔「野菜の名前が知りたいだけなら、映像は残らなくていい。「今のは残りません」と胸を張って言える眼鏡なら、八百屋さんも笑って迎えてくれそうだ。残さない作り方は、もう案として出てるんだから。」\n［画面の資料カード］オランダの裁判所の判決（2026年12月24日） 「顔の部分を消しても、誰なのか分かる情報が全部消えるとは限らない」（要約） ・Metaは、顔を消してから送ると説明 ・裁判所は、裏づけが足りないと見た\n［画面のまとめカード（分けて見る）］判決が出した、別々の命令 ・売るのは禁止: 気づかれにくく、守りが足りない ・映像や音声: 法律が認める理由が要る\n［画面の資料カード］オランダの裁判所の判決（2026年12月24日） 「法律が認める理由が無い限り、誰なのか分かる映像や音声を使ってはいけない」（要約） ・オランダに住む人の、映像や音声 ・理由の例: 写った人の同意 ・AIに学ばせる時も、理由が要る\n［画面の資料カード］欧州データ保護会議の声明（2026年10月13日） 「手助けが主な目的なら、映像の保存は、初めから切っておく」（要約） ・使うのは、必要な分だけ ・誰なのか分からないように、ぼかす ・できれば、眼鏡の中で",
       "narrator": "dialogue"
     },
     {
@@ -908,7 +918,8 @@
             "items": [
               "Metaの主張: 何を撮るかは使う人が決める",
               "Metaの主張: 悪用は、ごく一部の人"
-            ]
+            ],
+            "badge": "判決"
           },
           "reference_index": 0
         },
@@ -924,7 +935,8 @@
               "病院など、治療を受ける所",
               "学校など、子どものいる所",
               "更衣室、トイレ、プール"
-            ]
+            ],
+            "badge": "声明"
           },
           "reference_index": 6
         },
@@ -1233,8 +1245,8 @@
           "narrator": "skeptic",
           "narration": "裁判所の感想は、「カメラは、はっきりとは見えなかった」。販売は、いったん禁止に。",
           "expression": "neutral",
-          "scene_id": 3,
-          "image_asset": "photos/kl072_S03",
+          "scene_id": 7,
+          "image_asset": "photos/kl072_S07",
           "real_photo": true
         },
         {
@@ -1249,8 +1261,8 @@
           "narrator": "skeptic",
           "narration": "メタの理由は、毎回光ると、人が慣れて、撮影の時に気づかれにくくなるから。",
           "expression": "thinking",
-          "scene_id": 7,
-          "image_asset": "photos/kl072_S07",
+          "scene_id": 3,
+          "image_asset": "photos/kl072_S03",
           "real_photo": true,
           "telop_text": "Metaの理由は、毎回光ると、人が慣れて、撮影の時に気づかれにくくなるから。"
         },
@@ -1260,7 +1272,11 @@
           "expression": "thinking",
           "scene_id": 6,
           "image_asset": "photos/kl072_S06",
-          "real_photo": true
+          "real_photo": true,
+          "photo_view": {
+            "fit": "contain",
+            "credit_top": 112
+          }
         }
       ]
     }
