@@ -1395,3 +1395,11 @@
 {"ts": "2026-12-28T21:21:24+09:00", "kind": "call", "agent": "kl-writer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
 {"ts": "2026-12-28T21:21:29+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "r2の15件+D(音)を反映。3969字のまま"}
 {"ts": "2026-12-28T21:24:57+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T21:25:11+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "差分1周目 致命的0・直す3・できれば6。前回7件は解消"}
+{"ts": "2026-12-28T21:25:49+09:00", "kind": "call", "agent": "kl-writer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T21:26:00+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "差分1周目の8件を反映（S07・S08・S13）"}
+{"ts": "2026-12-28T21:27:54+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T21:28:13+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "差分2周目 致命的0・直す4（全部S13）・できれば3。前回3件は解消"}
+{"ts": "2026-12-28T21:28:54+09:00", "kind": "call", "agent": "kl-manager", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T21:29:06+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "S13の4件を直す。上流の問題なし。S11〜S13の再チェックを1回だけ認め、致命的0なら合格、残る【直す】は許容"}
+{"ts": "2026-12-28T21:29:49+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl072", "step": "5.5", "result": "ok", "retries": 0, "note": "ケビンの確定台詞をS13に反映。9行目は『何を』見かけるかが抜けていたので『こういう買い物を』だけ戻した"}
