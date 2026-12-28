@@ -1327,3 +1327,7 @@
 {"ts": "2026-12-23T17:25:26+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl070", "step": "記録確認", "result": "ok", "retries": 0, "note": "KL2612-01 は kl070 で適用したかを記録から確認できず、applied は補っていない（月次評価では適用不明として扱う）。バッジがカードに重なる件は kl070 S06・kl071 の2回続けて発生"}
 {"ts": "2026-12-28T15:07:25+09:00", "kind": "call", "agent": "kl-planner", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
 {"ts": "2026-12-28T15:07:29+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl072", "step": "1", "result": "ok", "retries": 0, "note": "3案提出（A ニトリ電池=2つ目の入口、B 培養肉、C イケア無人トラック）。選定待ち"}
+{"ts": "2026-12-28T15:08:12+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T15:08:28+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl072", "step": "1", "result": "ok", "retries": 0, "note": "見たい2（無人トラック・ニトリ電池）／見たくない1（培養肉）。一番はニトリ電池"}
+{"ts": "2026-12-28T15:10:14+09:00", "kind": "call", "agent": "kl-manager", "session": "7a59927b-5f1a-41a9-898e-b11ec6c284c5"}
+{"ts": "2026-12-28T15:10:21+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "1", "result": "ok", "retries": 0, "note": "推奨A（予測 中）、次点は作らない。C 中の下、B 下。2つ目の入口は妥当"}

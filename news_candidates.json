@@ -105252,7 +105252,160 @@
       "primary_links_checked_at": "2026-12-21T05:45:57",
       "primary_links_log": [
         "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
-      ]
+      ],
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-28T14:59:48",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "Aurora Innovation（Aurora Driver）",
+            "feature": "2025年5月にテキサス州ダラス〜ヒューストン間の高速道路において、大型セミトレーラーの完全無人（セーフティドライバーな",
+            "url": "https://ir.aurora.tech/news-events/press-releases/detail/119/aurora-begins-commercial-driverless-trucking-in-texas"
+          }
+        ],
+        "reason": "米国の公道高速道路における大型トラックの完全無人・商用運行はAuroraが2025年に既に開始しており、米国内の限定地域で先行実現しているため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "Kodiakがイケアの商用貨物を積み、夜間中心の日次完全無人長距離運行を開始した点。",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      },
+      "buzz_history": [
+        {
+          "at": "2026-12-28T15:00:29",
+          "query": "コディアック 無人トラック",
+          "measured": 2,
+          "outlets": 1,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "見かけたら驚くね。IKEAの荷物を運ぶ無人トラック、すでに毎晩走ってる",
+              "outlet": "Gizmodo",
+              "date": "2026-12-21"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 1,
+          "raw_items": 7
+        }
+      ],
+      "buzz_measured_at": "2026-12-28T15:00:29",
+      "buzz_measured": 2,
+      "buzz_outlets": 1,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "見かけたら驚くね。IKEAの荷物を運ぶ無人トラック、すでに毎晩走ってる",
+          "outlet": "Gizmodo",
+          "date": "2026-12-21"
+        }
+      ],
+      "buzz_trend": 1.0,
+      "buzz_articles_14d": 1,
+      "buzz_raw_items": 7,
+      "buzz_query": "コディアック 無人トラック",
+      "buzz_adopted_at": "2026-12-28T15:00:29",
+      "buzz_adopted_n": 1,
+      "primary_verified": false,
+      "primary_check": [
+        {
+          "url": "https://kodiak.ai/insights/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）",
+          "method": "http",
+          "attempts": [
+            {
+              "url": "https://kodiak.ai/insights/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+              "via": "初回",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:00:49"
+            },
+            {
+              "url": "https://kodiak.ai/insights/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+              "via": "英語のAccept-Languageで再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:00:54"
+            },
+            {
+              "url": "https://kodiak.ai/insights/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+              "via": "20秒おいて再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:01:14"
+            },
+            {
+              "url": "https://kodiak.ai/us/en/insights/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:01:19"
+            },
+            {
+              "url": "https://kodiak.ai/en-us/insights/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:01:24"
+            },
+            {
+              "url": "https://kodiak.ai/en/insights/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:01:29"
+            }
+          ],
+          "kind": "press_release"
+        }
+      ],
+      "primary_verified_at": "2026-12-28T15:01:29",
+      "primary_history": [
+        {
+          "at": "2026-12-28T15:01:29",
+          "verdict": false,
+          "urls": [
+            {
+              "url": "https://kodiak.ai/insights/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://kodiak.ai/insights/kodiak-ai-launches-daily-commercial-driverless-highway-service",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）"
+        }
+      ],
+      "url_ok": false,
+      "url_status": "kodiak.ai: HTTP 404（再確認5回とも404・開けず）",
+      "url_checked_at": "2026-12-28T15:01:29",
+      "repair_tried": true,
+      "repair_tried_at": "2026-12-28T15:04:05",
+      "repair_log": [
+        "site-crawl: https://kodiak.ai/insights/ を開けない",
+        "site-crawl: 8ページを見たが、語の合うリンクなし",
+        "pool-official: 同じ話題の公式・学術誌の記事（発表日±3日）がプールにない",
+        "media-link: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CRjlObGtmcnFWUkFDV を開けない",
+        "取得失敗 https://kodiak.ai/insights/: HTTPError",
+        "robots.txt で禁止: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CRjlObGtmcnFWUkFDVllBck1PQXJpMzBOZ3dVdmsyZ0kxdkVyc2kzRUJnRk5LbzJCOE1RUERnbFY1T3dUMWtTSG1vLVNGZFU?oc=5"
+      ],
+      "repair_result": "見つからない",
+      "yt_competitors": 6,
+      "yt_competitors_checked_at": "2026-12-28T15:04:50",
+      "yt_competitors_query": "Kodiak IKEA 無人トラック"
     },
     {
       "title": "エディオンなんば本店にて、ヒューマノイドロボットによる店頭案内・商品説明の実証実験を開始",
@@ -105951,7 +106104,180 @@
       "primary_links_checked_at": "2026-12-28T06:38:34",
       "primary_links_log": [
         "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
-      ]
+      ],
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-28T14:59:54",
+        "status": "not_realized",
+        "evidence": [],
+        "reason": "400台規模の人型ロボット実機を同一環境に並べ、5分周期で成否データを集約・微調整してOTA配信する大規模強化学習インフラの先例は国内外で見当たらないため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "400台の人型実機から5分周期で成否データを集約し、AIモデルを微調整して無線配信し続ける大規模学習インフラの稼働",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      },
+      "buzz_history": [
+        {
+          "at": "2026-12-28T15:00:16",
+          "query": "Figure AI",
+          "measured": 5,
+          "outlets": 5,
+          "yahoo": false,
+          "evidence": [
+            {
+              "title": "400体の人型ロボットが同時に家事を学習！Figure AI、大規模研究センター「The Loop」を公開、5分ごとにデータを集約し集合進化",
+              "outlet": "mashdigi.com",
+              "date": "2026-12-25"
+            },
+            {
+              "title": "400 Figure 03のヒューマノイドたちがThe Loopで一緒に皿洗いの訓練をする",
+              "outlet": "news.lavx.hu",
+              "date": "2026-12-25"
+            },
+            {
+              "title": "Figure AI、ロボット学習施設「The Loop」を公開",
+              "outlet": "remio",
+              "date": "2026-12-23"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 5,
+          "raw_items": 46,
+          "jp_measured": 3,
+          "outlets_foreign": 31,
+          "foreign_boost": false,
+          "query_en": "Figure AI"
+        }
+      ],
+      "buzz_measured_at": "2026-12-28T15:00:16",
+      "buzz_measured": 5,
+      "buzz_outlets": 5,
+      "yahoo": false,
+      "buzz_evidence": [
+        {
+          "title": "400体の人型ロボットが同時に家事を学習！Figure AI、大規模研究センター「The Loop」を公開、5分ごとにデータを集約し集合進化",
+          "outlet": "mashdigi.com",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "400 Figure 03のヒューマノイドたちがThe Loopで一緒に皿洗いの訓練をする",
+          "outlet": "news.lavx.hu",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Figure AI、ロボット学習施設「The Loop」を公開",
+          "outlet": "remio",
+          "date": "2026-12-23"
+        }
+      ],
+      "buzz_trend": 1.0,
+      "buzz_articles_14d": 5,
+      "buzz_raw_items": 46,
+      "buzz_query": "Figure AI",
+      "buzz_jp_measured": 3,
+      "buzz_outlets_foreign": 31,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Figure AI",
+      "buzz_adopted_at": "2026-12-28T15:00:16",
+      "buzz_adopted_n": 1,
+      "primary_verified": false,
+      "primary_check": [
+        {
+          "url": "https://www.figure.ai/news/introducing-the-loop",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）",
+          "method": "http",
+          "attempts": [
+            {
+              "url": "https://www.figure.ai/news/introducing-the-loop",
+              "via": "初回",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:01:31"
+            },
+            {
+              "url": "https://www.figure.ai/news/introducing-the-loop",
+              "via": "英語のAccept-Languageで再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:01:36"
+            },
+            {
+              "url": "https://www.figure.ai/news/introducing-the-loop",
+              "via": "20秒おいて再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:01:57"
+            },
+            {
+              "url": "https://www.figure.ai/us/en/news/introducing-the-loop",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:02:01"
+            },
+            {
+              "url": "https://www.figure.ai/en-us/news/introducing-the-loop",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:02:06"
+            },
+            {
+              "url": "https://www.figure.ai/en/news/introducing-the-loop",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2026-12-28T15:02:11"
+            }
+          ],
+          "kind": "official_blog"
+        }
+      ],
+      "primary_verified_at": "2026-12-28T15:02:11",
+      "primary_history": [
+        {
+          "at": "2026-12-28T15:02:11",
+          "verdict": false,
+          "urls": [
+            {
+              "url": "https://www.figure.ai/news/introducing-the-loop",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://www.figure.ai/news/introducing-the-loop",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）"
+        }
+      ],
+      "url_ok": false,
+      "url_status": "figure.ai: HTTP 404（再確認5回とも404・開けず）",
+      "url_checked_at": "2026-12-28T15:02:11",
+      "repair_tried": true,
+      "repair_tried_at": "2026-12-28T15:03:23",
+      "repair_log": [
+        "site-crawl: https://www.figure.ai/careers → HTTP 200「Careers | Figure」（固有の語なし）",
+        "pool-official: 同じ話題の公式・学術誌の記事（発表日±3日）がプールにない",
+        "media-link: https://news.google.com/rss/articles/CBMickFVX3lxTE50dUpBNVJUVFNyaHUxY を開けない",
+        "robots.txt で禁止: https://news.google.com/rss/articles/CBMickFVX3lxTE50dUpBNVJUVFNyaHUxYkZNeHRhLVYwS290azNTbkFZbmRubUFnamY4cWRyQ3RycFI0ekZOQ01Oa1VQUUpZREI3clpZUmtaVVZXWTIyR2t3dFAycDR3R1VneTV1ekdSWUZoRWJ4cFprU2Nudw?oc=5"
+      ],
+      "repair_result": "見つからない",
+      "yt_competitors": 14,
+      "yt_competitors_checked_at": "2026-12-28T15:04:50",
+      "yt_competitors_query": "Figure The Loop 400台 ロボット 皿洗い"
     },
     {
       "title": "400 Figure 03のヒューマノイドたちがThe Loopで一緒に皿洗いの訓練をする",
@@ -107538,10 +107864,10 @@
       ],
       "freshness_basis": "topic_first_date",
       "topic_pool_first": {
-        "date": "2026-12-27",
-        "title": "マスクのロボットへの大いなる賭け：Optimusは量産までどれだけ遠いのか",
-        "id": "9527327dff",
-        "source": "Googleニュース（Tesla Optimus 量産）／PANews"
+        "date": "2026-12-24",
+        "title": "テスラ、ドイツのEMAGの一部資産買収を承認され、Optimusの量産に向けた道筋を整える",
+        "id": "e632d868b4",
+        "source": "Googleニュース（Tesla Optimus 量産）／Moomoo"
       }
     },
     {
@@ -108754,6 +109080,408 @@
         "novelty_line": "",
         "novelty_line_primary": false
       }
+    },
+    {
+      "title": "ガジェットの新シリーズ「life+one」が登場。第一弾は燃えにくい半固体電池採用のモバイルバッテリー3タイプ、1,990円から",
+      "url": "https://prtimes.com/main/html/rd/p/000001859.000073913.html",
+      "gnews_link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DcmlRT0NMQ1ZKRWs2NWRuOTVEYVhhMHk3WXE2WE8xbFF5NDFDTVdOa2dLejIwQ0k2Q0sybUxwTHB6bnRvTk90cjdxUWZEXzdOc1NBUXFmYXJteDZhcWZMSUZXRTd1dko4TXBv?oc=5",
+      "published": "2026-12-24",
+      "source": "Googleニュース（全固体電池）／PR TIMES",
+      "source_kind": "media",
+      "outlet": "PR TIMES",
+      "outlet_host": "prtimes.com",
+      "genre_hint": "life_tech",
+      "summary": "ガジェットの新シリーズ「life+one」が登場。第一弾は燃えにくい半固体電池採用のモバイルバッテリー3タイプ、1,990円から（PR TIMES）",
+      "id": "d68c436741",
+      "sources": [
+        "PR TIMES"
+      ],
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://prtimes.com/main/html/rd/p/000001859.000073913.html",
+          "what_it_states": "ニトリが新ガジェットシリーズ『life+one』第1弾としてゲル状電解質の半固体電池を採用したモバイルバッテリー3タイプ（計4モデル、1,990円〜3,990円）を発売。容量が初期の約75〜80%に低下するまでの充放電回数は約2,000回（一般的な液体型は約500回、同社算出の理論値）。発火の可能性がなくなるわけではないと注記あり"
+        }
+      ],
+      "announced_on": "2026-12-24",
+      "headline_claim": "ニトリが燃えにくい半固体電池を採用したモバイルバッテリーを1,990円から発売した",
+      "actual_content": "ニトリは電解質をゲル状にした半固体電池を採用したモバイルバッテリー3タイプ4製品（容量5000mAhで1,990円のスタンダード型など）の展開を開始しました。一般的な液体電解質のリチウムイオン電池に比べ熱や発火トラブルに強く、充放電寿命は理論値で約2,000回（従来比約4倍）としています。ただし、全固体ではなく半固体（ゲル状）であり、発火リスクが完全にゼロになるわけではない旨の注意書きがされています。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 2,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 3,
+      "audience_fit": 3,
+      "tangible": 5,
+      "decision_number": 5,
+      "series_fit": 1,
+      "concern_id": "disaster",
+      "entry_question": "燃えにくい「半固体電池」、2,000円以下で本当に買える？",
+      "surprise_line": "外出が多い人が、発火しにくい電池が2千円で買えることに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "「燃えにくい」とアピールされているが全固体ではなくゲル状電解質の半固体であり、リリースにも「発火の可能性が完全になくなるわけではない」と注記されている点。また寿命2,000回は実測値ではなく理論値算出である点。",
+      "hope_material": "高価なイメージがあった次世代電池技術が、家具量販店の身近な販路で1,990円という低価格・実売製品としてすでに店頭やネットで手に入る点。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "ニトリ 半固体電池",
+      "jp_title_anchor": [
+        "ニトリ",
+        "半固体電池"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 5,
+      "overall_score": 3.45,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-28",
+      "first_seen_at": "2026-12-28T14:59:25",
+      "presented_on": [],
+      "topic_first_date": "2026-12-24",
+      "topic_first_source": "候補 d68c436741 のannounced_on（ガジェットの新シリーズ「life+one」が登場。第一弾は燃）",
+      "topic_series": "d68c436741",
+      "topic_first_group": [
+        "d68c436741"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-24",
+        "title": "ガジェットの新シリーズ「life+one」が登場。第一弾は燃えにくい半固体電池採用のモバイルバッテリー3タイプ、1,990円から",
+        "id": "d68c436741",
+        "source": "Googleニュース（全固体電池）／PR TIMES"
+      },
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-28T15:00:01",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "エレコム",
+            "feature": "発火リスクを低減しサイクル寿命約2,000回を実現した半固体電池搭載モバイルバッテリーを2026年3月に発売",
+            "url": "https://www.elecom.co.jp/pickup/contents/00126/"
+          },
+          {
+            "service": "バッファロー",
+            "feature": "半固体電解質を採用し発火リスクを抑えたモバイルバッテリー（BMPBSAシリーズ）を2026年4月に発売",
+            "url": "https://www.buffalo.jp/press/detail/20260312-01.html"
+          }
+        ],
+        "reason": "半固体電池を採用した安全性の高いモバイルバッテリーは、2026年にエレコムやバッファローなどが既に市販化しているため。",
+        "known_id": "",
+        "novelty_exception": true,
+        "new_point": "",
+        "novelty_line": "半固体は他社が先に発売済み。新しいのは、ニトリが全国の店とネットで1,990円から売り始めたこと",
+        "novelty_line_primary": true,
+        "novelty_confirmed_by": "kl-planner",
+        "novelty_confirmed_at": "2026-12-28T15:05:40"
+      },
+      "buzz_history": [
+        {
+          "at": "2026-12-28T15:00:22",
+          "query": "半固体電池",
+          "measured": 5,
+          "outlets": 15,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "ニトリ、1990円の半固体モバイルバッテリー 燃えにくいゲル状電池",
+              "outlet": "家電 Watch",
+              "date": "2026-12-28"
+            },
+            {
+              "title": "ニトリ「薄型ワイヤレス半固体バッテリー」は安さ重視向き、Anker「Nano Power Bank (MagGo, Air)」との違いは6,000円の価格差",
+              "outlet": "インターネットコム",
+              "date": "2026-12-26"
+            },
+            {
+              "title": "Nextorage、「N/U」ブランドの10.5型モバイルモニターや半固体電池モバイルバッテリーなど4カテゴリー5製品を順次発売",
+              "outlet": "kakaku.com",
+              "date": "2026-12-25"
+            }
+          ],
+          "trend": 0.61,
+          "articles_14d": 18,
+          "raw_items": 45
+        }
+      ],
+      "buzz_measured_at": "2026-12-28T15:00:22",
+      "buzz_measured": 5,
+      "buzz_outlets": 15,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "ニトリ、1990円の半固体モバイルバッテリー 燃えにくいゲル状電池",
+          "outlet": "家電 Watch",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "ニトリ「薄型ワイヤレス半固体バッテリー」は安さ重視向き、Anker「Nano Power Bank (MagGo, Air)」との違いは6,000円の価格差",
+          "outlet": "インターネットコム",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Nextorage、「N/U」ブランドの10.5型モバイルモニターや半固体電池モバイルバッテリーなど4カテゴリー5製品を順次発売",
+          "outlet": "kakaku.com",
+          "date": "2026-12-25"
+        }
+      ],
+      "buzz_trend": 0.61,
+      "buzz_articles_14d": 18,
+      "buzz_raw_items": 45,
+      "buzz_query": "半固体電池",
+      "buzz_adopted_at": "2026-12-28T15:00:22",
+      "buzz_adopted_n": 1,
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000001859.000073913.html",
+          "ok": true,
+          "status": "HTTP 200「ガジェットの新シリーズ「life+one」が登場。第一弾は燃」",
+          "page_title": "ガジェットの新シリーズ「life+one」が登場。第一弾は燃えにくい半固体電池採用のモバイルバッテリー3タイプ、1,990円から | 株式会社ニトリホールディングスのプレスリリース",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "press_release"
+        }
+      ],
+      "primary_verified_at": "2026-12-28T15:02:13",
+      "primary_history": [
+        {
+          "at": "2026-12-28T15:02:13",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://prtimes.com/main/html/rd/p/000001859.000073913.html",
+              "status": "HTTP 200「ガジェットの新シリーズ「life+one」が登場。第一弾は燃」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000001859.000073913.html",
+          "ok": true,
+          "status": "HTTP 200「ガジェットの新シリーズ「life+one」が登場。第一弾は燃」"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "prtimes.com: HTTP 200「ガジェットの新シリーズ「life+one」が登場。第一弾は燃」",
+      "url_checked_at": "2026-12-28T15:02:13",
+      "yt_competitors": 1,
+      "yt_competitors_checked_at": "2026-12-28T15:04:49",
+      "yt_competitors_query": "ニトリ 半固体 モバイルバッテリー",
+      "second_gate": {
+        "change": "2026年12月上旬から、燃えにくい半固体電池のモバイルバッテリーがニトリの全国の店で1,990円から買えるようになった",
+        "stake": "手持ちのモバイルバッテリーを買い替えるかを1年以内に決める（2027年1月1日からの100Wh上限は、18〜38.5Whのこの商品には関係しない）",
+        "fact": "税込1,990円（5000mAh・18.5Wh）。「発火の可能性がなくなるものではありません」と注記",
+        "fact_url": "https://prtimes.com/main/html/rd/p/000001859.000073913.html",
+        "by": "kl-planner",
+        "at": "2026-12-28T15:10:20"
+      }
+    },
+    {
+      "title": "細胞培養食品、個別審査へ 安全性確保の取りまとめ案を了承",
+      "url": "",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IS1RCekVNVG1nMEpULUp0ZFVfajBIVzNBcld6dW85MVNFNzhiSU4tTlpJRUZuQ2Zqa1JLT1FQZktDVUJrVVlPUUlDQVhFX0VXbE1RTnRR?oc=5",
+      "published": "2026-12-27",
+      "source": "Googleニュース（食品 新技術）／ウェルネスデイリーニュース",
+      "source_kind": "media",
+      "outlet": "ウェルネスデイリーニュース",
+      "outlet_host": "wellness-news.co.jp",
+      "genre_hint": "food_health",
+      "summary": "細胞培養食品、個別審査へ 安全性確保の取りまとめ案を了承（ウェルネスデイリーニュース）",
+      "id": "ab5b7875b1",
+      "sources": [
+        "ウェルネスデイリーニュース"
+      ],
+      "primary_sources": [
+        {
+          "kind": "official_page",
+          "url": "https://www.caa.go.jp/policies/council/shokuhin-eisei-kijun/shinkaihatsu/index.html",
+          "what_it_states": "消費者庁の令和8年度第6回食品衛生基準審議会新開発食品調査部会（2026年12月25日開催）において、動物または植物由来の培養細胞自体を喫食する食品を対象に、行政機関による製品ごとの個別安全性審査を基本とする取りまとめ案が了承された。2027年早期に告示・通知の具体案を示す方針"
+        }
+      ],
+      "announced_on": "2026-12-25",
+      "headline_claim": "細胞培養食品の安全性確保に向け、消費者庁の審議会が製品ごとの「個別審査」を義務付ける取りまとめ案を了承した",
+      "actual_content": "消費者庁の新開発食品調査部会が2026年12月25日に開催され、細胞培養食品（培養細胞そのものを食べる食品）の安全性確保に関する取りまとめ案を了承した。微生物汚染や培地成分の残留、細胞特性の変化といったリスクを踏まえ、企業の自主管理や届出制ではなく国が製品ごとに確認・審査する『個別審査型』が採用された。2027年早期に食品衛生法に基づく告示や申請手続きの通知案が示される予定だが、具体的な審査基準の運用や実製品の国内承認・流通の時期はまだ決まっていない。",
+      "verifiability": 4,
+      "hype_gap": 2,
+      "promise": 3,
+      "debate": 3,
+      "wonder": 2,
+      "life_relevance": 3,
+      "work_relevance": 2,
+      "audience_fit": 3,
+      "tangible": 1,
+      "decision_number": 1,
+      "series_fit": 1,
+      "concern_id": "food",
+      "entry_question": "培養肉や細胞培養食品は、いつ日本のスーパーや食卓に並ぶ？",
+      "surprise_line": "食に興味がある人が、培養肉の個別審査ルールがようやく固まり出したことに驚く",
+      "expected_verdicts": {
+        "dreamer": "decade",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "今回はあくまで国が審査するための「ルールの枠組み案」が部会で了承された段階にすぎず、具体的な告示・通知の策定は2027年以降です。さらに製品ごとに個別の安全性審査を行うため、実際に日本の店頭で手頃に買えるようになるまでにはまだ何年もかかります。",
+      "hope_material": "海外（シンガポールや米国など）で先行していた細胞培養食品に対し、日本でも行政機関による安全確認プロセスの方向性が定まったことで、企業が国内申請へ動くための法的な予測可能性が一歩前進しました。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "food_health",
+      "health": false,
+      "jp_news_query": "消費者庁 細胞培養食品",
+      "jp_title_anchor": [
+        "細胞培養食品",
+        "個別審査"
+      ],
+      "announcement_type": "policy",
+      "freshness": 5,
+      "overall_score": 3.2,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2026-12-28",
+      "first_seen_at": "2026-12-28T14:59:37",
+      "presented_on": [],
+      "topic_first_date": "2026-12-25",
+      "topic_first_source": "候補 ab5b7875b1 のannounced_on（細胞培養食品、個別審査へ 安全性確保の取りまとめ案を了承）",
+      "topic_series": "ab5b7875b1",
+      "topic_first_group": [
+        "ab5b7875b1"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-27",
+        "title": "細胞培養食品、個別審査へ 安全性確保の取りまとめ案を了承",
+        "id": "ab5b7875b1",
+        "source": "Googleニュース（食品 新技術）／ウェルネスデイリーニュース"
+      },
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2026-12-28T15:00:07",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "シンガポール食品庁（SFA）の新規食品（ノベルフード）安全規制枠組み",
+            "feature": "2020年12月に米Eat Just（GOOD Meat）の培養鶏肉の安全性を製品ごとに審査・認可し、飲食店等での販売を",
+            "url": "https://www.sfa.gov.sg"
+          },
+          {
+            "service": "アメリカ食品医薬品局（FDA）および農務省（USDA）の市販前審査・認可制度",
+            "feature": "2023年6月にGOOD MeatおよびUPSIDE Foodsの培養鶏肉について個別の安全性審査を完了し、国内での販売",
+            "url": "https://www.fda.gov/food/cfsan-constituent-updates/fda-completes-first-pre-market-consultation-human-food-made-using-animal-cell-culture-technology"
+          }
+        ],
+        "reason": "海外（シンガポールや米国など）では既に細胞培養食品を個別に審査・認可して一般販売を認める制度が稼働しているが、日本の一般消費者の多くには浸透していないため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "日本の消費者庁が食品衛生法に基づく個別審査型規制の方針を了承した点",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      },
+      "buzz_history": [
+        {
+          "at": "2026-12-28T15:00:26",
+          "query": "消費者庁 細胞培養食品",
+          "measured": 5,
+          "outlets": 10,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "細胞培養食品、個別審査へ 安全性確保の取りまとめ案を了承",
+              "outlet": "ウェルネスデイリーニュース",
+              "date": "2026-12-27"
+            },
+            {
+              "title": "“培養肉”など細胞培養食品 国の安全審査義務づけへ 消費者庁",
+              "outlet": "NHKニュース",
+              "date": "2026-12-25"
+            },
+            {
+              "title": "消費者庁、「細胞培養食品」の審査義務化へ＝安全性確保にルール整備",
+              "outlet": "時事通信ニュース",
+              "date": "2026-12-25"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 13,
+          "raw_items": 26
+        }
+      ],
+      "buzz_measured_at": "2026-12-28T15:00:26",
+      "buzz_measured": 5,
+      "buzz_outlets": 10,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "細胞培養食品、個別審査へ 安全性確保の取りまとめ案を了承",
+          "outlet": "ウェルネスデイリーニュース",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "“培養肉”など細胞培養食品 国の安全審査義務づけへ 消費者庁",
+          "outlet": "NHKニュース",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "消費者庁、「細胞培養食品」の審査義務化へ＝安全性確保にルール整備",
+          "outlet": "時事通信ニュース",
+          "date": "2026-12-25"
+        }
+      ],
+      "buzz_trend": 1.0,
+      "buzz_articles_14d": 13,
+      "buzz_raw_items": 26,
+      "buzz_query": "消費者庁 細胞培養食品",
+      "buzz_adopted_at": "2026-12-28T15:00:26",
+      "buzz_adopted_n": 1,
+      "primary_verified": null,
+      "primary_check": [
+        {
+          "url": "https://www.caa.go.jp/policies/council/shokuhin-eisei-kijun/shinkaihatsu/index.html",
+          "ok": null,
+          "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+          "method": "http",
+          "kind": "official_page"
+        }
+      ],
+      "primary_verified_at": "2026-12-28T15:02:15",
+      "primary_history": [
+        {
+          "at": "2026-12-28T15:02:15",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://www.caa.go.jp/policies/council/shokuhin-eisei-kijun/shinkaihatsu/index.html",
+              "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+              "final_url": "",
+              "ok": null
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://www.caa.go.jp/policies/council/shokuhin-eisei-kijun/shinkaihatsu/index.html",
+          "ok": null,
+          "status": "HTTP 403（ボット拒否の可能性。ブラウザで確認）"
+        }
+      ],
+      "url_ok": null,
+      "url_status": "caa.go.jp: HTTP 403（ボット拒否の可能性。ブラウザで確認）",
+      "url_checked_at": "2026-12-28T15:02:15",
+      "yt_competitors": 2,
+      "yt_competitors_checked_at": "2026-12-28T15:04:49",
+      "yt_competitors_query": "培養肉 消費者庁"
     }
   ]
 }
