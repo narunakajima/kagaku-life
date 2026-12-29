@@ -658,7 +658,7 @@ Google検索で調べ、次を出力してください。
 9. tsukkomi_material: 確かめ担当が突ける具体的な点（1〜2文）
 9b. hope_material: 一次資料で確かめられる、前向きに使える事実（数値・条件つき、1〜2文。資料に無ければ空にする）
 10. investment_related: 株価・投資判断の話が中心なら true
-11. deja_vu_note: 過去の回と似ていれば、どの回か
+11. deja_vu_note: 過去の回と似ていれば、どの回か（kl番号を書く）。過去の回と同じ事件・同じ発表なら「kl0xxと同一の発表」、テーマが近いだけなら「テーマが近い」と書き分ける
 12. genre: 次の5ジャンルのどれか1つ（id）。
 {genres}
 13. health: 健康系の回として数えるか（true/false）。上の health の規則に従う
@@ -1499,6 +1499,24 @@ def age_days(c: dict) -> int:
         return 999
 
 
+# 制作済みの回と同じ事件・発表（2026-12-30、なるさんの承認。D-2612-11 の凍結の例外）。
+# URLの一致（used_source_urls）は、同じ事件の別ページだと起きない（EIM-1 の公式ブログ → kl071）。採点AIは deja_vu_note で
+# 見抜いていたのに表示だけだったので、ゲートにする。外すのは、メモが過去の回の番号と「同一の発表・事件」の両方を書いているときだけ。
+# 「テーマが重複」（JAL の羽田の検証拡大 → kl055 など）や、続報・その後の話は外さない（人が見て決める）。
+SAME_EVENT_EP = re.compile(r"kl\d{3}")
+SAME_EVENT_SAYS = re.compile(r"(同一|同じ)の?(研究)?(発表|ニュース|事件|事象|出来事|レポート|報告書|論文)")
+SAME_EVENT_NOT = re.compile(r"では?な[いく]|では?あり?ません|重複は?な[いし]|重複はしな|続報|その後|とは異な|とは別")
+
+
+def same_event_episode(c: dict) -> str:
+    """制作済みの回と同じ事件・発表だと採点AIが書いていれば、その回の番号（無ければ空）。"""
+    note = c.get("deja_vu_note") or ""
+    if SAME_EVENT_NOT.search(note) or not SAME_EVENT_SAYS.search(note):
+        return ""
+    m = SAME_EVENT_EP.search(note)
+    return m.group(0) if m else ""
+
+
 def gate_reasons(c: dict, used: dict) -> list:
     """ベスト3・本命枠（と buzz の実測対象）に入れない理由。空ならゲート通過。"""
     r = []
@@ -1514,6 +1532,9 @@ def gate_reasons(c: dict, used: dict) -> list:
                              for x in (s.get("url", ""), s.get("repaired_url", "")) if x) if u in used]
     if hit:
         r.append(f"使用済みと同じ一次資料（{hit[0]}）")
+    same_ep = same_event_episode(c)
+    if same_ep:
+        r.append(f"制作済みと同じ事件（{same_ep}）")
     if is_customer_case(c):
         r.append("宣伝（顧客の導入事例）")
     if nhk_politics_reason(c):
@@ -4007,7 +4028,7 @@ def _print_exclusions(rows: list):
           f"一次資料URLが実在しないでない）で外した候補: {len(ex)}件 "
           + "／".join(f"{k} {v}" for k, v in cnt.items()))
     for r in ex:
-        named = [g for g in r["gate"] if g.startswith(("使用済み", "宣伝", "一次資料"))]
+        named = [g for g in r["gate"] if g.startswith(("使用済み", "制作済み", "宣伝", "一次資料"))]
         if named:
             print(f"   × {r['c']['title'][:60]} — {'・'.join(named)}")
 
@@ -5514,6 +5535,13 @@ def cmd_slack(note_path: str, record: bool = True):
         blocks.append({"type": "context", "elements": [{"type": "mrkdwn", "text": (
             "*❌ 一次資料の全URLが404でゲート落ち*（「試行n回」は再確認の回数。無ければ旧方式の1回確認）\n" + "\n".join(
                 f"・{esc(r['c']['title'][:40])}（面白さ{r['interest']}）{esc(primary_drop_text(r['c']))[:160]}" for r in dr_rows))[:2900]}]})
+    # 2026-12-30: 制作済みの回と同じ事件で外した候補（ほかの条件は満たしていたものだけ。AIの判定なので、外したことを見せる）
+    se_rows = sorted([r for r in rows if r["gate"] and all(g.startswith("制作済みと同じ事件") for g in r["gate"])],
+                     key=lambda r: -r["interest"])[:5]
+    if se_rows:
+        blocks.append({"type": "context", "elements": [{"type": "mrkdwn", "text": (
+            "*♻️ 制作済みの回と同じ事件のため本命から外しました*（違う話なら知らせてください）\n" + "\n".join(
+                f"・{esc(r['c']['title'][:40])}（{same_event_episode(r['c'])}）{esc((r['c'].get('deja_vu_note') or '')[:80])}" for r in se_rows))[:2900]}]})
     n_false = sum(1 for r in rows if r["c"].get("primary_verified") is False)
     if n_false:
         n_tried = sum(1 for r in rows if r["c"].get("primary_verified") is False and r["c"].get("repair_tried"))
