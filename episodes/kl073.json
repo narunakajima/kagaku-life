@@ -26,7 +26,7 @@
     "ロボに片づけを頼んで",
     "そのまま出かけられる？"
   ],
-  "thumbnail_prompt": "A slim, soft-looking humanoid robot about 168 cm tall, covered from neck to ankles in a seamless warm-beige knitted fabric suit with a ribbed turtleneck collar and slightly loose trouser legs, soft beige slip-on shoes, a smooth egg-shaped head covered in the same beige fabric with a darker grey-taupe flat front face panel, only two tiny round black camera lenses set wide apart on the face and no mouth, no nose, no human face, a large thin glowing oval light ring on each side of the head where ears would be, and light-grey mechanical five-finger hands, seen from the waist up, holding a stack of folded towels with both hands, large and sharply lit, placed exactly in the center band of the frame. Behind it, a softly blurred bright living room and a half-open front door with daylight. The top 45% of the frame is only a plain, softly blurred cream-colored wall. The bottom 25% is only a plain wooden table surface. The left 28% and right 28% are calm and empty. High contrast, bright and friendly mood, realistic editorial photography look. No people, no readable text, no logos.",
+  "thumbnail_prompt": "A very simple wide shot: a plain, softly lit cream-colored wall fills the whole background, continuous across the whole frame, with no furniture, no windows, no doors, no shelves and no lamps. Along the bottom edge runs a plain light wooden table top. Main subject, small and low in the frame, centered left-to-right, standing behind the table: a slim, soft-looking humanoid robot in a seamless warm-beige knitted fabric suit with a ribbed turtleneck collar, a smooth egg-shaped head covered in the same beige fabric with a darker grey-taupe flat front face panel, only two tiny round black camera lenses set wide apart on the face and no mouth, no nose, no human face, a thin oval light ring glowing soft white on each side of the head where ears would be, and light-grey mechanical five-finger hands, holding a small stack of folded towels in front of its chest with both hands; the top towel is warm coral, the only accent color in the picture. The robot is SMALL in the frame: the top of its head is just below the middle line of the image, so the head is entirely in the LOWER HALF, and the head, chest and towels all fit between the middle line and the table. Everything above the middle line is only the empty cream wall. Clean editorial illustration, sharp and high contrast on the robot, bright and friendly mood. No people, no readable text, no logos.",
   "thumbnail_headline": "ロボに任せて\n出かけていい？",
   "thumbnail_headline_b": "ロボの注意書き\n出かけていい？",
   "thumbnail_exprs": {
@@ -322,7 +322,11 @@
         }
       ],
       "narration": "大輔「まず、今のネオは何をしてくれるのか。片づけを頼むと、部屋の中の物を一つずつ見分けて、自分で歩いて、取りかかる。会社はそう説明してる。」\n沙織「初めて入った家でも？ 物の置き場所は、家ごとに違うのに。」\n大輔「そう。部屋の地図も、自分で作るんだって。」\n沙織「じゃあ、やり方を知らない家事に当たったら、だれが助けるの？」\n大輔「予約を始めた2025年10月の計画では、会社の人だった。」\n沙織「会社の人が、家に来るの？」\n大輔「来るんじゃなくて、離れた所からロボを動かして、教える形。持ち主が時間を予約するんだ。」\n［画面の資料カード］1XのNEO発表（2025年10月28日） 「NEOが知らない家事は、持ち主が時間を決めて、会社の専門の人に教えてもらえる」（要約） ・離れた所からロボを動かして教える形",
-      "narrator": "dialogue"
+      "narrator": "dialogue",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 5,
@@ -388,6 +392,16 @@
             "badge": "持ち主の道具"
           },
           "reference_index": 0
+        },
+        {
+          "from_line": 6,
+          "recap_card": {
+            "title": "片づけを頼んで、出かけるまで",
+            "badge": "必要なもの",
+            "items": [
+              "1つ目: 留守の間に止まった時の助け方"
+            ]
+          }
         }
       ],
       "lines": [
@@ -436,7 +450,7 @@
           "tag": "hope"
         }
       ],
-      "narration": "大輔「その計画が、変わったんだ。会社の人が離れた所から動かして教える「遠隔操作」の機能は、製品から外すと決めた。今は、ロボが自分で動く。会社はそう説明してる。」\n沙織「これは、うれしい。前にネオの予約を紹介した時、私は、裏で人が動かしているんじゃないか、と気にしていたから。」\n大輔「ただ、知らない家事に当たったら、今はどうするのか。そこは、会社の発表にも注文ページにも、見つからなかった。」\n沙織「それと、留守の間に止まった時ね。教える操作とは別に、助ける方法が要るの。サポートの人は出張で来られるし、アプリで様子も見られる。でも、離れた所から助けてもらえるのかは、注文ページに書かれていないの。」\n大輔「家にいれば、持ち主がゲーム用のコントローラーで歩かせることもできる。困るのは、留守の時だね。」\n沙織「出かけるために、あと何が必要か。今日は3つ挙げるね。1つ目は、留守の間に止まった時の助け方。だれが、どう助けるのか。」\n大輔「助け方は、続けて確かめよう。でも、離れた所から人が動かさなくても、ロボが自分で片づけに取りかかる所まで来た。出かけられる日に、一歩近づいたんだ。」\n［画面の資料カード］1Xの年末の報告（2026年12月29日） 「2026年の早い時期に、専門の人が遠隔操作で教える機能を、製品から外すと決めた」（要約） ・遠隔操作: 離れた所から人がロボを動かす\n［画面の資料カード］1Xの発表（2026年12月29日） 「2026年12月の時点で、製品の体験はすべて、ロボが自分で動いて行う」（要約）\n［画面の資料カード］1Xの注文ページ（2026年12月31日に確認） 「サポートの担当者は、どのNEOにも出張で対応できる」（要約） ・アプリ: NEOの様子を見られる ・離れた所から助けてもらえるか: 書かれていない\n［画面の資料カード］1Xのソフト更新の記録（2026年12月27日） ・ゲーム用のコントローラーで歩かせる ・立つ・座るの切り替えもできる",
+      "narration": "大輔「その計画が、変わったんだ。会社の人が離れた所から動かして教える「遠隔操作」の機能は、製品から外すと決めた。今は、ロボが自分で動く。会社はそう説明してる。」\n沙織「これは、うれしい。前にネオの予約を紹介した時、私は、裏で人が動かしているんじゃないか、と気にしていたから。」\n大輔「ただ、知らない家事に当たったら、今はどうするのか。そこは、会社の発表にも注文ページにも、見つからなかった。」\n沙織「それと、留守の間に止まった時ね。教える操作とは別に、助ける方法が要るの。サポートの人は出張で来られるし、アプリで様子も見られる。でも、離れた所から助けてもらえるのかは、注文ページに書かれていないの。」\n大輔「家にいれば、持ち主がゲーム用のコントローラーで歩かせることもできる。困るのは、留守の時だね。」\n沙織「出かけるために、あと何が必要か。今日は3つ挙げるね。1つ目は、留守の間に止まった時の助け方。だれが、どう助けるのか。」\n大輔「助け方は、続けて確かめよう。でも、離れた所から人が動かさなくても、ロボが自分で片づけに取りかかる所まで来た。出かけられる日に、一歩近づいたんだ。」\n［画面の資料カード］1Xの年末の報告（2026年12月29日） 「2026年の早い時期に、専門の人が遠隔操作で教える機能を、製品から外すと決めた」（要約） ・遠隔操作: 離れた所から人がロボを動かす\n［画面の資料カード］1Xの発表（2026年12月29日） 「2026年12月の時点で、製品の体験はすべて、ロボが自分で動いて行う」（要約）\n［画面の資料カード］1Xの注文ページ（2026年12月31日に確認） 「サポートの担当者は、どのNEOにも出張で対応できる」（要約） ・アプリ: NEOの様子を見られる ・離れた所から助けてもらえるか: 書かれていない\n［画面の資料カード］1Xのソフト更新の記録（2026年12月27日） ・ゲーム用のコントローラーで歩かせる ・立つ・座るの切り替えもできる\n［画面のまとめカード（必要なもの）］片づけを頼んで、出かけるまで ・1つ目: 留守の間に止まった時の助け方",
       "narrator": "dialogue"
     },
     {
@@ -599,7 +613,7 @@
       "reference_index": 2,
       "shows_product": true,
       "badge_text": "イメージ図（実物と異なる場合があります）",
-      "image_prompt": "A sunny living room seen from a small dining table. In the foreground, slightly blurred, a warm cup of coffee and an open book rest on the table, suggesting someone is staying at home. In the center of the frame, in focus, a slim, soft-looking humanoid robot about 168 cm tall, covered from neck to ankles in a seamless warm-beige knitted fabric suit with a ribbed turtleneck collar and slightly loose trouser legs, soft beige slip-on shoes, a smooth egg-shaped head covered in the same beige fabric with a darker grey-taupe flat front face panel, only two tiny round black camera lenses set wide apart on the face and no mouth, no nose, no human face, a large thin glowing oval light ring on each side of the head where ears would be, and light-grey mechanical five-finger hands, stands beside a woven laundry basket on the wooden floor and lowers a soft towel into it with both hands. The robot is large and clearly visible from head to shoes, with correct proportions, two arms and two legs. Realistic editorial illustration, warm natural light, calm and hopeful mood. No people in the frame, no readable text, no letters, no logos.",
+      "image_prompt": "A sunny living room. At the left of the center, at mid-height of the frame, a small round wooden side table holds a warm cup of coffee and an open book, clearly visible, suggesting someone is staying at home. In the center of the frame, a slim, soft-looking humanoid robot about 168 cm tall, covered from neck to ankles in a seamless warm-beige knitted fabric suit with a ribbed turtleneck collar and slightly loose trouser legs, soft beige slip-on shoes, a smooth egg-shaped head covered in the same beige fabric with a darker grey-taupe flat front face panel, only two tiny round black camera lenses set wide apart on the face and no mouth, no nose, no human face, a large thin oval light ring glowing soft white on each side of the head where ears would be, and light-grey mechanical five-finger hands, stands beside a woven laundry basket on the wooden floor and lowers a soft towel into it with both hands. The robot is large and clearly visible from head to shoes, with correct proportions, two arms and two legs. Flat editorial illustration with fine dark outlines and simple shading, the same drawn look on the robot and the room, warm natural light, calm and hopeful mood. No people in the frame, no readable text, no letters, no logos.",
       "visuals": [
         {
           "from_line": 1,
@@ -810,7 +824,7 @@
           "source_card": {
             "kind": "press",
             "source": "1Xの発表（2026年12月29日）",
-            "quote": "うまくいくかどうかは、家事の複雑さと環境によって、まだ変わる",
+            "quote": "うまくいくかは、家事の複雑さと環境によって、まだ変わる",
             "quote_type": "要約",
             "highlight": "まだ変わる",
             "items": [
@@ -830,7 +844,7 @@
           "source_card": {
             "kind": "blog",
             "source": "1Xの年末の報告（2026年12月29日）",
-            "quote": "期待に届かないNEOを急いで出すより、本当に使ってもらえるNEOを、時間をかけて届けたい",
+            "quote": "期待に届かない物を急いで出すより、本当に使ってもらえるNEOを、時間をかけて届けたい",
             "quote_type": "要約",
             "highlight": "時間をかけて届けたい",
             "badge": "会社の考え"
@@ -881,7 +895,7 @@
           "reference_index": 1
         }
       ],
-      "narration": "沙織「どうして友人や家族からなのか。会社の説明だと、製品は、まだ早い段階。だから、正直な感想をくれる人たちに、先に届けてるの。」\n大輔「早い段階ってことは、頼んでも、うまくいかない時がある？」\n沙織「そこが、一番知りたいの。会社は「うまくいくかは、家事の複雑さと家の様子で、まだ変わる」と書いてる。でも、何回やって何回できたかは、出していないの。」\n大輔「ほぼ毎回できるのか、時々なのか。それで頼み方が変わるもんね。」\n大輔「でも、その数字は、これから会社が集められると思うんだ。物も散らかり方も、家ごとに違う。届いた家で試してもらって、家事ごとに数えればいい。」\n沙織「それが必要なものの3つ目。家事ごとの成功の回数。何回やって、何回できたか。」\n沙織「会社は、期待に届かない物を急いで出すより、時間をかけて届けたい、と書いてる。その進め方なら、私は楽しみに待てる。」\n［画面の資料カード］1Xの年末の報告（2026年12月29日） 「まだ早い段階の製品で、友人や家族は、うまくいく所を見たいと思い、正直な感想をくれる」（要約） ・届ける数: 限られた数から ・台数は書かれていない\n［画面の資料カード］1Xの発表（2026年12月29日） 「うまくいくかどうかは、家事の複雑さと環境によって、まだ変わる」（要約） ・何回やって何回できたか: 書かれていない\n［画面の資料カード］1Xの年末の報告（2026年12月29日） 「期待に届かないNEOを急いで出すより、本当に使ってもらえるNEOを、時間をかけて届けたい」（要約）",
+      "narration": "沙織「どうして友人や家族からなのか。会社の説明だと、製品は、まだ早い段階。だから、正直な感想をくれる人たちに、先に届けてるの。」\n大輔「早い段階ってことは、頼んでも、うまくいかない時がある？」\n沙織「そこが、一番知りたいの。会社は「うまくいくかは、家事の複雑さと家の様子で、まだ変わる」と書いてる。でも、何回やって何回できたかは、出していないの。」\n大輔「ほぼ毎回できるのか、時々なのか。それで頼み方が変わるもんね。」\n大輔「でも、その数字は、これから会社が集められると思うんだ。物も散らかり方も、家ごとに違う。届いた家で試してもらって、家事ごとに数えればいい。」\n沙織「それが必要なものの3つ目。家事ごとの成功の回数。何回やって、何回できたか。」\n沙織「会社は、期待に届かない物を急いで出すより、時間をかけて届けたい、と書いてる。その進め方なら、私は楽しみに待てる。」\n［画面の資料カード］1Xの年末の報告（2026年12月29日） 「まだ早い段階の製品で、友人や家族は、うまくいく所を見たいと思い、正直な感想をくれる」（要約） ・届ける数: 限られた数から ・台数は書かれていない\n［画面の資料カード］1Xの発表（2026年12月29日） 「うまくいくかは、家事の複雑さと環境によって、まだ変わる」（要約） ・何回やって何回できたか: 書かれていない\n［画面の資料カード］1Xの年末の報告（2026年12月29日） 「期待に届かない物を急いで出すより、本当に使ってもらえるNEOを、時間をかけて届けたい」（要約）",
       "narrator": "dialogue"
     },
     {
