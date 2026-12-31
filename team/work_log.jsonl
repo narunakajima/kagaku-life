@@ -1498,3 +1498,11 @@
 {"ts": "2026-12-31T19:19:39+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl073", "step": "5.5", "result": "ok", "retries": 0, "note": "差分1周目: 前回の7件は全部直った。新しい致命的0・直す3・できれば5"}
 {"ts": "2026-12-31T19:20:33+09:00", "kind": "call", "agent": "kl-writer", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
 {"ts": "2026-12-31T19:20:41+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl073", "step": "5.5", "result": "ok", "retries": 0, "note": "差分1周目の直す3件・できれば5件を反映。S05・S08・S10・S11"}
+{"ts": "2026-12-31T19:24:09+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
+{"ts": "2026-12-31T19:24:28+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl073", "step": "5.5", "result": "ok", "retries": 0, "note": "差分2周目: 前回の3件は全部直った。致命的0・直す2・できれば3"}
+{"ts": "2026-12-31T19:24:47+09:00", "kind": "call", "agent": "kl-manager", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
+{"ts": "2026-12-31T19:25:20+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
+{"ts": "2026-12-31T19:26:05+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl073", "step": "5.6", "result": "ok", "retries": 0, "note": "パッケージ評価。クリックしたい順 案1(4)・案6(4)・案5(4)、案2・3は3。つまらなそう=案3"}
+{"ts": "2026-12-31T19:26:05+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl073", "step": "5.5", "result": "ok", "retries": 0, "note": "収束。差分2周で致命的0・直す2・できれば3。5件とも確定の台詞で語替え(S05・S08・S11の4行)。3周目は回さず、編集長が前後と続けて読んで確認。理由: 1行の語替えで、構成・事実・判定は変わらないため"}
+{"ts": "2026-12-31T19:27:00+09:00", "kind": "call", "agent": "kl-manager", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
+{"ts": "2026-12-31T19:28:00+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl073", "step": "5.6", "result": "ok", "retries": 0, "note": "案1。タイトルに「米国で」を足し(日本で買えるという誤解を防ぐ)、12月時点に直す(判定日 12/31)。次点は案2・案6。B案見出し「ロボの注意書き／出かけていい？」。冒頭は変えない"}
