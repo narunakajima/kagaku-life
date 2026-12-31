@@ -846,5 +846,37 @@
         "consecutive_fails": 0
       }
     }
+  },
+  "kl073": {
+    "script_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "script_check",
+        "case": "kl073",
+        "fails": [],
+        "warns": [
+          "指示語（情報）: 行頭の指示語 9件。何を指すか、前の行だけで分かるか確認: S05行1「その計画が、変わったんだ。今…」、S07行5「それだと、出かけていいかどう…」、S08行4「その先に、鍵を閉めて出かける…」、S08行5「そのために必要なものの2つ目…」、S10行5「でも、その数字は今の配達から…」、S10行6「それが必要なものの3つ目。家…」、S11行14「これは、12月31日時点の、…」、S12行2「そのときは、3つのうちどれに…」、S12行4「それが本物かどうか、また一緒…」"
+        ],
+        "limit": 10,
+        "at": "2026-12-31 18:55:58",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    },
+    "fact_check": {
+      "consecutive_fails": 0,
+      "last": {
+        "stage": "fact_check",
+        "case": "kl073",
+        "fails": [],
+        "warns": [
+          "資料[4] caution"
+        ],
+        "limit": 3,
+        "at": "2026-12-31 18:58:07",
+        "status": "pass",
+        "consecutive_fails": 0
+      }
+    }
   }
 }
