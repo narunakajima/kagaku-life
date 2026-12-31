@@ -1522,3 +1522,8 @@
 {"ts": "2027-01-01T01:34:35+09:00", "kind": "applied", "agent": "kl-coordinator", "episode": "kl073", "ids": ["KL2612-01"], "skipped": [], "reason": ""}
 {"ts": "2027-01-01T01:34:35+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl073", "step": "進行", "result": "ok", "retries": 0, "note": "KL2612-01: checkの⚠を全部読み、TTS後にも再実行。40秒超の⚠なし（最長27.6秒）、残る⚠は指示語の情報だけで直さない。やり直し: 差分レビューに古い版のテキストを渡して出し直した（S09）。印付け（KL2611-03）はノートで取り下げ済みだが依頼文の手順に残っていて一度頼んだ"}
 {"ts": "2027-01-01T01:34:35+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl073", "step": "bulletin", "result": "ok", "retries": 0, "note": "転記:エマ・グレース・ダニエル・ミア・ライアン・レオ"}
+{"ts": "2027-01-01T01:35:01+09:00", "kind": "call", "agent": "kl-manager", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
+{"ts": "2027-01-01T01:35:16+09:00", "kind": "work", "agent": "kl-community", "episode": "kl072", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案（kl072。問いの形: 意見）。未返信コメント0件"}
+{"ts": "2027-01-01T01:35:16+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl072", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント文案確認: kl072 直しなしでOK"}
+{"ts": "2027-01-01T01:36:28+09:00", "kind": "work", "agent": "kl-community", "episode": "kl072", "step": "3.7", "result": "ok", "retries": 0, "note": "固定コメント投稿・固定済み（意見を聞く。制作専用Chrome、文の一致を確認）"}
+{"ts": "2027-01-01T01:36:29+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl073", "step": "bulletin-upload", "result": "ok", "retries": 0, "note": "転記:クロエ"}
