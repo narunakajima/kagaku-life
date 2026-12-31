@@ -1068,7 +1068,8 @@
       "kl030",
       "kl047",
       "kl058",
-      "kl065"
+      "kl065",
+      "kl073"
     ],
     "bpm": 128,
     "mood": [
@@ -1670,7 +1671,8 @@
       "kl038",
       "kl044",
       "kl051",
-      "kl060"
+      "kl060",
+      "kl073"
     ],
     "duration": 85.33,
     "source_id": "625534",
@@ -2249,5 +2251,37 @@
     "license_url": "https://creativecommons.org/licenses/by/3.0/",
     "license_verified_by": "ダニエル（kl-coordinator）",
     "license_verified_on": "2026-12-23"
+  },
+  {
+    "id": "kl073-BGM-main",
+    "path": "BGM/kl073-BGM-main.mp3",
+    "license": "CC BY",
+    "credit": "🎵 Music: Happy by Purrplecat (Wikimedia Commons) — CC BY 4.0",
+    "tags": [],
+    "used_in": [
+      "kl073"
+    ],
+    "duration": 150.03,
+    "source_id": "ov058e3a72",
+    "source_name": "Happy",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=202822311",
+    "bpm": 78.0,
+    "mood": [
+      "mellow",
+      "chill"
+    ],
+    "instruments": [
+      "synth",
+      "lofi-beat"
+    ],
+    "has_beat": true,
+    "era": "dialogue",
+    "role_fit": [
+      "main"
+    ],
+    "source": "openverse/wikimedia_audio",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_verified_by": "ダニエル（進行担当）",
+    "license_verified_on": "2026-12-31"
   }
 ]
