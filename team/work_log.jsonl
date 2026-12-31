@@ -1479,3 +1479,5 @@
 {"ts": "2026-12-31T18:55:52+09:00", "kind": "call", "agent": "kl-writer", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
 {"ts": "2026-12-31T18:56:17+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl073", "step": "2", "result": "ok", "retries": 0, "note": "check 合格（❌0、⚠は指示語の情報のみ）。約9.2〜10.4分。札 decade/pending"}
 {"ts": "2026-12-31T18:58:28+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl073", "step": "4", "result": "ok", "retries": 0, "note": "ファクトチェック 合格 ok4 caution1（社名が台詞に無いという指摘。S03で社名を言っているため直さない）。主な引用は進行担当も原文で照合"}
+{"ts": "2026-12-31T19:01:23+09:00", "kind": "call", "agent": "kl-script-reviewer", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
+{"ts": "2026-12-31T19:01:30+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl073", "step": "5", "result": "ok", "retries": 0, "note": "GO。必要なもの3つの呼び名を統一、山場の受け、大輔の札の理由を補強。サムネB案は×、タイトルの1月時点はSTEP5.6で判断"}
