@@ -4258,8 +4258,76 @@
         "question": "自分や親がAIの眼鏡をかけて出かける日、まわりの人も安心できるには何がそろえばいい？"
       },
       "notes": "なるさんの希望（2026-12-28「AIグラスとかスマホ以外のAIガジェットの話題がいい」）を受け、3回の選び直しの後に選ばれた。D-2612-10（AIデバイスは予測『上』の週だけ）には予測『中』で届かず、希望による例外。問いは案A（なるさん承認 2026-12-28）。店や街での迎え方を論点に入れる。守る線14項目は script_prep/kl072_question.md「ケビンの推奨」 ／2026-12-29、なるさんの指摘（「親がかける」必然性がない）で、問いの「自分や親」を「自分」に変更"
+    },
+    {
+      "episode_id": "kl073",
+      "status": "confirmed",
+      "slot_type": "news",
+      "genre": "humanoid",
+      "health": false,
+      "domain": "life",
+      "concern_id": "housework",
+      "entry_question": "（STEP 1.5 で確定）",
+      "title": "",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-12-29",
+      "series": "humanoid_watch",
+      "series_no": 5,
+      "references": [
+        {
+          "title": "1X Delivery Update",
+          "year": 2026,
+          "venue": "1X",
+          "url": "https://www.1x.tech/discover/1x-delivery-update",
+          "source_kind": "official_blog",
+          "institution": "1X Technologies"
+        },
+        {
+          "title": "2026 Update",
+          "year": 2026,
+          "venue": "1X",
+          "url": "https://www.1x.tech/discover/1x-2026-update",
+          "source_kind": "official_blog",
+          "institution": "1X Technologies"
+        },
+        {
+          "title": "Order NEO",
+          "year": 2026,
+          "venue": "1X",
+          "url": "https://www.1x.tech/order",
+          "source_kind": "company_website",
+          "institution": "1X Technologies"
+        }
+      ],
+      "news_candidate_ids": [
+        "da454d7826"
+      ],
+      "notes": "STEP 1: ケビン推奨、鮮度の例外（この1件だけ納品開始の12/29から数える。仕組みは変えない）はなるさんが承認（2026-12-31、Muse経由 ts 1798709338.456439）。『家に届いた』は必ず『社員の友人・家族の家に』と組で言う。遠隔操作は『廃止』でなく『製品の中心から外した』。台数・成功率・日本での時期は公表なし。kl051 で NEO の予約を紹介済み（その後の回になる）。",
+      "topic_pattern": "home_arrival",
+      "pitch": {
+        "title": "家に届き始めた人型ロボNEO。人の遠隔操作なしで家事は頼める？（1月時点・定点観測 第5回）",
+        "hook": [
+          "大輔「家事を手伝う人型ロボが、とうとう人の家に届いた。しかも、会社の人が遠くから動かす仕組みを、中心から外して。」",
+          "沙織「届いたのは、社員の友人と家族の家。で、何台届いて、何回うまくいったの？」"
+        ],
+        "surprise_line": "家事ロボは裏で人が動かすものだと思っていた人が、その仕組みを中心から外した機体が家に届き始めたことに驚く",
+        "emma": "見たい（3案中、一番は医療助言）",
+        "kevin_prediction": "中（P-20261231-02）"
+      },
+      "stage4_snapshot": {
+        "news_candidate_id": "da454d7826",
+        "wonder": 4,
+        "audience_fit": 4,
+        "tangible": 5,
+        "buzz_measured": 5,
+        "promise": 3,
+        "decision_number": 4,
+        "overall_score": 3.7
+      }
     }
   ],
-  "total_topics": 72,
-  "last_updated": "2026-12-28"
+  "total_topics": 73,
+  "last_updated": "2026-12-31"
 }

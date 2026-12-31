@@ -113075,7 +113075,7 @@
       "overall_score": 3.7,
       "scan_version": "2026-11-07-interest",
       "interest_version": "2026-11-07",
-      "status": "available",
+      "status": "used",
       "excluded_reason": "",
       "scored_at": "2026-12-31",
       "first_seen_at": "2026-12-31T18:14:32",
@@ -113115,10 +113115,28 @@
           "kind": "official_page"
         }
       ],
-      "primary_verified_at": "2026-12-31T18:15:21",
+      "primary_verified_at": "2026-12-31T18:31:43",
       "primary_history": [
         {
           "at": "2026-12-31T18:15:21",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://www.1x.tech/discover/1x-delivery-update",
+              "status": "HTTP 200「1X Delivery Update | NEO deliv」",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://www.1x.tech/order",
+              "status": "HTTP 200「Order NEO」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        },
+        {
+          "at": "2026-12-31T18:31:43",
           "verdict": true,
           "urls": [
             {
@@ -113150,7 +113168,7 @@
       ],
       "url_ok": true,
       "url_status": "1x.tech: HTTP 200「1X Delivery Update | NEO deliv」 ／ 1x.tech: HTTP 200「Order NEO」",
-      "url_checked_at": "2026-12-31T18:15:21",
+      "url_checked_at": "2026-12-31T18:31:43",
       "buzz_history": [
         {
           "at": "2026-12-31T18:15:34",
@@ -113229,7 +113247,8 @@
       },
       "yt_competitors": 6,
       "yt_competitors_checked_at": "2026-12-31T18:18:48",
-      "yt_competitors_query": "1X NEO 納品／NEO 人型ロボット 出荷／NEO 家庭用ロボット"
+      "yt_competitors_query": "1X NEO 納品／NEO 人型ロボット 出荷／NEO 家庭用ロボット",
+      "used_in": "kl073"
     },
     {
       "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
