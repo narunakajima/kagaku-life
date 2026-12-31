@@ -3046,6 +3046,71 @@ def cmd_prior_art(ids: list, force: bool, confirm: str = "", by: str = ""):
     _save_candidates(cands)
 
 
+def needs_en_query(c: dict) -> bool:
+    """海外（英語圏）の報道を測る検索語が無い候補か。en_query_at があれば付与済み（海外の報道が見込めず空のものも含む）。"""
+    return bool(c.get("jp_news_query")) and not c.get("en_query_at") and not foreign_query(c)[0]
+
+
+def valid_en_query(q: str, anchors) -> tuple:
+    """付けた英語の検索語を確かめる。使えなければ ("", [])。関係ない記事を数えないよう、見出しの語は英数字だけ・汎用語だけでなく・
+    固有名1語（大文字か数字を含む）か、2語以上をすべて含む形に限る。"""
+    q = " ".join((q or "").split())
+    anc = [anchors] if isinstance(anchors, str) else [a for a in (anchors or []) if isinstance(a, str)]
+    anc = [w for a in anc for w in a.split()][:4]
+    if not q or not anc or not q.isascii() or not all(w.isascii() and re.search(r"[A-Za-z0-9]", w) for w in anc):
+        return "", []
+    own = [w for w in anc if w.lower() not in FOREIGN_GENERIC and w.lower() != "ai"]
+    if not own or (len(set(w.lower() for w in anc)) < 2 and not re.search(r"[A-Z0-9]", own[0])):
+        return "", []
+    return " ".join(q.split()[:5]), anc
+
+
+def backfill_en_query(cands: list) -> tuple:
+    """海外の報道を測る英語の検索語を付ける（2026-12-31、なるさんの承認）。日本語だけの検索語の候補は海外分が測られず、12月に計測した65件中33件が
+    未計測だった（英語圏で広く報じられた研究が、注目度2で止まっていた）。テキストのみ・25件ずつ1回の呼び出し。"""
+    todo = [c for c in _gate_pool(cands) if needs_en_query(c)]
+    if not todo:
+        return 0, 0
+    client, types = _gemini()
+    n = 0
+    for k in range(0, len(todo), ENRICH_BATCH):
+        batch = todo[k:k + ENRICH_BATCH]
+        rows = "\n".join(f"{i}. タイトル: {c['title']} / 見出し: {c.get('headline_claim', '')} / 中身: {(c.get('actual_content') or c.get('summary') or '')[:300]}"
+                         for i, c in enumerate(batch))
+        prompt = ("次の各ニュースについて、英語圏の報道の数を Google ニュース（英語）で数えるための語を付けてください。\n"
+                  "- en_news_query: この発表そのものの英語記事を探す検索語（英語2〜5語）。日本国内だけの話題で英語の報道が見込めないものは空文字\n"
+                  "- en_title_anchor: その英語記事の見出しに『すべて』含まれるはずの英単語を2〜3個（1語ずつ）。この発表を見分けられる語にし、"
+                  "テーマ全般の語だけ（AI・study・health など）にしない。活用で形が変わりにくい語を選ぶ。固有の製品名があれば1個でよい\n"
+                  f"候補:\n{rows}\n\n"
+                  'JSON配列のみ出力: [{"i": 0, "en_news_query": "", "en_title_anchor": []}, ...]（全候補分）')
+        try:
+            out = _json_from(client.models.generate_content(model=_light_model(), contents=prompt, config=_cfg(types)).text)
+        except Exception as e:  # noqa: BLE001
+            print(f"  ⚠️ 英語の検索語の付与に失敗（{k}〜{k + len(batch) - 1}件目。次の enrich で再試行）: {e}")
+            continue
+        for r in out:
+            try:
+                c = batch[int(r["i"])]
+            except (KeyError, ValueError, IndexError, TypeError):
+                continue
+            q, anc = valid_en_query(r.get("en_news_query"), r.get("en_title_anchor"))
+            c["en_query_at"] = datetime.now().isoformat(timespec="seconds")
+            if q:
+                c["en_news_query"], c["en_title_anchor"] = q, anc
+                n += 1
+            print(f"  {c['id']} 英語の検索語 {q!r} {anc}  {c['title'][:40]}")
+    print(f"英語の検索語を {n}/{len(todo)}件に付けました（残りは英語の報道が見込めない、または語が広すぎる）")
+    return len(todo), n
+
+
+def _enrich_en(cands: dict):
+    try:      # 失敗しても他の付与・buzz は止めない（海外分が測れないだけで、従来の値になる）
+        if backfill_en_query(cands["items"])[0]:
+            _save_candidates(cands)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ⚠️ 英語の検索語の付与を中断: {e}")
+
+
 def cmd_enrich(force: bool):
     cands = load_candidates()
     refresh_topic_ages(cands["items"])
@@ -3067,6 +3132,7 @@ def cmd_enrich(force: bool):
     todo = [c for c in pool if force or not c.get("jp_news_query")]
     if not todo:
         print("付与が必要な候補はありません（ゲート通過分はすべて jp_news_query あり）")
+        _enrich_en(cands)
         for m in stalls:
             report_stall(m)
         if stalls:
@@ -3121,6 +3187,7 @@ def cmd_enrich(force: bool):
             print(f"  {c['id']} [{c.get('announcement_type', '?'):15s}] {q!r} {anc} series={c.get('series', '')}  {c['title'][:40]}")
     _save_candidates(cands)
     print(f"\n{n}/{len(todo)}件に検索語・見出しの語・発表の種類を付けました（{CANDIDATES_JSON.name}）")
+    _enrich_en(cands)
     if n == 0:
         stalls.append(f"enrich(jp_news_query): 対象{len(todo)}件に0件付与")
     for m in stalls:
@@ -3304,7 +3371,7 @@ def wonder_eff(c: dict) -> int:
 
 def honmei_strong(c: dict) -> bool:
     """ベスト3の1位に置ける強さか。驚き（先行事例の上限適用後）が HONMEI_MIN_WONDER 以上。驚きが未付与の候補は判断しない（True）。"""
-    return c.get("wonder") is None or wonder_eff(c) >= HONMEI_MIN_WONDER or second_gate_ok(c)
+    return c.get("wonder") is None or wonder_eff(c) >= HONMEI_MIN_WONDER or second_gate_ok(c) or emma_gate_ok(c)
 
 
 # ---- 本命の2つ目の入口（2026-12-14、なるさんの承認。D-2612-11 の例外、2027-02-15 まで・週1本まで）----
@@ -3330,6 +3397,61 @@ def second_gate_eligible(c: dict) -> bool:
 def second_gate_ok(c: dict) -> bool:
     g = c.get("second_gate") or {}
     return second_gate_eligible(c) and all((g.get(k) or "").strip() for k in ("change", "stake", "fact", "fact_url", "by"))
+
+
+# ---- エマの「見たい」による本命の入口（2026-12-31、なるさんの承認。D-2612-11 の例外、2027-02-15 まで）----
+# 背景: 12月に採点した202件の試算で、驚き4以上の3話題のうち2つをエマは「見たくない」、驚き3の13話題のうち7つを「見たい」と答えた
+# （team/proposals/2026-12-31_honmei_simulation.md）。驚きがちょうど3でも、ほかの条件（ゲート・実測の注目度・先例など）を通り、
+# 初見視聴者担当エマが「見たい」（かつ「もう知ってる」ではない）と答えて記録した候補は、本命として扱う。ほかの条件はゆるめない。AIの採点では付けない
+EMMA_GATE_WONDER = 3
+EMMA_GATE_MIN_BUZZ = 3
+EMMA_GATE_UNTIL = "2027-02-15"
+EMMA_GATE_VOTES = 3               # エマの判定はAIの推測で、1回だと揺れる。並び順を変えて3回聞き、
+EMMA_GATE_MIN_VOTES = 2           # 2回以上「見たい」なら「見たい」とする
+
+
+def emma_gate_eligible(c: dict) -> bool:
+    """エマの判定に進める形か（試行の期間内・驚き3・実測の注目度3以上・先例の確認が済んでいて外れていない）。"""
+    return (_today() <= EMMA_GATE_UNTIL and c.get("wonder") is not None and wonder_eff(c) == EMMA_GATE_WONDER
+            and c.get("buzz_measured") is not None and _clamp5(c["buzz_measured"]) >= EMMA_GATE_MIN_BUZZ
+            and prior_art_ok(c) and prior_art_state(c) != "unchecked")
+
+
+def emma_gate_ok(c: dict) -> bool:
+    g = c.get("emma_gate") or {}
+    return emma_gate_eligible(c) and g.get("verdict") == "見たい" and g.get("known") == "いいえ"
+
+
+def emma_waiting(rows: list) -> list:
+    """エマの判定待ち: ゲートと注目度を通り、まだ判定の記録が無い候補（同じ系列は1件）。"""
+    return collapse_series(_sorted_core([
+        r for r in rows if r["lane"] in ("本命", L2_LANE) and not r["gate"] and emma_gate_eligible(r["c"]) and not second_gate_ok(r["c"])
+        and not r["c"].get("emma_gate") and fit(r["c"]) >= BEST3_MIN_FIT and promise(r["c"]) >= BEST3_MIN_PROMISE and surprise_ok(r["c"])]))
+
+
+def cmd_emma_gate(ids: list, votes, known: str, reason: str):
+    """--id なし: 判定待ちを、エマにそのまま渡せる形（点数・順位・理由なし）で出す。--id あり: エマの答えを記録する。"""
+    cands = load_candidates()
+    if not ids:
+        rows = sorted(emma_waiting(classify(cands["items"])), key=lambda r: r["c"]["id"])      # id 順＝推奨の順と無関係
+        if not rows:
+            print("エマの判定待ちはありません")
+        for r in rows:
+            c = r["c"]
+            print(f"[{c['id']}]\n   問い: {c.get('entry_question', '')}\n   何が起きたか: {c.get('headline_claim', '')}\n   驚きの1行: {c.get('surprise_line', '')}\n")
+        return
+    if len(ids) != 1 or votes not in range(EMMA_GATE_VOTES + 1) or known not in ("はい", "いいえ") or not reason.strip():
+        sys.exit("emma-gate: --id（1件）・--votes 0〜3（3回のうち「見たい」の回数）・--known はい|いいえ（2回以上「もう知ってる／使ってる」なら はい）・--reason（エマの理由）が必要です")
+    c = next((x for x in cands["items"] if x["id"] == ids[0]), None)
+    if c is None:
+        sys.exit(f"emma-gate: 候補が見つかりません: {ids[0]}")
+    if not emma_gate_eligible(c):
+        sys.exit(f"emma-gate: 対象外です（驚き{wonder_eff(c)}・注目度の実測{c.get('buzz_measured')}・先例 {prior_art_state(c)}・期限 {EMMA_GATE_UNTIL}）")
+    verdict = "見たい" if votes >= EMMA_GATE_MIN_VOTES else "見たくない"
+    c["emma_gate"] = {"verdict": verdict, "votes": f"{votes}/{EMMA_GATE_VOTES}", "known": known, "reason": reason.strip()[:100], "by": "kl-first-viewer",
+                      "at": datetime.now().isoformat(timespec="seconds")}
+    _save_candidates(cands)
+    print(f"エマの判定を記録: {verdict}（{votes}/{EMMA_GATE_VOTES}）・もう知ってる={known} → {'本命の対象' if emma_gate_ok(c) else '本命にしない'}: {c['title'][:50]}")
 
 
 def cmd_second_gate(ids: list, change: str, stake_line: str, fact: str, fact_url: str, by: str):
@@ -3384,6 +3506,12 @@ def prior_art_lines(c: dict) -> list:
         out.append(f"🚪 2つ目の入口で本命の対象（試行）: 変わったこと＝{g['change']}／使う・払う・困る＝{g['stake']}／資料の事実＝{g['fact']}（{g['fact_url']}、確認 {g['by']}）")
     elif second_gate_eligible(c):
         out.append("🚪 2つ目の入口の確認待ち（驚き3・広く報道。企画担当が3条件を一次資料で確かめ、second-gate で記録すれば本命の対象）")
+    if c.get("emma_gate") and emma_gate_eligible(c):
+        g = c["emma_gate"]
+        out.append(f"👀 エマの判定（試行）: {g['verdict']}{g.get('votes', '')}{'（もう知ってる）' if g.get('known') == 'はい' else ''}＝{g['reason']}"
+                   + (" → 本命の対象" if emma_gate_ok(c) else ""))
+    elif emma_gate_eligible(c) and not second_gate_ok(c):
+        out.append("👀 エマの判定待ち（驚き3。「見たい」と答えたら本命の対象。emma-gate で記録）")
     if narrow_audience(c):
         out.append("⚠️ 驚きの1行の「誰が」が特定の職種・立場に狭い可能性（エマの初見判定で確認）")
     return out
@@ -3879,7 +4007,7 @@ def best3(rows: list):
         picks = [p if (honmei_strong(p["c"]) and not p.get("reserve")) else dict(p, ref_only=True) for p in picks]
         n2 = 0      # 2026-12-14: 2つ目の入口の本命は週1本まで。2本目からは参考
         for i, p in enumerate(picks):
-            if not p.get("ref_only") and second_gate_ok(p["c"]):
+            if not p.get("ref_only") and second_gate_ok(p["c"]) and not emma_gate_ok(p["c"]):
                 n2 += 1
                 if n2 > SECOND_GATE_MAX_PER_WEEK:
                     picks[i] = dict(p, ref_only=True)
@@ -5741,7 +5869,7 @@ def cmd_list_by_genre(per: int):
 def main():
     ap = argparse.ArgumentParser(description="ニュース起点のネタ選定（collect → score → links → verify → repair → tag → enrich → buzz → list → metrics）")
     ap.add_argument("command", choices=["collect", "score", "links", "verify", "repair", "list", "tag", "enrich", "buzz", "check-urls", "slack", "yt",
-                                        "dedupe", "prior-art", "second-gate", "metrics"])
+                                        "dedupe", "prior-art", "second-gate", "emma-gate", "metrics"])
     ap.add_argument("--days", type=int, default=21)
     ap.add_argument("--top", type=int, default=15)
     ap.add_argument("--by-genre", action="store_true", help="list: 5ジャンルごとに上位を出す（--top はジャンルあたりの件数）")
@@ -5764,6 +5892,9 @@ def main():
     ap.add_argument("--no-record", action="store_true", help="slack: 提示した日（presented_on）を news_candidates.json に記録しない（試験用） / metrics: data/news_weekly_metrics.jsonl に記録しない")
     ap.add_argument("--confirm", default="", help="prior-art: 例外の確認。一次資料を読んで言い切れた「何が今回初めてか」の1行（--id と --by が必要）")
     ap.add_argument("--by", default="", help="prior-art --confirm / second-gate: 確認者（例: kl-planner）")
+    ap.add_argument("--votes", type=int, default=None, help="emma-gate: 3回聞いたうち、エマが「見たい」と答えた回数（0〜3）")
+    ap.add_argument("--known", default="", help="emma-gate: エマが、もう知ってる／使ってると答えたか（はい / いいえ）")
+    ap.add_argument("--reason", default="", help="emma-gate: エマの理由（1行）")
     ap.add_argument("--change", default="", help="second-gate: 最近何が変わったか（1行）")
     ap.add_argument("--stake", default="", help="second-gate: 見る人が1年以内に日本で使う・払う・困ること（1行）")
     ap.add_argument("--fact", default="", help="second-gate: 発表元の資料にある値段・時期・使える条件（1行）")
@@ -5789,6 +5920,8 @@ def main():
         cmd_enrich(args.force)
     elif args.command == "prior-art":
         cmd_prior_art(args.id, args.force, args.confirm, args.by)
+    elif args.command == "emma-gate":
+        cmd_emma_gate(args.id, args.votes, args.known, args.reason)
     elif args.command == "second-gate":
         cmd_second_gate(args.id, args.change, args.stake, args.fact, args.fact_url, args.by)
     elif args.command == "buzz":
