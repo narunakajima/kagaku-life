@@ -241,6 +241,30 @@ def upload_thumbnail(youtube, video_id: str, thumbnail_path: Path):
     print(f"  ✓ サムネイル完了")
 
 
+def shorts_music_credit(ep: dict) -> str:
+    """Shorts で流す曲（本編の main の曲）のクレジット行。表示が条件でない曲（CC0等）は空文字を返す。
+
+    2027-01-01: Shorts の概要欄に曲のクレジットが入っていなかったため追加（なるさんの承認）。
+    ライブラリに無い曲・クレジット文の無い CC BY の曲は、黙って飛ばさず止める。
+    """
+    main_path = (ep.get("bgm_sources") or {}).get("main")
+    if not main_path:
+        return ""
+    data = json.loads((BASE_DIR / "bgm_library.json").read_text(encoding="utf-8"))
+    tracks = data if isinstance(data, list) else data.get("tracks", data.get("library"))
+    if isinstance(tracks, dict):
+        tracks = list(tracks.values())
+    track = next((t for t in tracks if t.get("path") == main_path), None)
+    if track is None:
+        raise RuntimeError(f"Shorts の曲がライブラリに見つかりません（クレジットを確かめられない）: {main_path}")
+    if "BY" not in (track.get("license") or "").upper():
+        return ""
+    credit = (track.get("credit") or "").strip()
+    if not credit:
+        raise RuntimeError(f"CC BY の曲なのにクレジット文がありません: {main_path}")
+    return credit
+
+
 def update_topics_queue_status(episode_id: str):
     """topics_queue.json の該当エントリの status を published に更新する。
     従来は kl-upload.md STEP5 として人間/エージェントが手動で行う手順
@@ -283,7 +307,8 @@ def load_targets(episode_id: str) -> dict:
         "tags": ep.get("youtube_tags", []),
         # Shorts の概要欄の元になる値も指紋に含める（承認後に変えられない）
         "shorts_meta": json.dumps(
-            [((ep.get("shorts") or [{}])[0] or {}).get("hook_lines", []), ep.get("episode_title", "")],
+            [((ep.get("shorts") or [{}])[0] or {}).get("hook_lines", []), ep.get("episode_title", ""),
+             shorts_music_credit(ep)],  # 曲のクレジットが確かめられなければ、何も送る前にここで止まる
             ensure_ascii=False),
     }
 
@@ -433,6 +458,10 @@ def _run_locked(guard, episode_id, ep_json, ep, main_video, shorts_video, thumbn
         # 2026-12-29: Shorts で使った写真などのクレジット（任意。エピソードJSONの shorts_credits に行のリストで書く）
         if ep.get("shorts_credits"):
             shorts_description += "\n\n【写真クレジット】\n" + "\n".join(ep["shorts_credits"])
+        # 2027-01-01: 曲のクレジット（CC BY のときだけ）
+        music_credit = shorts_music_credit(ep)
+        if music_credit and music_credit not in shorts_description:
+            shorts_description += "\n\n" + music_credit
         state["shorts_started_at"] = datetime.now(JST).isoformat()
         _save_ep(ep_json, ep)
         guard.record(episode_id, "shorts_started_at", state["shorts_started_at"])
