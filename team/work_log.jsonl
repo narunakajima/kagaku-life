@@ -1472,3 +1472,7 @@
 {"ts": "2026-12-31T18:25:13+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl073", "step": "1", "result": "ok", "retries": 0, "note": "推奨A(NEO)。鮮度の例外はなるさんの確認が要ると判断。次点B(医療助言)"}
 {"ts": "2026-12-31T18:36:29+09:00", "kind": "call", "agent": "kl-planner", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
 {"ts": "2026-12-31T18:37:13+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
+{"ts": "2026-12-31T18:37:49+09:00", "kind": "work", "agent": "kl-planner", "episode": "kl073", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案（推し=案1 留守の片づけ）。発表の本体・先例・落とした案を question.md に記録"}
+{"ts": "2026-12-31T18:37:49+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl073", "step": "1.5", "result": "ok", "retries": 0, "note": "案1=見たい(1位)/案2=見たい(2位)/案3=見たくない(3位)。案1は問いが長い、3案とも『社員の友人や家族』の出だしが遠い"}
+{"ts": "2026-12-31T18:38:55+09:00", "kind": "call", "agent": "kl-manager", "session": "3b495760-2f88-49db-8ab7-290ec4fb7f26"}
+{"ts": "2026-12-31T18:39:07+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl073", "step": "1.5", "result": "ok", "retries": 0, "note": "案1に決定。問いを短く直し、遠隔操作は論点1へ。次点=案2"}
