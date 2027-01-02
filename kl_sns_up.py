@@ -265,6 +265,51 @@ def shorts_music_credit(ep: dict) -> str:
     return credit
 
 
+def shorts_metadata(ep: dict, title: str, tags: list, main_id: str) -> tuple:
+    """Shorts の (題名, 概要欄, タグ) を返す。
+
+    2027-01-02: 本編と別の題材の Shorts（shorts[0].standalone: true）では、本編の題名・タグ・「本編はこちら」を使わず、
+    shorts[0] の youtube_title / youtube_description / youtube_tags と sources（一次資料）で組む。
+    題名・説明・タグ・一次資料が無ければ止める（本編の題名で出すと、中身と違う題名になるため）。
+    """
+    sh = (ep.get("shorts") or [{}])[0] or {}
+    subscribe = f"毎週更新中！チャンネル登録はこちら:\n{CHANNEL_HANDLE_URL}"
+    if sh.get("standalone"):
+        missing = [k for k in ("youtube_title", "youtube_description", "youtube_tags", "sources") if not sh.get(k)]
+        if missing:
+            raise RuntimeError(f"別題材の Shorts（standalone）に必要な項目がありません: shorts[0].{' / '.join(missing)}")
+        sources = "\n".join(f"・{x['title']}（{x.get('venue', '')}）\n{x['url']}" for x in sh["sources"])
+        sh_title = f"{sh['youtube_title']} #Shorts"
+        if len(sh_title) > 100:
+            raise RuntimeError(f"Shorts の題名が100字を超えています（{len(sh_title)}字）: {sh_title}")
+        description = f"{sh['youtube_description']}\n\n【一次資料】\n{sources}\n\n{subscribe}"
+        sh_tags = list(sh["youtube_tags"])
+    else:
+        hook_lines = sh.get("hook_lines", [])
+        hook_text = "\n".join(hook_lines) if hook_lines else ep.get("episode_title", "")
+        sh_title = f"{title} #Shorts"
+        description = f"{hook_text}\n\n▶ 本編はこちら: https://youtu.be/{main_id}\n\n{subscribe}"
+        sh_tags = list(tags)
+    # 2026-12-29: Shorts で使った写真などのクレジット（任意。エピソードJSONの shorts_credits に行のリストで書く）
+    if ep.get("shorts_credits"):
+        description += "\n\n【写真クレジット】\n" + "\n".join(ep["shorts_credits"])
+    # 2027-01-01: 曲のクレジット（CC BY のときだけ）
+    music_credit = shorts_music_credit(ep)
+    if music_credit and music_credit not in description:
+        description += "\n\n" + music_credit
+    return sh_title, description, sh_tags + ["shorts"]
+
+
+def _shorts_fingerprint_meta(ep: dict) -> str:
+    """承認の指紋に含める Shorts の値（承認後に変えられない）。別題材の回は題名・説明・タグ・一次資料も含める。"""
+    sh = (ep.get("shorts") or [{}])[0] or {}
+    meta = [sh.get("hook_lines", []), ep.get("episode_title", ""),
+            shorts_music_credit(ep)]  # 曲のクレジットが確かめられなければ、何も送る前にここで止まる
+    if sh.get("standalone"):
+        meta.append(shorts_metadata(ep, "", [], ""))  # 項目の不足も、何も送る前にここで止まる
+    return json.dumps(meta, ensure_ascii=False)
+
+
 def update_topics_queue_status(episode_id: str):
     """topics_queue.json の該当エントリの status を published に更新する。
     従来は kl-upload.md STEP5 として人間/エージェントが手動で行う手順
@@ -306,10 +351,7 @@ def load_targets(episode_id: str) -> dict:
         "description": ep["youtube_description"],
         "tags": ep.get("youtube_tags", []),
         # Shorts の概要欄の元になる値も指紋に含める（承認後に変えられない）
-        "shorts_meta": json.dumps(
-            [((ep.get("shorts") or [{}])[0] or {}).get("hook_lines", []), ep.get("episode_title", ""),
-             shorts_music_credit(ep)],  # 曲のクレジットが確かめられなければ、何も送る前にここで止まる
-            ensure_ascii=False),
+        "shorts_meta": _shorts_fingerprint_meta(ep),
     }
 
 
@@ -447,26 +489,12 @@ def _run_locked(guard, episode_id, ep_json, ep, main_video, shorts_video, thumbn
         shorts_id = state["shorts_id"]
         print(f"  ↷ Shortsは上がっています（再開）: https://youtu.be/{shorts_id}")
     else:
-        shorts_list = ep.get("shorts") or []
-        hook_lines = shorts_list[0].get("hook_lines", []) if shorts_list else []
-        hook_text = "\n".join(hook_lines) if hook_lines else ep.get("episode_title", "")
-        shorts_description = (
-            f"{hook_text}\n\n"
-            f"▶ 本編はこちら: https://youtu.be/{main_id}\n\n"
-            f"毎週更新中！チャンネル登録はこちら:\n{CHANNEL_HANDLE_URL}"
-        )
-        # 2026-12-29: Shorts で使った写真などのクレジット（任意。エピソードJSONの shorts_credits に行のリストで書く）
-        if ep.get("shorts_credits"):
-            shorts_description += "\n\n【写真クレジット】\n" + "\n".join(ep["shorts_credits"])
-        # 2027-01-01: 曲のクレジット（CC BY のときだけ）
-        music_credit = shorts_music_credit(ep)
-        if music_credit and music_credit not in shorts_description:
-            shorts_description += "\n\n" + music_credit
+        sh_title, sh_description, sh_tags = shorts_metadata(ep, title, tags, main_id)
         state["shorts_started_at"] = datetime.now(JST).isoformat()
         _save_ep(ep_json, ep)
         guard.record(episode_id, "shorts_started_at", state["shorts_started_at"])
         shorts_id = upload_video(youtube, shorts_video,
-                                 f"{title} #Shorts", shorts_description, tags + ["shorts"],
+                                 sh_title, sh_description, sh_tags,
                                  publish_at)
         state["shorts_id"] = shorts_id
         _save_ep(ep_json, ep)
