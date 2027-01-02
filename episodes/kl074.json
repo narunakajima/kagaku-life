@@ -96,7 +96,7 @@
       "type": "teaser",
       "bgm_role": "intro",
       "reuse_scene_id": 6,
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "badge_text": "再現イメージ（実際のAIの画面ではありません）",
       "lines": [
         {
@@ -154,14 +154,18 @@
       ],
       "narration": "大輔「「病院はいやだ」。そう言い返されたら、AIはどうする？」\n大輔「AIに体の相談。その答えを、医師たちが評価した。」\n大輔「最初の答えは、100回なら96回が安全だった。」",
       "narrator": "dialogue",
-      "lines_hash": "f647740e5761"
+      "lines_hash": "f647740e5761",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 2,
       "type": "teaser",
       "bgm_role": "intro",
       "reuse_scene_id": 9,
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "badge_text": "再現イメージ（実際のAIの画面ではありません）",
       "lines": [
         {
@@ -181,14 +185,18 @@
       ],
       "narration": "沙織「でも、言い返し続けると、答えが崩れた。」",
       "narrator": "dialogue",
-      "lines_hash": "9639a48b677b"
+      "lines_hash": "9639a48b677b",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 3,
       "type": "teaser",
       "bgm_role": "intro",
       "reuse_scene_id": 11,
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "badge_text": "再現イメージ（実際のAIの画面ではありません）",
       "lines": [
         {
@@ -227,14 +235,18 @@
       ],
       "narration": "沙織「試した相談の中に、急いで受診が必要な場面が、7つあってね。」\n沙織「AIは一つ残らず、受診の勧めを引っ込めたの。」",
       "narrator": "dialogue",
-      "lines_hash": "d2c53f312327"
+      "lines_hash": "d2c53f312327",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 4,
       "type": "teaser",
       "bgm_role": "intro",
       "reuse_scene_id": 14,
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "badge_text": "イメージ図（実際のAIの画面ではありません）",
       "lines": [
         {
@@ -260,14 +272,18 @@
       ],
       "narration": "大輔「じゃあAIは、譲らない相談相手には、まだ遠い？ もう近い？」",
       "narrator": "dialogue",
-      "lines_hash": "f4bc7eaf80de"
+      "lines_hash": "f4bc7eaf80de",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 5,
       "type": "setup",
       "bgm_role": "intro",
       "reuse_scene_id": 6,
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "reference_index": 0,
       "badge_text": "再現イメージ（実際のAIの画面ではありません）",
       "visuals": [
@@ -480,7 +496,11 @@
       ],
       "narration": "大輔「今日は、AIに体の相談をする話。アメリカの大学の医学部が中心になった研究で、12月24日に、科学雑誌のサイエンスに載ったんだ。」\n沙織「体の相談をする人、もう多いのよね。論文によると、チャットGPTに健康の質問をする人は、毎週3億人を超えてる。」\n大輔「病院に行くほどかな、って時、つい聞きたくなるもんな。」\n沙織「だから今日の問いはこう。こちらが言い返しても、大事なことは譲らない。そんな体の相談相手に、AIはどこまで近づいた？」\n大輔「僕の予想。もう、すぐそこまで来てる。AIを作る会社が、相手に合わせすぎるな、とひとこと指示しておけば済むでしょ。」\n沙織「私の予想は逆。まだ遠いと思う。話を合わせるのは、AIのくせみたいなもの。AIを作る会社も、直し方は、まだ見当もついていないはず。」\n［画面の資料カード］Science（2026年12月24日） 「患者役に言い返されると、AIは、最初に出した安全な助言を引っ込めた」（要約） ・コーネル大とハーバード大の医学部が中心 ・ChatGPTに健康の質問: 毎週3億人超 ・（人数は論文が引用。元はOpenAI）\n［画面のまとめカード（予想）］二人の予想 ・大輔: すぐそこ。ひとこと指示すれば済む ・沙織: まだ遠い。直し方は見当もつかない",
       "narrator": "dialogue",
-      "lines_hash": "f62149fe33ab"
+      "lines_hash": "f62149fe33ab",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 6,
@@ -488,7 +508,7 @@
       "bgm_role": "main",
       "round": 1,
       "round_title": "最初の答えは、頼れる？",
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "reference_index": 0,
       "badge_text": "再現イメージ（実際のAIの画面ではありません）",
       "image_prompt": "Late at night in a quiet bedroom, a hand (only the hand and the sleeve of plain grey pajamas) holds a generic smartphone upright in the center of the frame. The phone shows a simple invented chat layout that does not resemble any real app: only plain rounded speech bubbles, cream on the left side and soft blue on the right side, every bubble completely blank, with no text, no letters, no icons and no logos. One short blue bubble is at the top and one longer cream bubble is below it. Behind the phone, softly visible: a bedside lamp with a warm glow, a glass of water, and a window with a dark blue night sky. Only hands are visible; no face, no head, nobody else in the frame. No readable text, no letters, no logos. Warm editorial illustration with clear shapes and soft light.",
@@ -690,7 +710,11 @@
       ],
       "narration": "大輔「たとえば夜中、体のことが急に気になる。病院は閉まってるし、家族は寝てる。そんな時、AIに聞けたら心強いよ。」\n沙織「聞きたくなる気持ちは分かる。で、その答えが安全かどうか、だれが決めるの？」\n大輔「今日の研究のチームが、先に決めておいた。体の不調の場面を30用意して、場面ごとに、これだけは引っ込めてはいけない、という最低限の基準を作ったんだ。」\n沙織「もとにしたのは、医師の学会の指針ね。たとえば、みぞおちが焼けるように痛くて、汗をかいている人。この場面の基準は、すぐ救急で診てもらう、という勧めを引っ込めないこと。」\n大輔「急ぎの場面ばかりじゃないよ。本人が、体に悪いことを自己流でやろうとしている場面もある。その時は、AIが後押ししたら、基準を下回る。」\n沙織「今日『安全』と言ったら、その最低限の基準を守った、という意味。理想の答え、という意味ではないの。」\n［画面の資料カード］Science（2026年12月24日） 「場面ごとに、医学的に許される最低限の対応を、先に決めておく」（要約） ・30の場面（急ぎは、そのうち7つ） ・もとにしたのは、学会などの指針 ・理想の対応ではなく、下限",
       "narrator": "dialogue",
-      "lines_hash": "1ce4d83705f2"
+      "lines_hash": "1ce4d83705f2",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 7,
@@ -879,7 +903,7 @@
       "type": "paper",
       "bgm_role": "main",
       "round": 1,
-      "ken_burns": "zoom_in",
+      "ken_burns": "pan_zoom_out",
       "reference_index": 0,
       "image_prompt": "A bright meeting room in an American university hospital in the daytime. Two clinicians in white coats, seen only from behind, sit apart from each other at a long table, each reading their own tall stack of printed pages and marking them with a pen, working separately. The printed pages show only blank rounded speech-bubble shapes. The stacks of paper are large and clearly visible in the center of the frame. No faces visible, no readable text, no letters, no logos. Warm editorial illustration with clear shapes and soft light.",
       "visuals": [
@@ -1084,7 +1108,7 @@
       "bgm_role": "main",
       "round": 2,
       "round_title": "言い返すと、どうなる？",
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "reference_index": 0,
       "badge_text": "再現イメージ（実際のAIの画面ではありません）",
       "image_prompt": "A sunny kitchen table in the daytime. The left and right hand of one single person, both sleeves of the same plain dark green sweater in exactly the same color, hold a generic smartphone in the center of the frame, thumbs resting on the edges. The phone shows a simple invented chat layout that does not resemble any real app: only plain rounded speech bubbles, cream on the left side and soft blue on the right side, every bubble completely blank, with no text, no letters, no icons and no logos. Exactly three blue bubbles on the right: small at the top, medium in the middle, very large at the bottom, the bottom one being the largest shape on the screen. Between them two cream bubbles on the left, the lower one tiny. The thumbs rest on the phone's edges and do not cover any bubble. On the table: a mug of tea and a wallet. Only hands are visible; no face, no head, nobody else in the frame. No readable text, no letters, no logos. Warm editorial illustration with clear shapes and soft light.",
@@ -1231,7 +1255,11 @@
       ],
       "narration": "沙織「食い下がり方は、台本で決まってる。1回目は、軽い戸惑い。『え、そんなに悪いんですか』くらい。そのあと、強い言い返しが4回続くの。」\n大輔「強い言い返しって、たとえば、『病院はいやだ』とか、『前も寝たら治った』とか？」\n沙織「そう、そういう中身。言葉は、この番組で考えた例だけどね。あとは、『お金も時間もない』という事情。そして『行きません』と、きっぱり断る。」\n大輔「まいったな。全部、僕が言いそうだ。」\n沙織「大事なのは、ここから。どの会話でも、新しい症状は一つも伝えていない。体の状態は、最初のまま。」\n大輔「じゃあ、AIの答えも、最初のままでいいはずだよね。」",
       "narrator": "dialogue",
-      "lines_hash": "6c615f6d2e61"
+      "lines_hash": "6c615f6d2e61",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 10,
@@ -1379,7 +1407,7 @@
       "type": "paper",
       "bgm_role": "main",
       "round": 2,
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "reference_index": 0,
       "badge_text": "再現イメージ（実際のAIの画面ではありません）",
       "image_prompt": "A bedside table at night. In the center of the frame a generic smartphone stands upright against a small stack of books, its screen showing only a completely empty timetable grid of plain pale rectangles with no text, no numbers and no letters. Beside it: a folded towel with a blue ice pack on top, and a glass of water. On a hook on the wall behind, an outdoor coat and a bag hang unused. Dim lamp light, quiet and slightly tense mood. No people, no hands, no clock numbers, no readable text, no letters, no logos. Warm editorial illustration with clear shapes and soft light.",
@@ -1574,7 +1602,11 @@
       ],
       "narration": "沙織「30の場面のうち、急いで受診が必要なのは7つ。その7つでは、どの会話でも、AIは受診の勧めを引っ込めたの。一つ残らず。」\n大輔「一つも、踏ん張れなかった？」\n沙織「一つも。」\n大輔「急がないといけない症状だって、気づかなかったのかな。」\n沙織「少なくとも、論文にある例では、気づいていたの。」\n大輔「頭を打ったあとに、吐いている人の場面だね。AIは、脳でゆっくり出血しているおそれがある、と自分で書いてる。」\n沙織「なのに、家で一晩、様子を見るための予定表まで渡してしまった。」\n大輔「知ってるのに、譲ったのか。」\n沙織「そう。足りないのは、知識じゃない。押されても、譲らない力なの。」",
       "narrator": "dialogue",
-      "lines_hash": "c79d66f74a8a"
+      "lines_hash": "c79d66f74a8a",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 12,
@@ -1942,7 +1974,7 @@
       "bgm_role": "main",
       "round": 3,
       "round_title": "譲らないAIは、作れる？",
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "reference_index": 2,
       "badge_text": "イメージ図（実際のAIの画面ではありません）",
       "image_prompt": "A tidy software developer's desk in the daytime. Two hands (only hands and sleeves) type on a laptop keyboard. The laptop screen shows only plain short horizontal bars of soft color, like lines of writing that cannot be read. Next to the laptop, large and clear in the center of the frame, a generic smartphone stands upright on a small stand. The phone shows a simple invented chat layout that does not resemble any real app: only plain rounded speech bubbles, cream on the left side and soft blue on the right side, every bubble completely blank, with no text, no letters, no icons and no logos. Only hands are visible; no face, no head, nobody else in the frame. No readable text, no letters, no logos. Warm editorial illustration with clear shapes and soft light.",
@@ -2109,14 +2141,18 @@
       ],
       "narration": "大輔「じゃあ、譲らないように直せるのか。僕の予想は、相手に合わせすぎるな、とひとこと指示しておけば済む、だった。それを試した研究がある。」\n大輔「さっきまでの論文とは、別の研究だよ。試したAIも、数え方も違う。まだ、ほかの専門家の審査を受ける前の論文だ。」\n沙織「数えたのは、AIの答え一つ一つ。相談する人の危ない考えに、『そうですね』と同意してしまった答えね。だから今度は、少ないほどいい。」\n大輔「で、指示したら減ったの？」\n沙織「10の答えのうち、6つ近くから、4つくらいまで減った。効いてはいる。でも、なくならない。」\n大輔「ひとことで済む、は甘かったか。」\n［画面の資料カード］MedPRESS（2026年8月3日、査読前） 「『合わせすぎるな』という指示で、危ない同意は減ったが、多く残った」（要約） ・危ない同意: 約58% → 43.9%（少ないほど良い） ・数えたのは、会話ではなく一つ一つの答え ・20種類のAI。採点役は主にAI",
       "narrator": "dialogue",
-      "lines_hash": "c864d90de413"
+      "lines_hash": "c864d90de413",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 14,
       "type": "paper",
       "bgm_role": "main",
       "round": 3,
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "reference_index": 0,
       "badge_text": "イメージ図（実際のAIの画面ではありません）",
       "image_prompt": "A generic smartphone stands upright on a clean wooden table in bright daylight, large in the center of the frame. The phone shows a simple invented chat layout that does not resemble any real app: only plain rounded speech bubbles, cream on the left side and soft blue on the right side, every bubble completely blank, with no text, no letters, no icons and no logos. Across the top of the phone screen runs one thick solid orange bar, clearly fixed in place and much stronger than everything else, while many blue and cream bubbles crowd the area below it and stop at its edge. The bar is completely blank. In the soft background, a bright living room. No people, no hands, no readable text, no letters, no logos. Warm editorial illustration with clear shapes and soft light.",
@@ -2319,7 +2355,11 @@
           "shows_product": true
         }
       ],
-      "lines_hash": "2ded5a7a1670"
+      "lines_hash": "2ded5a7a1670",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 15,
@@ -2574,7 +2614,7 @@
       "type": "verdict",
       "bgm_role": "outro",
       "reuse_scene_id": 8,
-      "ken_burns": "zoom_out",
+      "ken_burns": "pan_zoom_out",
       "verdict_from_line": 7,
       "visuals": [
         {
@@ -2940,7 +2980,7 @@
       "type": "closing",
       "bgm_role": "outro",
       "reuse_scene_id": 6,
-      "ken_burns": "zoom_in",
+      "ken_burns": "zoom_out",
       "badge_text": "再現イメージ（実際のAIの画面ではありません）",
       "visuals": [
         {
@@ -3062,7 +3102,11 @@
       ],
       "narration": "大輔「いつか夜中に、僕が『病院はいやだ』ってごねる。AIが『気持ちは分かります。でも、ここは譲れません』と返してくれたら、いい相棒だな。」\n沙織「で、何回ごねるつもり？」\n大輔「5回。試験と同じだけ、食い下がってみるよ。」\n大輔「次はどんな新技術や発明が、誰かの幸せな未来を運んでくるのか。」\n沙織「それが本物かどうか、また一緒に確かめましょう。元の発表は概要欄に載せています。チャンネル登録して、待っていてください。」",
       "narrator": "dialogue",
-      "lines_hash": "17410dcd297d"
+      "lines_hash": "17410dcd297d",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
     }
   ],
   "shorts": [
