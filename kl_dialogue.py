@@ -1475,7 +1475,14 @@ def shorts_timeline(ep: dict, cuts: list, offsets: list, durs: list, narr_delay:
         # 2026-10-06: 字幕は1枚1行（2行にすると文字が縮んで読みにくい）。長いカットは句読点・文節で
         # SHORTS_CARD_MAX 字以内に分け、カットの発話区間（遅延後〜カット終わり）を文字数に比例して配分する
         text = cut.get("telop_text", cut["narration"])
-        chunks = split_for_one_row(text, SHORTS_LAYOUT)
+        # telop_chunks（任意）: 自動の区切りが語の途中になるときだけ、字幕の区切りを手で指定する（2027-01-02、kl074）
+        chunks = cut.get("telop_chunks")
+        if chunks:
+            if "".join(chunks) != text:
+                raise ValueError(f"telop_chunks が字幕の文と一致しません: {''.join(chunks)} ≠ {text}")
+            chunks = [p for c in chunks for p in split_for_one_row(c, SHORTS_LAYOUT)]
+        else:
+            chunks = split_for_one_row(text, SHORTS_LAYOUT)
         t0 = off + narr_delay
         span = max(0.1, (off + dur) - t0)
         talk_end = round(t0 + narr_durs[i], 3) if narr_durs else None
