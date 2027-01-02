@@ -1556,3 +1556,7 @@
 {"ts": "2027-01-02T14:08:34+09:00", "kind": "call", "agent": "kl-script-reviewer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
 {"ts": "2027-01-02T14:08:40+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl074", "step": "5", "result": "ok", "retries": 0, "note": "GO。S02,S07,S08,S10〜S16,Shorts2・3・6を修正"}
 {"ts": "2027-01-02T14:10:56+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl074", "step": "4.5", "result": "ok", "retries": 0, "note": "check ❌0、再ファクトok4・caution1（消防庁の呼称。カードに総務省消防庁とあるので変えない）"}
+{"ts": "2027-01-02T14:12:32+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T14:12:49+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "r1 致命的0・直す10・できれば12（冒頭60秒は見続ける）"}
+{"ts": "2027-01-02T14:15:40+09:00", "kind": "call", "agent": "kl-writer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T14:15:52+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "r1の直し: 直す10件全部・できれば10件反映（15・21は一部）"}
