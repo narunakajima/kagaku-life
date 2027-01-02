@@ -1567,3 +1567,7 @@
 {"ts": "2027-01-02T14:19:47+09:00", "kind": "call", "agent": "kl-manager", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
 {"ts": "2027-01-02T14:21:40+09:00", "kind": "call", "agent": "kl-writer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
 {"ts": "2027-01-02T14:21:49+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "r2の直し: 直す13件全部・できれば7件反映（15は見送り）"}
+{"ts": "2027-01-02T14:23:08+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T14:23:20+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "r3 差分: 前回13件中12件直った・致命的0・直す3・できれば6"}
+{"ts": "2027-01-02T14:23:41+09:00", "kind": "call", "agent": "kl-writer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T14:23:55+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "r3の直し: 直す3件・できれば2件"}
