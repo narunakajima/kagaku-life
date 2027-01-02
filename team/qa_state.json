@@ -914,7 +914,7 @@
           "指示語（情報）: 行頭の指示語 4件。何を指すか、前の行だけで分かるか確認: S07行5「その360の会話を、だれが採…」、S08行5「それに人は、一度聞いて終わり…」、S08行7「それをやったのが、この研究。…」、S17行5「それが本物かどうか、また一緒…」"
         ],
         "limit": 10,
-        "at": "2027-01-02 14:46:44",
+        "at": "2027-01-02 14:55:52",
         "status": "pass",
         "consecutive_fails": 0
       }
@@ -936,19 +936,24 @@
       }
     },
     "image_qa": {
-      "consecutive_fails": 3,
+      "consecutive_fails": 0,
       "last": {
         "stage": "image_qa",
         "case": "kl074",
-        "fails": [
-          "shorts1_S02.png: MISMATCH: The truck has only one front axle instead of two front axles specified in description."
-        ],
+        "fails": [],
         "warns": [],
         "limit": 3,
-        "at": "2027-01-02 14:46:30",
-        "consecutive_fails": 3,
-        "status": "halt"
-      }
+        "at": "2027-01-02 14:55:42",
+        "status": "pass",
+        "consecutive_fails": 0
+      },
+      "resets": [
+        {
+          "reason": "連続3回の内訳は S06 1回（解消済み）と shorts1_S02 2回。S02 の最後の指摘（前の車軸が1本）は、拡大と目視で前2軸を確認した誤検知。ただし階数が台詞と合わないので、階数を数えられない構図に変えて作り直す",
+          "at": "2027-01-02 14:49:03",
+          "by": "ケビン"
+        }
+      ]
     }
   }
 }
