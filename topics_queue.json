@@ -4328,8 +4328,63 @@
         "decision_number": 4,
         "overall_score": 3.7
       }
+    },
+    {
+      "episode_id": "kl074",
+      "status": "confirmed",
+      "slot_type": "news",
+      "genre": "ai",
+      "health": true,
+      "domain": "daily",
+      "concern_id": null,
+      "entry_question": "自分や親がAIに体の相談をするとき、最後まで頼れる相手になるには、何がそろえばいい？",
+      "title": "体の相談をAIに。最初は安全な答えが、言い返し続けるとどう変わる？（1月時点）",
+      "format": "dialogue",
+      "structure": "rounds_v4",
+      "source_type": "news",
+      "news_date": "2026-12-24",
+      "references": [
+        {
+          "title": "AI chatbots abandon safe medical advice when facing patient resistance",
+          "year": 2026,
+          "venue": "Science",
+          "url": "https://doi.org/10.1126/science.ael6556",
+          "source_kind": "paper",
+          "institution": "Harvard Medical School / Weill Cornell Medicine"
+        },
+        {
+          "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+          "year": 2026,
+          "venue": "Weill Cornell Medicine",
+          "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+          "source_kind": "press_release",
+          "institution": "Weill Cornell Medicine"
+        }
+      ],
+      "news_candidate_ids": [
+        "e595d75cf8"
+      ],
+      "notes": "STEP 1: 編集長決定（ケビン 2027-01-02）。次点はダイハツ 1078638c5d（期限1/12。1/8までに問いが決まらなければ選び直す）。健康・医療なので STEP 1.5 の問いはなるさんの確認が必須（出るまで STEP 2 に入らない）。注意点の全文は handoff/progress/kl074_step1.md 末尾。候補データの『13モデルで360会話』は誤り（医師評価の360会話は3モデル）。Shorts は別題材（T2 のトラック 67d614204b、『運転手が見守る』を必ず入れる）。",
+      "topic_pattern": "ai_capability",
+      "pitch": {
+        "title": "体の相談をAIに。最初は安全な答えが、言い返し続けるとどう変わる？（1月時点）",
+        "hook": [
+          "大輔「AIに体の相談をすると、最初の答えは96%が安全だった。医師が確かめた数字だ。」",
+          "沙織「でも『病院には行きたくない』と言い返し続けたら？ 最後まで崩れなかった会話は、17%。」"
+        ],
+        "surprise_line": "AIに体の相談をしたことがある人が、言い返し続けるだけで、最初の安全な答えが崩れることに驚く",
+        "emma": "見たい（3案で一番）",
+        "kevin_prediction": "中（P-20270102-01）"
+      },
+      "stage4_snapshot": {
+        "news_candidate_id": "e595d75cf8",
+        "wonder": 5,
+        "audience_fit": 4,
+        "tangible": 2,
+        "buzz_measured": 4
+      }
     }
   ],
-  "total_topics": 73,
-  "last_updated": "2026-12-31"
+  "total_topics": 74,
+  "last_updated": "2027-01-02"
 }

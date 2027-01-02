@@ -82902,7 +82902,13 @@
       "primary_links_checked_at": "2026-12-09T06:46:27",
       "primary_links_log": [
         "読める記事ページなし（Googleニュース経由の記事は元のURLが分からない）"
-      ]
+      ],
+      "topic_pool_first": {
+        "date": "2027-01-01",
+        "title": "「ＡＩが数学の未解決問題を解いた」報告ラッシュ、リーマン予想もいずれ… 高まる思考力、疲れ知らずの働き者。人間に残された仕事は？",
+        "id": "b8ba2f79e1",
+        "source": "Googleニュース（AI 未解決問題 証明）／山陽新聞"
+      }
     },
     {
       "title": "米3社がロボタクシー公道実証、監視員なし",
@@ -109456,8 +109462,8 @@
       "url_ok": true,
       "url_status": "prtimes.com: HTTP 200「ガジェットの新シリーズ「life+one」が登場。第一弾は燃」",
       "url_checked_at": "2026-12-28T15:02:13",
-      "yt_competitors": 2,
-      "yt_competitors_checked_at": "2026-12-31T18:20:30",
+      "yt_competitors": 3,
+      "yt_competitors_checked_at": "2027-01-02T13:16:50",
       "yt_competitors_query": "ニトリ モバイルバッテリー／ニトリ 半固体電池",
       "second_gate_history": [
         {
@@ -110093,7 +110099,10 @@
         "by": "kl-manager",
         "at": "2026-12-28T16:08:44"
       },
-      "en_query_at": "2026-12-31T17:57:56"
+      "en_query_at": "2026-12-31T17:57:56",
+      "yt_competitors": 30,
+      "yt_competitors_checked_at": "2027-01-02T13:16:51",
+      "yt_competitors_query": "ダイハツ e-SMART HYBRID 軽／ダイハツ 軽 ストロングハイブリッド／軽 ストロングハイブリッド 元が取れる"
     },
     {
       "title": "トヨタ、全固体電池は開発から生産準備の段階へ 2027～2028年の実用化は予定どおりと説明（技術IR 電池・パワートレーン編）",
@@ -110908,7 +110917,7 @@
       "overall_score": 3.75,
       "scan_version": "2026-11-07-interest",
       "interest_version": "2026-11-07",
-      "status": "available",
+      "status": "used",
       "excluded_reason": "",
       "scored_at": "2026-12-28",
       "first_seen_at": "2026-12-28T16:59:18",
@@ -111080,9 +111089,10 @@
       "buzz_outlets_foreign": 60,
       "buzz_foreign_boost": true,
       "buzz_query_en": "AI chatbots abandon safe medical",
-      "yt_competitors": 16,
-      "yt_competitors_checked_at": "2026-12-31T18:18:48",
-      "yt_competitors_query": "AI 医療アドバイス 患者 反論／AIに健康相談 言い返す／チャットボット 医療 助言 Science"
+      "yt_competitors": 23,
+      "yt_competitors_checked_at": "2027-01-02T13:16:50",
+      "yt_competitors_query": "AI 医療アドバイス 患者 反論／AIに健康相談 言い返す／チャットボット 医療 助言 Science／AI 医療 助言 17%／AI 医療相談 迎合 研究／AI 健康相談 Science 研究",
+      "used_in": "kl074"
     },
     {
       "title": "しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた",
@@ -113523,6 +113533,788 @@
         "new_point": "電子申請システム等の不正アクセスで中断データ含む約30万人分の情報やマイナンバー等が漏えいした可能性がある点",
         "novelty_line": "",
         "novelty_line_primary": false
+      }
+    },
+    {
+      "title": "アルツハイマー病の血液検査 PrecivityAD2、症状のある2,950人で検証 陽性の94%・陰性の92%が脳の検査と一致（JAMA Neurology）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13918298/",
+      "published": "2026-12-28",
+      "source": "JAMA Neurology（プールの項目に論文URLと要約を手で補った）",
+      "source_kind": "journal",
+      "summary": "2026年12月28日にJAMA Neurologyで公開。もの忘れなどの症状がある2,950人（米国・スウェーデン）で、血液検査を脳のアミロイドPETまたは髄液検査と比べた。陽性の的中94.3%、陰性の的中92.0%。18.5%は「陽性らしい」の中間の結果だった。1,194人の集団では、通常の診察だけだと約26%で見立てが外れ、その約75%で血液検査が正しい側を示した（大学発表）。症状の無い人は対象外。米国では2026年8月にFDAの販売許可。日本では別の会社（富士レビオ）の血液検査薬が2026年11月11日に製造販売承認を得たと報じられている。この検査の日本での提供は未確認。論文 https://doi.org/10.1001/jamaneurol.2026.4884 大学発表 https://www.eurekalert.org/news-releases/1157061",
+      "id": "21d20f83d7",
+      "sources": [
+        "ScienceDaily Health"
+      ],
+      "added_note": "kl074 STEP1: 照合表からの採点。公式URLと要約を手で補った",
+      "primary_sources": [
+        {
+          "kind": "paper",
+          "url": "https://doi.org/10.1001/jamaneurol.2026.4884",
+          "what_it_states": "認知症状のある2,950人を対象にPrecivityAD2血液検査を検証。脳アミロイドPETまたは髄液検査と比較し、陽性的中率94.3%、陰性的中率92.0%を記録。ただし全体の18.5%は「陽性の可能性が高い（Likely Positive）」というグレーゾーン（要追加検査）判定だった。無症状者のスクリーニングは対象外。"
+        },
+        {
+          "kind": "press_release",
+          "url": "https://www.eurekalert.org/news-releases/1157061",
+          "what_it_states": "米ワシントン大学主導の発表。1,194人のサブグループにおいて、通常の臨床診察単独では約26%で見立てが外れていたが、その約75%で血液検査が正しい診断側を示した。米FDAは2026年8月に販売許可済み。"
+        }
+      ],
+      "announced_on": "2026-12-28",
+      "headline_claim": "アルツハイマー病の血液検査PrecivityAD2が脳検査と9割以上一致し、医師の見立て違いの約75%を正しく判別できると実証された。",
+      "actual_content": "もの忘れなどの症状がある2,950人（米・スウェーデン等）を対象に、血液中の特定タンパク質比率（p-tau217やAβ42/40比）を測定し、脳アミロイドPETや髄液検査と比較した。結果、陽性判定の94.3%、陰性判定の92.0%が一致したが、受診者の18.5%は中間（要追加評価）判定となった。また通常診察で見立て違いが起きたケース（約26%）のうち約75%で正しい向きを示した。対象は有症状者に限られ、症状のない人の予防スクリーニングや単独での確定診断は認められていない。",
+      "verifiability": 5,
+      "hype_gap": 3,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 4,
+      "work_relevance": 2,
+      "audience_fit": 4,
+      "tangible": 2,
+      "decision_number": 3,
+      "series_fit": 1,
+      "concern_id": "dementia",
+      "entry_question": "もの忘れが始まったとき、血液検査だけでアルツハイマー病とわかるのは本当？",
+      "surprise_line": "親の物忘れが気になる人が、血液検査で医師の誤診の75%を救えると知り驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "症状のない健康な人の早期発見には使えず、約18.5%は「白黒つかない中間判定」になるため、結局PETや髄液検査が必要になる人が残る点。",
+      "hope_material": "侵襲性の高い骨髄穿刺（髄液採取）や高額なアミロイドPETを受ける前に、有症状者の8割以上で9割を超える精度でアミロイド蓄積の有無を振り分けられる点。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "medical",
+      "health": true,
+      "jp_news_query": "PrecivityAD2 アルツハイマー",
+      "jp_title_anchor": [
+        "PrecivityAD2"
+      ],
+      "announcement_type": "research",
+      "freshness": 5,
+      "overall_score": 3.6,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2027-01-02",
+      "first_seen_at": "2027-01-02T13:10:54",
+      "presented_on": [],
+      "topic_first_date": "2026-12-28",
+      "topic_first_source": "候補 21d20f83d7 のannounced_on（アルツハイマー病の血液検査 PrecivityAD2、症状の）",
+      "topic_series": "21d20f83d7",
+      "topic_first_group": [
+        "21d20f83d7"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-30",
+        "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+        "id": "21d20f83d7",
+        "source": "ScienceDaily Health"
+      },
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "ok": true,
+          "status": "DOI実在（ハンドルAPI、10.1001/jamaneurol.2026.4884）",
+          "url": "https://doi.org/10.1001/jamaneurol.2026.4884",
+          "method": "doi_handle",
+          "kind": "paper"
+        },
+        {
+          "url": "https://www.eurekalert.org/news-releases/1157061",
+          "ok": true,
+          "status": "HTTP 202",
+          "page_title": "",
+          "anchor_hit": false,
+          "method": "http",
+          "kind": "press_release"
+        }
+      ],
+      "primary_verified_at": "2027-01-02T13:12:07",
+      "primary_history": [
+        {
+          "at": "2027-01-02T13:12:07",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://doi.org/10.1001/jamaneurol.2026.4884",
+              "status": "DOI実在（ハンドルAPI、10.1001/jamaneurol.2026.4884）",
+              "final_url": "",
+              "ok": true
+            },
+            {
+              "url": "https://www.eurekalert.org/news-releases/1157061",
+              "status": "HTTP 202",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://doi.org/10.1001/jamaneurol.2026.4884",
+          "ok": true,
+          "status": "DOI実在（ハンドルAPI、10.1001/jamaneurol.2026.4884）"
+        },
+        {
+          "url": "https://www.eurekalert.org/news-releases/1157061",
+          "ok": true,
+          "status": "HTTP 202"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "doi.org: DOI実在（ハンドルAPI、10.1001/jamaneurol.2026.4884） ／ eurekalert.org: HTTP 202",
+      "url_checked_at": "2027-01-02T13:12:07",
+      "buzz_history": [
+        {
+          "at": "2027-01-02T13:13:04",
+          "query": "PrecivityAD2 アルツハイマー",
+          "measured": 2,
+          "outlets": 1,
+          "yahoo": false,
+          "evidence": [
+            {
+              "title": "アルツハイマー病の血液検査PrecivityAD2は専門医の診断とどこまで一致？日本の状況も",
+              "outlet": "innovaTopia",
+              "date": "2026-12-31"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 1,
+          "raw_items": 3,
+          "jp_measured": 2,
+          "outlets_foreign": 2,
+          "foreign_boost": false,
+          "query_en": "PrecivityAD2"
+        },
+        {
+          "at": "2027-01-02T13:14:24",
+          "query": "PrecivityAD2 アルツハイマー",
+          "measured": 2,
+          "outlets": 1,
+          "yahoo": false,
+          "evidence": [
+            {
+              "title": "アルツハイマー病の血液検査PrecivityAD2は専門医の診断とどこまで一致？日本の状況も",
+              "outlet": "innovaTopia",
+              "date": "2026-12-31"
+            }
+          ],
+          "trend": 1.0,
+          "articles_14d": 1,
+          "raw_items": 3,
+          "jp_measured": 2,
+          "outlets_foreign": 2,
+          "foreign_boost": false,
+          "query_en": "PrecivityAD2"
+        }
+      ],
+      "buzz_measured_at": "2027-01-02T13:14:24",
+      "buzz_measured": 2,
+      "buzz_outlets": 1,
+      "yahoo": false,
+      "buzz_evidence": [
+        {
+          "title": "アルツハイマー病の血液検査PrecivityAD2は専門医の診断とどこまで一致？日本の状況も",
+          "outlet": "innovaTopia",
+          "date": "2026-12-31"
+        }
+      ],
+      "buzz_trend": 1.0,
+      "buzz_articles_14d": 1,
+      "buzz_raw_items": 3,
+      "buzz_query": "PrecivityAD2 アルツハイマー",
+      "buzz_adopted_at": "2027-01-02T13:14:24",
+      "buzz_adopted_n": 2,
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2027-01-02T13:13:24",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "C2N Diagnostics「PrecivityAD2」（米国など）",
+            "feature": "血液中のp-tau217やAβ比を測定しPET等と9割以上の一致率で脳内病理を判定する検査として、2024年以降米国の臨",
+            "url": "https://c2n.com"
+          },
+          {
+            "service": "富士レビオ「ルミパルス リン酸化タウ217（血漿）」",
+            "feature": "アルツハイマー病の診断補助を目的に血漿中p-tau217を測定する体外診断用医薬品として、2026年11月に厚生労働省の",
+            "url": "https://www.fujirebio.co.jp"
+          }
+        ],
+        "reason": "血液でPET匹敵の精度を出す検査は米国等で既に実用化され日本でも2026年に承認済みだが、一般への普及は途上なため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "有症状者2,950人規模で検証し、医師の誤診ケースの約75%で正しい向きを示した点。",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      },
+      "buzz_jp_measured": 2,
+      "buzz_outlets_foreign": 2,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "PrecivityAD2",
+      "yt_competitors": 2,
+      "yt_competitors_checked_at": "2027-01-02T13:16:50",
+      "yt_competitors_query": "アルツハイマー 血液検査／アルツハイマー 血液検査 誤診／アルツハイマー 血液検査 2026年12月／PrecivityAD2"
+    },
+    {
+      "title": "Google「Antigravity Apps」、チャットの指示だけで予約サイトなどのアプリを作って公開 スマホからも（12月下旬）",
+      "url": "https://antigravity.google/docs/apps/",
+      "gnews_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHS2F5emNKZ2NkbGpibU5ra2xpLVQ2X1NIOWNvb1dEX2NKQ1dOTnVxN0ItLTBJc1RhUS1JbXZGRG11ZTJHRUtrUlZ3bVNLY2J3WlctWi1BMWZZbzhhR3RoelhBN2FGXy1HTWl5VUxhOGI2QQ?oc=5",
+      "published": "2026-12-27",
+      "source": "Google 公式ドキュメント（プールの項目に公式URLと要約を手で補った）",
+      "source_kind": "official",
+      "outlet": "株式会社インプレス",
+      "outlet_host": "ai.watch.impress.co.jp",
+      "genre_hint": "ai",
+      "summary": "言葉で頼むと、データの保存とGoogleログインが付いたウェブアプリを作り、公開まで行う機能。公式の例は、小さな店の予約サイト、見積書・請求書、注文・在庫の管理。最大10個まで追加料金なし・カード登録なしで公開できるが、個人のGoogle AI ProかUltraの契約が必要で、無料プラン・職場や学校のアカウントは対象外。スマホ（Android・iOS）からも使える。公式ページは日本語で読める。提供開始日は報道で12月26〜27日。",
+      "id": "261f7fd4ee",
+      "sources": [
+        "株式会社インプレス"
+      ],
+      "added_note": "kl074 STEP1: 照合表からの採点。公式URLと要約を手で補った",
+      "primary_sources": [
+        {
+          "kind": "official_blog",
+          "url": "https://antigravity.google/blog/holiday-virtual-fireplace-antigravity-apps",
+          "what_it_states": "Antigravity AppsはRemote Agents上でチャット指示からGoogle Cloud RunへフルスタックWebアプリを自動デプロイし、.cloud.runドメインで公開可能。個人のGoogle AI ProおよびUltraプラン契約者を対象に、クレジットカード登録不要のStarter Tierプロジェクトを通じて最大10個のアプリを追加料金なしで常時公開可能。"
+        },
+        {
+          "kind": "official_page",
+          "url": "https://antigravity.google/docs/apps/",
+          "what_it_states": "Firestoreによるデータ永続化とFirebase AuthenticationによるGoogleログインを自動設定。無料プラン、Google AI Plus、および職場・学校などのGoogle Workspace組織アカウントは対象外。"
+        }
+      ],
+      "announced_on": "2026-12-24",
+      "headline_claim": "Google「Antigravity Apps」が登場し、チャットの指示だけで予約や在庫管理などのWebアプリを作成して即座に無料公開できるようになった。",
+      "actual_content": "自然言語の対話だけでCloud Runへのホスティング、Firestoreデータベース、Googleログイン連携を含むフルスタックWebアプリを構築し、.cloud.runのURLで即座に公開できる機能です。個人のGoogle AI ProまたはUltra契約者であれば、クレジットカード登録不要のスターター枠で最大10個まで追加のインフラ費用なしで常時稼働できます。ただし無料プランやWorkspace組織アカウントは対象外であり、業務利用時は個人アカウント契約に限定される点や、複雑なビジネスロジックの保守性には留意が必要です。",
+      "verifiability": 5,
+      "hype_gap": 2,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 3,
+      "work_relevance": 5,
+      "audience_fit": 5,
+      "tangible": 2,
+      "decision_number": 5,
+      "series_fit": 1,
+      "concern_id": "work_ai",
+      "entry_question": "チャットで頼むだけで、店の予約サイトや在庫管理アプリを本当に無料公開できる？",
+      "surprise_line": "自営業の人が、サーバー設定なしで最大10個のWebアプリを即公開できることに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "soon"
+      },
+      "tsukkomi_material": "個人のPro/Ultra契約（月額課金）が必須で会社のWorkspaceアカウントでは使えず、最大10個という無料枠の制限や独自ドメイン設定には別途通常のクラウド課金が必要になる点。",
+      "hope_material": "サーバー構築やデータベース設定の知識が全くなくても、小規模店舗の予約表や社内見積計算ツール程度ならスマホから会話するだけでURL発行まで完了し、実運用を即日試せる点。",
+      "investment_related": false,
+      "deja_vu_note": "",
+      "genre": "ai",
+      "health": false,
+      "jp_news_query": "Antigravity Apps Google",
+      "jp_title_anchor": [
+        "Antigravity Apps",
+        "Antigravity"
+      ],
+      "announcement_type": "product_release",
+      "freshness": 4,
+      "overall_score": 3.2,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2027-01-02",
+      "first_seen_at": "2027-01-02T13:11:05",
+      "presented_on": [],
+      "topic_first_date": "2026-12-24",
+      "topic_first_source": "候補 261f7fd4ee のannounced_on（Google「Antigravity Apps」、チャットの）",
+      "topic_series": "261f7fd4ee",
+      "topic_first_group": [
+        "261f7fd4ee"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2027-01-01",
+        "title": "日沼諭史の「AI活用入門塾」スマホで、その場で自分専用アプリを作る！ が可能になった「Antigravity」",
+        "id": "261f7fd4ee",
+        "source": "Googleニュース（生成AI 新モデル）／株式会社インプレス"
+      },
+      "primary_verified": true,
+      "primary_check": [
+        {
+          "url": "https://antigravity.google/blog/holiday-virtual-fireplace-antigravity-apps",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）",
+          "method": "http",
+          "attempts": [
+            {
+              "url": "https://antigravity.google/blog/holiday-virtual-fireplace-antigravity-apps",
+              "via": "初回",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2027-01-02T13:12:09"
+            },
+            {
+              "url": "https://antigravity.google/blog/holiday-virtual-fireplace-antigravity-apps",
+              "via": "英語のAccept-Languageで再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2027-01-02T13:12:14"
+            },
+            {
+              "url": "https://antigravity.google/blog/holiday-virtual-fireplace-antigravity-apps",
+              "via": "20秒おいて再試行",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2027-01-02T13:12:34"
+            },
+            {
+              "url": "https://antigravity.google/us/en/blog/holiday-virtual-fireplace-antigravity-apps",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2027-01-02T13:12:39"
+            },
+            {
+              "url": "https://antigravity.google/en-us/blog/holiday-virtual-fireplace-antigravity-apps",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2027-01-02T13:12:44"
+            },
+            {
+              "url": "https://antigravity.google/en/blog/holiday-virtual-fireplace-antigravity-apps",
+              "via": "別の地域・言語のURL",
+              "status": "HTTP 404",
+              "final_url": "",
+              "redirects": [],
+              "at": "2027-01-02T13:12:49"
+            }
+          ],
+          "kind": "official_blog"
+        },
+        {
+          "url": "https://antigravity.google/docs/apps/",
+          "ok": true,
+          "status": "HTTP 200「Deploy and host apps | Google 」",
+          "page_title": "Deploy and host apps | Google Antigravity Docs",
+          "anchor_hit": true,
+          "method": "http",
+          "kind": "official_page"
+        }
+      ],
+      "primary_verified_at": "2027-01-02T13:12:54",
+      "primary_history": [
+        {
+          "at": "2027-01-02T13:12:54",
+          "verdict": true,
+          "urls": [
+            {
+              "url": "https://antigravity.google/blog/holiday-virtual-fireplace-antigravity-apps",
+              "status": "HTTP 404（再確認5回とも404・開けず）",
+              "final_url": "",
+              "ok": false
+            },
+            {
+              "url": "https://antigravity.google/docs/apps/",
+              "status": "HTTP 200「Deploy and host apps | Google 」",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://antigravity.google/blog/holiday-virtual-fireplace-antigravity-apps",
+          "ok": false,
+          "status": "HTTP 404（再確認5回とも404・開けず）"
+        },
+        {
+          "url": "https://antigravity.google/docs/apps/",
+          "ok": true,
+          "status": "HTTP 200「Deploy and host apps | Google 」"
+        }
+      ],
+      "url_ok": false,
+      "url_status": "antigravity.google: HTTP 404（再確認5回とも404・開けず） ／ antigravity.google: HTTP 200「Deploy and host apps | Google 」",
+      "url_checked_at": "2027-01-02T13:12:54",
+      "buzz_history": [
+        {
+          "at": "2027-01-02T13:13:10",
+          "query": "Antigravity Apps",
+          "measured": 5,
+          "outlets": 14,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "日沼諭史の「AI活用入門塾」スマホで、その場で自分専用アプリを作る！ が可能になった「Antigravity」",
+              "outlet": "株式会社インプレス",
+              "date": "2027-01-01"
+            },
+            {
+              "title": "Google Antigravity、Web 版でリモート会話の分岐が可能に。デスクトップアプリとのプラグイン同期にも対応",
+              "outlet": "HelenTech",
+              "date": "2026-12-29"
+            },
+            {
+              "title": "Antigravity、10分で作った暖炉アプリをCloud Runに無料公開――Googleの開発者が明かした中身",
+              "outlet": "shiritomo",
+              "date": "2026-12-27"
+            }
+          ],
+          "trend": 0.24,
+          "articles_14d": 17,
+          "raw_items": 40,
+          "jp_measured": 5,
+          "outlets_foreign": 5,
+          "foreign_boost": false,
+          "query_en": "Antigravity Apps"
+        },
+        {
+          "at": "2027-01-02T13:14:31",
+          "query": "Antigravity Apps",
+          "measured": 5,
+          "outlets": 13,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "日沼諭史の「AI活用入門塾」スマホで、その場で自分専用アプリを作る！ が可能になった「Antigravity」",
+              "outlet": "株式会社インプレス",
+              "date": "2027-01-01"
+            },
+            {
+              "title": "Google Antigravity、Web 版でリモート会話の分岐が可能に。デスクトップアプリとのプラグイン同期にも対応",
+              "outlet": "HelenTech",
+              "date": "2026-12-29"
+            },
+            {
+              "title": "Antigravity、10分で作った暖炉アプリをCloud Runに無料公開――Googleの開発者が明かした中身",
+              "outlet": "shiritomo",
+              "date": "2026-12-27"
+            }
+          ],
+          "trend": 0.25,
+          "articles_14d": 16,
+          "raw_items": 39,
+          "jp_measured": 5,
+          "outlets_foreign": 5,
+          "foreign_boost": false,
+          "query_en": "Antigravity Apps"
+        }
+      ],
+      "buzz_measured_at": "2027-01-02T13:14:31",
+      "buzz_measured": 5,
+      "buzz_outlets": 14,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "日沼諭史の「AI活用入門塾」スマホで、その場で自分専用アプリを作る！ が可能になった「Antigravity」",
+          "outlet": "株式会社インプレス",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "Google Antigravity、Web 版でリモート会話の分岐が可能に。デスクトップアプリとのプラグイン同期にも対応",
+          "outlet": "HelenTech",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Antigravity、10分で作った暖炉アプリをCloud Runに無料公開――Googleの開発者が明かした中身",
+          "outlet": "shiritomo",
+          "date": "2026-12-27"
+        }
+      ],
+      "buzz_trend": 0.24,
+      "buzz_articles_14d": 17,
+      "buzz_raw_items": 40,
+      "buzz_query": "Antigravity Apps",
+      "buzz_adopted_at": "2027-01-02T13:13:10",
+      "buzz_adopted_n": 2,
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2027-01-02T13:13:30",
+        "status": "realized_minor",
+        "evidence": [
+          {
+            "service": "Bolt.new（StackBlitz）",
+            "feature": "チャット指示だけでフルスタックWebアプリを生成し、ブラウザ上からワンクリックでURL即時公開できるサービスを2024年",
+            "url": "https://bolt.new"
+          },
+          {
+            "service": "v0（Vercel）",
+            "feature": "自然言語でWebアプリのUIやバックエンドを構築し、ワンクリックでVercel上へデプロイして公開できる機能を2024年",
+            "url": "https://v0.app"
+          }
+        ],
+        "reason": "チャット指示だけでWebアプリを生成・ホスティング公開できる先行サービスは既に複数存在するが、主に開発者や一部IT層に留まり一般には未浸透のため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "GoogleのCloud RunやFirestoreと直接連携した常時稼働アプリをPro/Ultra契約枠で構築できる点",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      },
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 5,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "Antigravity Apps",
+      "yt_competitors": 11,
+      "yt_competitors_checked_at": "2027-01-02T13:16:50",
+      "yt_competitors_query": "Antigravity Apps／Antigravity Apps 無料 公開／Antigravity アプリ公開 無料 10個／Antigravity Apps 予約 店",
+      "emma_gate": {
+        "verdict": "見たい",
+        "votes": "2/3",
+        "known": "はい",
+        "reason": "AIに頼んでアプリを作り公開するのは既に知っている。無料の範囲と、客の情報を預けて大丈夫かは知りたい",
+        "by": "kl-first-viewer",
+        "at": "2027-01-02T13:19:29"
+      }
+    },
+    {
+      "title": "バースtoバースの無人輸送確立へ!! T2と三菱地所が自動運転トラックによる物流施設内ランプウェイ走行に成功",
+      "url": "https://t2.auto/news/2026/1222.pdf",
+      "gnews_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yUk81UUY4SWFfclR1ZjhkRmZveFAyQXlEVjBGWFdOOS1CWG1ZeEVRbkl4OXZHdjR1VXZXMlhvdHpQZTVndjRfMmJJV1N3YWdRZXUwaw?oc=5",
+      "published": "2026-12-22",
+      "source": "T2・三菱地所 発表（プールの項目に公式URLと要約を手で補った）",
+      "source_kind": "official",
+      "outlet": "https://fullload.bestcarweb.jp/",
+      "outlet_host": "fullload.bestcarweb.jp",
+      "genre_hint": "life_tech",
+      "summary": "T2と三菱地所が2026年12月22日に発表。全長約12mの大型の自動運転トラック（運転手が見守るレベル2）が、東京都大田区の6階建ての物流施設で、らせん状などの坂道を1階から屋上まで上り、反対側から下りて外へ出るまでを自動で走った。国内初（T2調べ）。建物の中は衛星の位置情報が届きにくいため、施設の立体地図とセンサーの情報を照らし合わせた。将来は高速道路につながる物流施設どうしを無人で結ぶことを目指す。",
+      "series_query": "autonomy_logistics_watch",
+      "id": "67d614204b",
+      "sources": [
+        "https://fullload.bestcarweb.jp/",
+        "Yahoo!ニュース"
+      ],
+      "dup_ids": [
+        "ec495ef603"
+      ],
+      "added_note": "kl074 STEP1: 照合表からの採点。公式URLと要約を手で補った",
+      "primary_sources": [
+        {
+          "kind": "press_release",
+          "url": "https://t2.auto/news/2026/1222.pdf",
+          "what_it_states": "2026年12月2日〜9日に東京流通センターの6階建て物流施設で実証。全長約12mの大型トラック（ドライバーが監視するレベル2）が、外周通路から進入しランプウェイを6階分上り、屋上駐車場を通過後、反対側スロープから1階へ降りて退出する行程を自動走行した。GPSが届かないため施設内高精度3Dデータと車載LiDARを照合した。目標は2027年開始を目指すレベル4幹線輸送との連携によるバース間無人輸送。"
+        }
+      ],
+      "announced_on": "2026-12-22",
+      "headline_claim": "物流施設のスロープを大型自動運転トラックが自動昇降し、完全無人輸送「バースtoバース」に国内初成功した。",
+      "actual_content": "実験は東京都大田区の6階建て物流施設で行われ、全長約12mの大型トラックが1階から屋上を経て反対側から退出する一連のスロープ（ランプウェイ）走行を自動で行った。ただし今回の走行はドライバーが運転席で見守る「レベル2」での実証であり、無人運転（レベル4）ではない。GNSS（衛星測位）が遮断される建物内で高精度3次元地図と車載LiDARを照合させて位置を推定しており、実際のバース（荷積み場）への接車や荷役作業の自動化は今後の課題とされている。",
+      "verifiability": 5,
+      "hype_gap": 3,
+      "promise": 4,
+      "debate": 3,
+      "wonder": 3,
+      "life_relevance": 2,
+      "work_relevance": 4,
+      "audience_fit": 3,
+      "tangible": 5,
+      "decision_number": 3,
+      "series_fit": 3,
+      "concern_id": "work_ai",
+      "entry_question": "自動運転トラックは、ビルのスロープを上がって荷物の積み下ろしまで無人でできるの？",
+      "surprise_line": "運送会社の経営者が、大型トラックがGPSなしで狭い螺旋坂を上り下りしたことに驚く",
+      "expected_verdicts": {
+        "dreamer": "soon",
+        "skeptic": "decade"
+      },
+      "tsukkomi_material": "「無人輸送確立へ」と銘打っているが、今回は運転席に人が乗って見守るレベル2走行であり、荷物の積み下ろしを行うバースへの接車や荷役作業の自動化はこれからの検討課題である点。",
+      "hope_material": "GPS電波が入らない急カーブ・急勾配の狭いランプウェイにおいて、全長12mの大型トラックが事前3D地図とLiDAR照合のみで1階から6階屋上まで自動で安定昇降できたこと。",
+      "investment_related": false,
+      "deja_vu_note": "kl055（空港での無人自動運転車）やkl068（三菱地所での物流ロボット）と物流自動化のテーマが近い",
+      "genre": "life_tech",
+      "health": false,
+      "jp_news_query": "T2 三菱地所 ランプウェイ",
+      "jp_title_anchor": [
+        "T2",
+        "ランプウェイ"
+      ],
+      "announcement_type": "research",
+      "freshness": 4,
+      "overall_score": 3.15,
+      "scan_version": "2026-11-07-interest",
+      "interest_version": "2026-11-07",
+      "status": "available",
+      "excluded_reason": "",
+      "scored_at": "2027-01-02",
+      "first_seen_at": "2027-01-02T13:11:18",
+      "presented_on": [],
+      "topic_first_date": "2026-12-22",
+      "topic_first_source": "候補 67d614204b のannounced_on（バースtoバースの無人輸送確立へ!! T2と三菱地所が自動運）",
+      "topic_series": "67d614204b",
+      "topic_first_group": [
+        "67d614204b"
+      ],
+      "freshness_basis": "topic_first_date",
+      "topic_pool_first": {
+        "date": "2026-12-30",
+        "title": "バースtoバースの無人輸送確立へ!! T2と三菱地所が自動運転トラックによる物流施設内ランプウェイ走行に成功",
+        "id": "67d614204b",
+        "source": "Googleニュース（自動運転トラック 実証）／https://fullload.bestcarweb.jp/"
+      },
+      "primary_verified": null,
+      "primary_check": [
+        {
+          "url": "https://t2.auto/news/2026/1222.pdf",
+          "ok": true,
+          "status": "HTTP 200",
+          "page_title": "",
+          "anchor_hit": false,
+          "method": "http",
+          "kind": "press_release"
+        }
+      ],
+      "primary_verified_at": "2027-01-02T13:12:56",
+      "primary_history": [
+        {
+          "at": "2027-01-02T13:12:56",
+          "verdict": null,
+          "urls": [
+            {
+              "url": "https://t2.auto/news/2026/1222.pdf",
+              "status": "HTTP 200",
+              "final_url": "",
+              "ok": true
+            }
+          ]
+        }
+      ],
+      "url_check": [
+        {
+          "url": "https://t2.auto/news/2026/1222.pdf",
+          "ok": true,
+          "status": "HTTP 200"
+        }
+      ],
+      "url_ok": true,
+      "url_status": "t2.auto: HTTP 200",
+      "url_checked_at": "2027-01-02T13:12:56",
+      "buzz_history": [
+        {
+          "at": "2027-01-02T13:13:17",
+          "query": "T2 三菱地所",
+          "measured": 5,
+          "outlets": 9,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "三菱地所・T2 国内初、ランプウェイで昇降 物流施設内を自動走行",
+              "outlet": "ニッキンONLINE",
+              "date": "2027-01-01"
+            },
+            {
+              "title": "バースtoバースの無人輸送確立へ!! T2と三菱地所が自動運転トラックによる物流施設内ランプウェイ走行に成功",
+              "outlet": "https://fullload.bestcarweb.jp/",
+              "date": "2026-12-30"
+            },
+            {
+              "title": "三菱地所とT2、自動運転トラックでランプウェイを自動走行…物流施設で国内初の実証成功",
+              "outlet": "レスポンス（Response.jp）",
+              "date": "2026-12-28"
+            }
+          ],
+          "trend": 0.36,
+          "articles_14d": 11,
+          "raw_items": 20,
+          "jp_measured": 5,
+          "outlets_foreign": 37,
+          "foreign_boost": false,
+          "query_en": "T2"
+        },
+        {
+          "at": "2027-01-02T13:14:37",
+          "query": "T2 三菱地所",
+          "measured": 5,
+          "outlets": 9,
+          "yahoo": true,
+          "evidence": [
+            {
+              "title": "三菱地所・T2 国内初、ランプウェイで昇降 物流施設内を自動走行",
+              "outlet": "ニッキンONLINE",
+              "date": "2027-01-01"
+            },
+            {
+              "title": "バースtoバースの無人輸送確立へ!! T2と三菱地所が自動運転トラックによる物流施設内ランプウェイ走行に成功",
+              "outlet": "https://fullload.bestcarweb.jp/",
+              "date": "2026-12-30"
+            },
+            {
+              "title": "三菱地所とT2、自動運転トラックでランプウェイを自動走行…物流施設で国内初の実証成功",
+              "outlet": "レスポンス（Response.jp）",
+              "date": "2026-12-28"
+            }
+          ],
+          "trend": 0.36,
+          "articles_14d": 11,
+          "raw_items": 20,
+          "jp_measured": 5,
+          "outlets_foreign": 37,
+          "foreign_boost": false,
+          "query_en": "T2"
+        }
+      ],
+      "buzz_measured_at": "2027-01-02T13:14:37",
+      "buzz_measured": 5,
+      "buzz_outlets": 9,
+      "yahoo": true,
+      "buzz_evidence": [
+        {
+          "title": "三菱地所・T2 国内初、ランプウェイで昇降 物流施設内を自動走行",
+          "outlet": "ニッキンONLINE",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "バースtoバースの無人輸送確立へ!! T2と三菱地所が自動運転トラックによる物流施設内ランプウェイ走行に成功",
+          "outlet": "https://fullload.bestcarweb.jp/",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "三菱地所とT2、自動運転トラックでランプウェイを自動走行…物流施設で国内初の実証成功",
+          "outlet": "レスポンス（Response.jp）",
+          "date": "2026-12-28"
+        }
+      ],
+      "buzz_trend": 0.36,
+      "buzz_articles_14d": 11,
+      "buzz_raw_items": 20,
+      "buzz_query": "T2 三菱地所",
+      "buzz_adopted_at": "2027-01-02T13:14:37",
+      "buzz_adopted_n": 2,
+      "prior_art": {
+        "version": "2026-12-14",
+        "checked_at": "2027-01-02T13:13:35",
+        "status": "not_realized",
+        "evidence": [],
+        "reason": "大型自動運転トラックが多層階物流施設のランプウェイ（昇降用スロープ）を自動走行・昇降する技術実証や実用化は、国内外で他に先例が見当たらないため。",
+        "known_id": "",
+        "novelty_exception": false,
+        "new_point": "大型自動運転トラックが物流施設の多層階スロープを自動昇降し進入から退出まで走行した点",
+        "novelty_line": "",
+        "novelty_line_primary": false
+      },
+      "buzz_jp_measured": 5,
+      "buzz_outlets_foreign": 37,
+      "buzz_foreign_boost": false,
+      "buzz_query_en": "T2",
+      "yt_competitors": 2,
+      "yt_competitors_checked_at": "2027-01-02T13:16:50",
+      "yt_competitors_query": "T2 三菱地所 自動運転トラック／自動運転トラック ランプウェイ／自動運転トラック 東京流通センター",
+      "emma_gate": {
+        "verdict": "見たい",
+        "votes": "3/3",
+        "known": "いいえ",
+        "reason": "（一次資料に合わせた文で取り直し）建物の中の坂を12mの大型車が自動で上がる様子を見たい。物流の人手不足がどこまで変わるかも気になる。坂を上がれただけで終わる話なら途中でやめるかも",
+        "by": "kl-first-viewer",
+        "at": "2027-01-02T13:20:28"
       }
     }
   ]

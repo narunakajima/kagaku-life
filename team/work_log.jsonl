@@ -1540,3 +1540,7 @@
 {"ts": "2027-01-02T13:20:02+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
 {"ts": "2027-01-02T13:20:03+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
 {"ts": "2027-01-02T13:20:04+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T13:20:28+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl074", "step": "1", "result": "ok", "retries": 0, "note": "T2 を取り直し（渡した要約が『完全無人』と誤り）: 見たい3/3・既知いいえ"}
+{"ts": "2027-01-02T13:22:56+09:00", "kind": "applied", "agent": "kl-manager", "episode": "kl074", "ids": ["KL2612-02"], "skipped": [], "reason": ""}
+{"ts": "2027-01-02T13:22:56+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl074", "step": "1", "result": "ok", "retries": 0, "note": "ネタ決定: AIの医療助言が言い返しで崩れる（e595d75cf8、中、期限1/14、1/4の週）。次点ダイハツ。問いは健康・医療なのでなるさんの確認が要る。Shortsは別題材でT2のトラック。KL2612-02適用"}
+{"ts": "2027-01-02T13:23:11+09:00", "kind": "call", "agent": "kl-manager", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
