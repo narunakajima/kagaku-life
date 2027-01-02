@@ -1560,3 +1560,10 @@
 {"ts": "2027-01-02T14:12:49+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "r1 致命的0・直す10・できれば12（冒頭60秒は見続ける）"}
 {"ts": "2027-01-02T14:15:40+09:00", "kind": "call", "agent": "kl-writer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
 {"ts": "2027-01-02T14:15:52+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "r1の直し: 直す10件全部・できれば10件反映（15・21は一部）"}
+{"ts": "2027-01-02T14:17:53+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T14:17:59+09:00", "kind": "work", "agent": "kl-first-viewer", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "r2 全文: 致命的0・直す13・できれば8"}
+{"ts": "2027-01-02T14:19:22+09:00", "kind": "call", "agent": "kl-first-viewer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T14:19:22+09:00", "kind": "work", "agent": "kl-manager", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "再レビュー（差分1周で閉じる方針）。【直す】13件は全部直す（1〜2行の語替えと、S16の注意をS12へ移動）。許容0。問い・構成の見直しは不要（致命的0、不明の場面なし、要点と判定は伝わった）。安全な聞き方の一文はS12の試験の弱い所へ"}
+{"ts": "2027-01-02T14:19:47+09:00", "kind": "call", "agent": "kl-manager", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T14:21:40+09:00", "kind": "call", "agent": "kl-writer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T14:21:49+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl074", "step": "5.5", "result": "ok", "retries": 0, "note": "r2の直し: 直す13件全部・できれば7件反映（15は見送り）"}
