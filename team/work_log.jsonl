@@ -1553,3 +1553,6 @@
 {"ts": "2027-01-02T14:02:27+09:00", "kind": "call", "agent": "kl-writer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
 {"ts": "2027-01-02T14:02:35+09:00", "kind": "work", "agent": "kl-writer", "episode": "kl074", "step": "2", "result": "ok", "retries": 0, "note": "check ❌0、⚠2"}
 {"ts": "2027-01-02T14:05:29+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl074", "step": "4", "result": "ok", "retries": 0, "note": "ok4・caution1（S15の論文への言及を消防庁の資料で照合した誤検知。論文の結びで確認）。science.orgは403のため、ブラウザで取得した全文の控えを渡して照合"}
+{"ts": "2027-01-02T14:08:34+09:00", "kind": "call", "agent": "kl-script-reviewer", "session": "6c276b46-205a-4b31-91fc-9fccac80b3b1"}
+{"ts": "2027-01-02T14:08:40+09:00", "kind": "work", "agent": "kl-script-reviewer", "episode": "kl074", "step": "5", "result": "ok", "retries": 0, "note": "GO。S02,S07,S08,S10〜S16,Shorts2・3・6を修正"}
+{"ts": "2027-01-02T14:10:56+09:00", "kind": "work", "agent": "kl-coordinator", "episode": "kl074", "step": "4.5", "result": "ok", "retries": 0, "note": "check ❌0、再ファクトok4・caution1（消防庁の呼称。カードに総務省消防庁とあるので変えない）"}
