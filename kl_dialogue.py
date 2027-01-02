@@ -445,11 +445,8 @@ def validate_episode(ep: dict, cast: dict = None) -> list:
         if len(shorts[0].get("narration", "")) > 15:
             errs.append(f"Shortsの1カット目は15字以内にしてください（{len(shorts[0].get('narration', ''))}字）")
         if shorts_is_standalone(ep):
-            # 本編と別の題材の Shorts（2026-12-10〜）: 本編に誘導しない。資料（shorts[0].sources）が要る
-            if "本編" in shorts[-1].get("narration", ""):
-                errs.append("standalone の Shorts の最後のカットに「本編」を入れないでください（本編と別の題材のため）")
-            if not (ep["shorts"][0].get("sources") or []):
-                errs.append("standalone の Shorts に shorts[0].sources（一次資料）がありません")
+            # 2027-01-02、なるさんの決定: Shorts は必ず本編の抜粋（kl074 の差し戻し。別題材の決まりは廃止）
+            errs.append("Shorts は必ず本編の抜粋にしてください（shorts[0].standalone は使えません。本編と同じ題材で作り、本編に誘導する）")
         elif "本編" not in shorts[-1].get("narration", ""):
             errs.append("Shortsの最後のカットのナレーションに「本編」を入れてください")
         for i, c in enumerate(shorts, start=1):

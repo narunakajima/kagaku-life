@@ -483,9 +483,7 @@ CLAUDE.md を軽くするため、次の詳細は別ファイルに移した（�
   本編への誘導」。最後のカットのナレーションで本編に触れ、`kl_video_gen.py` が
   「↓ 続きは本編で」を重ねる。アップロード後、YouTube Studioで本編を関連動画に設定する
   （`/kl-upload`）
-- **本編に珍しい実物の1場面が無い回は、Shorts を本編と別の題材で作ってよい**（エピソードJSONの `shorts[0].standalone: true`）。
-  題材は一次資料が確認済みで、実物の写真か絵があるものに限る。最後のカットは本編に誘導せず（画面の誘導は「チャンネル登録お願いします」に替わる）、
-  関連動画は従来どおり同じ回の本編に設定される。決まりは `/kl-new` STEP 2「Shorts」
+- **Shorts は必ず本編の抜粋（同じ題材）にし、最後に本編へ誘導する**（2027-01-02、なるさんの決定）。Shorts の役割は本編への誘導で、別の題材では作らない。`kl_dialogue.py check` が `shorts[0].standalone` を ❌ にする。経緯は `docs/history.md`
 - `shorts[].face_hook_image_prompt` は新規エピソードでは付けない（`kl_video_gen.py` は顔アップ画像があっても使わない）
 
 **サムネイルの「テストと比較」（2027-01-26 以降に公開する本編から）:** 本編ごとに A案（`thumbnail.png`）と B案（`thumbnail_b.png`、STEP 5.6 の次点の見出し）を作り、公開予約の後に YouTube Studio の「テストと比較」に登録する。判定は Studio の結果（総再生時間の割合）で、月次評価に記録する。Shorts は対象外。B案の画像は kl068 から作る。手順は `/kl-new` STEP 5.6・STEP 6 と `/kl-upload` STEP 3
